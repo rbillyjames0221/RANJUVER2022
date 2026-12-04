@@ -1,0 +1,50 @@
+name: RanGodot executable GDScript scene validation
+
+on:
+  push:
+    branches: ["godot/ranclient-implementation"]
+    paths:
+      - "RanGodot/**"
+      - "RanPort/**"
+      - ".github/workflows/ran-godot-scene-check.yml"
+  pull_request:
+    branches: ["main"]
+    paths:
+      - "RanGodot/**"
+      - "RanPort/**"
+      - ".github/workflows/ran-godot-scene-check.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  run-godot-headless:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate UI, localization and bounded staged assets
+        run: |
+          python -m RanPort.cli convert --client-root RanClient --out RanGodot/generated --max-conversions 10
+          python -m RanPort.cli verify --out RanGodot/generated
+      - name: Obtain pinned Godot 4.7.2 Linux standard editor
+        run: |
+          curl --retry 3 -fL -o /tmp/godot.zip https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_linux.x86_64.zip
+          unzip -q /tmp/godot.zip -d /tmp
+          chmod +x /tmp/Godot_v4.7.2-stable_linux.x86_64
+      - name: Import and reject GDScript load errors (no real MMO parity claim)
+        run: |
+          set -o pipefail
+          /tmp/Godot_v4.7.2-stable_linux.x86_64 --headless --editor --path RanGodot --import --quit 2>&1 | tee /tmp/godot-import.log
+          if grep -Ei 'SCRIPT ERROR|Parse Error|Failed to load script|Invalid call' /tmp/godot-import.log; then exit 2; fi
+      - name: Run the actual main scene headlessly and reject script runtime errors
+        run: |
+          set -o pipefail
+          /tmp/Godot_v4.7.2-stable_linux.x86_64 --headless --path RanGodot --quit-after 10 2>&1 | tee /tmp/godot-runtime.log
+          if grep -Ei 'SCRIPT ERROR|Parse Error|Failed to load script|Invalid call' /tmp/godot-runtime.log; then exit 3; fi
