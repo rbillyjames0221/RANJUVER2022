@@ -30,6 +30,7 @@
 | [09_SOURCE_CROSSWALK.md](09_SOURCE_CROSSWALK.md) | All top-level source modules and low-level exact file candidates |
 | [10_GAPS_AND_PROOF_QUEUE.md](10_GAPS_AND_PROOF_QUEUE.md) | Fail-closed unknowns and audit ledger |
 | [11_IMPLEMENTATION_SEQUENCE.md](11_IMPLEMENTATION_SEQUENCE.md) | Dependency-ordered engineering execution contracts |
+| [12_MEASURED_STATIC_AUDIT.md](12_MEASURED_STATIC_AUDIT.md) | Verified 59,351-path dispositions, 3,709 editor resource-ID candidates, Python CI evidence and unknowns |
 | [REFERENCES.md](REFERENCES.md) | Upstream specifications, licenses and retrieval date |
 
 ## Checked-in implementation starting point
