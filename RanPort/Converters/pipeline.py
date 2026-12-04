@@ -223,10 +223,11 @@ def _convert_one(
     output.parent.mkdir(parents=True, exist_ok=True)
     # Avoid dangling output files masquerading as results of a failed conversion.
     if suffix == ".dds":
-        if shutil.which("magick") is None:
-            result.update(state="BLOCKED_MISSING_TOOL", reason="ImageMagick magick required for DDS")
+        image_tool = shutil.which("magick") or shutil.which("convert")
+        if image_tool is None:
+            result.update(state="BLOCKED_MISSING_TOOL", reason="ImageMagick magick or convert CLI required for DDS")
             return result
-        ok, issue = _run_tool(["magick", str(source), str(output)], output)
+        ok, issue = _run_tool([image_tool, str(source), str(output)], output)
     elif suffix == ".x":
         if shutil.which("assimp") is None:
             result.update(state="BLOCKED_MISSING_TOOL", reason="Assimp CLI required for experimental .x export")
