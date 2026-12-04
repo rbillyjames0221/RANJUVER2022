@@ -5,7 +5,7 @@ extends SceneTree
 const SCENE_PATHS := [
     "res://generated/assets/data/object/01_plane.glb",
     "res://generated/assets/data/skeleton/b_3lvl_f.glb"
-])
+]
 const TEXTURE_PATH := "res://generated/assets/textures/gui/11th_12th.png"
 
 
