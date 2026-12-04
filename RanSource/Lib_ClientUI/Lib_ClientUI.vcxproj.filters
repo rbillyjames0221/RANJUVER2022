@@ -1,0 +1,1556 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="Interface\BikeColorSelect.cpp" />
+    <ClCompile Include="Interface\BikeColorSelectSlot.cpp" />
+    <ClCompile Include="Interface\BikeColorWindow.cpp" />
+    <ClCompile Include="Interface\CarColorSelectSlot.cpp" />
+    <ClCompile Include="Interface\CarColorWindow.cpp" />
+    <ClCompile Include="Interface\CdmRankingDisplaySlot.cpp" />
+    <ClCompile Include="Interface\ChangeScaleWindow.cpp" />
+    <ClCompile Include="Interface\ChangeSchoolWindow.cpp" />
+    <ClCompile Include="Interface\CrowTargetInfo.cpp" />
+    <ClCompile Include="Interface\CrowTargetInfoNpc.cpp" />
+    <ClCompile Include="Interface\CrowTargetInfoPlayer.cpp" />
+    <ClCompile Include="Interface\EquipmentLockEnableWindow.cpp" />
+    <ClCompile Include="Interface\EquipmentLockInputWindow.cpp" />
+    <ClCompile Include="Interface\EquipmentLockRecoverWindow.cpp" />
+    <ClCompile Include="Interface\ExtraNotice.cpp" />
+    <ClCompile Include="Interface\FItemFactTimeDisplay.cpp" />
+    <ClCompile Include="Interface\GambleBox.cpp" />
+    <ClCompile Include="Interface\GameStats.cpp" />
+    <ClCompile Include="Interface\HelpDataMan.cpp" />
+    <ClCompile Include="Interface\InfoBoxContents.cpp" />
+    <ClCompile Include="Interface\InventoryPageWear.cpp" />
+    <ClCompile Include="Interface\InventoryPageWearEx.cpp" />
+    <ClCompile Include="Interface\LobbyTitle.cpp" />
+    <ClCompile Include="Interface\ModernQuestInfoDone.cpp" />
+    <ClCompile Include="Interface\ModernQuestInfoProg.cpp" />
+    <ClCompile Include="Interface\ModernQuestListDone.cpp" />
+    <ClCompile Include="Interface\ModernQuestListProg.cpp" />
+    <ClCompile Include="Interface\ModernQuestWindow.cpp" />
+    <ClCompile Include="Interface\MultiModeButton.cpp" />
+    <ClCompile Include="Interface\MultiModeButtonImage.cpp" />
+    <ClCompile Include="Interface\NPCItemExchangeSlot.cpp" />
+    <ClCompile Include="Interface\NPCItemExchangeWindow.cpp" />
+    <ClCompile Include="Interface\NPCShopItemSlot.cpp" />
+    <ClCompile Include="Interface\NPCShopWindow.cpp" />
+    <ClCompile Include="Interface\PassengerIcon.cpp" />
+    <ClCompile Include="Interface\PKComboDisplay.cpp" />
+    <ClCompile Include="Interface\PKComboType.cpp" />
+    <ClCompile Include="Interface\PKRankNotification.cpp" />
+    <ClCompile Include="Interface\PKRankNotificationInfo.cpp" />
+    <ClCompile Include="Interface\ProcessListChar.cpp" />
+    <ClCompile Include="Interface\ProcessListDisplay.cpp" />
+    <ClCompile Include="Interface\ProcessListProc.cpp" />
+    <ClCompile Include="Interface\ProductButton.cpp" />
+    <ClCompile Include="Interface\ProductWindow.cpp" />
+    <ClCompile Include="Interface\ProductWindowList.cpp" />
+    <ClCompile Include="Interface\ProductWindowProduct.cpp" />
+    <ClCompile Include="Interface\ProductWindowType.cpp" />
+    <ClCompile Include="Interface\ProductWindowTypeBase.cpp" />
+    <ClCompile Include="Interface\QBoxButtonIcon.cpp" />
+    <ClCompile Include="Interface\RegisterPage.cpp" />
+    <ClCompile Include="Interface\SelectChinaAreaPage.cpp" />
+    <ClCompile Include="Interface\SelectServerChannel.cpp" />
+    <ClCompile Include="Interface\SelectServerPage.cpp" />
+    <ClCompile Include="Interface\SelectServerPageTw.cpp" />
+    <ClCompile Include="Interface\StudentRecordButton.cpp" />
+    <ClCompile Include="Interface\StudentRecordWindow.cpp" />
+    <ClCompile Include="Interface\SystemBuffTimeDisplay.cpp" />
+    <ClCompile Include="Interface\TargetInfoDisplayNpc.cpp" />
+    <ClCompile Include="Interface\TargetInfoDisplayPlayer.cpp" />
+    <ClCompile Include="Interface\VehicleBoosterDisplay.cpp" />
+    <ClCompile Include="Interface\VehicleStatus.cpp" />
+    <ClCompile Include="Interface\VehicleWindowRender.cpp" />
+    <ClCompile Include="stdafx.cpp" />
+    <ClCompile Include="Interface\ModalWindow.cpp" />
+    <ClCompile Include="Interface\AcademyConftDisplay.cpp" />
+    <ClCompile Include="Interface\AdminMessageDisplay.cpp" />
+    <ClCompile Include="Interface\AttendanceBookWindow.cpp" />
+    <ClCompile Include="Interface\AudioOption.cpp" />
+    <ClCompile Include="Interface\BlockProgramAlarm.cpp" />
+    <ClCompile Include="Interface\BonusTimeDisplay.cpp" />
+    <ClCompile Include="Interface\BonusTimeGauge.cpp" />
+    <ClCompile Include="Interface\BonusTimeType.cpp" />
+    <ClCompile Include="Interface\BusWindow.cpp" />
+    <ClCompile Include="Interface\Calendar.cpp" />
+    <ClCompile Include="Interface\CdmRankingDisplay.cpp" />
+    <ClCompile Include="Interface\ChatMacroWindow.cpp" />
+    <ClCompile Include="Interface\ChatShowFlag.cpp" />
+    <ClCompile Include="Interface\ConftConfirm.cpp" />
+    <ClCompile Include="Interface\ConftDisplayMan.cpp" />
+    <ClCompile Include="Interface\ConftModalWindow.cpp" />
+    <ClCompile Include="Interface\ConftModalWindowMsg.cpp" />
+    <ClCompile Include="Interface\CountMsg.cpp" />
+    <ClCompile Include="Interface\DamageDisplay.cpp" />
+    <ClCompile Include="Interface\DamageDisplayMan.cpp" />
+    <ClCompile Include="Interface\DayBox.cpp" />
+    <ClCompile Include="Interface\DialogueWindow.cpp" />
+    <ClCompile Include="Interface\EscMenuOpen.cpp" />
+    <ClCompile Include="Interface\FaceStyleCard.cpp" />
+    <ClCompile Include="Interface\FriendWindow.cpp" />
+    <ClCompile Include="Interface\FriendWindowBlockPage.cpp" />
+    <ClCompile Include="Interface\FriendWindowNormalPage.cpp" />
+    <ClCompile Include="Interface\GambleAgainBox.cpp" />
+    <ClCompile Include="Interface\GambleAnimationBox.cpp" />
+    <ClCompile Include="Interface\GambleResultBox.cpp" />
+    <ClCompile Include="Interface\GambleResultEvenBox.cpp" />
+    <ClCompile Include="Interface\GambleResultOddBox.cpp" />
+    <ClCompile Include="Interface\GambleSelectBox.cpp" />
+    <ClCompile Include="Interface\GamePlayOption.cpp" />
+    <ClCompile Include="Interface\GamePlayOptionMsg.cpp" />
+    <ClCompile Include="Interface\GarbageInventoryPage.cpp" />
+    <ClCompile Include="Interface\GarbageInventoryWindow.cpp" />
+    <ClCompile Include="Interface\GatherGauge.cpp" />
+    <ClCompile Include="Interface\GenderChangeWindow.cpp" />
+    <ClCompile Include="Interface\HairColorCard.cpp" />
+    <ClCompile Include="Interface\HairStyleCard.cpp" />
+    <ClCompile Include="Interface\HeadChatDisplay.cpp" />
+    <ClCompile Include="Interface\HeadChatDisplayMan.cpp" />
+    <ClCompile Include="Interface\HelpWindow.cpp" />
+    <ClCompile Include="Interface\HelpWindowWeb.cpp" />
+    <ClCompile Include="Interface\InBoxWindow.cpp" />
+    <ClCompile Include="Interface\InnerInterface.cpp" />
+    <ClCompile Include="Interface\InnerInterfaceModalMsg.cpp" />
+    <ClCompile Include="Interface\InnerInterfaceMsg.cpp" />
+    <ClCompile Include="Interface\InnerInterfaceSimple.cpp" />
+    <ClCompile Include="Interface\InventoryPage.cpp" />
+    <ClCompile Include="Interface\InventoryWindow.cpp" />
+    <ClCompile Include="Interface\KeySettingWindow.cpp" />
+    <ClCompile Include="Interface\LargeMapWindow.cpp" />
+    <ClCompile Include="Interface\LargeMapWindowEx.cpp" />
+    <ClCompile Include="Interface\MapMoveDisplay.cpp" />
+    <ClCompile Include="Interface\MapRequireCheck.cpp" />
+    <ClCompile Include="Interface\MarketPage.cpp" />
+    <ClCompile Include="Interface\MarketWindow.cpp" />
+    <ClCompile Include="Interface\MiniMap.cpp" />
+    <ClCompile Include="Interface\MiniMapInfo.cpp" />
+    <ClCompile Include="Interface\MiniPartySlot.cpp" />
+    <ClCompile Include="Interface\MiniPartyWindow.cpp" />
+    <ClCompile Include="Interface\NameDisplay.cpp" />
+    <ClCompile Include="Interface\NameDisplayMan.cpp" />
+    <ClCompile Include="Interface\PartyBuffInfo.cpp" />
+    <ClCompile Include="Interface\PartyBuffInfoUnit.cpp" />
+    <ClCompile Include="Interface\PartyModalWindow.cpp" />
+    <ClCompile Include="Interface\PartyModalWindowMsg.cpp" />
+    <ClCompile Include="Interface\PartySlot.cpp" />
+    <ClCompile Include="Interface\PartyWindow.cpp" />
+    <ClCompile Include="Interface\PrivateMarketMake.cpp" />
+    <ClCompile Include="Interface\PrivateMarketPage.cpp" />
+    <ClCompile Include="Interface\PrivateMarketSellWindow.cpp" />
+    <ClCompile Include="Interface\PrivateMarketShow.cpp" />
+    <ClCompile Include="Interface\PrivateMarketShowMan.cpp" />
+    <ClCompile Include="Interface\PrivateMarketWindow.cpp" />
+    <ClCompile Include="Interface\PtoPWindow.cpp" />
+    <ClCompile Include="Interface\QBoxButton.cpp" />
+    <ClCompile Include="Interface\RebirthDialogue.cpp" />
+    <ClCompile Include="Interface\RebuildInventoryPage.cpp" />
+    <ClCompile Include="Interface\RebuildInventoryWindow.cpp" />
+    <ClCompile Include="Interface\ReceiveNoteWindow.cpp" />
+    <ClCompile Include="Interface\SentWindow.cpp" />
+    <ClCompile Include="Interface\ShopItemSearchWindow.cpp" />
+    <ClCompile Include="Interface\ShotCutBox.cpp" />
+    <ClCompile Include="Interface\SimpleHP.cpp" />
+    <ClCompile Include="Interface\SimpleMessageMan.cpp" />
+    <ClCompile Include="Interface\SMSSendWindow.cpp" />
+    <ClCompile Include="Interface\StorageChargeCard.cpp" />
+    <ClCompile Include="Interface\StoragePage.cpp" />
+    <ClCompile Include="Interface\StorageWindow.cpp" />
+    <ClCompile Include="Interface\SubMasterSet.cpp" />
+    <ClCompile Include="Interface\SystemMessageDisplay.cpp" />
+    <ClCompile Include="Interface\SystemMessageWindow.cpp" />
+    <ClCompile Include="Interface\TargetInfoDisplay.cpp" />
+    <ClCompile Include="Interface\TaxiWindow.cpp" />
+    <ClCompile Include="Interface\ThaiCCafeMark.cpp" />
+    <ClCompile Include="Interface\TradeControlPage.cpp" />
+    <ClCompile Include="Interface\TradeInventoryPage.cpp" />
+    <ClCompile Include="Interface\TradeInventoryWindow.cpp" />
+    <ClCompile Include="Interface\TradePage.cpp" />
+    <ClCompile Include="Interface\TradeWindow.cpp" />
+    <ClCompile Include="Interface\VehicleWindow.cpp" />
+    <ClCompile Include="Interface\VideoOption.cpp" />
+    <ClCompile Include="Interface\VideoOptionMsg.cpp" />
+    <ClCompile Include="Interface\VNGainSysGauge.cpp" />
+    <ClCompile Include="Interface\VNGainSysInventory.cpp" />
+    <ClCompile Include="Interface\VNGainSysPage.cpp" />
+    <ClCompile Include="Interface\WaitServerDialogue.cpp" />
+    <ClCompile Include="Interface\WarningMsg.cpp" />
+    <ClCompile Include="Interface\WeaponDisplay.cpp" />
+    <ClCompile Include="Interface\WriteNoteWindow.cpp" />
+    <ClCompile Include="Interface\LoadingMapThread.cpp" />
+    <ClCompile Include="Interface\LoadingThread.cpp" />
+    <ClCompile Include="Interface\LoginPage.cpp" />
+    <ClCompile Include="Interface\MessageWindow.cpp" />
+    <ClCompile Include="Interface\OuterInterface.cpp" />
+    <ClCompile Include="Interface\OuterInterfaceModalMsg.cpp" />
+    <ClCompile Include="Interface\OuterInterfaceMsg.cpp" />
+    <ClCompile Include="Interface\OuterInterfaceSimple.cpp" />
+    <ClCompile Include="Interface\PassKeyboard.cpp" />
+    <ClCompile Include="Interface\SecPassCheckPage.cpp" />
+    <ClCompile Include="Interface\SecPassSetPage.cpp" />
+    <ClCompile Include="Interface\WaitDialogue.cpp" />
+    <ClCompile Include="Interface\GameTextControl.cpp" />
+    <ClCompile Include="Interface\PVPTyranny2CaptureNotice.cpp">
+      <Filter>Interface\PVP\PVPTyranny</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPTyrannyBattleNotice.cpp">
+      <Filter>Interface\PVP\PVPTyranny</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPTyrannyCaptureNotice.cpp">
+      <Filter>Interface\PVP\PVPTyranny</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPTyrannyPage.cpp">
+      <Filter>Interface\PVP\PVPTyranny</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPTyrannyPageBattle.cpp">
+      <Filter>Interface\PVP\PVPTyranny</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPTyrannyPageHistory.cpp">
+      <Filter>Interface\PVP\PVPTyranny</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPTyrannyPageHistoryBuff.cpp">
+      <Filter>Interface\PVP\PVPTyranny</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPTyrannyRankingPage.cpp">
+      <Filter>Interface\PVP\PVPTyranny</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPTyrannyRankingPageSlot.cpp">
+      <Filter>Interface\PVP\PVPTyranny</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPTyrannyRankings.cpp">
+      <Filter>Interface\PVP\PVPTyranny</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPTyrannyRebirthDialogue.cpp">
+      <Filter>Interface\PVP\PVPTyranny</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPTyrannyTopRankings.cpp">
+      <Filter>Interface\PVP\PVPTyranny</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPTyrannyTopRankingsSlot.cpp">
+      <Filter>Interface\PVP\PVPTyranny</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPTyrannyTowerCapture.cpp">
+      <Filter>Interface\PVP\PVPTyranny</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPTyrannyTowerProgress.cpp">
+      <Filter>Interface\PVP\PVPTyranny</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPSchoolWarsBattleNotice.cpp">
+      <Filter>Interface\PVP\PVPSchoolWars</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPSchoolWarsPage.cpp">
+      <Filter>Interface\PVP\PVPSchoolWars</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPSchoolWarsPageBattle.cpp">
+      <Filter>Interface\PVP\PVPSchoolWars</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPSchoolWarsPageHistory.cpp">
+      <Filter>Interface\PVP\PVPSchoolWars</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPSchoolWarsRankingPage.cpp">
+      <Filter>Interface\PVP\PVPSchoolWars</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPSchoolWarsRankingPageSlot.cpp">
+      <Filter>Interface\PVP\PVPSchoolWars</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPSchoolWarsRankings.cpp">
+      <Filter>Interface\PVP\PVPSchoolWars</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPSchoolWarsRebirthDialogue.cpp">
+      <Filter>Interface\PVP\PVPSchoolWars</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPSchoolWarsScore.cpp">
+      <Filter>Interface\PVP\PVPSchoolWars</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPSchoolWarsTopRankings.cpp">
+      <Filter>Interface\PVP\PVPSchoolWars</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPSchoolWarsTopRankingsSlot.cpp">
+      <Filter>Interface\PVP\PVPSchoolWars</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPCaptureTheFlagBattleNotice.cpp">
+      <Filter>Interface\PVP\PVPCaptureTheFlag</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPCaptureTheFlagHoldIcon.cpp">
+      <Filter>Interface\PVP\PVPCaptureTheFlag</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPCaptureTheFlagPage.cpp">
+      <Filter>Interface\PVP\PVPCaptureTheFlag</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPCaptureTheFlagPageBattle.cpp">
+      <Filter>Interface\PVP\PVPCaptureTheFlag</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPCaptureTheFlagPageHistory.cpp">
+      <Filter>Interface\PVP\PVPCaptureTheFlag</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPCaptureTheFlagRankingPage.cpp">
+      <Filter>Interface\PVP\PVPCaptureTheFlag</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPCaptureTheFlagRankingPageSlot.cpp">
+      <Filter>Interface\PVP\PVPCaptureTheFlag</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPCaptureTheFlagRankings.cpp">
+      <Filter>Interface\PVP\PVPCaptureTheFlag</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPCaptureTheFlagRebirthDialogue.cpp">
+      <Filter>Interface\PVP\PVPCaptureTheFlag</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPCaptureTheFlagScore.cpp">
+      <Filter>Interface\PVP\PVPCaptureTheFlag</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPCaptureTheFlagTopRankings.cpp">
+      <Filter>Interface\PVP\PVPCaptureTheFlag</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PVPCaptureTheFlagTopRankingsSlot.cpp">
+      <Filter>Interface\PVP\PVPCaptureTheFlag</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\CompetitionNotifyButton.cpp">
+      <Filter>Interface\PVP\Competition</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\CompetitionNotifyButtonAlarm.cpp">
+      <Filter>Interface\PVP\Competition</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\CompetitionWindow.cpp">
+      <Filter>Interface\PVP\Competition</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ActivityItemList.cpp">
+      <Filter>Interface\Activity</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ActivityItemListSlot.cpp">
+      <Filter>Interface\Activity</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ActivityItemWindow.cpp">
+      <Filter>Interface\Activity</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ActivityPage.cpp">
+      <Filter>Interface\Activity</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ActivityPageMain.cpp">
+      <Filter>Interface\Activity</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ActivityPageMainSlot.cpp">
+      <Filter>Interface\Activity</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicAnimationBox.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicButton.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicCarrat.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicChat.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicChatLeftBar.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicChatRightBody.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicChatRightBodyEx.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicComboBox.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicComboBoxRollOver.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicEscMenu.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicGameMenu.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicHWOptionWindow.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicInfoView.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicLevelDisplay.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicLineBox.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicLineBoxButton.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicLineBoxEx.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicMiniBarGauge.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicNewGameMenu.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicPotionTray.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicProgressBar.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicQuickPotionSlot.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicQuickPotionSlotEx.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicQuickSkillSlot.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicQuickSkillSlotEx.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicScrollBar.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicScrollBarEx.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicScrollThumb.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicScrollThumbFrame.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicScrollThumbFrameUpdate.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicSkillTray.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicTextBox.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicTextBoxEtc.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicTextBoxEx.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicTextBoxSimple.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicTextButton.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicTextButtonEx.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicTextButtonImage.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicTree.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicTreeEx.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicTreeNode.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicVarTextBox.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\BasicVarTextBoxItemLink.cpp">
+      <Filter>Interface\Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\SelectCharacterButton.cpp">
+      <Filter>Interface\SelectCharacter</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\SelectCharacterInfoPage.cpp">
+      <Filter>Interface\SelectCharacter</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\SelectCharacterList.cpp">
+      <Filter>Interface\SelectCharacter</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\SelectCharacterListItem.cpp">
+      <Filter>Interface\SelectCharacter</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\SelectCharacterPage.cpp">
+      <Filter>Interface\SelectCharacter</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\CharacterCreateInfo.cpp">
+      <Filter>Interface\Character</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\CharacterCreateInfoClass.cpp">
+      <Filter>Interface\Character</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\CharacterCreateInfoSchool.cpp">
+      <Filter>Interface\Character</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\CharacterCreateInfoSex.cpp">
+      <Filter>Interface\Character</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\CharacterCreatePage.cpp">
+      <Filter>Interface\Character</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\CharacterCreatePageSet.cpp">
+      <Filter>Interface\Character</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\CharacterCreatePageStyle.cpp">
+      <Filter>Interface\Character</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\CharacterCreateRotate.cpp">
+      <Filter>Interface\Character</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\CharacterInfoViewPageStats.cpp">
+      <Filter>Interface\Character</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\CharacterInfoViewPageStatsMark.cpp">
+      <Filter>Interface\Character</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\CharacterInfoViewPageStatsRender.cpp">
+      <Filter>Interface\Character</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\CharacterInfoViewWindow.cpp">
+      <Filter>Interface\Character</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\CharacterWindow.cpp">
+      <Filter>Interface\Character</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\CharacterWindowEx.cpp">
+      <Filter>Interface\Character</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\CharacterWindowMsg.cpp">
+      <Filter>Interface\Character</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\CharacterWindowUpdate.cpp">
+      <Filter>Interface\Character</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ClubAnnounce.cpp">
+      <Filter>Interface\Club</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ClubBattle.cpp">
+      <Filter>Interface\Club</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ClubBattleModalWindow.cpp">
+      <Filter>Interface\Club</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ClubMake.cpp">
+      <Filter>Interface\Club</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ClubMember.cpp">
+      <Filter>Interface\Club</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ClubUnion.cpp">
+      <Filter>Interface\Club</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ClubWindow.cpp">
+      <Filter>Interface\Club</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ItemBankPage.cpp">
+      <Filter>Interface\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ItemBankWindow.cpp">
+      <Filter>Interface\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ItemColorSelectSlot.cpp">
+      <Filter>Interface\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ItemColorWindow.cpp">
+      <Filter>Interface\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ItemGarbage.cpp">
+      <Filter>Interface\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ItemImage.cpp">
+      <Filter>Interface\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\CharacterWindow\ItemImageCharWear.cpp">
+      <Filter>Interface\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ItemMixInventoryPage.cpp">
+      <Filter>Interface\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ItemMixInventoryWindow.cpp">
+      <Filter>Interface\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ItemMixWindow.cpp">
+      <Filter>Interface\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ItemMove.cpp">
+      <Filter>Interface\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ItemPreviewWindow.cpp">
+      <Filter>Interface\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ItemPreviewWindowRender.cpp">
+      <Filter>Interface\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ItemRebuild\ItemRebuild.cpp">
+      <Filter>Interface\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ItemRebuild\ItemRebuildOption.cpp">
+      <Filter>Interface\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ItemRebuildOption.cpp">
+      <Filter>Interface\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ItemSearchResultWindow.cpp">
+      <Filter>Interface\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ItemShopButton.cpp">
+      <Filter>Interface\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ItemShopIcon.cpp">
+      <Filter>Interface\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ItemShopIconMan.cpp">
+      <Filter>Interface\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ItemShopWindowWeb.cpp">
+      <Filter>Interface\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ItemSlot.cpp">
+      <Filter>Interface\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ItemSlotEx.cpp">
+      <Filter>Interface\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ItemSlotPrivateMarket.cpp">
+      <Filter>Interface\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ItemTransferInventoryPage.cpp">
+      <Filter>Interface\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ItemTransferInventoryWindow.cpp">
+      <Filter>Interface\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\ItemTransferWindow.cpp">
+      <Filter>Interface\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\SkillFunc.cpp">
+      <Filter>Interface\Skill</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\SkillImage.cpp">
+      <Filter>Interface\Skill</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\SkillImage33.cpp">
+      <Filter>Interface\Skill</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\SkillPage.cpp">
+      <Filter>Interface\Skill</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\SkillSlot.cpp">
+      <Filter>Interface\Skill</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\SkillTimeDisplay.cpp">
+      <Filter>Interface\Skill</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\SkillTimeUnit.cpp">
+      <Filter>Interface\Skill</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\SkillTrayTab.cpp">
+      <Filter>Interface\Skill</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\SkillWindow.cpp">
+      <Filter>Interface\Skill</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\SkillWindowToTray.cpp">
+      <Filter>Interface\Skill</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\UIEditBox.cpp">
+      <Filter>Interface\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\UIEditBoxMan.cpp">
+      <Filter>Interface\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\UIItemInfoLoader.cpp">
+      <Filter>Interface\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\UILeftTopGroup.cpp">
+      <Filter>Interface\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\UIModal.cpp">
+      <Filter>Interface\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\UIMultiEditBox.cpp">
+      <Filter>Interface\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\UIOuterWindow.cpp">
+      <Filter>Interface\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\UISkillInfoLoader.cpp">
+      <Filter>Interface\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\UITextControl.cpp">
+      <Filter>Interface\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\UIWindow.cpp">
+      <Filter>Interface\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\UIWindowBody.cpp">
+      <Filter>Interface\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\UIWindowEx.cpp">
+      <Filter>Interface\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\UIWindowTitle.cpp">
+      <Filter>Interface\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\QuestAlarm.cpp">
+      <Filter>Interface\Quest</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\QuestGiftView.cpp">
+      <Filter>Interface\Quest</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\QuestHelper.cpp">
+      <Filter>Interface\Quest</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\QuestionItemDisplay.cpp">
+      <Filter>Interface\Quest</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\QuestionItemType.cpp">
+      <Filter>Interface\Quest</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\QuestList.cpp">
+      <Filter>Interface\Quest</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\QuestMain.cpp">
+      <Filter>Interface\Quest</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\QuestStep.cpp">
+      <Filter>Interface\Quest</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\QuestWindow.cpp">
+      <Filter>Interface\Quest</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PetColorCard.cpp">
+      <Filter>Interface\Pet</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PetQuickSkillSlot.cpp">
+      <Filter>Interface\Pet</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PetQuickSkillSlot2.cpp">
+      <Filter>Interface\Pet</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PetRebirthDialogue.cpp">
+      <Filter>Interface\Pet</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PetSkillImage.cpp">
+      <Filter>Interface\Pet</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PetSkillInfoDisplay.cpp">
+      <Filter>Interface\Pet</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PetSkillInfoDisplay2.cpp">
+      <Filter>Interface\Pet</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PetSkillPage.cpp">
+      <Filter>Interface\Pet</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PetSkillSlot.cpp">
+      <Filter>Interface\Pet</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PetSkillWindow.cpp">
+      <Filter>Interface\Pet</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PetskinMixImage.cpp">
+      <Filter>Interface\Pet</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PetStatus.cpp">
+      <Filter>Interface\Pet</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PetStyleCard.cpp">
+      <Filter>Interface\Pet</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PetWindow.cpp">
+      <Filter>Interface\Pet</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface\PetWindowRender.cpp">
+      <Filter>Interface\Pet</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="framework.h" />
+    <ClInclude Include="Interface\BikeColorSelect.h" />
+    <ClInclude Include="Interface\BikeColorSelectSlot.h" />
+    <ClInclude Include="Interface\BikeColorWindow.h" />
+    <ClInclude Include="Interface\CarColorSelectSlot.h" />
+    <ClInclude Include="Interface\CarColorWindow.h" />
+    <ClInclude Include="Interface\CdmRankingDisplaySlot.h" />
+    <ClInclude Include="Interface\ChangeScaleWindow.h" />
+    <ClInclude Include="Interface\ChangeSchoolWindow.h" />
+    <ClInclude Include="Interface\CrowTargetInfo.h" />
+    <ClInclude Include="Interface\CrowTargetInfoNpc.h" />
+    <ClInclude Include="Interface\CrowTargetInfoPlayer.h" />
+    <ClInclude Include="Interface\EquipmentLockEnableWindow.h" />
+    <ClInclude Include="Interface\EquipmentLockInputWindow.h" />
+    <ClInclude Include="Interface\EquipmentLockRecoverWindow.h" />
+    <ClInclude Include="Interface\ExtraNotice.h" />
+    <ClInclude Include="Interface\FItemFactTimeDisplay.h" />
+    <ClInclude Include="Interface\GambleBox.h" />
+    <ClInclude Include="Interface\GameStats.h" />
+    <ClInclude Include="Interface\HelpDataMan.h" />
+    <ClInclude Include="Interface\InfoBoxContents.h" />
+    <ClInclude Include="Interface\InventoryPageWear.h" />
+    <ClInclude Include="Interface\InventoryPageWearEx.h" />
+    <ClInclude Include="Interface\LobbyTitle.h" />
+    <ClInclude Include="Interface\ModernQuestInfoDone.h" />
+    <ClInclude Include="Interface\ModernQuestInfoProg.h" />
+    <ClInclude Include="Interface\ModernQuestListDone.h" />
+    <ClInclude Include="Interface\ModernQuestListProg.h" />
+    <ClInclude Include="Interface\ModernQuestWindow.h" />
+    <ClInclude Include="Interface\MultiModeButton.h" />
+    <ClInclude Include="Interface\MultiModeButtonImage.h" />
+    <ClInclude Include="Interface\NPCItemExchangeSlot.h" />
+    <ClInclude Include="Interface\NPCItemExchangeWindow.h" />
+    <ClInclude Include="Interface\NPCShopItemSlot.h" />
+    <ClInclude Include="Interface\NPCShopWindow.h" />
+    <ClInclude Include="Interface\PassengerIcon.h" />
+    <ClInclude Include="Interface\PKComboDisplay.h" />
+    <ClInclude Include="Interface\PKComboType.h" />
+    <ClInclude Include="Interface\PKRankNotification.h" />
+    <ClInclude Include="Interface\PKRankNotificationInfo.h" />
+    <ClInclude Include="Interface\ProcessListChar.h" />
+    <ClInclude Include="Interface\ProcessListDisplay.h" />
+    <ClInclude Include="Interface\ProcessListProc.h" />
+    <ClInclude Include="Interface\ProductButton.h" />
+    <ClInclude Include="Interface\ProductWindow.h" />
+    <ClInclude Include="Interface\ProductWindowList.h" />
+    <ClInclude Include="Interface\ProductWindowProduct.h" />
+    <ClInclude Include="Interface\ProductWindowType.h" />
+    <ClInclude Include="Interface\ProductWindowTypeBase.h" />
+    <ClInclude Include="Interface\QBoxButtonIcon.h" />
+    <ClInclude Include="Interface\RegisterPage.h" />
+    <ClInclude Include="Interface\SelectChinaAreaPage.h" />
+    <ClInclude Include="Interface\SelectServerChannel.h" />
+    <ClInclude Include="Interface\SelectServerPage.h" />
+    <ClInclude Include="Interface\StudentRecordButton.h" />
+    <ClInclude Include="Interface\StudentRecordWindow.h" />
+    <ClInclude Include="Interface\SystemBuffTimeDisplay.h" />
+    <ClInclude Include="Interface\TargetInfoDisplayNpc.h" />
+    <ClInclude Include="Interface\TargetInfoDisplayPlayer.h" />
+    <ClInclude Include="Interface\VehicleBoosterDisplay.h" />
+    <ClInclude Include="Interface\VehicleStatus.h" />
+    <ClInclude Include="Interface\VehicleWindowRender.h" />
+    <ClInclude Include="stdafx.h" />
+    <ClInclude Include="Interface\ModalWindow.h" />
+    <ClInclude Include="Interface\AcademyConftDisplay.h" />
+    <ClInclude Include="Interface\AdminMessageDisplay.h" />
+    <ClInclude Include="Interface\AttendanceBookWindow.h" />
+    <ClInclude Include="Interface\AudioOption.h" />
+    <ClInclude Include="Interface\BlockProgramAlarm.h" />
+    <ClInclude Include="Interface\BonusTimeDisplay.h" />
+    <ClInclude Include="Interface\BonusTimeGauge.h" />
+    <ClInclude Include="Interface\BonusTimeType.h" />
+    <ClInclude Include="Interface\BusWindow.h" />
+    <ClInclude Include="Interface\Calendar.h" />
+    <ClInclude Include="Interface\CdmRankingDisplay.h" />
+    <ClInclude Include="Interface\ChatMacroWindow.h" />
+    <ClInclude Include="Interface\ChatShowFlag.h" />
+    <ClInclude Include="Interface\ConftConfirm.h" />
+    <ClInclude Include="Interface\ConftDisplayMan.h" />
+    <ClInclude Include="Interface\ConftModalWindow.h" />
+    <ClInclude Include="Interface\CountMsg.h" />
+    <ClInclude Include="Interface\DamageDisplay.h" />
+    <ClInclude Include="Interface\DamageDisplayMan.h" />
+    <ClInclude Include="Interface\DayBox.h" />
+    <ClInclude Include="Interface\DialogueWindow.h" />
+    <ClInclude Include="Interface\EscMenuOpen.h" />
+    <ClInclude Include="Interface\FaceStyleCard.h" />
+    <ClInclude Include="Interface\FriendWindow.h" />
+    <ClInclude Include="Interface\FriendWindowBlockPage.h" />
+    <ClInclude Include="Interface\FriendWindowNormalPage.h" />
+    <ClInclude Include="Interface\GambleAgainBox.h" />
+    <ClInclude Include="Interface\GambleAnimationBox.h" />
+    <ClInclude Include="Interface\GambleResultBox.h" />
+    <ClInclude Include="Interface\GambleResultEvenBox.h" />
+    <ClInclude Include="Interface\GambleResultOddBox.h" />
+    <ClInclude Include="Interface\GambleSelectBox.h" />
+    <ClInclude Include="Interface\GamePlayOption.h" />
+    <ClInclude Include="Interface\GarbageInventoryPage.h" />
+    <ClInclude Include="Interface\GarbageInventoryWindow.h" />
+    <ClInclude Include="Interface\GatherGauge.h" />
+    <ClInclude Include="Interface\GenderChangeWindow.h" />
+    <ClInclude Include="Interface\HairColorCard.h" />
+    <ClInclude Include="Interface\HairStyleCard.h" />
+    <ClInclude Include="Interface\HeadChatDisplay.h" />
+    <ClInclude Include="Interface\HeadChatDisplayMan.h" />
+    <ClInclude Include="Interface\HelpWindow.h" />
+    <ClInclude Include="Interface\HelpWindowWeb.h" />
+    <ClInclude Include="Interface\InBoxWindow.h" />
+    <ClInclude Include="Interface\InnerInterface.h" />
+    <ClInclude Include="Interface\InnerInterfaceGuid.h" />
+    <ClInclude Include="Interface\InventoryPage.h" />
+    <ClInclude Include="Interface\InventoryWindow.h" />
+    <ClInclude Include="Interface\KeySettingWindow.h" />
+    <ClInclude Include="Interface\LargeMapWindow.h" />
+    <ClInclude Include="Interface\MapMoveDisplay.h" />
+    <ClInclude Include="Interface\MapRequireCheck.h" />
+    <ClInclude Include="Interface\MarketPage.h" />
+    <ClInclude Include="Interface\MarketWindow.h" />
+    <ClInclude Include="Interface\MiniMap.h" />
+    <ClInclude Include="Interface\MiniMapInfo.h" />
+    <ClInclude Include="Interface\MiniPartySlot.h" />
+    <ClInclude Include="Interface\MiniPartyWindow.h" />
+    <ClInclude Include="Interface\ModalCallerID.h" />
+    <ClInclude Include="Interface\NameDisplay.h" />
+    <ClInclude Include="Interface\NameDisplayMan.h" />
+    <ClInclude Include="Interface\PartyBuffInfo.h" />
+    <ClInclude Include="Interface\PartyBuffInfoUnit.h" />
+    <ClInclude Include="Interface\PartyModalWindow.h" />
+    <ClInclude Include="Interface\PartySlot.h" />
+    <ClInclude Include="Interface\PartyWindow.h" />
+    <ClInclude Include="Interface\PrivateMarketMake.h" />
+    <ClInclude Include="Interface\PrivateMarketPage.h" />
+    <ClInclude Include="Interface\PrivateMarketSellWindow.h" />
+    <ClInclude Include="Interface\PrivateMarketShow.h" />
+    <ClInclude Include="Interface\PrivateMarketShowMan.h" />
+    <ClInclude Include="Interface\PrivateMarketWindow.h" />
+    <ClInclude Include="Interface\PtoPWindow.h" />
+    <ClInclude Include="Interface\QBoxButton.h" />
+    <ClInclude Include="Interface\RebirthDialogue.h" />
+    <ClInclude Include="Interface\RebuildInventoryPage.h" />
+    <ClInclude Include="Interface\RebuildInventoryWindow.h" />
+    <ClInclude Include="Interface\ReceiveNoteWindow.h" />
+    <ClInclude Include="Interface\SentWindow.h" />
+    <ClInclude Include="Interface\ShopItemSearchWindow.h" />
+    <ClInclude Include="Interface\ShotCutBox.h" />
+    <ClInclude Include="Interface\SimpleHP.h" />
+    <ClInclude Include="Interface\SimpleMessageMan.h" />
+    <ClInclude Include="Interface\SMSSendWindow.h" />
+    <ClInclude Include="Interface\StorageChargeCard.h" />
+    <ClInclude Include="Interface\StoragePage.h" />
+    <ClInclude Include="Interface\StorageWindow.h" />
+    <ClInclude Include="Interface\SubMasterSet.h" />
+    <ClInclude Include="Interface\SystemMessageDisplay.h" />
+    <ClInclude Include="Interface\SystemMessageWindow.h" />
+    <ClInclude Include="Interface\TargetInfoDisplay.h" />
+    <ClInclude Include="Interface\TaxiWindow.h" />
+    <ClInclude Include="Interface\ThaiCCafeMark.h" />
+    <ClInclude Include="Interface\TradeControlPage.h" />
+    <ClInclude Include="Interface\TradeInventoryPage.h" />
+    <ClInclude Include="Interface\TradeInventoryWindow.h" />
+    <ClInclude Include="Interface\TradePage.h" />
+    <ClInclude Include="Interface\TradeWindow.h" />
+    <ClInclude Include="Interface\VehicleWindow.h" />
+    <ClInclude Include="Interface\VideoOption.h" />
+    <ClInclude Include="Interface\VNGainSysGauge.h" />
+    <ClInclude Include="Interface\VNGainSysInventory.h" />
+    <ClInclude Include="Interface\VNGainSysPage.h" />
+    <ClInclude Include="Interface\WaitServerDialogue.h" />
+    <ClInclude Include="Interface\WarningMsg.h" />
+    <ClInclude Include="Interface\WeaponDisplay.h" />
+    <ClInclude Include="Interface\WriteNoteWindow.h" />
+    <ClInclude Include="Interface\LoadingMapThread.h" />
+    <ClInclude Include="Interface\LoadingThread.h" />
+    <ClInclude Include="Interface\LoginPage.h" />
+    <ClInclude Include="Interface\MessageWindow.h" />
+    <ClInclude Include="Interface\OuterInterface.h" />
+    <ClInclude Include="Interface\PassKeyboard.h" />
+    <ClInclude Include="Interface\SecPassCheckPage.h" />
+    <ClInclude Include="Interface\SecPassSetPage.h" />
+    <ClInclude Include="Interface\WaitDialogue.h" />
+    <ClInclude Include="Interface\GameTextControl.h" />
+    <ClInclude Include="Interface\PVPTyranny2CaptureNotice.h">
+      <Filter>Interface\PVP\PVPTyranny</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPTyrannyBattleNotice.h">
+      <Filter>Interface\PVP\PVPTyranny</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPTyrannyCaptureNotice.h">
+      <Filter>Interface\PVP\PVPTyranny</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPTyrannyPage.h">
+      <Filter>Interface\PVP\PVPTyranny</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPTyrannyPageBattle.h">
+      <Filter>Interface\PVP\PVPTyranny</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPTyrannyPageHistory.h">
+      <Filter>Interface\PVP\PVPTyranny</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPTyrannyPageHistoryBuff.h">
+      <Filter>Interface\PVP\PVPTyranny</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPTyrannyRankingPage.h">
+      <Filter>Interface\PVP\PVPTyranny</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPTyrannyRankingPageSlot.h">
+      <Filter>Interface\PVP\PVPTyranny</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPTyrannyRankings.h">
+      <Filter>Interface\PVP\PVPTyranny</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPTyrannyRebirthDialogue.h">
+      <Filter>Interface\PVP\PVPTyranny</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPTyrannyTopRankings.h">
+      <Filter>Interface\PVP\PVPTyranny</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPTyrannyTopRankingsSlot.h">
+      <Filter>Interface\PVP\PVPTyranny</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPTyrannyTowerCapture.h">
+      <Filter>Interface\PVP\PVPTyranny</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPTyrannyTowerProgress.h">
+      <Filter>Interface\PVP\PVPTyranny</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPSchoolWarsTopRankingsSlot.h">
+      <Filter>Interface\PVP\PVPSchoolWars</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPSchoolWarsBattleNotice.h">
+      <Filter>Interface\PVP\PVPSchoolWars</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPSchoolWarsPage.h">
+      <Filter>Interface\PVP\PVPSchoolWars</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPSchoolWarsPageBattle.h">
+      <Filter>Interface\PVP\PVPSchoolWars</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPSchoolWarsPageHistory.h">
+      <Filter>Interface\PVP\PVPSchoolWars</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPSchoolWarsRankingPage.h">
+      <Filter>Interface\PVP\PVPSchoolWars</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPSchoolWarsRankingPageSlot.h">
+      <Filter>Interface\PVP\PVPSchoolWars</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPSchoolWarsRankings.h">
+      <Filter>Interface\PVP\PVPSchoolWars</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPSchoolWarsRebirthDialogue.h">
+      <Filter>Interface\PVP\PVPSchoolWars</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPSchoolWarsScore.h">
+      <Filter>Interface\PVP\PVPSchoolWars</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPSchoolWarsTopRankings.h">
+      <Filter>Interface\PVP\PVPSchoolWars</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPCaptureTheFlagBattleNotice.h">
+      <Filter>Interface\PVP\PVPCaptureTheFlag</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPCaptureTheFlagHoldIcon.h">
+      <Filter>Interface\PVP\PVPCaptureTheFlag</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPCaptureTheFlagPage.h">
+      <Filter>Interface\PVP\PVPCaptureTheFlag</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPCaptureTheFlagPageBattle.h">
+      <Filter>Interface\PVP\PVPCaptureTheFlag</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPCaptureTheFlagPageHistory.h">
+      <Filter>Interface\PVP\PVPCaptureTheFlag</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPCaptureTheFlagRankingPage.h">
+      <Filter>Interface\PVP\PVPCaptureTheFlag</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPCaptureTheFlagRankingPageSlot.h">
+      <Filter>Interface\PVP\PVPCaptureTheFlag</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPCaptureTheFlagRankings.h">
+      <Filter>Interface\PVP\PVPCaptureTheFlag</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPCaptureTheFlagRebirthDialogue.h">
+      <Filter>Interface\PVP\PVPCaptureTheFlag</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPCaptureTheFlagScore.h">
+      <Filter>Interface\PVP\PVPCaptureTheFlag</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPCaptureTheFlagTopRankings.h">
+      <Filter>Interface\PVP\PVPCaptureTheFlag</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PVPCaptureTheFlagTopRankingsSlot.h">
+      <Filter>Interface\PVP\PVPCaptureTheFlag</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\CompetitionNotifyButton.h">
+      <Filter>Interface\PVP\Competition</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\CompetitionNotifyButtonAlarm.h">
+      <Filter>Interface\PVP\Competition</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\CompetitionWindow.h">
+      <Filter>Interface\PVP\Competition</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ActivityItemList.h">
+      <Filter>Interface\Activity</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ActivityItemListSlot.h">
+      <Filter>Interface\Activity</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ActivityItemWindow.h">
+      <Filter>Interface\Activity</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ActivityPage.h">
+      <Filter>Interface\Activity</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ActivityPageMain.h">
+      <Filter>Interface\Activity</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ActivityPageMainSlot.h">
+      <Filter>Interface\Activity</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicAnimationBox.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicButton.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicCarrat.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicChat.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicChatLeftBar.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicChatRightBody.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicComboBox.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicComboBoxRollOver.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicEscMenu.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicGameMenu.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicHWOptionWindow.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicInfoView.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicLevelDisplay.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicLineBox.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicLineBoxButton.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicLineBoxEx.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicMiniBarGauge.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicNewGameMenu.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicPotionTray.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicProgressBar.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicQuickPotionSlot.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicQuickPotionSlotEx.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicQuickSkillSlot.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicQuickSkillSlotEx.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicScrollBar.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicScrollBarEx.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicScrollThumb.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicScrollThumbFrame.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicSkillTray.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicTextBox.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicTextBoxEx.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicTextButton.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicTextButtonImage.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicTree.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicTreeEx.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicTreeNode.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicVarTextBox.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\BasicVarTextBoxItemLink.h">
+      <Filter>Interface\Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\SelectCharacterButton.h">
+      <Filter>Interface\SelectCharacter</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\SelectCharacterInfoPage.h">
+      <Filter>Interface\SelectCharacter</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\SelectCharacterList.h">
+      <Filter>Interface\SelectCharacter</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\SelectCharacterListItem.h">
+      <Filter>Interface\SelectCharacter</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\SelectCharacterPage.h">
+      <Filter>Interface\SelectCharacter</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\CharacterCreateInfo.h">
+      <Filter>Interface\Character</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\CharacterCreateInfoClass.h">
+      <Filter>Interface\Character</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\CharacterCreateInfoSchool.h">
+      <Filter>Interface\Character</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\CharacterCreateInfoSex.h">
+      <Filter>Interface\Character</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\CharacterCreatePage.h">
+      <Filter>Interface\Character</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\CharacterCreatePageSet.h">
+      <Filter>Interface\Character</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\CharacterCreatePageStyle.h">
+      <Filter>Interface\Character</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\CharacterCreateRotate.h">
+      <Filter>Interface\Character</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\CharacterInfoViewPageStats.h">
+      <Filter>Interface\Character</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\CharacterInfoViewPageStatsMark.h">
+      <Filter>Interface\Character</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\CharacterInfoViewPageStatsRender.h">
+      <Filter>Interface\Character</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\CharacterInfoViewWindow.h">
+      <Filter>Interface\Character</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\CharacterWindow.h">
+      <Filter>Interface\Character</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ClubAnnounce.h">
+      <Filter>Interface\Club</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ClubBattle.h">
+      <Filter>Interface\Club</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ClubBattleModalWindow.h">
+      <Filter>Interface\Club</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ClubMake.h">
+      <Filter>Interface\Club</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ClubMember.h">
+      <Filter>Interface\Club</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ClubUnion.h">
+      <Filter>Interface\Club</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ClubWindow.h">
+      <Filter>Interface\Club</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ItemBankPage.h">
+      <Filter>Interface\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ItemBankWindow.h">
+      <Filter>Interface\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ItemColorSelectSlot.h">
+      <Filter>Interface\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ItemColorWindow.h">
+      <Filter>Interface\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ItemGarbage.h">
+      <Filter>Interface\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ItemImage.h">
+      <Filter>Interface\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\CharacterWindow\ItemImageCharWear.h">
+      <Filter>Interface\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ItemMixInventoryPage.h">
+      <Filter>Interface\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ItemMixInventoryWindow.h">
+      <Filter>Interface\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ItemMixWindow.h">
+      <Filter>Interface\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ItemMove.h">
+      <Filter>Interface\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ItemPreviewWindow.h">
+      <Filter>Interface\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ItemPreviewWindowRender.h">
+      <Filter>Interface\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ItemRebuild\ItemRebuild.h">
+      <Filter>Interface\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ItemRebuildOption.h">
+      <Filter>Interface\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ItemRebuild\ItemRebuildOption.h">
+      <Filter>Interface\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ItemSearchResultWindow.h">
+      <Filter>Interface\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ItemShopButton.h">
+      <Filter>Interface\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ItemShopIcon.h">
+      <Filter>Interface\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ItemShopIconMan.h">
+      <Filter>Interface\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ItemShopWindowWeb.h">
+      <Filter>Interface\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ItemSlot.h">
+      <Filter>Interface\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ItemSlotEx.h">
+      <Filter>Interface\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ItemSlotPrivateMarket.h">
+      <Filter>Interface\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ItemTransferInventoryPage.h">
+      <Filter>Interface\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ItemTransferInventoryWindow.h">
+      <Filter>Interface\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\ItemTransferWindow.h">
+      <Filter>Interface\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\SkillFunc.h">
+      <Filter>Interface\Skill</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\SkillImage.h">
+      <Filter>Interface\Skill</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\SkillImage33.h">
+      <Filter>Interface\Skill</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\SkillPage.h">
+      <Filter>Interface\Skill</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\SkillSlot.h">
+      <Filter>Interface\Skill</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\SkillTimeDisplay.h">
+      <Filter>Interface\Skill</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\SkillTimeUnit.h">
+      <Filter>Interface\Skill</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\SkillTrayTab.h">
+      <Filter>Interface\Skill</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\SkillWindow.h">
+      <Filter>Interface\Skill</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\SkillWindowToTray.h">
+      <Filter>Interface\Skill</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\UIEditBox.h">
+      <Filter>Interface\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\UIEditBoxMan.h">
+      <Filter>Interface\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\UIInfoLoader.h">
+      <Filter>Interface\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\UILeftTopGroup.h">
+      <Filter>Interface\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\UIModal.h">
+      <Filter>Interface\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\UIMultiEditBox.h">
+      <Filter>Interface\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\UIOuterWindow.h">
+      <Filter>Interface\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\UITextControl.h">
+      <Filter>Interface\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\UIWindow.h">
+      <Filter>Interface\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\UIWindowBody.h">
+      <Filter>Interface\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\UIWindowEx.h">
+      <Filter>Interface\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\UIWindowTitle.h">
+      <Filter>Interface\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\QuestAlarm.h">
+      <Filter>Interface\Quest</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\QuestGiftView.h">
+      <Filter>Interface\Quest</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\QuestHelper.h">
+      <Filter>Interface\Quest</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\QuestionItemDisplay.h">
+      <Filter>Interface\Quest</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\QuestionItemType.h">
+      <Filter>Interface\Quest</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\QuestList.h">
+      <Filter>Interface\Quest</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\QuestMain.h">
+      <Filter>Interface\Quest</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\QuestStep.h">
+      <Filter>Interface\Quest</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\QuestWindow.h">
+      <Filter>Interface\Quest</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PetColorCard.h">
+      <Filter>Interface\Pet</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PetQuickSkillSlot.h">
+      <Filter>Interface\Pet</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PetQuickSkillSlot2.h">
+      <Filter>Interface\Pet</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PetRebirthDialogue.h">
+      <Filter>Interface\Pet</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PetSkillImage.h">
+      <Filter>Interface\Pet</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PetSkillInfoDisplay.h">
+      <Filter>Interface\Pet</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PetSkillInfoDisplay2.h">
+      <Filter>Interface\Pet</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PetSkillPage.h">
+      <Filter>Interface\Pet</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PetSkillSlot.h">
+      <Filter>Interface\Pet</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PetSkillWindow.h">
+      <Filter>Interface\Pet</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PetskinMixImage.h">
+      <Filter>Interface\Pet</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PetStatus.h">
+      <Filter>Interface\Pet</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PetStyleCard.h">
+      <Filter>Interface\Pet</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PetWindow.h">
+      <Filter>Interface\Pet</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface\PetWindowRender.h">
+      <Filter>Interface\Pet</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Interface">
+      <UniqueIdentifier>{5bdd1b07-b996-451e-bdde-2b0c804801ba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Interface\PVP">
+      <UniqueIdentifier>{3f2efd3a-1a89-4272-890f-d970810b3aa5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Interface\PVP\PVPCaptureTheFlag">
+      <UniqueIdentifier>{f3c26a26-d15a-453f-a2b8-87ef20a2e583}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Interface\PVP\PVPSchoolWars">
+      <UniqueIdentifier>{6c9d4c51-421c-4e06-8d72-2926fb2a9eaa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Interface\PVP\PVPTyranny">
+      <UniqueIdentifier>{54c3510c-3e42-449c-9c4e-66bae9e3871b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Interface\PVP\Competition">
+      <UniqueIdentifier>{4d5714ad-8ee3-4a52-abaa-a25621cadd5e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Interface\Activity">
+      <UniqueIdentifier>{ef310a59-f15b-427e-aacf-32f96d16f890}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Interface\Basic">
+      <UniqueIdentifier>{83abf18c-abf5-4c0c-91a0-0345b90e41e0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Interface\SelectCharacter">
+      <UniqueIdentifier>{1fbfb26e-4bf0-41d9-bde1-e3b4047a485f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Interface\Character">
+      <UniqueIdentifier>{071b9803-09a3-4ada-8fe6-8ee4aa083bd5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Interface\Club">
+      <UniqueIdentifier>{c9147292-3a00-467c-a5bb-e063f2c03cc9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Interface\Item">
+      <UniqueIdentifier>{babebadd-0f9d-4102-81d0-626e881aa097}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Interface\Skill">
+      <UniqueIdentifier>{6491ae38-6a95-468a-a8ca-a9166fcc52fc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Interface\UI">
+      <UniqueIdentifier>{7260cb17-b67d-4ea1-8cf9-c9199d435331}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Interface\Quest">
+      <UniqueIdentifier>{cb9ceffd-22af-4691-825e-862eb3883aa1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Interface\Pet">
+      <UniqueIdentifier>{49a59b8a-3cbe-4338-a6bb-77490e01fa88}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Interface\Other">
+      <UniqueIdentifier>{7d4e02cf-5815-47ea-9066-5b354c2db948}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
