@@ -1,0 +1,53 @@
+name: Client UI and SQL content reference
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/codebase/tools/build_content_reference.py'
+      - '.github/workflows/content-reference.yml'
+permissions:
+  contents: write
+concurrency:
+  group: content-reference
+  cancel-in-progress: false
+jobs:
+  reference:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      GIT_LFS_SKIP_SMUDGE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read only small SQL scripts, never database backups
+        shell: bash
+        run: |
+          python - <<'PY'
+          import pathlib,re
+          size=0
+          for p in pathlib.Path("RanClient/Database/Other").rglob("*.sql"):
+              b=p.read_bytes()
+              m=re.search(rb"^size (\d+)$",b,re.M)
+              if b.startswith(b"version https://git-lfs.github.com/spec/v1") and m: size+=int(m[1])
+          print("SQL LFS bytes:",size)
+          if size>1048576: raise SystemExit("SQL LFS safety limit exceeded")
+          PY
+          git lfs pull --include="RanClient/Database/Other/**" --exclude="" || echo "SQL hydration unavailable; record pointers"
+      - name: Build and publish content index
+        shell: bash
+        run: |
+          python docs/codebase/tools/build_content_reference.py
+          git add -f docs/codebase/content-reference
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "docs: map actual client UI controls and SQL declaration metadata"
+          git push origin HEAD:main
+          git fetch origin main
+          test "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)"
