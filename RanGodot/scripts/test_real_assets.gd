@@ -2,7 +2,7 @@ extends SceneTree
 ## E3 Godot resource import and instantiate smoke of REAL hydrated RanClient files.
 ## Legacy visual, rig, texture and gameplay parity remain unproven.
 
-const SCENE_PATHS := PackedStringArray([
+const SCENE_PATHS := [
     "res://generated/assets/data/object/01_plane.glb",
     "res://generated/assets/data/skeleton/b_3lvl_f.glb"
 ])
