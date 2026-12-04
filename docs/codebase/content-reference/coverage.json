@@ -1,0 +1,14 @@
+{
+  "controls": 2925,
+  "controls_with_literal_source_match": 2183,
+  "controls_with_texture_candidate": 1307,
+  "missing_list_entries": 0,
+  "parsed_xml": 31,
+  "sql_declaration_candidates": 146,
+  "sql_scripts_read": 19,
+  "textured_controls": 1329,
+  "unique_control_ids": 2813,
+  "unique_ids_with_literal_source_match": 2095,
+  "xml_errors": 10,
+  "xml_files": 41
+}
