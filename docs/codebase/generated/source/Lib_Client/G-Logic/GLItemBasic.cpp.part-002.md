@@ -1,0 +1,959 @@
+# RanSource/Lib_Client/G-Logic/GLItemBasic.cpp — part 2
+
+[Back to file index](GLItemBasic.cpp.md)
+
+- [L975](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L975) **for_statement** `for ( int i=0; i<GLCI_NUM_6CLASS; ++i )`
+- [L975](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L975) **init_declarator** `i=0`
+- [L975](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L975) **update_expression** `++i`
+- [L976](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L976) **binary_expression** `SFile >> strWearingFileRight[i]`
+- [L978](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L978) **binary_expression** `SFile >> strPetWearingFile`
+- [L979](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L979) **binary_expression** `SFile >> strComment`
+- [L980](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L980) **binary_expression** `SFile >> sSubID.dwID`
+- [L981](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L981) **binary_expression** `SFile >> wPosX`
+- [L982](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L982) **binary_expression** `SFile >> wPosY`
+- [L984](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L984) **return_statement** `return true;`
+
+
+### SITEMBASIC::LOAD_117 — [L987–1041](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L987-L1041)
+
+`bool SITEMBASIC::LOAD_117 ( basestream &SFile )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L989](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L989) **init_declarator** `dwData(0)`
+- [L991](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L991) **binary_expression** `SFile >> sNativeID.dwID`
+- [L992](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L992) **binary_expression** `SFile >> sGroupID.dwID`
+- [L993](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L993) **assignment_expression** `emLevel = (EMITEMLEVEL)dwData`
+- [L993](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L993) **binary_expression** `SFile >> dwData`
+- [L993](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L993) **cast_expression** `(EMITEMLEVEL)dwData`
+- [L994](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L994) **binary_expression** `SFile >> dwData`
+- [L995](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L995) **cast_expression** `(EMEXITEM_TYPE) dwData`
+- [L995](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L995) **init_declarator** `exemItemType = (EMEXITEM_TYPE) dwData`
+- [L996](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L996) **assignment_expression** `emItemType = EXITEM_TO_ITEM(exemItemType)`
+- [L996](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L996) **call_expression** `EXITEM_TO_ITEM(exemItemType)`
+- [L997](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L997) **binary_expression** `SFile >> strName`
+- [L998](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L998) **binary_expression** `SFile >> fExpMultiple`
+- [L999](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L999) **binary_expression** `SFile >> wGradeAttack`
+- [L1000](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1000) **binary_expression** `SFile >> wGradeDefense`
+- [L1001](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1001) **binary_expression** `SFile >> dwFlags`
+- [L1002](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1002) **binary_expression** `SFile >> dwBuyPrice`
+- [L1003](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1003) **binary_expression** `SFile >> dwSellPrice`
+- [L1004](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1004) **binary_expression** `SFile >> wReserved1`
+- [L1005](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1005) **binary_expression** `SFile >> wReserved2`
+- [L1006](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1006) **binary_expression** `SFile >> wReserved3`
+- [L1007](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1007) **binary_expression** `SFile >> wReserved4`
+- [L1008](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1008) **binary_expression** `SFile >> wReserved5`
+- [L1009](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1009) **binary_expression** `SFile >> dwReqCharClass`
+- [L1010](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1010) **binary_expression** `SFile >> dwReqSchool`
+- [L1011](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1011) **call_expression** `SFile.ReadBuffer ( &sReqStats, sizeof(sReqStats) )`
+- [L1011](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1011) **sizeof_expression** `sizeof(sReqStats)`
+- [L1012](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1012) **binary_expression** `SFile >> wReqLevelDW`
+- [L1013](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1013) **binary_expression** `SFile >> wReqLevelUP`
+- [L1014](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1014) **binary_expression** `SFile >> wReqPA`
+- [L1015](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1015) **binary_expression** `SFile >> wReqSA`
+- [L1016](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1016) **assignment_expression** `emReqBright = (EMBRIGHT) dwData`
+- [L1016](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1016) **binary_expression** `SFile >> dwData`
+- [L1016](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1016) **cast_expression** `(EMBRIGHT) dwData`
+- [L1017](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1017) **binary_expression** `SFile >> dwCoolTime`
+- [L1018](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1018) **assignment_expression** `emCoolType = (EMCOOL_TYPE) dwData`
+- [L1018](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1018) **binary_expression** `SFile >> dwData`
+- [L1018](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1018) **cast_expression** `(EMCOOL_TYPE) dwData`
+- [L1019](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1019) **binary_expression** `SFile >> wInvenSizeX`
+- [L1020](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1020) **binary_expression** `SFile >> wInvenSizeY`
+- [L1021](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1021) **binary_expression** `SFile >> sICONID.dwID`
+- [L1022](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1022) **binary_expression** `SFile >> strFieldFile`
+- [L1023](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1023) **binary_expression** `SFile >> strInventoryFile`
+- [L1024](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1024) **binary_expression** `SFile >> strTargBodyEffect`
+- [L1025](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1025) **binary_expression** `SFile >> strTargetEffect`
+- [L1026](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1026) **binary_expression** `SFile >> strSelfBodyEffect`
+- [L1028](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1028) **binary_expression** `i<GLCI_NUM_6CLASS`
+- [L1028](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1028) **for_statement** `for ( int i=0; i<GLCI_NUM_6CLASS; ++i )`
+- [L1028](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1028) **init_declarator** `i=0`
+- [L1028](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1028) **update_expression** `++i`
+- [L1029](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1029) **binary_expression** `SFile >> strWearingFileRight[i]`
+- [L1031](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1031) **binary_expression** `i<GLCI_NUM_6CLASS`
+- [L1031](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1031) **for_statement** `for ( int i=0; i<GLCI_NUM_6CLASS; ++i )`
+- [L1031](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1031) **init_declarator** `i=0`
+- [L1031](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1031) **update_expression** `++i`
+- [L1032](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1032) **binary_expression** `SFile >> strWearingFileLeft[i]`
+- [L1034](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1034) **binary_expression** `SFile >> strPetWearingFile`
+- [L1035](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1035) **binary_expression** `SFile >> strComment`
+- [L1036](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1036) **binary_expression** `SFile >> sSubID.dwID`
+- [L1037](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1037) **binary_expression** `SFile >> wPosX`
+- [L1038](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1038) **binary_expression** `SFile >> wPosY`
+- [L1040](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1040) **return_statement** `return true;`
+
+
+### SITEMBASIC::LOAD_118 — [L1043–1099](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1043-L1099)
+
+`bool SITEMBASIC::LOAD_118 ( basestream &SFile )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L1045](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1045) **init_declarator** `dwData(0)`
+- [L1047](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1047) **binary_expression** `SFile >> sNativeID.dwID`
+- [L1048](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1048) **binary_expression** `SFile >> sGroupID.dwID`
+- [L1049](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1049) **assignment_expression** `emLevel = (EMITEMLEVEL)dwData`
+- [L1049](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1049) **binary_expression** `SFile >> dwData`
+- [L1049](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1049) **cast_expression** `(EMITEMLEVEL)dwData`
+- [L1050](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1050) **binary_expression** `SFile >> dwData`
+- [L1051](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1051) **cast_expression** `(EMEXITEM_TYPE) dwData`
+- [L1051](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1051) **init_declarator** `exemItemType = (EMEXITEM_TYPE) dwData`
+- [L1052](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1052) **assignment_expression** `emItemType = EXITEM_TO_ITEM(exemItemType)`
+- [L1052](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1052) **call_expression** `EXITEM_TO_ITEM(exemItemType)`
+- [L1054](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1054) **binary_expression** `SFile >> strName`
+- [L1055](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1055) **binary_expression** `SFile >> fExpMultiple`
+- [L1056](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1056) **binary_expression** `SFile >> wGradeAttack`
+- [L1057](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1057) **binary_expression** `SFile >> wGradeDefense`
+- [L1058](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1058) **binary_expression** `SFile >> dwFlags`
+- [L1059](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1059) **binary_expression** `SFile >> dwBuyPrice`
+- [L1060](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1060) **binary_expression** `SFile >> dwSellPrice`
+- [L1061](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1061) **binary_expression** `SFile >> wReserved1`
+- [L1062](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1062) **binary_expression** `SFile >> wReserved2`
+- [L1063](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1063) **binary_expression** `SFile >> wReserved3`
+- [L1064](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1064) **binary_expression** `SFile >> wReserved4`
+- [L1065](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1065) **binary_expression** `SFile >> wReserved5`
+- [L1066](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1066) **binary_expression** `SFile >> dwReqCharClass`
+- [L1067](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1067) **binary_expression** `SFile >> dwReqSchool`
+- [L1068](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1068) **call_expression** `SFile.ReadBuffer ( &sReqStats, sizeof(sReqStats) )`
+- [L1068](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1068) **sizeof_expression** `sizeof(sReqStats)`
+- [L1069](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1069) **binary_expression** `SFile >> wReqLevelDW`
+- [L1070](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1070) **binary_expression** `SFile >> wReqLevelUP`
+- [L1071](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1071) **binary_expression** `SFile >> wReqPA`
+- [L1072](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1072) **binary_expression** `SFile >> wReqSA`
+- [L1073](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1073) **assignment_expression** `emReqBright = (EMBRIGHT) dwData`
+- [L1073](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1073) **binary_expression** `SFile >> dwData`
+- [L1073](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1073) **cast_expression** `(EMBRIGHT) dwData`
+- [L1074](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1074) **binary_expression** `SFile >> dwCoolTime`
+- [L1075](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1075) **assignment_expression** `emCoolType = (EMCOOL_TYPE) dwData`
+- [L1075](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1075) **binary_expression** `SFile >> dwData`
+- [L1075](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1075) **cast_expression** `(EMCOOL_TYPE) dwData`
+- [L1076](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1076) **binary_expression** `SFile >> wInvenSizeX`
+- [L1077](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1077) **binary_expression** `SFile >> wInvenSizeY`
+- [L1078](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1078) **binary_expression** `SFile >> sICONID.dwID`
+- [L1079](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1079) **binary_expression** `SFile >> strFieldFile`
+- [L1080](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1080) **binary_expression** `SFile >> strInventoryFile`
+- [L1081](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1081) **binary_expression** `SFile >> strTargBodyEffect`
+- [L1082](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1082) **binary_expression** `SFile >> strTargetEffect`
+- [L1083](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1083) **binary_expression** `SFile >> strSelfBodyEffect`
+- [L1085](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1085) **binary_expression** `i<GLCI_NUM_6CLASS`
+- [L1085](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1085) **for_statement** `for ( int i=0; i<GLCI_NUM_6CLASS; ++i )`
+- [L1085](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1085) **init_declarator** `i=0`
+- [L1085](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1085) **update_expression** `++i`
+- [L1086](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1086) **binary_expression** `SFile >> strWearingFileRight[i]`
+- [L1088](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1088) **binary_expression** `i<GLCI_NUM_6CLASS`
+- [L1088](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1088) **for_statement** `for ( int i=0; i<GLCI_NUM_6CLASS; ++i )`
+- [L1088](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1088) **init_declarator** `i=0`
+- [L1088](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1088) **update_expression** `++i`
+- [L1089](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1089) **binary_expression** `SFile >> strWearingFileLeft[i]`
+- [L1091](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1091) **binary_expression** `SFile >> strPetWearingFile`
+- [L1092](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1092) **binary_expression** `SFile >> strComment`
+- [L1093](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1093) **binary_expression** `SFile >> sSubID.dwID`
+- [L1094](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1094) **binary_expression** `SFile >> wPosX`
+- [L1095](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1095) **binary_expression** `SFile >> wPosY`
+- [L1096](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1096) **binary_expression** `SFile >> bEnable`
+- [L1098](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1098) **return_statement** `return true;`
+
+
+### SITEMBASIC::LOAD_119 — [L1101–1156](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1101-L1156)
+
+`bool SITEMBASIC::LOAD_119 ( basestream &SFile )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L1103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1103) **init_declarator** `dwData(0)`
+- [L1105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1105) **binary_expression** `SFile >> sNativeID.dwID`
+- [L1106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1106) **binary_expression** `SFile >> sGroupID.dwID`
+- [L1107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1107) **assignment_expression** `emLevel = (EMITEMLEVEL)dwData`
+- [L1107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1107) **binary_expression** `SFile >> dwData`
+- [L1107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1107) **cast_expression** `(EMITEMLEVEL)dwData`
+- [L1108](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1108) **binary_expression** `SFile >> dwData`
+- [L1109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1109) **cast_expression** `(EMEXITEM_TYPE) dwData`
+- [L1109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1109) **init_declarator** `exemItemType = (EMEXITEM_TYPE) dwData`
+- [L1110](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1110) **assignment_expression** `emItemType = EXITEM_TO_ITEM(exemItemType)`
+- [L1110](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1110) **call_expression** `EXITEM_TO_ITEM(exemItemType)`
+- [L1111](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1111) **binary_expression** `SFile >> strName`
+- [L1112](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1112) **binary_expression** `SFile >> fExpMultiple`
+- [L1113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1113) **binary_expression** `SFile >> wGradeAttack`
+- [L1114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1114) **binary_expression** `SFile >> wGradeDefense`
+- [L1115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1115) **binary_expression** `SFile >> dwFlags`
+- [L1116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1116) **binary_expression** `SFile >> dwBuyPrice`
+- [L1117](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1117) **binary_expression** `SFile >> dwSellPrice`
+- [L1118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1118) **binary_expression** `SFile >> wReserved1`
+- [L1119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1119) **binary_expression** `SFile >> wReserved2`
+- [L1120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1120) **binary_expression** `SFile >> wReserved3`
+- [L1121](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1121) **binary_expression** `SFile >> wReserved4`
+- [L1122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1122) **binary_expression** `SFile >> wReserved5`
+- [L1123](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1123) **binary_expression** `SFile >> dwReqCharClass`
+- [L1124](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1124) **binary_expression** `SFile >> dwReqSchool`
+- [L1125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1125) **call_expression** `SFile.ReadBuffer ( &sReqStats, sizeof(sReqStats) )`
+- [L1125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1125) **sizeof_expression** `sizeof(sReqStats)`
+- [L1126](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1126) **binary_expression** `SFile >> wReqLevelDW`
+- [L1127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1127) **binary_expression** `SFile >> wReqLevelUP`
+- [L1128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1128) **binary_expression** `SFile >> wReqPA`
+- [L1129](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1129) **binary_expression** `SFile >> wReqSA`
+- [L1130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1130) **assignment_expression** `emReqBright = (EMBRIGHT) dwData`
+- [L1130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1130) **binary_expression** `SFile >> dwData`
+- [L1130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1130) **cast_expression** `(EMBRIGHT) dwData`
+- [L1131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1131) **binary_expression** `SFile >> dwCoolTime`
+- [L1132](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1132) **assignment_expression** `emCoolType = (EMCOOL_TYPE) dwData`
+- [L1132](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1132) **binary_expression** `SFile >> dwData`
+- [L1132](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1132) **cast_expression** `(EMCOOL_TYPE) dwData`
+- [L1133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1133) **binary_expression** `SFile >> wInvenSizeX`
+- [L1134](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1134) **binary_expression** `SFile >> wInvenSizeY`
+- [L1135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1135) **binary_expression** `SFile >> sICONID.dwID`
+- [L1136](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1136) **binary_expression** `SFile >> strFieldFile`
+- [L1137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1137) **binary_expression** `SFile >> strInventoryFile`
+- [L1138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1138) **binary_expression** `SFile >> strTargBodyEffect`
+- [L1139](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1139) **binary_expression** `SFile >> strTargetEffect`
+- [L1140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1140) **binary_expression** `SFile >> strSelfBodyEffect`
+- [L1142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1142) **binary_expression** `i<GLCI_NUM_8CLASS`
+- [L1142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1142) **for_statement** `for ( int i=0; i<GLCI_NUM_8CLASS; ++i )`
+- [L1142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1142) **init_declarator** `i=0`
+- [L1142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1142) **update_expression** `++i`
+- [L1143](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1143) **binary_expression** `SFile >> strWearingFileRight[i]`
+- [L1145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1145) **binary_expression** `i<GLCI_NUM_8CLASS`
+- [L1145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1145) **for_statement** `for ( int i=0; i<GLCI_NUM_8CLASS; ++i )`
+- [L1145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1145) **init_declarator** `i=0`
+- [L1145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1145) **update_expression** `++i`
+- [L1146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1146) **binary_expression** `SFile >> strWearingFileLeft[i]`
+- [L1148](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1148) **binary_expression** `SFile >> strPetWearingFile`
+- [L1149](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1149) **binary_expression** `SFile >> strComment`
+- [L1150](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1150) **binary_expression** `SFile >> sSubID.dwID`
+- [L1151](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1151) **binary_expression** `SFile >> wPosX`
+- [L1152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1152) **binary_expression** `SFile >> wPosY`
+- [L1153](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1153) **binary_expression** `SFile >> bEnable`
+- [L1155](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1155) **return_statement** `return true;`
+
+
+### SITEMBASIC::LOAD_121 — [L1158–1236](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1158-L1236)
+
+`bool SITEMBASIC::LOAD_121 ( basestream &SFile )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L1160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1160) **init_declarator** `dwData(0)`
+- [L1162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1162) **binary_expression** `SFile >> sNativeID.dwID`
+- [L1163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1163) **binary_expression** `SFile >> sGroupID.dwID`
+- [L1164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1164) **assignment_expression** `emLevel = (EMITEMLEVEL)dwData`
+- [L1164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1164) **binary_expression** `SFile >> dwData`
+- [L1164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1164) **cast_expression** `(EMITEMLEVEL)dwData`
+- [L1165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1165) **binary_expression** `SFile >> dwData`
+- [L1166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1166) **cast_expression** `(EMEXITEM_TYPE) dwData`
+- [L1166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1166) **init_declarator** `exemItemType = (EMEXITEM_TYPE) dwData`
+- [L1167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1167) **assignment_expression** `emItemType = EXITEM_TO_ITEM(exemItemType)`
+- [L1167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1167) **call_expression** `EXITEM_TO_ITEM(exemItemType)`
+- [L1168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1168) **binary_expression** `SFile >> strName`
+- [L1169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1169) **binary_expression** `SFile >> fExpMultiple`
+- [L1170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1170) **binary_expression** `SFile >> wGradeAttack`
+- [L1171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1171) **binary_expression** `SFile >> wGradeDefense`
+- [L1172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1172) **binary_expression** `SFile >> dwFlags`
+- [L1173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1173) **binary_expression** `SFile >> dwBuyPrice`
+- [L1174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1174) **binary_expression** `SFile >> dwSellPrice`
+- [L1175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1175) **binary_expression** `SFile >> wReserved1`
+- [L1176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1176) **binary_expression** `SFile >> wReserved2`
+- [L1177](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1177) **binary_expression** `SFile >> wReserved3`
+- [L1178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1178) **binary_expression** `SFile >> wReserved4`
+- [L1179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1179) **binary_expression** `SFile >> wReserved5`
+- [L1180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1180) **binary_expression** `SFile >> dwReqCharClass`
+- [L1182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1182) **binary_expression** `dwReqCharClass == GLCC_ALL_6CLASS`
+- [L1182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1182) **if_statement** `if ( dwReqCharClass == GLCC_ALL_6CLASS )`
+- [L1183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1183) **assignment_expression** `dwReqCharClass = GLCC_ALL_8CLASS`
+- [L1184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1184) **binary_expression** `dwReqCharClass == GLCC_MAN_6CLASS`
+- [L1184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1184) **if_statement** `if ( dwReqCharClass == GLCC_MAN_6CLASS )`
+- [L1185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1185) **assignment_expression** `dwReqCharClass = GLCC_MAN_8CLASS`
+- [L1186](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1186) **binary_expression** `dwReqCharClass == GLCC_WOMAN_6CLASS`
+- [L1186](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1186) **if_statement** `if ( dwReqCharClass == GLCC_WOMAN_6CLASS )`
+- [L1187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1187) **assignment_expression** `dwReqCharClass = GLCC_WOMAN_8CLASS`
+- [L1189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1189) **binary_expression** `SFile >> dwReqSchool`
+- [L1190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1190) **call_expression** `SFile.ReadBuffer ( &sReqStats, sizeof(sReqStats) )`
+- [L1190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1190) **sizeof_expression** `sizeof(sReqStats)`
+- [L1191](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1191) **binary_expression** `SFile >> wReqLevelDW`
+- [L1192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1192) **binary_expression** `SFile >> wReqLevelUP`
+- [L1193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1193) **binary_expression** `SFile >> wReqPA`
+- [L1194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1194) **binary_expression** `SFile >> wReqSA`
+- [L1195](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1195) **assignment_expression** `emReqBright = (EMBRIGHT) dwData`
+- [L1195](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1195) **binary_expression** `SFile >> dwData`
+- [L1195](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1195) **cast_expression** `(EMBRIGHT) dwData`
+- [L1196](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1196) **binary_expression** `SFile >> dwCoolTime`
+- [L1197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1197) **assignment_expression** `emCoolType = (EMCOOL_TYPE) dwData`
+- [L1197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1197) **binary_expression** `SFile >> dwData`
+- [L1197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1197) **cast_expression** `(EMCOOL_TYPE) dwData`
+- [L1198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1198) **binary_expression** `SFile >> wInvenSizeX`
+- [L1199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1199) **binary_expression** `SFile >> wInvenSizeY`
+- [L1200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1200) **binary_expression** `SFile >> sICONID.dwID`
+- [L1201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1201) **binary_expression** `SFile >> strFieldFile`
+- [L1202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1202) **binary_expression** `SFile >> strInventoryFile`
+- [L1203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1203) **binary_expression** `SFile >> strTargBodyEffect`
+- [L1204](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1204) **binary_expression** `SFile >> strTargetEffect`
+- [L1205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1205) **binary_expression** `SFile >> strSelfBodyEffect`
+- [L1207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1207) **binary_expression** `i<GLCI_NUM_8CLASS`
+- [L1207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1207) **for_statement** `for ( int i=0; i<GLCI_NUM_8CLASS; ++i )`
+- [L1207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1207) **init_declarator** `i=0`
+- [L1207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1207) **update_expression** `++i`
+- [L1208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1208) **binary_expression** `SFile >> strWearingFileRight[i]`
+- [L1210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1210) **binary_expression** `i<GLCI_NUM_8CLASS`
+- [L1210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1210) **for_statement** `for ( int i=0; i<GLCI_NUM_8CLASS; ++i )`
+- [L1210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1210) **init_declarator** `i=0`
+- [L1210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1210) **update_expression** `++i`
+- [L1211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1211) **binary_expression** `SFile >> strWearingFileLeft[i]`
+- [L1213](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1213) **binary_expression** `SFile >> strPetWearingFile`
+- [L1214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1214) **binary_expression** `SFile >> strComment`
+- [L1215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1215) **binary_expression** `SFile >> sSubID.dwID`
+- [L1216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1216) **binary_expression** `SFile >> wPosX`
+- [L1217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1217) **binary_expression** `SFile >> wPosY`
+- [L1218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1218) **binary_expression** `SFile >> bEnable`
+- [L1222](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1222) **binary_expression** `SFile >> dwActivityReqType`
+- [L1223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1223) **binary_expression** `SFile >> dwReqActivityPoint`
+- [L1226](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1226) **binary_expression** `SFile >> dwReqContributionPoint`
+- [L1229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1229) **binary_expression** `dwActivityReqType == 1`
+- [L1229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1229) **if_statement** `if ( dwActivityReqType == 1 )`
+- [L1230](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1230) **assignment_expression** `dwReqActivityPoint = dwReqActivityPoint * 2`
+- [L1230](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1230) **binary_expression** `dwReqActivityPoint * 2`
+- [L1231](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1231) **binary_expression** `dwActivityReqType == 2`
+- [L1231](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1231) **if_statement** `if ( dwActivityReqType == 2 )`
+- [L1232](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1232) **assignment_expression** `dwReqActivityPoint = dwReqActivityPoint * 3`
+- [L1232](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1232) **binary_expression** `dwReqActivityPoint * 3`
+- [L1235](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1235) **return_statement** `return true;`
+
+
+### SITEMBASIC::LOAD_122 — [L1239–1316](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1239-L1316)
+
+`bool SITEMBASIC::LOAD_122 ( basestream &SFile )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L1241](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1241) **init_declarator** `dwData(0)`
+- [L1243](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1243) **binary_expression** `SFile >> sNativeID.dwID`
+- [L1244](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1244) **binary_expression** `SFile >> sGroupID.dwID`
+- [L1245](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1245) **assignment_expression** `emLevel = (EMITEMLEVEL)dwData`
+- [L1245](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1245) **binary_expression** `SFile >> dwData`
+- [L1245](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1245) **cast_expression** `(EMITEMLEVEL)dwData`
+- [L1246](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1246) **binary_expression** `SFile >> dwData`
+- [L1247](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1247) **cast_expression** `(EMEXITEM_TYPE) dwData`
+- [L1247](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1247) **init_declarator** `exemItemType = (EMEXITEM_TYPE) dwData`
+- [L1248](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1248) **assignment_expression** `emItemType = EXITEM_TO_ITEM(exemItemType)`
+- [L1248](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1248) **call_expression** `EXITEM_TO_ITEM(exemItemType)`
+- [L1249](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1249) **binary_expression** `SFile >> strName`
+- [L1250](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1250) **binary_expression** `SFile >> fExpMultiple`
+- [L1251](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1251) **binary_expression** `SFile >> wGradeAttack`
+- [L1252](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1252) **binary_expression** `SFile >> wGradeDefense`
+- [L1253](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1253) **binary_expression** `SFile >> dwFlags`
+- [L1254](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1254) **binary_expression** `SFile >> dwBuyPrice`
+- [L1255](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1255) **binary_expression** `SFile >> dwSellPrice`
+- [L1256](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1256) **binary_expression** `SFile >> wReserved1`
+- [L1257](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1257) **binary_expression** `SFile >> wReserved2`
+- [L1258](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1258) **binary_expression** `SFile >> wReserved3`
+- [L1259](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1259) **binary_expression** `SFile >> wReserved4`
+- [L1260](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1260) **binary_expression** `SFile >> wReserved5`
+- [L1261](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1261) **binary_expression** `SFile >> dwReqCharClass`
+- [L1263](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1263) **binary_expression** `dwReqCharClass == GLCC_ALL_7CLASS`
+- [L1263](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1263) **if_statement** `if ( dwReqCharClass == GLCC_ALL_7CLASS )`
+- [L1264](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1264) **assignment_expression** `dwReqCharClass = GLCC_ALL_8CLASS`
+- [L1265](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1265) **binary_expression** `dwReqCharClass == GLCC_MAN_7CLASS`
+- [L1265](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1265) **if_statement** `if ( dwReqCharClass == GLCC_MAN_7CLASS )`
+- [L1266](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1266) **assignment_expression** `dwReqCharClass = GLCC_MAN_8CLASS`
+- [L1267](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1267) **binary_expression** `dwReqCharClass == GLCC_WOMAN_7CLASS`
+- [L1267](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1267) **if_statement** `if ( dwReqCharClass == GLCC_WOMAN_7CLASS )`
+- [L1268](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1268) **assignment_expression** `dwReqCharClass = GLCC_WOMAN_8CLASS`
+- [L1270](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1270) **binary_expression** `SFile >> dwReqSchool`
+- [L1271](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1271) **call_expression** `SFile.ReadBuffer ( &sReqStats, sizeof(sReqStats) )`
+- [L1271](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1271) **sizeof_expression** `sizeof(sReqStats)`
+- [L1272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1272) **binary_expression** `SFile >> wReqLevelDW`
+- [L1273](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1273) **binary_expression** `SFile >> wReqLevelUP`
+- [L1274](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1274) **binary_expression** `SFile >> wReqPA`
+- [L1275](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1275) **binary_expression** `SFile >> wReqSA`
+- [L1276](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1276) **assignment_expression** `emReqBright = (EMBRIGHT) dwData`
+- [L1276](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1276) **binary_expression** `SFile >> dwData`
+- [L1276](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1276) **cast_expression** `(EMBRIGHT) dwData`
+- [L1277](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1277) **binary_expression** `SFile >> dwCoolTime`
+- [L1278](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1278) **assignment_expression** `emCoolType = (EMCOOL_TYPE) dwData`
+- [L1278](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1278) **binary_expression** `SFile >> dwData`
+- [L1278](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1278) **cast_expression** `(EMCOOL_TYPE) dwData`
+- [L1281](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1281) **binary_expression** `SFile >> sICONID.dwID`
+- [L1282](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1282) **binary_expression** `SFile >> strFieldFile`
+- [L1283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1283) **binary_expression** `SFile >> strInventoryFile`
+- [L1284](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1284) **binary_expression** `SFile >> strTargBodyEffect`
+- [L1285](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1285) **binary_expression** `SFile >> strTargetEffect`
+- [L1286](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1286) **binary_expression** `SFile >> strSelfBodyEffect`
+- [L1288](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1288) **binary_expression** `i<GLCI_NUM_8CLASS`
+- [L1288](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1288) **for_statement** `for ( int i=0; i<GLCI_NUM_8CLASS; ++i )`
+- [L1288](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1288) **init_declarator** `i=0`
+- [L1288](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1288) **update_expression** `++i`
+- [L1289](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1289) **binary_expression** `SFile >> strWearingFileRight[i]`
+- [L1291](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1291) **binary_expression** `i<GLCI_NUM_8CLASS`
+- [L1291](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1291) **for_statement** `for ( int i=0; i<GLCI_NUM_8CLASS; ++i )`
+- [L1291](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1291) **init_declarator** `i=0`
+- [L1291](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1291) **update_expression** `++i`
+- [L1292](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1292) **binary_expression** `SFile >> strWearingFileLeft[i]`
+- [L1294](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1294) **binary_expression** `SFile >> strPetWearingFile`
+- [L1295](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1295) **binary_expression** `SFile >> strComment`
+- [L1296](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1296) **binary_expression** `SFile >> sSubID.dwID`
+- [L1297](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1297) **binary_expression** `SFile >> wPosX`
+- [L1298](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1298) **binary_expression** `SFile >> wPosY`
+- [L1299](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1299) **binary_expression** `SFile >> bEnable`
+- [L1303](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1303) **binary_expression** `SFile >> dwActivityReqType`
+- [L1304](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1304) **binary_expression** `SFile >> dwReqActivityPoint`
+- [L1307](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1307) **binary_expression** `SFile >> dwReqContributionPoint`
+- [L1310](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1310) **binary_expression** `dwActivityReqType == 1`
+- [L1310](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1310) **if_statement** `if ( dwActivityReqType == 1 )`
+- [L1311](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1311) **assignment_expression** `dwReqActivityPoint = dwReqActivityPoint * 2`
+- [L1311](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1311) **binary_expression** `dwReqActivityPoint * 2`
+- [L1312](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1312) **binary_expression** `dwActivityReqType == 2`
+- [L1312](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1312) **if_statement** `if ( dwActivityReqType == 2 )`
+- [L1313](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1313) **assignment_expression** `dwReqActivityPoint = dwReqActivityPoint * 3`
+- [L1313](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1313) **binary_expression** `dwReqActivityPoint * 3`
+- [L1315](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1315) **return_statement** `return true;`
+
+
+### SITEMBASIC::LOAD_200 — [L1318–1385](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1318-L1385)
+
+`bool SITEMBASIC::LOAD_200 ( basestream &SFile )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L1320](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1320) **init_declarator** `dwData(0)`
+- [L1322](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1322) **binary_expression** `SFile >> sNativeID.dwID`
+- [L1323](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1323) **binary_expression** `SFile >> sGroupID.dwID`
+- [L1324](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1324) **assignment_expression** `emLevel = (EMITEMLEVEL)dwData`
+- [L1324](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1324) **binary_expression** `SFile >> dwData`
+- [L1324](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1324) **cast_expression** `(EMITEMLEVEL)dwData`
+- [L1325](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1325) **assignment_expression** `emItemType = (EMITEM_TYPE) dwData`
+- [L1325](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1325) **binary_expression** `SFile >> dwData`
+- [L1325](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1325) **cast_expression** `(EMITEM_TYPE) dwData`
+- [L1326](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1326) **binary_expression** `SFile >> strName`
+- [L1327](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1327) **binary_expression** `SFile >> fExpMultiple`
+- [L1328](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1328) **binary_expression** `SFile >> wGradeAttack`
+- [L1329](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1329) **binary_expression** `SFile >> wGradeDefense`
+- [L1330](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1330) **binary_expression** `SFile >> dwFlags`
+- [L1331](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1331) **binary_expression** `SFile >> dwBuyPrice`
+- [L1332](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1332) **binary_expression** `SFile >> dwSellPrice`
+- [L1333](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1333) **binary_expression** `SFile >> wReserved1`
+- [L1334](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1334) **binary_expression** `SFile >> wReserved2`
+- [L1335](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1335) **binary_expression** `SFile >> wReserved3`
+- [L1336](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1336) **binary_expression** `SFile >> wReserved4`
+- [L1337](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1337) **binary_expression** `SFile >> wReserved5`
+- [L1338](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1338) **binary_expression** `SFile >> dwReqCharClass`
+- [L1339](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1339) **binary_expression** `SFile >> dwReqSchool`
+- [L1340](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1340) **call_expression** `SFile.ReadBuffer ( &sReqStats, sizeof(sReqStats) )`
+- [L1340](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1340) **sizeof_expression** `sizeof(sReqStats)`
+- [L1341](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1341) **binary_expression** `SFile >> wReqLevelDW`
+- [L1342](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1342) **binary_expression** `SFile >> wReqLevelUP`
+- [L1343](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1343) **binary_expression** `SFile >> wReqPA`
+- [L1344](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1344) **binary_expression** `SFile >> wReqSA`
+- [L1345](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1345) **assignment_expression** `emReqBright = (EMBRIGHT) dwData`
+- [L1345](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1345) **binary_expression** `SFile >> dwData`
+- [L1345](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1345) **cast_expression** `(EMBRIGHT) dwData`
+- [L1346](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1346) **binary_expression** `SFile >> dwCoolTime`
+- [L1347](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1347) **assignment_expression** `emCoolType = (EMCOOL_TYPE) dwData`
+- [L1347](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1347) **binary_expression** `SFile >> dwData`
+- [L1347](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1347) **cast_expression** `(EMCOOL_TYPE) dwData`
+- [L1348](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1348) **binary_expression** `SFile >> wInvenSizeX`
+- [L1349](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1349) **binary_expression** `SFile >> wInvenSizeY`
+- [L1350](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1350) **binary_expression** `SFile >> sICONID.dwID`
+- [L1351](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1351) **binary_expression** `SFile >> strFieldFile`
+- [L1352](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1352) **binary_expression** `SFile >> strInventoryFile`
+- [L1353](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1353) **binary_expression** `SFile >> strTargBodyEffect`
+- [L1354](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1354) **binary_expression** `SFile >> strTargetEffect`
+- [L1355](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1355) **binary_expression** `SFile >> strSelfBodyEffect`
+- [L1357](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1357) **binary_expression** `i<GLCI_NUM_8CLASS`
+- [L1357](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1357) **for_statement** `for ( int i=0; i<GLCI_NUM_8CLASS; ++i )`
+- [L1357](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1357) **init_declarator** `i=0`
+- [L1357](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1357) **update_expression** `++i`
+- [L1358](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1358) **binary_expression** `SFile >> strWearingFileRight[i]`
+- [L1360](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1360) **binary_expression** `i<GLCI_NUM_8CLASS`
+- [L1360](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1360) **for_statement** `for ( int i=0; i<GLCI_NUM_8CLASS; ++i )`
+- [L1360](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1360) **init_declarator** `i=0`
+- [L1360](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1360) **update_expression** `++i`
+- [L1361](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1361) **binary_expression** `SFile >> strWearingFileLeft[i]`
+- [L1363](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1363) **binary_expression** `SFile >> strPetWearingFile`
+- [L1364](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1364) **binary_expression** `SFile >> strComment`
+- [L1365](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1365) **binary_expression** `SFile >> sSubID.dwID`
+- [L1366](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1366) **binary_expression** `SFile >> wPosX`
+- [L1367](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1367) **binary_expression** `SFile >> wPosY`
+- [L1368](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1368) **binary_expression** `SFile >> bEnable`
+- [L1372](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1372) **binary_expression** `SFile >> dwActivityReqType`
+- [L1373](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1373) **binary_expression** `SFile >> dwReqActivityPoint`
+- [L1376](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1376) **binary_expression** `SFile >> dwReqContributionPoint`
+- [L1379](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1379) **binary_expression** `dwActivityReqType == 1`
+- [L1379](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1379) **if_statement** `if ( dwActivityReqType == 1 )`
+- [L1380](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1380) **assignment_expression** `dwReqActivityPoint = dwReqActivityPoint * 2`
+- [L1380](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1380) **binary_expression** `dwReqActivityPoint * 2`
+- [L1381](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1381) **binary_expression** `dwActivityReqType == 2`
+- [L1381](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1381) **if_statement** `if ( dwActivityReqType == 2 )`
+- [L1382](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1382) **assignment_expression** `dwReqActivityPoint = dwReqActivityPoint * 3`
+- [L1382](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1382) **binary_expression** `dwReqActivityPoint * 3`
+- [L1384](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1384) **return_statement** `return true;`
+
+
+### SITEMBASIC::LOAD_201 — [L1387–1457](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1387-L1457)
+
+`bool SITEMBASIC::LOAD_201 ( basestream &SFile )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L1389](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1389) **init_declarator** `dwData(0)`
+- [L1391](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1391) **binary_expression** `SFile >> sNativeID.dwID`
+- [L1392](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1392) **binary_expression** `SFile >> sGroupID.dwID`
+- [L1393](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1393) **assignment_expression** `emLevel = (EMITEMLEVEL)dwData`
+- [L1393](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1393) **binary_expression** `SFile >> dwData`
+- [L1393](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1393) **cast_expression** `(EMITEMLEVEL)dwData`
+- [L1394](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1394) **assignment_expression** `emItemType = (EMITEM_TYPE) dwData`
+- [L1394](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1394) **binary_expression** `SFile >> dwData`
+- [L1394](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1394) **cast_expression** `(EMITEM_TYPE) dwData`
+- [L1395](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1395) **binary_expression** `SFile >> strName`
+- [L1396](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1396) **binary_expression** `SFile >> fExpMultiple`
+- [L1397](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1397) **binary_expression** `SFile >> wGradeAttack`
+- [L1398](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1398) **binary_expression** `SFile >> wGradeDefense`
+- [L1399](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1399) **binary_expression** `SFile >> dwFlags`
+- [L1400](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1400) **binary_expression** `SFile >> dwBuyPrice`
+- [L1401](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1401) **binary_expression** `SFile >> dwSellPrice`
+- [L1402](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1402) **binary_expression** `SFile >> wReserved1`
+- [L1403](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1403) **binary_expression** `SFile >> wReserved2`
+- [L1404](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1404) **binary_expression** `SFile >> wReserved3`
+- [L1405](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1405) **binary_expression** `SFile >> wReserved4`
+- [L1406](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1406) **binary_expression** `SFile >> wReserved5`
+- [L1407](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1407) **binary_expression** `SFile >> dwReqCharClass`
+- [L1408](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1408) **binary_expression** `SFile >> dwReqSchool`
+- [L1409](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1409) **call_expression** `SFile.ReadBuffer ( &sReqStats, sizeof(sReqStats) )`
+- [L1409](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1409) **sizeof_expression** `sizeof(sReqStats)`
+- [L1410](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1410) **binary_expression** `SFile >> wReqLevelDW`
+- [L1411](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1411) **binary_expression** `SFile >> wReqLevelUP`
+- [L1412](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1412) **binary_expression** `SFile >> wReqPA`
+- [L1413](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1413) **binary_expression** `SFile >> wReqSA`
+- [L1414](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1414) **assignment_expression** `emReqBright = (EMBRIGHT) dwData`
+- [L1414](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1414) **binary_expression** `SFile >> dwData`
+- [L1414](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1414) **cast_expression** `(EMBRIGHT) dwData`
+- [L1415](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1415) **binary_expression** `SFile >> dwCoolTime`
+- [L1416](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1416) **assignment_expression** `emCoolType = (EMCOOL_TYPE) dwData`
+- [L1416](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1416) **binary_expression** `SFile >> dwData`
+- [L1416](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1416) **cast_expression** `(EMCOOL_TYPE) dwData`
+- [L1417](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1417) **binary_expression** `SFile >> wInvenSizeX`
+- [L1418](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1418) **binary_expression** `SFile >> wInvenSizeY`
+- [L1419](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1419) **binary_expression** `SFile >> sICONID.dwID`
+- [L1420](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1420) **binary_expression** `SFile >> strFieldFile`
+- [L1421](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1421) **binary_expression** `SFile >> strInventoryFile`
+- [L1422](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1422) **binary_expression** `SFile >> strTargBodyEffect`
+- [L1423](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1423) **binary_expression** `SFile >> strTargetEffect`
+- [L1424](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1424) **binary_expression** `SFile >> strSelfBodyEffect`
+- [L1426](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1426) **binary_expression** `i<GLCI_NUM_8CLASS`
+- [L1426](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1426) **for_statement** `for ( int i=0; i<GLCI_NUM_8CLASS; ++i )`
+- [L1426](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1426) **init_declarator** `i=0`
+- [L1426](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1426) **update_expression** `++i`
+- [L1427](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1427) **binary_expression** `SFile >> strWearingFileRight[i]`
+- [L1429](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1429) **binary_expression** `i<GLCI_NUM_8CLASS`
+- [L1429](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1429) **for_statement** `for ( int i=0; i<GLCI_NUM_8CLASS; ++i )`
+- [L1429](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1429) **init_declarator** `i=0`
+- [L1429](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1429) **update_expression** `++i`
+- [L1430](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1430) **binary_expression** `SFile >> strWearingFileLeft[i]`
+- [L1432](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1432) **binary_expression** `SFile >> strPetWearingFile`
+- [L1433](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1433) **binary_expression** `SFile >> strComment`
+- [L1434](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1434) **binary_expression** `SFile >> sSubID.dwID`
+- [L1435](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1435) **binary_expression** `SFile >> wPosX`
+- [L1436](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1436) **binary_expression** `SFile >> wPosY`
+- [L1437](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1437) **binary_expression** `SFile >> bEnable`
+- [L1441](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1441) **binary_expression** `SFile >> dwActivityReqType`
+- [L1442](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1442) **binary_expression** `SFile >> dwReqActivityPoint`
+- [L1445](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1445) **binary_expression** `SFile >> dwReqContributionPoint`
+- [L1448](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1448) **binary_expression** `dwActivityReqType == 1`
+- [L1448](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1448) **if_statement** `if ( dwActivityReqType == 1 )`
+- [L1449](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1449) **assignment_expression** `dwReqActivityPoint = dwReqActivityPoint * 2`
+- [L1449](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1449) **binary_expression** `dwReqActivityPoint * 2`
+- [L1450](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1450) **binary_expression** `dwActivityReqType == 2`
+- [L1450](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1450) **if_statement** `if ( dwActivityReqType == 2 )`
+- [L1451](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1451) **assignment_expression** `dwReqActivityPoint = dwReqActivityPoint * 3`
+- [L1451](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1451) **binary_expression** `dwReqActivityPoint * 3`
+- [L1454](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1454) **binary_expression** `SFile >> dwReqUserNum`
+- [L1456](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1456) **return_statement** `return true;`
+
+
+### SITEMBASIC::LOAD_202 — [L1459–1521](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1459-L1521)
+
+`bool SITEMBASIC::LOAD_202 ( basestream &SFile )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L1461](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1461) **init_declarator** `dwData(0)`
+- [L1463](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1463) **binary_expression** `SFile >> sNativeID.dwID`
+- [L1464](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1464) **binary_expression** `SFile >> sGroupID.dwID`
+- [L1465](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1465) **assignment_expression** `emLevel = (EMITEMLEVEL)dwData`
+- [L1465](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1465) **binary_expression** `SFile >> dwData`
+- [L1465](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1465) **cast_expression** `(EMITEMLEVEL)dwData`
+- [L1466](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1466) **assignment_expression** `emItemType = (EMITEM_TYPE) dwData`
+- [L1466](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1466) **binary_expression** `SFile >> dwData`
+- [L1466](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1466) **cast_expression** `(EMITEM_TYPE) dwData`
+- [L1467](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1467) **binary_expression** `SFile >> strName`
+- [L1468](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1468) **binary_expression** `SFile >> fExpMultiple`
+- [L1469](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1469) **binary_expression** `SFile >> wGradeAttack`
+- [L1470](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1470) **binary_expression** `SFile >> wGradeDefense`
+- [L1471](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1471) **binary_expression** `SFile >> dwFlags`
+- [L1472](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1472) **binary_expression** `SFile >> dwBuyPrice`
+- [L1473](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1473) **binary_expression** `SFile >> dwSellPrice`
+- [L1474](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1474) **binary_expression** `SFile >> wReserved1`
+- [L1475](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1475) **binary_expression** `SFile >> wReserved2`
+- [L1476](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1476) **binary_expression** `SFile >> wReserved3`
+- [L1477](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1477) **binary_expression** `SFile >> wReserved4`
+- [L1478](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1478) **binary_expression** `SFile >> wReserved5`
+- [L1479](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1479) **binary_expression** `SFile >> dwReqCharClass`
+- [L1480](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1480) **binary_expression** `SFile >> dwReqSchool`
+- [L1481](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1481) **call_expression** `SFile.ReadBuffer ( &sReqStats, sizeof(sReqStats) )`
+- [L1481](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1481) **sizeof_expression** `sizeof(sReqStats)`
+- [L1482](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1482) **binary_expression** `SFile >> wReqLevelDW`
+- [L1483](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1483) **binary_expression** `SFile >> wReqLevelUP`
+- [L1484](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1484) **binary_expression** `SFile >> wReqPA`
+- [L1485](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1485) **binary_expression** `SFile >> wReqSA`
+- [L1486](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1486) **assignment_expression** `emReqBright = (EMBRIGHT) dwData`
+- [L1486](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1486) **binary_expression** `SFile >> dwData`
+- [L1486](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1486) **cast_expression** `(EMBRIGHT) dwData`
+- [L1487](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1487) **binary_expression** `SFile >> dwCoolTime`
+- [L1488](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1488) **assignment_expression** `emCoolType = (EMCOOL_TYPE) dwData`
+- [L1488](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1488) **binary_expression** `SFile >> dwData`
+- [L1488](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1488) **cast_expression** `(EMCOOL_TYPE) dwData`
+- [L1489](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1489) **binary_expression** `SFile >> wInvenSizeX`
+- [L1490](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1490) **binary_expression** `SFile >> wInvenSizeY`
+- [L1491](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1491) **binary_expression** `SFile >> sICONID.dwID`
+- [L1492](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1492) **binary_expression** `SFile >> strFieldFile`
+- [L1493](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1493) **binary_expression** `SFile >> strInventoryFile`
+- [L1494](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1494) **binary_expression** `SFile >> strTargBodyEffect`
+- [L1495](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1495) **binary_expression** `SFile >> strTargetEffect`
+- [L1496](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1496) **binary_expression** `SFile >> strSelfBodyEffect`
+- [L1498](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1498) **binary_expression** `i<GLCI_NUM_8CLASS`
+- [L1498](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1498) **for_statement** `for ( int i=0; i<GLCI_NUM_8CLASS; ++i )`
+- [L1498](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1498) **init_declarator** `i=0`
+- [L1498](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1498) **update_expression** `++i`
+- [L1499](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1499) **binary_expression** `SFile >> strWearingFileRight[i]`
+- [L1501](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1501) **binary_expression** `i<GLCI_NUM_8CLASS`
+- [L1501](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1501) **for_statement** `for ( int i=0; i<GLCI_NUM_8CLASS; ++i )`
+- [L1501](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1501) **init_declarator** `i=0`
+- [L1501](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1501) **update_expression** `++i`
+- [L1502](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1502) **binary_expression** `SFile >> strWearingFileLeft[i]`
+- [L1504](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1504) **binary_expression** `SFile >> strPetWearingFile`
+- [L1505](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1505) **binary_expression** `SFile >> strComment`
+- [L1506](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1506) **binary_expression** `SFile >> sSubID.dwID`
+- [L1507](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1507) **binary_expression** `SFile >> wPosX`
+- [L1508](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1508) **binary_expression** `SFile >> wPosY`
+- [L1509](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1509) **binary_expression** `SFile >> bEnable`
+- [L1512](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1512) **binary_expression** `SFile >> dwReqActivityPoint`
+- [L1515](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1515) **binary_expression** `SFile >> dwReqContributionPoint`
+- [L1518](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1518) **binary_expression** `SFile >> dwReqUserNum`
+- [L1520](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1520) **return_statement** `return true;`
+
+
+### SITEMBASIC::LOAD_203 — [L1523–1590](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1523-L1590)
+
+`bool SITEMBASIC::LOAD_203 ( basestream &SFile )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L1525](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1525) **init_declarator** `dwData(0)`
+- [L1527](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1527) **binary_expression** `SFile >> sNativeID.dwID`
+- [L1528](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1528) **binary_expression** `SFile >> sGroupID.dwID`
+- [L1529](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1529) **assignment_expression** `emLevel = (EMITEMLEVEL)dwData`
+- [L1529](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1529) **binary_expression** `SFile >> dwData`
+- [L1529](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1529) **cast_expression** `(EMITEMLEVEL)dwData`
+- [L1530](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1530) **assignment_expression** `emItemType = (EMITEM_TYPE) dwData`
+- [L1530](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1530) **binary_expression** `SFile >> dwData`
+- [L1530](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1530) **cast_expression** `(EMITEM_TYPE) dwData`
+- [L1531](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1531) **binary_expression** `SFile >> strName`
+- [L1532](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1532) **binary_expression** `SFile >> fExpMultiple`
+- [L1533](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1533) **binary_expression** `SFile >> wGradeAttack`
+- [L1534](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1534) **binary_expression** `SFile >> wGradeDefense`
+- [L1535](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1535) **binary_expression** `SFile >> dwFlags`
+- [L1536](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1536) **binary_expression** `SFile >> dwBuyPrice`
+- [L1537](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1537) **binary_expression** `SFile >> dwSellPrice`
+- [L1538](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1538) **binary_expression** `SFile >> wReserved1`
+- [L1539](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1539) **binary_expression** `SFile >> wReserved2`
+- [L1540](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1540) **binary_expression** `SFile >> wReserved3`
+- [L1541](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1541) **binary_expression** `SFile >> wReserved4`
+- [L1542](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1542) **binary_expression** `SFile >> wReserved5`
+- [L1543](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1543) **binary_expression** `SFile >> dwReqCharClass`
+- [L1544](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1544) **binary_expression** `SFile >> dwReqSchool`
+- [L1545](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1545) **call_expression** `SFile.ReadBuffer ( &sReqStats, sizeof(sReqStats) )`
+- [L1545](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1545) **sizeof_expression** `sizeof(sReqStats)`
+- [L1546](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1546) **binary_expression** `SFile >> wReqLevelDW`
+- [L1547](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1547) **binary_expression** `SFile >> wReqLevelUP`
+- [L1548](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1548) **binary_expression** `SFile >> wReqPA`
+- [L1549](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1549) **binary_expression** `SFile >> wReqSA`
+- [L1550](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1550) **assignment_expression** `emReqBright = (EMBRIGHT) dwData`
+- [L1550](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1550) **binary_expression** `SFile >> dwData`
+- [L1550](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1550) **cast_expression** `(EMBRIGHT) dwData`
+- [L1551](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1551) **binary_expression** `SFile >> dwCoolTime`
+- [L1552](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1552) **assignment_expression** `emCoolType = (EMCOOL_TYPE) dwData`
+- [L1552](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1552) **binary_expression** `SFile >> dwData`
+- [L1552](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1552) **cast_expression** `(EMCOOL_TYPE) dwData`
+- [L1553](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1553) **binary_expression** `SFile >> wInvenSizeX`
+- [L1554](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1554) **binary_expression** `SFile >> wInvenSizeY`
+- [L1555](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1555) **binary_expression** `SFile >> sICONID.dwID`
+- [L1556](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1556) **binary_expression** `SFile >> strFieldFile`
+- [L1557](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1557) **binary_expression** `SFile >> strInventoryFile`
+- [L1558](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1558) **binary_expression** `SFile >> strTargBodyEffect`
+- [L1559](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1559) **binary_expression** `SFile >> strTargetEffect`
+- [L1560](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1560) **binary_expression** `SFile >> strSelfBodyEffect`
+- [L1562](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1562) **binary_expression** `i<GLCI_NUM_8CLASS`
+- [L1562](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1562) **for_statement** `for ( int i=0; i<GLCI_NUM_8CLASS; ++i )`
+- [L1562](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1562) **init_declarator** `i=0`
+- [L1562](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1562) **update_expression** `++i`
+- [L1563](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1563) **binary_expression** `SFile >> strWearingFileRight[i]`
+- [L1565](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1565) **binary_expression** `i<GLCI_NUM_8CLASS`
+- [L1565](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1565) **for_statement** `for ( int i=0; i<GLCI_NUM_8CLASS; ++i )`
+- [L1565](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1565) **init_declarator** `i=0`
+- [L1565](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1565) **update_expression** `++i`
+- [L1566](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1566) **binary_expression** `SFile >> strWearingFileLeft[i]`
+- [L1568](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1568) **binary_expression** `SFile >> strPetWearingFile`
+- [L1569](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1569) **binary_expression** `SFile >> strComment`
+- [L1570](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1570) **binary_expression** `SFile >> sSubID.dwID`
+- [L1571](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1571) **binary_expression** `SFile >> wPosX`
+- [L1572](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1572) **binary_expression** `SFile >> wPosY`
+- [L1573](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1573) **binary_expression** `SFile >> bEnable`
+- [L1576](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1576) **binary_expression** `SFile >> dwReqActivityPoint`
+- [L1579](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1579) **binary_expression** `SFile >> dwReqContributionPoint`
+- [L1582](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1582) **binary_expression** `SFile >> dwReqUserNum`
+- [L1585](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1585) **binary_expression** `SFile >> bItemColor`
+- [L1586](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1586) **binary_expression** `SFile >> wItemColor1`
+- [L1587](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1587) **binary_expression** `SFile >> wItemColor2`
+- [L1589](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1589) **return_statement** `return true;`
+
+
+### SITEMBASIC::LOAD_204 — [L1593–1663](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1593-L1663)
+
+`bool SITEMBASIC::LOAD_204 ( basestream &SFile )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L1595](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1595) **init_declarator** `dwData(0)`
+- [L1597](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1597) **binary_expression** `SFile >> sNativeID.dwID`
+- [L1598](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1598) **binary_expression** `SFile >> sGroupID.dwID`
+- [L1599](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1599) **assignment_expression** `emLevel = (EMITEMLEVEL)dwData`
+- [L1599](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1599) **binary_expression** `SFile >> dwData`
+- [L1599](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1599) **cast_expression** `(EMITEMLEVEL)dwData`
+- [L1600](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1600) **assignment_expression** `emItemType = (EMITEM_TYPE) dwData`
+- [L1600](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1600) **binary_expression** `SFile >> dwData`
+- [L1600](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1600) **cast_expression** `(EMITEM_TYPE) dwData`
+- [L1601](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1601) **binary_expression** `SFile >> strName`
+- [L1602](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1602) **binary_expression** `SFile >> fExpMultiple`
+- [L1603](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1603) **binary_expression** `SFile >> wGradeAttack`
+- [L1604](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1604) **binary_expression** `SFile >> wGradeDefense`
+- [L1605](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1605) **binary_expression** `SFile >> dwFlags`
+- [L1606](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1606) **binary_expression** `SFile >> dwBuyPrice`
+- [L1607](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1607) **binary_expression** `SFile >> dwSellPrice`
+- [L1608](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1608) **binary_expression** `SFile >> wReserved1`
+- [L1609](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1609) **binary_expression** `SFile >> wReserved2`
+- [L1610](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1610) **binary_expression** `SFile >> wReserved3`
+- [L1611](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1611) **binary_expression** `SFile >> wReserved4`
+- [L1612](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1612) **binary_expression** `SFile >> wReserved5`
+- [L1613](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1613) **binary_expression** `SFile >> dwReqCharClass`
+- [L1614](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1614) **binary_expression** `SFile >> dwReqSchool`
+- [L1615](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1615) **call_expression** `SFile.ReadBuffer ( &sReqStats, sizeof(sReqStats) )`
+- [L1615](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1615) **sizeof_expression** `sizeof(sReqStats)`
+- [L1616](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1616) **binary_expression** `SFile >> wReqLevelDW`
+- [L1617](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1617) **binary_expression** `SFile >> wReqLevelUP`
+- [L1618](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1618) **binary_expression** `SFile >> wReqPA`
+- [L1619](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1619) **binary_expression** `SFile >> wReqSA`
+- [L1620](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1620) **assignment_expression** `emReqBright = (EMBRIGHT) dwData`
+- [L1620](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1620) **binary_expression** `SFile >> dwData`
+- [L1620](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1620) **cast_expression** `(EMBRIGHT) dwData`
+- [L1621](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1621) **binary_expression** `SFile >> dwCoolTime`
+- [L1622](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1622) **assignment_expression** `emCoolType = (EMCOOL_TYPE) dwData`
+- [L1622](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1622) **binary_expression** `SFile >> dwData`
+- [L1622](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1622) **cast_expression** `(EMCOOL_TYPE) dwData`
+- [L1623](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1623) **binary_expression** `SFile >> wInvenSizeX`
+- [L1624](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1624) **binary_expression** `SFile >> wInvenSizeY`
+- [L1625](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1625) **binary_expression** `SFile >> sICONID.dwID`
+- [L1626](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1626) **binary_expression** `SFile >> strFieldFile`
+- [L1627](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1627) **binary_expression** `SFile >> strInventoryFile`
+- [L1628](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1628) **binary_expression** `SFile >> strTargBodyEffect`
+- [L1629](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1629) **binary_expression** `SFile >> strTargetEffect`
+- [L1630](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1630) **binary_expression** `SFile >> strSelfBodyEffect`
+- [L1632](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1632) **binary_expression** `i<GLCI_NUM_8CLASS`
+- [L1632](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1632) **for_statement** `for ( int i=0; i<GLCI_NUM_8CLASS; ++i )`
+- [L1632](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1632) **init_declarator** `i=0`
+- [L1632](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1632) **update_expression** `++i`
+- [L1633](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1633) **binary_expression** `SFile >> strWearingFileRight[i]`
+- [L1635](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1635) **binary_expression** `i<GLCI_NUM_8CLASS`
+- [L1635](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1635) **for_statement** `for ( int i=0; i<GLCI_NUM_8CLASS; ++i )`
+- [L1635](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1635) **init_declarator** `i=0`
+- [L1635](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1635) **update_expression** `++i`
+- [L1636](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1636) **binary_expression** `SFile >> strWearingFileLeft[i]`
+- [L1638](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1638) **binary_expression** `SFile >> strPetWearingFile`
+- [L1639](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1639) **binary_expression** `SFile >> strComment`
+- [L1640](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1640) **binary_expression** `SFile >> sSubID.dwID`
+- [L1641](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1641) **binary_expression** `SFile >> wPosX`
+- [L1642](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1642) **binary_expression** `SFile >> wPosY`
+- [L1643](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1643) **binary_expression** `SFile >> bEnable`
+- [L1646](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1646) **binary_expression** `SFile >> dwReqActivityPoint`
+- [L1649](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1649) **binary_expression** `SFile >> dwReqContributionPoint`
+- [L1652](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1652) **binary_expression** `SFile >> dwReqUserNum`
+- [L1655](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1655) **binary_expression** `SFile >> bItemColor`
+- [L1656](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1656) **binary_expression** `SFile >> wItemColor1`
+- [L1657](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1657) **binary_expression** `SFile >> wItemColor2`
+- [L1660](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1660) **binary_expression** `SFile >> sidWrapperBox.dwID`
+- [L1662](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1662) **return_statement** `return true;`
+
+
+### SITEMBASIC::LOAD — [L1665–1738](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1665-L1738)
+
+`bool SITEMBASIC::LOAD ( basestream &SFile )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L1667](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1667) **init_declarator** `dwData(0)`
+- [L1669](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1669) **binary_expression** `SFile >> sNativeID.dwID`
+- [L1670](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1670) **binary_expression** `SFile >> sGroupID.dwID`
+- [L1671](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1671) **assignment_expression** `emLevel = (EMITEMLEVEL)dwData`
+- [L1671](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1671) **binary_expression** `SFile >> dwData`
+- [L1671](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1671) **cast_expression** `(EMITEMLEVEL)dwData`
+- [L1672](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1672) **assignment_expression** `emItemType = (EMITEM_TYPE) dwData`
+- [L1672](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1672) **binary_expression** `SFile >> dwData`
+- [L1672](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1672) **cast_expression** `(EMITEM_TYPE) dwData`
+- [L1673](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1673) **binary_expression** `SFile >> strName`
+- [L1674](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1674) **binary_expression** `SFile >> fExpMultiple`
+- [L1675](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1675) **binary_expression** `SFile >> wGradeAttack`
+- [L1676](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1676) **binary_expression** `SFile >> wGradeDefense`
+- [L1677](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1677) **binary_expression** `SFile >> dwFlags`
+- [L1678](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1678) **binary_expression** `SFile >> dwBuyPrice`
+- [L1679](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1679) **binary_expression** `SFile >> dwSellPrice`
+- [L1680](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1680) **binary_expression** `SFile >> wReserved1`
+- [L1681](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1681) **binary_expression** `SFile >> wReserved2`
+- [L1682](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1682) **binary_expression** `SFile >> wReserved3`
+- [L1683](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1683) **binary_expression** `SFile >> wReserved4`
+- [L1684](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1684) **binary_expression** `SFile >> wReserved5`
+- [L1685](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1685) **binary_expression** `SFile >> dwReqCharClass`
+- [L1686](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1686) **binary_expression** `SFile >> dwReqSchool`
+- [L1687](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1687) **call_expression** `SFile.ReadBuffer ( &sReqStats, sizeof(sReqStats) )`
+- [L1687](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1687) **sizeof_expression** `sizeof(sReqStats)`
+- [L1688](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1688) **binary_expression** `SFile >> wReqLevelDW`
+- [L1689](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1689) **binary_expression** `SFile >> wReqLevelUP`
+- [L1690](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1690) **binary_expression** `SFile >> wReqPA`
+- [L1691](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1691) **binary_expression** `SFile >> wReqSA`
+- [L1692](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1692) **assignment_expression** `emReqBright = (EMBRIGHT) dwData`
+- [L1692](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1692) **binary_expression** `SFile >> dwData`
+- [L1692](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1692) **cast_expression** `(EMBRIGHT) dwData`
+- [L1693](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1693) **binary_expression** `SFile >> dwCoolTime`
+- [L1694](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1694) **assignment_expression** `emCoolType = (EMCOOL_TYPE) dwData`
+- [L1694](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1694) **binary_expression** `SFile >> dwData`
+- [L1694](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1694) **cast_expression** `(EMCOOL_TYPE) dwData`
+- [L1695](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1695) **binary_expression** `SFile >> wInvenSizeX`
+- [L1696](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1696) **binary_expression** `SFile >> wInvenSizeY`
+- [L1697](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1697) **binary_expression** `SFile >> sICONID.dwID`
+- [L1698](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1698) **binary_expression** `SFile >> strFieldFile`
+- [L1699](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1699) **binary_expression** `SFile >> strInventoryFile`
+- [L1700](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1700) **binary_expression** `SFile >> strTargBodyEffect`
+- [L1701](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1701) **binary_expression** `SFile >> strTargetEffect`
+- [L1702](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1702) **binary_expression** `SFile >> strSelfBodyEffect`
+- [L1704](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1704) **binary_expression** `i<GLCI_NUM_8CLASS`
+- [L1704](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1704) **for_statement** `for ( int i=0; i<GLCI_NUM_8CLASS; ++i )`
+- [L1704](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1704) **init_declarator** `i=0`
+- [L1704](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1704) **update_expression** `++i`
+- [L1705](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1705) **binary_expression** `SFile >> strWearingFileRight[i]`
+- [L1707](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1707) **binary_expression** `i<GLCI_NUM_8CLASS`
+- [L1707](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1707) **for_statement** `for ( int i=0; i<GLCI_NUM_8CLASS; ++i )`
+- [L1707](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1707) **init_declarator** `i=0`
+- [L1707](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1707) **update_expression** `++i`
+- [L1708](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1708) **binary_expression** `SFile >> strWearingFileLeft[i]`
+- [L1710](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1710) **binary_expression** `SFile >> strPetWearingFile`
+- [L1711](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1711) **binary_expression** `SFile >> strComment`
+- [L1712](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1712) **binary_expression** `SFile >> sSubID.dwID`
+- [L1713](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1713) **binary_expression** `SFile >> wPosX`
+- [L1714](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1714) **binary_expression** `SFile >> wPosY`
+- [L1715](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1715) **binary_expression** `SFile >> bEnable`
+- [L1718](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1718) **binary_expression** `SFile >> dwReqActivityPoint`
+- [L1721](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1721) **binary_expression** `SFile >> dwReqContributionPoint`
+- [L1724](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1724) **binary_expression** `SFile >> dwReqUserNum`
+- [L1727](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1727) **binary_expression** `SFile >> bItemColor`
+- [L1728](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1728) **binary_expression** `SFile >> wItemColor1`
+- [L1729](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1729) **binary_expression** `SFile >> wItemColor2`
+- [L1732](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1732) **binary_expression** `SFile >> sidWrapperBox.dwID`
+- [L1735](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1735) **binary_expression** `SFile >> bItemTransfer`
+- [L1737](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1737) **return_statement** `return true;`
+
+
+### SITEMBASIC::SAVE — [L1740–1818](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1740-L1818)
+
+`bool SITEMBASIC::SAVE ( CSerialFile &SFile )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L1743](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1743) **call_expression** `_T("<string>")`
+- [L1743](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1743) **call_expression** `cstrName.Format( _T("<string>"), sNativeID.wMainID , sNativeID.wSubID )`
+- [L1744](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1744) **assignment_expression** `strName = cstrName.GetString()`
+- [L1744](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1744) **call_expression** `cstrName.GetString()`
+- [L1746](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1746) **call_expression** `_T("<string>")`
+- [L1746](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1746) **call_expression** `cstrName.Format( _T("<string>"), sNativeID.wMainID , sNativeID.wSubID )`
+- [L1747](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1747) **assignment_expression** `strComment = cstrName.GetString()`
+- [L1747](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1747) **call_expression** `cstrName.GetString()`
+- [L1749](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1749) **binary_expression** `SFile << sNativeID.dwID`
+- [L1750](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1750) **binary_expression** `SFile << sGroupID.dwID`
+- [L1751](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1751) **binary_expression** `SFile << (DWORD)emLevel`
+- [L1751](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1751) **cast_expression** `(DWORD)emLevel`
+- [L1752](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1752) **binary_expression** `SFile << (DWORD)emItemType`
+- [L1752](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1752) **cast_expression** `(DWORD)emItemType`
+- [L1753](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1753) **binary_expression** `SFile << strName`
+- [L1754](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1754) **binary_expression** `SFile << fExpMultiple`
+- [L1755](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1755) **binary_expression** `SFile << wGradeAttack`
+- [L1756](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1756) **binary_expression** `SFile << wGradeDefense`
+- [L1757](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1757) **binary_expression** `SFile << dwFlags`
+- [L1758](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1758) **binary_expression** `SFile << dwBuyPrice`
+- [L1759](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1759) **binary_expression** `SFile << dwSellPrice`
+- [L1760](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1760) **binary_expression** `SFile << wReserved1`
+- [L1761](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1761) **binary_expression** `SFile << wReserved2`
+- [L1762](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1762) **binary_expression** `SFile << wReserved3`
+- [L1763](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1763) **binary_expression** `SFile << wReserved4`
+- [L1764](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1764) **binary_expression** `SFile << wReserved5`
+- [L1765](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1765) **binary_expression** `SFile << dwReqCharClass`
+- [L1766](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1766) **binary_expression** `SFile << dwReqSchool`
+- [L1767](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1767) **call_expression** `SFile.WriteBuffer ( &sReqStats, sizeof(sReqStats) )`
+- [L1767](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1767) **sizeof_expression** `sizeof(sReqStats)`
+- [L1768](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1768) **binary_expression** `SFile << wReqLevelDW`
+- [L1769](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1769) **binary_expression** `SFile << wReqLevelUP`
+- [L1770](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1770) **binary_expression** `SFile << wReqPA`
+- [L1771](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1771) **binary_expression** `SFile << wReqSA`
+- [L1772](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1772) **binary_expression** `SFile << (DWORD)emReqBright`
+- [L1772](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1772) **cast_expression** `(DWORD)emReqBright`
+- [L1773](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1773) **binary_expression** `SFile << dwCoolTime`
+- [L1774](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1774) **binary_expression** `SFile << (DWORD)emCoolType`
+- [L1774](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1774) **cast_expression** `(DWORD)emCoolType`
+- [L1775](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1775) **binary_expression** `SFile << wInvenSizeX`
+- [L1776](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1776) **binary_expression** `SFile << wInvenSizeY`
+- [L1777](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1777) **binary_expression** `SFile << sICONID.dwID`
+- [L1778](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1778) **binary_expression** `SFile << strFieldFile`
+- [L1779](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1779) **binary_expression** `SFile << strInventoryFile`
+- [L1780](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1780) **binary_expression** `SFile << strTargBodyEffect`
+- [L1781](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1781) **binary_expression** `SFile << strTargetEffect`
+- [L1782](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1782) **binary_expression** `SFile << strSelfBodyEffect`
+- [L1784](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1784) **binary_expression** `i<GLCI_NUM_8CLASS`
+- [L1784](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1784) **for_statement** `for ( int i=0; i<GLCI_NUM_8CLASS; ++i )`
+- [L1784](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1784) **init_declarator** `i=0`
+- [L1784](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1784) **update_expression** `++i`
+- [L1785](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1785) **binary_expression** `SFile << strWearingFileRight[i]`
+- [L1787](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1787) **binary_expression** `i<GLCI_NUM_8CLASS`
+- [L1787](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1787) **for_statement** `for ( int i=0; i<GLCI_NUM_8CLASS; ++i )`
+- [L1787](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1787) **init_declarator** `i=0`
+- [L1787](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1787) **update_expression** `++i`
+- [L1788](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1788) **binary_expression** `SFile << strWearingFileLeft[i]`
+- [L1790](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1790) **binary_expression** `SFile << strPetWearingFile`
+- [L1791](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1791) **binary_expression** `SFile << strComment`
+- [L1792](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1792) **binary_expression** `SFile << sSubID.dwID`
+- [L1793](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1793) **binary_expression** `SFile << wPosX`
+- [L1794](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1794) **binary_expression** `SFile << wPosY`
+- [L1795](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1795) **binary_expression** `SFile << bEnable`
+- [L1798](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1798) **binary_expression** `SFile << dwReqActivityPoint`
+- [L1801](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1801) **binary_expression** `SFile << dwReqContributionPoint`
+- [L1804](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1804) **binary_expression** `SFile << dwReqUserNum`
+- [L1807](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1807) **binary_expression** `SFile << bItemColor`
+- [L1808](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1808) **binary_expression** `SFile << wItemColor1`
+- [L1809](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1809) **binary_expression** `SFile << wItemColor2`
+- [L1812](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1812) **binary_expression** `SFile << sidWrapperBox.dwID`
+- [L1815](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1815) **binary_expression** `SFile << bItemTransfer`
+- [L1817](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1817) **return_statement** `return true;`
+
+
+### SITEMBASIC::SaveCsvHead — [L1820–1919](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1820-L1919)
+
+`VOID SITEMBASIC::SaveCsvHead ( std::fstream &SFile )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L1822](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1822) **binary_expression** `SFile << "<string>"`
+- [L1822](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1822) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1823](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1823) **binary_expression** `SFile << "<string>"`
+- [L1823](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1823) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1824](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1824) **binary_expression** `SFile << "<string>"`
+- [L1824](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1824) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1825](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1825) **binary_expression** `SFile << "<string>"`
+- [L1825](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1825) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1827](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1827) **binary_expression** `SFile << "<string>"`
+- [L1827](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1827) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1830](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1830) **binary_expression** `SFile << "<string>"`
+- [L1830](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1830) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1832](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1832) **binary_expression** `SFile << "<string>"`
+- [L1832](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1832) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1834](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1834) **binary_expression** `SFile << "<string>"`
+- [L1834](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1834) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1835](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLItemBasic.cpp#L1835) **binary_expression** `SFile << "<string>"`

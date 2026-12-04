@@ -1,0 +1,386 @@
+# RanSource/Lib_Network/s_CCfg.h
+
+Source: [RanSource/Lib_Network/s_CCfg.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h)
+
+- Encoding: `cp949`; lines: 340
+- Parsed function definitions: 3; syntax errors: 0
+- Project membership: [RanSource/Lib_Network/Lib_Network.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/Lib_Network.vcxproj)
+- Purpose evidence: implementation signatures, declarations, control flow, exact static expressions and calls below; the [directory inventory](../../../DIRECTORY_INDEX.md) supplies subsystem context.
+
+Generated static syntax evidence. Expressions retain casts, operators and numeric literals, with string/sensitive values redacted. A call/name link is a candidate, not an executed or compiler-resolved edge. Preprocessor alternatives may be inactive.
+
+## Includes
+- [L22](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L22) `s_NetGlobal.h` — relative-exact: [RanSource/Lib_Network/s_NetGlobal.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_NetGlobal.h)
+
+## Types, fields, declarations, enumerators and macros
+- [L17–18](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L17-L18) **preproc_def** `#define S_CCFG_H_`
+- [L25–338](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L25-L338) **class_specifier** `CCfg`
+- [L28](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L28) **declaration** `CCfg();`
+- [L29](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L29) **declaration** `CCfg(const TCHAR* filename);`
+- [L30](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L30) **declaration** `virtual ~CCfg();`
+- [L31](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L31) **field_declaration** `static CCfg* SelfInstance;`
+- [L34](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L34) **field_declaration** `static CCfg* GetInstance();`
+- [L35](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L35) **field_declaration** `static void ReleaseInstance();`
+- [L40](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L40) **field_declaration** `int m_nServerVersion;`
+- [L41](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L41) **field_declaration** `int m_nPatchVersion;`
+- [L43](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L43) **field_declaration** `TCHAR m_szServerName[DB_SVR_NAME_LENGTH+1];`
+- [L44](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L44) **field_declaration** `TCHAR m_szServerIP[MAX_IP_LENGTH+1];`
+- [L45](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L45) **field_declaration** `TCHAR m_szAgentIP [MAX_IP_LENGTH+1];`
+- [L47](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L47) **field_declaration** `int m_nPortService;`
+- [L48](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L48) **field_declaration** `int m_nPortControl;`
+- [L50](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L50) **field_declaration** `int m_nServerType;`
+- [L51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L51) **field_declaration** `int m_nServerGroup;`
+- [L52](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L52) **field_declaration** `int m_nServerNumber;`
+- [L53](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L53) **field_declaration** `int m_nServerField;`
+- [L54](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L54) **field_declaration** `int m_nServerChannel;`
+- [L55](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L55) **field_declaration** `int m_nServerChannelNumber;`
+- [L57](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L57) **field_declaration** `int m_nMaxFieldNumber;`
+- [L59](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L59) **field_declaration** `int m_nServiceProvider;`
+- [L61](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L61) **field_declaration** `int m_nServerMaxClient;`
+- [L62](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L62) **field_declaration** `int m_nMaxChannelUser;`
+- [L63](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L63) **field_declaration** `bool m_bUseEventThread;`
+- [L64](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L64) **field_declaration** `bool m_bHeartBeat;`
+- [L65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L65) **field_declaration** `int m_nMaxThread;`
+- [L66](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L66) **field_declaration** `bool m_bTestServer;`
+- [L67](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L67) **field_declaration** `bool m_bAdultCheck;`
+- [L68](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L68) **field_declaration** `bool m_bUseIntelTBB;`
+- [L69](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L69) **field_declaration** `bool m_bPK;`
+- [L70](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L70) **field_declaration** `bool m_bPkLess;`
+- [L71](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L71) **field_declaration** `bool m_bGameGuardAuth;`
+- [L72](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L72) **field_declaration** `int m_nLangSet;`
+- [L74](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L74) **field_declaration** `TCHAR m_szWhiteRockServerName[DB_SVR_NAME_LENGTH+1];`
+- [L75](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L75) **field_declaration** `int m_nWhiteRockServerPort;`
+- [L78](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L78) **field_declaration** `WORD m_wIPClientMax;`
+- [L86](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L86) **field_declaration** `TCHAR m_szUserDBServer [DB_SVR_NAME_LENGTH+1];`
+- [L87](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L87) **field_declaration** `TCHAR m_szUserDBUser [USR_ID_LENGTH+1];`
+- [L88](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L88) **field_declaration** `TCHAR m_szUserDBPass [USR_PASS_LENGTH+1];`
+- [L89](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L89) **field_declaration** `TCHAR m_szUserDBDatabase[DB_NAME_LENGTH+1];`
+- [L90](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L90) **field_declaration** `int m_nUserDBPoolSize;`
+- [L91](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L91) **field_declaration** `int m_nUserDBResponseTime;`
+- [L94](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L94) **field_declaration** `TCHAR m_szGameDBServer [DB_SVR_NAME_LENGTH+1];`
+- [L95](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L95) **field_declaration** `TCHAR m_szGameDBUser [USR_ID_LENGTH+1];`
+- [L96](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L96) **field_declaration** `TCHAR m_szGameDBPass [USR_PASS_LENGTH+1];`
+- [L97](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L97) **field_declaration** `TCHAR m_szGameDBDatabase[DB_NAME_LENGTH+1];`
+- [L98](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L98) **field_declaration** `int m_nGameDBPoolSize;`
+- [L99](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L99) **field_declaration** `int m_nGameDBResponseTime;`
+- [L102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L102) **field_declaration** `TCHAR m_szLogDBServer [DB_SVR_NAME_LENGTH+1];`
+- [L103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L103) **field_declaration** `TCHAR m_szLogDBUser [USR_ID_LENGTH+1];`
+- [L104](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L104) **field_declaration** `TCHAR m_szLogDBPass [USR_PASS_LENGTH+1];`
+- [L105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L105) **field_declaration** `TCHAR m_szLogDBDatabase[DB_NAME_LENGTH+1];`
+- [L106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L106) **field_declaration** `int m_nLogDBPoolSize;`
+- [L107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L107) **field_declaration** `int m_nLogDBResponseTime;`
+- [L112](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L112) **field_declaration** `TCHAR m_szUserOdbcName [DB_SVR_NAME_LENGTH+1];`
+- [L113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L113) **field_declaration** `TCHAR m_szUserOdbcUser [USR_ID_LENGTH+1];`
+- [L114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L114) **field_declaration** `TCHAR m_szUserOdbcPass [USR_PASS_LENGTH+1];`
+- [L115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L115) **field_declaration** `TCHAR m_szUserOdbcDatabase[DB_NAME_LENGTH+1];`
+- [L116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L116) **field_declaration** `int m_nUserOdbcPoolSize;`
+- [L117](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L117) **field_declaration** `int m_nUserOdbcResponseTime;`
+- [L120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L120) **field_declaration** `TCHAR m_szGameOdbcName [DB_SVR_NAME_LENGTH+1];`
+- [L121](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L121) **field_declaration** `TCHAR m_szGameOdbcUser [USR_ID_LENGTH+1];`
+- [L122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L122) **field_declaration** `TCHAR m_szGameOdbcPass [USR_PASS_LENGTH+1];`
+- [L123](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L123) **field_declaration** `TCHAR m_szGameOdbcDatabase[DB_NAME_LENGTH+1];`
+- [L124](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L124) **field_declaration** `int m_nGameOdbcPoolSize;`
+- [L125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L125) **field_declaration** `int m_nGameOdbcResponseTime;`
+- [L128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L128) **field_declaration** `TCHAR m_szLogOdbcName [DB_SVR_NAME_LENGTH+1];`
+- [L129](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L129) **field_declaration** `TCHAR m_szLogOdbcUser [USR_ID_LENGTH+1];`
+- [L130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L130) **field_declaration** `TCHAR m_szLogOdbcPass [USR_PASS_LENGTH+1];`
+- [L131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L131) **field_declaration** `TCHAR m_szLogOdbcDatabase[DB_NAME_LENGTH+1];`
+- [L132](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L132) **field_declaration** `int m_nLogOdbcPoolSize;`
+- [L133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L133) **field_declaration** `int m_nLogOdbcResponseTime;`
+- [L136](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L136) **field_declaration** `TCHAR m_szBoardOdbcName [DB_SVR_NAME_LENGTH+1];`
+- [L137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L137) **field_declaration** `TCHAR m_szBoardOdbcUser [USR_ID_LENGTH+1];`
+- [L138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L138) **field_declaration** `TCHAR m_szBoardOdbcPass [USR_PASS_LENGTH+1];`
+- [L139](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L139) **field_declaration** `TCHAR m_szBoardOdbcDatabase[DB_NAME_LENGTH+1];`
+- [L140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L140) **field_declaration** `int m_nBoardOdbcPoolSize;`
+- [L141](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L141) **field_declaration** `int m_nBoardOdbcResponseTime;`
+- [L144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L144) **field_declaration** `TCHAR m_szShopOdbcName [DB_SVR_NAME_LENGTH+1];`
+- [L145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L145) **field_declaration** `TCHAR m_szShopOdbcUser [USR_ID_LENGTH+1];`
+- [L146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L146) **field_declaration** `TCHAR m_szShopOdbcPass [USR_PASS_LENGTH+1];`
+- [L147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L147) **field_declaration** `TCHAR m_szShopOdbcDatabase[DB_NAME_LENGTH+1];`
+- [L148](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L148) **field_declaration** `int m_nShopOdbcPoolSize;`
+- [L149](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L149) **field_declaration** `int m_nShopOdbcResponseTime;`
+- [L152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L152) **field_declaration** `TCHAR m_szTerraOdbcName [DB_SVR_NAME_LENGTH+1];`
+- [L153](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L153) **field_declaration** `TCHAR m_szTerraOdbcUser [USR_ID_LENGTH+1];`
+- [L154](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L154) **field_declaration** `TCHAR m_szTerraOdbcPass [USR_PASS_LENGTH+1];`
+- [L155](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L155) **field_declaration** `TCHAR m_szTerraOdbcDatabase[DB_NAME_LENGTH+1];`
+- [L156](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L156) **field_declaration** `int m_nTerraOdbcPoolSize;`
+- [L157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L157) **field_declaration** `int m_nTerraOdbcResponseTime;`
+- [L160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L160) **field_declaration** `TCHAR m_szGspOdbcName [DB_SVR_NAME_LENGTH+1];`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L161) **field_declaration** `TCHAR m_szGspOdbcUser [USR_ID_LENGTH+1];`
+- [L162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L162) **field_declaration** `TCHAR m_szGspOdbcPass [USR_PASS_LENGTH+1];`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L163) **field_declaration** `TCHAR m_szGspOdbcDatabase[DB_NAME_LENGTH+1];`
+- [L164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L164) **field_declaration** `int m_nGspOdbcPoolSize;`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L165) **field_declaration** `int m_nGspOdbcResponseTime;`
+- [L168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L168) **field_declaration** `TCHAR m_szKorOdbcName [DB_SVR_NAME_LENGTH+1];`
+- [L169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L169) **field_declaration** `TCHAR m_szKorOdbcUser [USR_ID_LENGTH+1];`
+- [L170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L170) **field_declaration** `TCHAR m_szKorOdbcPass [USR_PASS_LENGTH+1];`
+- [L171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L171) **field_declaration** `TCHAR m_szKorOdbcDatabase[DB_NAME_LENGTH+1];`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L172) **field_declaration** `int m_nKorOdbcPoolSize;`
+- [L173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L173) **field_declaration** `int m_nKorOdbcResponseTime;`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L176) **field_declaration** `TCHAR m_szMyOdbcName [DB_SVR_NAME_LENGTH+1];`
+- [L177](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L177) **field_declaration** `TCHAR m_szMyOdbcUser [USR_ID_LENGTH+1];`
+- [L178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L178) **field_declaration** `TCHAR m_szMyOdbcPass [USR_PASS_LENGTH+1];`
+- [L179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L179) **field_declaration** `TCHAR m_szMyOdbcDatabase[DB_NAME_LENGTH+1];`
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L180) **field_declaration** `int m_nMyOdbcPoolSize;`
+- [L181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L181) **field_declaration** `int m_nMyOdbcResponseTime;`
+- [L184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L184) **field_declaration** `int m_nGAMEServerNumber;`
+- [L185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L185) **field_declaration** `int m_nLOGINServerNumber;`
+- [L186](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L186) **field_declaration** `int m_nFTPServerNumber;`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L187) **field_declaration** `int m_nSESSIONServerNumber;`
+- [L190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L190) **field_declaration** `G_SERVER_INFO m_sLOGINServer[20];`
+- [L192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L192) **field_declaration** `G_SERVER_INFO m_sSESSIONServer[20];`
+- [L193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L193) **field_declaration** `F_SERVER_INFO m_sFIELDServer[MAX_CHANNEL_NUMBER][FIELDSERVER_MAX];`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L194) **field_declaration** `CHANNEL_INFO m_sChannelInfo[MAX_CHANNEL_NUMBER];`
+- [L198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L198) **field_declaration** `void SetDefault(void);`
+- [L199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L199) **field_declaration** `int Process(TCHAR* szLine);`
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L200) **field_declaration** `int Load(const TCHAR* filename);`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L202) **field_declaration** `F_SERVER_INFO* GetFieldServer(int nServerID, int nServerChannel=0);`
+- [L207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L207) **field_declaration** `TCHAR* GetSessionServerIP(void);`
+- [L208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L208) **field_declaration** `int GetSessionServerPort(void);`
+- [L210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L210) **field_declaration** `int GetServerGroup(void);`
+- [L211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L211) **field_declaration** `int GetServerNumber(void);`
+- [L212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L212) **field_declaration** `int GetServerField(void);`
+- [L213](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L213) **field_declaration** `int GetServerType(void);`
+- [L215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L215) **field_declaration** `int GetServerChannel(void);`
+- [L216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L216) **field_declaration** `int GetServerChannelNumber(void);`
+- [L217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L217) **field_declaration** `int GetServerChannelMaxClient(void);`
+- [L219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L219) **field_declaration** `int GetServerMaxClient(void);`
+- [L220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L220) **field_declaration** `int GetServiceProvider(void);`
+- [L222](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L222) **field_declaration** `int GetServerVersion(void);`
+- [L223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L223) **field_declaration** `int GetPatchVersion(void);`
+- [L225](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L225) **field_declaration** `void SetServerVersion(int nVer);`
+- [L226](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L226) **field_declaration** `void SetPatchVersion(int nVer);`
+- [L230](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L230) **field_declaration** `const TCHAR* GetServerIP(void);`
+- [L231](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L231) **field_declaration** `int GetServicePort();`
+- [L232](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L232) **field_declaration** `TCHAR* GetAgentIP(void);`
+- [L233](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L233) **field_declaration** `int GetControlPort(void);`
+- [L235](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L235) **field_declaration** `int GetMaxThread(void);`
+- [L236](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L236) **field_declaration** `bool HeartBeatCheck(void);`
+- [L237](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L237) **field_declaration** `bool GemeGuardAuth(void);`
+- [L238](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L238) **field_declaration** `bool AdultCheck(void);`
+- [L239](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L239) **field_declaration** `BOOL IsUseIntelTBB(void);`
+- [L240](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L240) **field_declaration** `BOOL IsUserEventThread(void);`
+- [L241](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L241) **field_declaration** `bool IsTestServer(void);`
+- [L242](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L242) **field_declaration** `bool IsPKServer(void);`
+- [L243](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L243) **field_declaration** `bool IsPkChannel(int nChannel);`
+- [L245](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L245) **field_declaration** `bool IsPKLessServer(void);`
+- [L248](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L248) **field_declaration** `TCHAR* GetWhiteRockName(void);`
+- [L249](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L249) **field_declaration** `int GetWhiteRockPort(void);`
+- [L250](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L250) **field_declaration** `int GetLangSet(void);`
+- [L254](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L254) **field_declaration** `int GetUserDBPoolSize(void);`
+- [L255](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L255) **field_declaration** `TCHAR* GetUserDBServer(void);`
+- [L256](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L256) **field_declaration** `TCHAR* GetUserDBUser(void);`
+- [L257](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L257) **field_declaration** `TCHAR* GetUserDBPass(void);`
+- [L258](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L258) **field_declaration** `TCHAR* GetUserDBDatabase(void);`
+- [L259](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L259) **field_declaration** `int GetUserDBResponseTime(void);`
+- [L261](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L261) **field_declaration** `int GetGameDBPoolSize(void);`
+- [L262](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L262) **field_declaration** `TCHAR* GetGameDBServer(void);`
+- [L263](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L263) **field_declaration** `TCHAR* GetGameDBUser(void);`
+- [L264](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L264) **field_declaration** `TCHAR* GetGameDBPass(void);`
+- [L265](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L265) **field_declaration** `TCHAR* GetGameDBDatabase(void);`
+- [L266](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L266) **field_declaration** `int GetGameDBResponseTime(void);`
+- [L270](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L270) **field_declaration** `TCHAR* GetUserOdbcName(void);`
+- [L271](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L271) **field_declaration** `TCHAR* GetUserOdbcUser(void);`
+- [L272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L272) **field_declaration** `TCHAR* GetUserOdbcPass(void);`
+- [L273](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L273) **field_declaration** `TCHAR* GetUserOdbcDatabase(void);`
+- [L274](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L274) **field_declaration** `int GetUserOdbcResponseTime(void);`
+- [L275](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L275) **field_declaration** `int GetUserOdbcPoolSize(void);`
+- [L277](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L277) **field_declaration** `TCHAR* GetGameOdbcName(void);`
+- [L278](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L278) **field_declaration** `TCHAR* GetGameOdbcUser(void);`
+- [L279](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L279) **field_declaration** `TCHAR* GetGameOdbcPass(void);`
+- [L280](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L280) **field_declaration** `TCHAR* GetGameOdbcDatabase(void);`
+- [L281](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L281) **field_declaration** `int GetGameOdbcResponseTime(void);`
+- [L282](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L282) **field_declaration** `int GetGameOdbcPoolSize(void);`
+- [L284](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L284) **field_declaration** `TCHAR* GetLogOdbcName(void);`
+- [L285](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L285) **field_declaration** `TCHAR* GetLogOdbcUser(void);`
+- [L286](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L286) **field_declaration** `TCHAR* GetLogOdbcPass(void);`
+- [L287](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L287) **field_declaration** `TCHAR* GetLogOdbcDatabase(void);`
+- [L288](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L288) **field_declaration** `int GetLogOdbcResponseTime(void);`
+- [L289](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L289) **field_declaration** `int GetLogOdbcPoolSize(void);`
+- [L291](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L291) **field_declaration** `TCHAR* GetBoardOdbcName(void);`
+- [L292](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L292) **field_declaration** `TCHAR* GetBoardOdbcUser(void);`
+- [L293](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L293) **field_declaration** `TCHAR* GetBoardOdbcPass(void);`
+- [L294](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L294) **field_declaration** `TCHAR* GetBoardOdbcDatabase(void);`
+- [L295](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L295) **field_declaration** `int GetBoardOdbcResponseTime(void);`
+- [L296](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L296) **field_declaration** `int GetBoardOdbcPoolSize(void);`
+- [L298](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L298) **field_declaration** `TCHAR* GetShopOdbcName(void);`
+- [L299](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L299) **field_declaration** `TCHAR* GetShopOdbcUser(void);`
+- [L300](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L300) **field_declaration** `TCHAR* GetShopOdbcPass(void);`
+- [L301](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L301) **field_declaration** `TCHAR* GetShopOdbcDatabase(void);`
+- [L302](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L302) **field_declaration** `int GetShopOdbcResponseTime(void);`
+- [L303](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L303) **field_declaration** `int GetShopOdbcPoolSize(void);`
+- [L305](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L305) **field_declaration** `TCHAR* GetTerraOdbcName(void);`
+- [L306](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L306) **field_declaration** `TCHAR* GetTerraOdbcUser(void);`
+- [L307](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L307) **field_declaration** `TCHAR* GetTerraOdbcPass(void);`
+- [L308](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L308) **field_declaration** `TCHAR* GetTerraOdbcDatabase(void);`
+- [L309](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L309) **field_declaration** `int GetTerraOdbcResponseTime(void);`
+- [L310](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L310) **field_declaration** `int GetTerraOdbcPoolSize(void);`
+- [L312](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L312) **field_declaration** `TCHAR* GetGspOdbcName(void);`
+- [L313](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L313) **field_declaration** `TCHAR* GetGspOdbcUser(void);`
+- [L314](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L314) **field_declaration** `TCHAR* GetGspOdbcPass(void);`
+- [L315](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L315) **field_declaration** `TCHAR* GetGspOdbcDatabase(void);`
+- [L316](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L316) **field_declaration** `int GetGspOdbcResponseTime(void);`
+- [L317](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L317) **field_declaration** `int GetGspOdbcPoolSize(void);`
+- [L319](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L319) **field_declaration** `TCHAR* GetKorOdbcName(void);`
+- [L320](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L320) **field_declaration** `TCHAR* GetKorOdbcUser(void);`
+- [L321](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L321) **field_declaration** `TCHAR* GetKorOdbcPass(void);`
+- [L322](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L322) **field_declaration** `TCHAR* GetKorOdbcDatabase(void);`
+- [L323](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L323) **field_declaration** `int GetKorOdbcResponseTime(void);`
+- [L324](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L324) **field_declaration** `int GetKorOdbcPoolSize(void);`
+- [L327](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L327) **field_declaration** `TCHAR* GetMyOdbcName(void);`
+- [L328](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L328) **field_declaration** `TCHAR* GetMyOdbcUser(void);`
+- [L329](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L329) **field_declaration** `TCHAR* GetMyOdbcPass(void);`
+- [L330](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L330) **field_declaration** `TCHAR* GetMyOdbcDatabase(void);`
+- [L331](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L331) **field_declaration** `int GetMyOdbcResponseTime(void);`
+- [L332](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L332) **field_declaration** `int GetMyOdbcPoolSize(void);`
+- [L335](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L335) **field_declaration** `WORD GetIPClientMax();`
+- [L337](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L337) **field_declaration** `const TCHAR* GetServerName(void);`
+
+## Conditional compilation and directives
+- [L16](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L16) `#ifndef S_CCFG_H_`
+- [L17](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L17) `#define S_CCFG_H_`
+- [L19](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L19) `#if _MSC_VER > 1000`
+- [L21](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L21) `#endif`
+- [L340](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L340) `#endif`
+
+## Function list
+- [L203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L203) `F_SERVER_INFO* GetFieldServerArray()` → [`GetFieldServerArray`](../../symbols/1f.md#sym-1f804b314d820574850c55f7a11abcaa3e680ae1)
+- [L228](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L228) `int GetMaxFieldNumber()` → [`GetMaxFieldNumber`](../../symbols/e2.md#sym-e28c7ebb398f15101fa71b7f2f70951b48bd2a07)
+- [L234](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L234) `int GetMaxClient(void)` → [`GetMaxClient`](../../symbols/4b.md#sym-4b834d6a5964470fa5c629ea16d86771a3e160a2)
+
+### GetFieldServerArray — [L203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L203)
+
+`F_SERVER_INFO* GetFieldServerArray()`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L203) **return_statement** `return &m_sFIELDServer[0][0];`
+
+### GetMaxFieldNumber — [L228](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L228)
+
+`int GetMaxFieldNumber()`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L228](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L228) **return_statement** `return m_nMaxFieldNumber;`
+
+### GetMaxClient — [L234](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L234)
+
+`int GetMaxClient(void)`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L234](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L234) **call_expression** `GetServerMaxClient()`
+- [L234](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L234) **return_statement** `return GetServerMaxClient();`
+
+## Global, member initializer and inline expression evidence
+- [L19](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L19) **binary_expression** `_MSC_VER > 1000`
+- [L43](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L43) **binary_expression** `DB_SVR_NAME_LENGTH+1`
+- [L44](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L44) **binary_expression** `MAX_IP_LENGTH+1`
+- [L45](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L45) **binary_expression** `MAX_IP_LENGTH+1`
+- [L74](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L74) **binary_expression** `DB_SVR_NAME_LENGTH+1`
+- [L86](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L86) **binary_expression** `DB_SVR_NAME_LENGTH+1`
+- [L87](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L87) **binary_expression** `USR_ID_LENGTH+1`
+- [L88](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L88) **binary_expression** `USR_PASS_LENGTH+1`
+- [L89](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L89) **binary_expression** `DB_NAME_LENGTH+1`
+- [L94](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L94) **binary_expression** `DB_SVR_NAME_LENGTH+1`
+- [L95](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L95) **binary_expression** `USR_ID_LENGTH+1`
+- [L96](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L96) **binary_expression** `USR_PASS_LENGTH+1`
+- [L97](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L97) **binary_expression** `DB_NAME_LENGTH+1`
+- [L102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L102) **binary_expression** `DB_SVR_NAME_LENGTH+1`
+- [L103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L103) **binary_expression** `USR_ID_LENGTH+1`
+- [L104](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L104) **binary_expression** `USR_PASS_LENGTH+1`
+- [L105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L105) **binary_expression** `DB_NAME_LENGTH+1`
+- [L112](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L112) **binary_expression** `DB_SVR_NAME_LENGTH+1`
+- [L113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L113) **binary_expression** `USR_ID_LENGTH+1`
+- [L114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L114) **binary_expression** `USR_PASS_LENGTH+1`
+- [L115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L115) **binary_expression** `DB_NAME_LENGTH+1`
+- [L120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L120) **binary_expression** `DB_SVR_NAME_LENGTH+1`
+- [L121](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L121) **binary_expression** `USR_ID_LENGTH+1`
+- [L122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L122) **binary_expression** `USR_PASS_LENGTH+1`
+- [L123](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L123) **binary_expression** `DB_NAME_LENGTH+1`
+- [L128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L128) **binary_expression** `DB_SVR_NAME_LENGTH+1`
+- [L129](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L129) **binary_expression** `USR_ID_LENGTH+1`
+- [L130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L130) **binary_expression** `USR_PASS_LENGTH+1`
+- [L131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L131) **binary_expression** `DB_NAME_LENGTH+1`
+- [L136](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L136) **binary_expression** `DB_SVR_NAME_LENGTH+1`
+- [L137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L137) **binary_expression** `USR_ID_LENGTH+1`
+- [L138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L138) **binary_expression** `USR_PASS_LENGTH+1`
+- [L139](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L139) **binary_expression** `DB_NAME_LENGTH+1`
+- [L144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L144) **binary_expression** `DB_SVR_NAME_LENGTH+1`
+- [L145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L145) **binary_expression** `USR_ID_LENGTH+1`
+- [L146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L146) **binary_expression** `USR_PASS_LENGTH+1`
+- [L147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L147) **binary_expression** `DB_NAME_LENGTH+1`
+- [L152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L152) **binary_expression** `DB_SVR_NAME_LENGTH+1`
+- [L153](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L153) **binary_expression** `USR_ID_LENGTH+1`
+- [L154](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L154) **binary_expression** `USR_PASS_LENGTH+1`
+- [L155](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L155) **binary_expression** `DB_NAME_LENGTH+1`
+- [L160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L160) **binary_expression** `DB_SVR_NAME_LENGTH+1`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L161) **binary_expression** `USR_ID_LENGTH+1`
+- [L162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L162) **binary_expression** `USR_PASS_LENGTH+1`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L163) **binary_expression** `DB_NAME_LENGTH+1`
+- [L168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L168) **binary_expression** `DB_SVR_NAME_LENGTH+1`
+- [L169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L169) **binary_expression** `USR_ID_LENGTH+1`
+- [L170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L170) **binary_expression** `USR_PASS_LENGTH+1`
+- [L171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L171) **binary_expression** `DB_NAME_LENGTH+1`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L176) **binary_expression** `DB_SVR_NAME_LENGTH+1`
+- [L177](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L177) **binary_expression** `USR_ID_LENGTH+1`
+- [L178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L178) **binary_expression** `USR_PASS_LENGTH+1`
+- [L179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L179) **binary_expression** `DB_NAME_LENGTH+1`
+
+## Call-name cross-reference candidates
+- [`GetServerMaxClient`](../../symbols/2e.md#sym-2e356a002b4d4d85b63f25bbb481b79b8358cbc2): [L234](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L234)
+
+## Lexical fallback (review macro or parser coverage)
+- [L29](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L29) `CCfg(const TCHAR* filename);`
+- [L31](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L31) `static CCfg* SelfInstance;`
+- [L34](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L34) `static CCfg* GetInstance();`
+- [L199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L199) `int Process(TCHAR* szLine);`
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L200) `int Load(const TCHAR* filename);`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L202) `F_SERVER_INFO* GetFieldServer(int nServerID, int nServerChannel=0);`
+- [L207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L207) `TCHAR* GetSessionServerIP(void);`
+- [L230](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L230) `const TCHAR* GetServerIP(void);`
+- [L232](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L232) `TCHAR* GetAgentIP(void);`
+- [L248](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L248) `TCHAR* GetWhiteRockName(void);`
+- [L255](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L255) `TCHAR* GetUserDBServer(void);`
+- [L256](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L256) `TCHAR* GetUserDBUser(void);`
+- [L257](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L257) `TCHAR* GetUserDBPass(void);`
+- [L258](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L258) `TCHAR* GetUserDBDatabase(void);`
+- [L262](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L262) `TCHAR* GetGameDBServer(void);`
+- [L263](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L263) `TCHAR* GetGameDBUser(void);`
+- [L264](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L264) `TCHAR* GetGameDBPass(void);`
+- [L265](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L265) `TCHAR* GetGameDBDatabase(void);`
+- [L270](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L270) `TCHAR* GetUserOdbcName(void);`
+- [L271](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L271) `TCHAR* GetUserOdbcUser(void);`
+- [L272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L272) `TCHAR* GetUserOdbcPass(void);`
+- [L273](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L273) `TCHAR* GetUserOdbcDatabase(void);`
+- [L277](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L277) `TCHAR* GetGameOdbcName(void);`
+- [L278](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L278) `TCHAR* GetGameOdbcUser(void);`
+- [L279](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L279) `TCHAR* GetGameOdbcPass(void);`
+- [L280](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L280) `TCHAR* GetGameOdbcDatabase(void);`
+- [L284](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L284) `TCHAR* GetLogOdbcName(void);`
+- [L285](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L285) `TCHAR* GetLogOdbcUser(void);`
+- [L286](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L286) `TCHAR* GetLogOdbcPass(void);`
+- [L287](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L287) `TCHAR* GetLogOdbcDatabase(void);`
+- [L291](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L291) `TCHAR* GetBoardOdbcName(void);`
+- [L292](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L292) `TCHAR* GetBoardOdbcUser(void);`
+- [L293](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L293) `TCHAR* GetBoardOdbcPass(void);`
+- [L294](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L294) `TCHAR* GetBoardOdbcDatabase(void);`
+- [L298](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L298) `TCHAR* GetShopOdbcName(void);`
+- [L299](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L299) `TCHAR* GetShopOdbcUser(void);`
+- [L300](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L300) `TCHAR* GetShopOdbcPass(void);`
+- [L301](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L301) `TCHAR* GetShopOdbcDatabase(void);`
+- [L305](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L305) `TCHAR* GetTerraOdbcName(void);`
+- [L306](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L306) `TCHAR* GetTerraOdbcUser(void);`
+- [L307](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L307) `TCHAR* GetTerraOdbcPass(void);`
+- [L308](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L308) `TCHAR* GetTerraOdbcDatabase(void);`
+- [L312](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L312) `TCHAR* GetGspOdbcName(void);`
+- [L313](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L313) `TCHAR* GetGspOdbcUser(void);`
+- [L314](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L314) `TCHAR* GetGspOdbcPass(void);`
+- [L315](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L315) `TCHAR* GetGspOdbcDatabase(void);`
+- [L319](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L319) `TCHAR* GetKorOdbcName(void);`
+- [L320](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L320) `TCHAR* GetKorOdbcUser(void);`
+- [L321](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L321) `TCHAR* GetKorOdbcPass(void);`
+- [L322](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L322) `TCHAR* GetKorOdbcDatabase(void);`
+- [L327](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L327) `TCHAR* GetMyOdbcName(void);`
+- [L328](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L328) `TCHAR* GetMyOdbcUser(void);`
+- [L329](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L329) `TCHAR* GetMyOdbcPass(void);`
+- [L330](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L330) `TCHAR* GetMyOdbcDatabase(void);`
+- [L337](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h#L337) `const TCHAR* GetServerName(void);`

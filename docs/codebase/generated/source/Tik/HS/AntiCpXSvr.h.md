@@ -1,0 +1,212 @@
+# RanSource/Tik/HS/AntiCpXSvr.h
+
+Source: [RanSource/Tik/HS/AntiCpXSvr.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h)
+
+- Encoding: `cp949`; lines: 411
+- Parsed function definitions: 0; syntax errors: 23
+- Project membership: not explicitly resolved from project XML
+- Purpose evidence: implementation signatures, declarations, control flow, exact static expressions and calls below; the [directory inventory](../../../../DIRECTORY_INDEX.md) supplies subsystem context.
+
+Generated static syntax evidence. Expressions retain casts, operators and numeric literals, with string/sensitive values redacted. A call/name link is a candidate, not an executed or compiler-resolved edge. Preprocessor alternatives may be inactive.
+
+## Types, fields, declarations, enumerators and macros
+- [L2–3](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L2-L3) **preproc_def** `#define _ANTICPX_SERVER_H_`
+- [L5–6](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L5-L6) **preproc_def** `#define ANTICPX_INVALID_HANDLE_VALUE (0)`
+- [L11–12](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L11-L12) **preproc_def** `#define ANTICPXSVR_BASECODE_ERROR 0xE9040000`
+- [L14–15](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L14-L15) **preproc_def** `#define ERROR_ANTICPXSVR_FILE_ACCESS_DENIED (ANTICPXSVR_BASECODE_ERROR + 0x1)`
+- [L16–17](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L16-L17) **preproc_def** `#define ERROR_ANTICPXSVR_FILE_NOT_FOUND (ANTICPXSVR_BASECODE_ERROR + 0x2)`
+- [L18–19](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L18-L19) **preproc_def** `#define ERROR_ANTICPXSVR_INVALID_PARAMETER (ANTICPXSVR_BASECODE_ERROR + 0x3)`
+- [L20–21](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L20-L21) **preproc_def** `#define ERROR_ANTICPXSVR_BAD_FORMAT (ANTICPXSVR_BASECODE_ERROR + 0x4)`
+- [L22–23](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L22-L23) **preproc_def** `#define ERROR_ANTICPXSVR_NOT_YET_RECEIVED_RESPONSE (ANTICPXSVR_BASECODE_ERROR + 0x5)`
+- [L24–25](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L24-L25) **preproc_def** `#define ERROR_ANTICPXSVR_NO_WAITING (ANTICPXSVR_BASECODE_ERROR + 0x6)`
+- [L26–27](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L26-L27) **preproc_def** `#define ERROR_ANTICPXSVR_NOT_ENOUGH_MEMORY (ANTICPXSVR_BASECODE_ERROR + 0x7)`
+- [L28–29](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L28-L29) **preproc_def** `#define ERROR_ANTICPXSVR_BAD_MESSAGE (ANTICPXSVR_BASECODE_ERROR + 0x8)`
+- [L30–31](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L30-L31) **preproc_def** `#define ERROR_ANTICPXSVR_REPLY_ATTACK (ANTICPXSVR_BASECODE_ERROR + 0x9)`
+- [L32–33](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L32-L33) **preproc_def** `#define ERROR_ANTICPXSVR_HSHIELD_FILE_ATTACK (ANTICPXSVR_BASECODE_ERROR + 0xA)`
+- [L34–35](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L34-L35) **preproc_def** `#define ERROR_ANTICPXSVR_CLIENT_FILE_ATTACK (ANTICPXSVR_BASECODE_ERROR + 0xB)`
+- [L36–37](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L36-L37) **preproc_def** `#define ERROR_ANTICPXSVR_MEMORY_ATTACK (ANTICPXSVR_BASECODE_ERROR + 0xC)`
+- [L40–41](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L40-L41) **preproc_def** `#define ERROR_ANTICPXSVR_OLD_VERSION_CLIENT_EXPIRED (ANTICPXSVR_BASECODE_ERROR + 0xD)`
+- [L42–43](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L42-L43) **preproc_def** `#define ERROR_ANTICPXSVR_UNKNOWN_CLIENT (ANTICPXSVR_BASECODE_ERROR + 0xE)`
+- [L44–45](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L44-L45) **preproc_def** `#define ERROR_ANTICPXSVR_V3SENGINE_FILE_ATTACK (ANTICPXSVR_BASECODE_ERROR + 0xF)`
+- [L46–47](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L46-L47) **preproc_def** `#define ERROR_ANTICPXSVR_NANOENGINE_FILE_ATTACK (ANTICPXSVR_BASECODE_ERROR + 0x10)`
+- [L48–49](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L48-L49) **preproc_def** `#define ERROR_ANTICPXSVR_INVALID_HACKSHIELD_VERSION (ANTICPXSVR_BASECODE_ERROR + 0x11)`
+- [L50–51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L50-L51) **preproc_def** `#define ERROR_ANTICPXSVR_INVALID_ENGINE_VERSION (ANTICPXSVR_BASECODE_ERROR + 0x12)`
+- [L52–53](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L52-L53) **preproc_def** `#define ERROR_ANTICPXSVR_CREATE_SVROBJ_EXCEPTION (ANTICPXSVR_BASECODE_ERROR + 0x13)`
+- [L54–55](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L54-L55) **preproc_def** `#define ERROR_ANTICPXSVR_MAKEREQ_EXCEPTION (ANTICPXSVR_BASECODE_ERROR + 0x14)`
+- [L56–57](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L56-L57) **preproc_def** `#define ERROR_ANTICPXSVR_VERIFY_EXCEPTION (ANTICPXSVR_BASECODE_ERROR + 0x15)`
+- [L58–59](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L58-L59) **preproc_def** `#define ERROR_ANTICPXSVR_TRACE_EXCEPTION (ANTICPXSVR_BASECODE_ERROR + 0x16)`
+- [L60–61](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L60-L61) **preproc_def** `#define ERROR_ANTICPXSVR_CREATE_CLIENT_OBJECT_EXCEPTION (ANTICPXSVR_BASECODE_ERROR + 0x17)`
+- [L62–63](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L62-L63) **preproc_def** `#define ERROR_ANTICPXSVR_ABNORMAL_HACKSHIELD_STATUS (ANTICPXSVR_BASECODE_ERROR + 0x18)`
+- [L64–65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L64-L65) **preproc_def** `#define ERROR_ANTICPXSVR_DETECT_CALLBACK_IS_NOTIFIED (ANTICPXSVR_BASECODE_ERROR + 0x19)`
+- [L66–67](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L66-L67) **preproc_def** `#define ERROR_ANTICPXSVR_VERIFYEX_EXCEPTION (ANTICPXSVR_BASECODE_ERROR + 0x1A)`
+- [L68–69](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L68-L69) **preproc_def** `#define ERROR_ANTICPXSVR_ABNORMAL_HACKSHIELD_XSTATUS (ANTICPXSVR_BASECODE_ERROR + 0x1B)`
+- [L70–71](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L70-L71) **preproc_def** `#define ERROR_ANTICPXSVR_OLD_HACKSHIELD_VERSION (ANTICPXSVR_BASECODE_ERROR + 0x1C)`
+- [L72–73](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L72-L73) **preproc_def** `#define ERROR_ANTICPXSVR_HACKSHIELD_OPTION_ATTACK (ANTICPXSVR_BASECODE_ERROR + 0x1D)`
+- [L75–76](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L75-L76) **preproc_def** `#define ERROR_ANTICPXSVR_UNKNOWN (ANTICPXSVR_BASECODE_ERROR + 0xFF)`
+- [L79–80](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L79-L80) **preproc_def** `#define AHNHS_API __declspec(dllexport)`
+- [L81–82](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L81-L82) **preproc_def** `#define AHNHS_API __declspec(dllimport)`
+- [L84–85](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L84-L85) **preproc_def** `#define IN`
+- [L85–86](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L85-L86) **preproc_def** `#define OUT`
+- [L86–87](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L86-L87) **preproc_def** `#define __stdcall`
+- [L87–88](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L87-L88) **preproc_def** `#define AHNHS_API`
+- [L91](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L91) **type_definition** `typedef PVOID AHNHS_SERVER_HANDLE;`
+- [L92](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L92) **type_definition** `typedef PVOID AHNHS_CLIENT_HANDLE;`
+- [L95–96](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L95-L96) **preproc_def** `#define __ANTICPX_TRANS_BUFFER__`
+- [L97–98](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L97-L98) **preproc_def** `#define ANTICPX_TRANS_BUFFER_MAX 400`
+- [L99–100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L99-L100) **preproc_def** `#define ANTICPX_RECOMMAND_CLOSE_SESSION 101`
+- [L100–101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L100-L101) **preproc_def** `#define ANTICPX_RECOMMAND_KEEP_SESSION 102`
+- [L103–104](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L103-L104) **preproc_def** `#define AHNHS_ACTAPC_DETECT_UNSUPPORTED_PLATFORM 0x010103 // 지원하지 않는 플랫폼입니다.`
+- [L104–105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L104-L105) **preproc_def** `#define AHNHS_ACTAPC_DETECT_AUTOMACRO 0x010104`
+- [L106–107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L106-L107) **preproc_def** `#define AHNHS_ACTAPC_DETECT_HOOKFUNCTION 0x010301`
+- [L107–108](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L107-L108) **preproc_def** `#define AHNHS_ACTAPC_DETECT_DRIVERFAILED 0x010302`
+- [L108–109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L108-L109) **preproc_def** `#define AHNHS_ACTAPC_DETECT_SPEEDHACK 0x010303 //스피드핵류의 프로그램에 의해 시스템 시간이 변경되었습니다.`
+- [L109–110](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L109-L110) **preproc_def** `#define AHNHS_ACTAPC_DETECT_KDTRACE 0x010307 //디버거 트래이싱이 발생했습니다.(커널 디버거 활성화, 이후 브레이크 포인터 처리)`
+- [L111–112](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L111-L112) **preproc_def** `#define AHNHS_ENGINE_DETECT_GAME_HACK 0x010501`
+- [L112–113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L112-L113) **preproc_def** `#define AHNHS_ENGINE_DETECT_WINDOWED_HACK 0x010503 // 창모드 해킹툴`
+- [L113–114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L113-L114) **preproc_def** `#define AHNHS_ACTAPC_DETECT_MULTI_LOADING 0x010504 // 클라이언트 멀티 로딩 감지.`
+- [L115–116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L115-L116) **preproc_def** `#define AHNHS_ACTAPC_DETECT_ABNORMAL_MEMORY_ACCESS 0x010601 // 코드 패치 시도가 감지되었습니다.`
+- [L117–118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L117-L118) **preproc_def** `#define AHNHS_ACTAPC_DETECT_NANOENGINEFAILED 0x010702 // 나노엔진이 정상동작하지 않습니다.`
+- [L118–119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L118-L119) **preproc_def** `#define AHNHS_ACTAPC_DETECT_CODEMISMATCH 0x010703 // HookFreeCode에 대한 변조가 감지 되었습니다.`
+- [L119–120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L119-L120) **preproc_def** `#define AHNHS_ACTAPC_DETECT_MEM_MODIFY_FROM_LMP 0x010705`
+- [L120–121](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L120-L121) **preproc_def** `#define AHNHS_ACTAPC_DETECT_LMP_FAILED 0x010706`
+- [L122–123](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L122-L123) **preproc_def** `#define AHNHS_ACTAPC_DETECT_ABNORMAL_FUNCTION_CALL 0x010801`
+- [L124–125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L124-L125) **preproc_def** `#define AHNHS_ACTAPC_DETECT_ANTIFREESERVER 0x010901 // Game이 올바른 서버로 접속을 하지 않았습니다.`
+- [L126–127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L126-L127) **preproc_def** `#define AHNHS_ACTAPC_DETECT_ABNORMAL_HACKSHIELD_STATUS 0x010A01 // HackShield 동작 상태 확인 결과, 정상 정보가 아님.`
+- [L136–140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L136-L140) **struct_specifier** `_AHNHS_TRANS_BUFFER`
+- [L138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L138) **field_declaration** `unsigned char byBuffer[ANTICPX_TRANS_BUFFER_MAX/* 송수신 패킷의 최대 크기 */];`
+- [L139](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L139) **field_declaration** `unsigned short nLength;`
+- [L155–156](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L155-L156) **preproc_def** `#define AHNHS_NOT_NULL (1) // 포인터값을 리턴하는 경우, NOT NULL로 처리`
+- [L157–158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L157-L158) **preproc_function_def** `#define _AhnHS_CreateServerObject(arg1) AHNHS_NOT_NULL`
+- [L158–159](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L158-L159) **preproc_function_def** `#define _AhnHS_CloseServerHandle(arg1) ;`
+- [L159–160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L159-L160) **preproc_function_def** `#define _AhnHS_CreateClientObject(arg1) AHNHS_NOT_NULL`
+- [L160–161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L160-L161) **preproc_function_def** `#define _AhnHS_CloseClientHandle(arg1) ;`
+- [L161–162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L161-L162) **preproc_function_def** `#define _AhnHS_MakeRequest(arg1,arg2) ERROR_SUCCESS`
+- [L162–163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L162-L163) **preproc_function_def** `#define _AhnHS_VerifyResponse(arg1,arg2,arg3) ERROR_SUCCESS`
+- [L163–164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L163-L164) **preproc_function_def** `#define _AhnHS_VerifyResponseEx(arg1,arg2,arg3,arg4) ERROR_SUCCESS`
+- [L164–165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L164-L165) **preproc_function_def** `#define _AhnHS_VerifyResponseEx_WithInfo(arg1,arg2,arg3,arg4,arg5) ERROR_SUCCESS`
+
+## Conditional compilation and directives
+- [L1](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L1) `#ifndef _ANTICPX_SERVER_H_`
+- [L2](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L2) `#define _ANTICPX_SERVER_H_`
+- [L5](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L5) `#define ANTICPX_INVALID_HANDLE_VALUE (0)`
+- [L11](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L11) `#define ANTICPXSVR_BASECODE_ERROR 0xE9040000`
+- [L14](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L14) `#define ERROR_ANTICPXSVR_FILE_ACCESS_DENIED (ANTICPXSVR_BASECODE_ERROR + 0x1)`
+- [L16](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L16) `#define ERROR_ANTICPXSVR_FILE_NOT_FOUND (ANTICPXSVR_BASECODE_ERROR + 0x2)`
+- [L18](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L18) `#define ERROR_ANTICPXSVR_INVALID_PARAMETER (ANTICPXSVR_BASECODE_ERROR + 0x3)`
+- [L20](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L20) `#define ERROR_ANTICPXSVR_BAD_FORMAT (ANTICPXSVR_BASECODE_ERROR + 0x4)`
+- [L22](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L22) `#define ERROR_ANTICPXSVR_NOT_YET_RECEIVED_RESPONSE (ANTICPXSVR_BASECODE_ERROR + 0x5)`
+- [L24](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L24) `#define ERROR_ANTICPXSVR_NO_WAITING (ANTICPXSVR_BASECODE_ERROR + 0x6)`
+- [L26](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L26) `#define ERROR_ANTICPXSVR_NOT_ENOUGH_MEMORY (ANTICPXSVR_BASECODE_ERROR + 0x7)`
+- [L28](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L28) `#define ERROR_ANTICPXSVR_BAD_MESSAGE (ANTICPXSVR_BASECODE_ERROR + 0x8)`
+- [L30](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L30) `#define ERROR_ANTICPXSVR_REPLY_ATTACK (ANTICPXSVR_BASECODE_ERROR + 0x9)`
+- [L32](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L32) `#define ERROR_ANTICPXSVR_HSHIELD_FILE_ATTACK (ANTICPXSVR_BASECODE_ERROR + 0xA)`
+- [L34](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L34) `#define ERROR_ANTICPXSVR_CLIENT_FILE_ATTACK (ANTICPXSVR_BASECODE_ERROR + 0xB)`
+- [L36](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L36) `#define ERROR_ANTICPXSVR_MEMORY_ATTACK (ANTICPXSVR_BASECODE_ERROR + 0xC)`
+- [L40](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L40) `#define ERROR_ANTICPXSVR_OLD_VERSION_CLIENT_EXPIRED (ANTICPXSVR_BASECODE_ERROR + 0xD)`
+- [L42](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L42) `#define ERROR_ANTICPXSVR_UNKNOWN_CLIENT (ANTICPXSVR_BASECODE_ERROR + 0xE)`
+- [L44](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L44) `#define ERROR_ANTICPXSVR_V3SENGINE_FILE_ATTACK (ANTICPXSVR_BASECODE_ERROR + 0xF)`
+- [L46](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L46) `#define ERROR_ANTICPXSVR_NANOENGINE_FILE_ATTACK (ANTICPXSVR_BASECODE_ERROR + 0x10)`
+- [L48](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L48) `#define ERROR_ANTICPXSVR_INVALID_HACKSHIELD_VERSION (ANTICPXSVR_BASECODE_ERROR + 0x11)`
+- [L50](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L50) `#define ERROR_ANTICPXSVR_INVALID_ENGINE_VERSION (ANTICPXSVR_BASECODE_ERROR + 0x12)`
+- [L52](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L52) `#define ERROR_ANTICPXSVR_CREATE_SVROBJ_EXCEPTION (ANTICPXSVR_BASECODE_ERROR + 0x13)`
+- [L54](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L54) `#define ERROR_ANTICPXSVR_MAKEREQ_EXCEPTION (ANTICPXSVR_BASECODE_ERROR + 0x14)`
+- [L56](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L56) `#define ERROR_ANTICPXSVR_VERIFY_EXCEPTION (ANTICPXSVR_BASECODE_ERROR + 0x15)`
+- [L58](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L58) `#define ERROR_ANTICPXSVR_TRACE_EXCEPTION (ANTICPXSVR_BASECODE_ERROR + 0x16)`
+- [L60](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L60) `#define ERROR_ANTICPXSVR_CREATE_CLIENT_OBJECT_EXCEPTION (ANTICPXSVR_BASECODE_ERROR + 0x17)`
+- [L62](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L62) `#define ERROR_ANTICPXSVR_ABNORMAL_HACKSHIELD_STATUS (ANTICPXSVR_BASECODE_ERROR + 0x18)`
+- [L64](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L64) `#define ERROR_ANTICPXSVR_DETECT_CALLBACK_IS_NOTIFIED (ANTICPXSVR_BASECODE_ERROR + 0x19)`
+- [L66](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L66) `#define ERROR_ANTICPXSVR_VERIFYEX_EXCEPTION (ANTICPXSVR_BASECODE_ERROR + 0x1A)`
+- [L68](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L68) `#define ERROR_ANTICPXSVR_ABNORMAL_HACKSHIELD_XSTATUS (ANTICPXSVR_BASECODE_ERROR + 0x1B)`
+- [L70](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L70) `#define ERROR_ANTICPXSVR_OLD_HACKSHIELD_VERSION (ANTICPXSVR_BASECODE_ERROR + 0x1C)`
+- [L72](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L72) `#define ERROR_ANTICPXSVR_HACKSHIELD_OPTION_ATTACK (ANTICPXSVR_BASECODE_ERROR + 0x1D)`
+- [L75](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L75) `#define ERROR_ANTICPXSVR_UNKNOWN (ANTICPXSVR_BASECODE_ERROR + 0xFF)`
+- [L77](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L77) `#if defined (WIN32) \|\| defined(WIN64)`
+- [L78](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L78) `#ifdef AHNHS_EXPORTS`
+- [L79](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L79) `#define AHNHS_API __declspec(dllexport)`
+- [L80](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L80) `#else`
+- [L81](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L81) `#define AHNHS_API __declspec(dllimport)`
+- [L82](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L82) `#endif`
+- [L83](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L83) `#else`
+- [L84](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L84) `#define IN`
+- [L85](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L85) `#define OUT`
+- [L86](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L86) `#define __stdcall`
+- [L87](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L87) `#define AHNHS_API`
+- [L89](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L89) `#endif`
+- [L94](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L94) `#ifndef __ANTICPX_TRANS_BUFFER__`
+- [L95](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L95) `#define __ANTICPX_TRANS_BUFFER__`
+- [L97](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L97) `#define ANTICPX_TRANS_BUFFER_MAX 400`
+- [L99](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L99) `#define ANTICPX_RECOMMAND_CLOSE_SESSION 101`
+- [L100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L100) `#define ANTICPX_RECOMMAND_KEEP_SESSION 102`
+- [L103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L103) `#define AHNHS_ACTAPC_DETECT_UNSUPPORTED_PLATFORM 0x010103`
+- [L104](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L104) `#define AHNHS_ACTAPC_DETECT_AUTOMACRO 0x010104`
+- [L106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L106) `#define AHNHS_ACTAPC_DETECT_HOOKFUNCTION 0x010301`
+- [L107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L107) `#define AHNHS_ACTAPC_DETECT_DRIVERFAILED 0x010302`
+- [L108](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L108) `#define AHNHS_ACTAPC_DETECT_SPEEDHACK 0x010303`
+- [L109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L109) `#define AHNHS_ACTAPC_DETECT_KDTRACE 0x010307`
+- [L111](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L111) `#define AHNHS_ENGINE_DETECT_GAME_HACK 0x010501`
+- [L112](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L112) `#define AHNHS_ENGINE_DETECT_WINDOWED_HACK 0x010503`
+- [L113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L113) `#define AHNHS_ACTAPC_DETECT_MULTI_LOADING 0x010504`
+- [L115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L115) `#define AHNHS_ACTAPC_DETECT_ABNORMAL_MEMORY_ACCESS 0x010601`
+- [L117](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L117) `#define AHNHS_ACTAPC_DETECT_NANOENGINEFAILED 0x010702`
+- [L118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L118) `#define AHNHS_ACTAPC_DETECT_CODEMISMATCH 0x010703`
+- [L119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L119) `#define AHNHS_ACTAPC_DETECT_MEM_MODIFY_FROM_LMP 0x010705`
+- [L120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L120) `#define AHNHS_ACTAPC_DETECT_LMP_FAILED 0x010706`
+- [L122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L122) `#define AHNHS_ACTAPC_DETECT_ABNORMAL_FUNCTION_CALL 0x010801`
+- [L124](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L124) `#define AHNHS_ACTAPC_DETECT_ANTIFREESERVER 0x010901`
+- [L126](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L126) `#define AHNHS_ACTAPC_DETECT_ABNORMAL_HACKSHIELD_STATUS 0x010A01`
+- [L144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L144) `#endif`
+- [L146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L146) `#if defined(__cplusplus)`
+- [L149](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L149) `#endif`
+- [L153](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L153) `#if defined (_NO_HACKSHIELD)`
+- [L155](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L155) `#define AHNHS_NOT_NULL (1)`
+- [L157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L157) `#define _AhnHS_CreateServerObject(arg1) AHNHS_NOT_NULL`
+- [L158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L158) `#define _AhnHS_CloseServerHandle(arg1) ;`
+- [L159](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L159) `#define _AhnHS_CreateClientObject(arg1) AHNHS_NOT_NULL`
+- [L160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L160) `#define _AhnHS_CloseClientHandle(arg1) ;`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L161) `#define _AhnHS_MakeRequest(arg1,arg2) ERROR_SUCCESS`
+- [L162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L162) `#define _AhnHS_VerifyResponse(arg1,arg2,arg3) ERROR_SUCCESS`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L163) `#define _AhnHS_VerifyResponseEx(arg1,arg2,arg3,arg4) ERROR_SUCCESS`
+- [L164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L164) `#define _AhnHS_VerifyResponseEx_WithInfo(arg1,arg2,arg3,arg4,arg5) ERROR_SUCCESS`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L166) `#else`
+- [L405](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L405) `#endif`
+- [L407](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L407) `#if defined(__cplusplus)`
+- [L409](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L409) `#endif`
+- [L411](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L411) `#endif`
+
+## Global, member initializer and inline expression evidence
+- [L77](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L77) **binary_expression** `defined (WIN32) \|\| defined(WIN64)`
+
+## Lexical fallback (review macro or parser coverage)
+- [L140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L140) `} AHNHS_TRANS_BUFFER, *PAHNHS_TRANS_BUFFER;`
+- [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L188) `IN const char *pszFilePath`
+- [L341](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L341) `IN unsigned char *pbyResponse,`
+- [L368](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L368) `IN unsigned char *pbyResponse,`
+- [L370](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L370) `OUT unsigned long *pulErrorCode`
+- [L398](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L398) `IN unsigned char *pbyResponse,`
+- [L400](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L400) `OUT unsigned long *pulErrorCode,`
+- [L401](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L401) `OUT unsigned long *pulSpecificError`
+
+## Parser issue locations
+- [L184–189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L184-L189) ERROR
+- [L185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L185) ERROR
+- [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L188) ERROR
+- [L208–213](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L208-L213) ERROR
+- [L209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L209) ERROR
+- [L212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L212) ERROR
+- [L233–238](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L233-L238) ERROR
+- [L234](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L234) ERROR
+- [L237](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L237) ERROR
+- [L257–262](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L257-L262) ERROR
+- [L258](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L258) ERROR
+- [L261](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L261) ERROR
+- [L309–315](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L309-L315) ERROR
+- [L313](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L313) ERROR
+- [L336–343](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L336-L343) ERROR
+- [L340](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L340) ERROR
+- [L341](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L341) ERROR
+- [L363–371](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L363-L371) ERROR
+- [L367](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L367) ERROR
+- [L368](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L368) ERROR
+- [L393–402](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L393-L402) ERROR
+- [L397](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L397) ERROR
+- [L398](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/AntiCpXSvr.h#L398) ERROR

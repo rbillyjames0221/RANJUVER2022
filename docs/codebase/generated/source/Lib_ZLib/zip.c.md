@@ -1,0 +1,15 @@
+# RanSource/Lib_ZLib/zip.c
+
+Source: [RanSource/Lib_ZLib/zip.c](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_ZLib/zip.c)
+
+- Encoding: `utf-8-sig`; lines: 1220
+- Parsed function definitions: 22; syntax errors: 28
+- Project membership: [RanSource/Lib_ZLib/Lib_ZLib.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_ZLib/Lib_ZLib.vcxproj)
+- Purpose evidence: implementation signatures, declarations, control flow, exact static expressions and calls below; the [directory inventory](../../../DIRECTORY_INDEX.md) supplies subsystem context.
+
+Generated static syntax evidence. Expressions retain casts, operators and numeric literals, with string/sensitive values redacted. A call/name link is a candidate, not an executed or compiler-resolved edge. Preprocessor alternatives may be inactive.
+
+## Complete reference in parts
+
+- [Part 1](zip.c.part-001.md)
+- [Part 2](zip.c.part-002.md)

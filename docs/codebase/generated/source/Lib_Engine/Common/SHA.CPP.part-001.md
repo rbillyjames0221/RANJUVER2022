@@ -1,0 +1,941 @@
+# RanSource/Lib_Engine/Common/SHA.CPP — part 1
+
+[Back to file index](SHA.CPP.md)
+
+## Includes
+- [L1](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L1) `stdafx.h` — basename-candidate: [RanSource/BugTrap/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/BugTrap/stdafx.h), [RanSource/CryptionRCC/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/CryptionRCC/stdafx.h), [RanSource/EditGenItem/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditGenItem/stdafx.h), [RanSource/EditorActivity/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorActivity/stdafx.h), [RanSource/EditorItem/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItem/stdafx.h), [RanSource/EditorItemMix/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/stdafx.h), [RanSource/EditorLevel/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorLevel/stdafx.h), [RanSource/EditorMapsList/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorMapsList/stdafx.h), [RanSource/EditorMobNpc/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorMobNpc/stdafx.h), [RanSource/EditorNpcAction/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorNpcAction/stdafx.h), [RanSource/EditorQuest/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/stdafx.h), [RanSource/EditorSkill/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/stdafx.h), [RanSource/EditorSkinChar/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkinChar/stdafx.h), [RanSource/EditorSkinPiece/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkinPiece/stdafx.h), [RanSource/EditorTaxi/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorTaxi/stdafx.h), [RanSource/EditorText/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorText/stdafx.h), [RanSource/FileCrypt/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/FileCrypt/stdafx.h), [RanSource/GMTool/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/stdafx.h), [RanSource/GameClient/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameClient/stdafx.h), [RanSource/GameEmulator/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameEmulator/stdafx.h), [RanSource/GameViewer/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/stdafx.h), [RanSource/Lib_Client/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/stdafx.h), [RanSource/Lib_ClientUI/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_ClientUI/stdafx.h), [RanSource/Lib_Engine/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/stdafx.h), [RanSource/Lib_Helper/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/stdafx.h), [RanSource/Lib_Network/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/stdafx.h), [RanSource/ServerAgent/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/ServerAgent/stdafx.h), [RanSource/ServerField/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/ServerField/stdafx.h), [RanSource/ServerLogin/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/ServerLogin/stdafx.h), [RanSource/ServerSession/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/ServerSession/stdafx.h)
+- [L4](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L4) `SHA.h` — relative-casefold: [RanSource/Lib_Engine/Common/SHA.H](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.H)
+- [L5](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L5) `exception` — external/unresolved
+- [L7](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L7) `fstream` — external/unresolved
+
+
+## Types, fields, declarations, enumerators and macros
+- [L11–12](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L11-L12) **preproc_def** `#define new DEBUG_NEW`
+- [L16–26](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L16-L26) **declaration** `const unsigned int CSHA::sm_K256[64] = { 0x428a2f98, 0x71374491, 0xb5c0fbcf, 0xe9b5dba5, 0x3956c25b, 0x59f111f1, 0x923f82a4, 0xab1c5ed5, 0xd807aa98, 0x12835b01, 0x243185be, 0x550c7dc3, 0x72be5d74, 0x80deb1fe, 0x9bdc06a7, 0xc19bf174, 0xe49b69c1, 0xefbe4786, 0x0fc19dc6, 0x240ca1cc, 0x2de92c6f, 0x4a7484aa, 0x5cb0a9dc, 0x76f988da, 0x983e5152, 0xa831c66d, 0xb00327c8, 0xbf597fc7, 0xc6e00bf3, 0xd5a79147, 0x06ca6351, 0x14292967, 0x27b70a85, 0x2e1b2138, 0x4d2c6dfc, 0x53380d13, 0x650a7354, 0x766a0abb, 0x81c2c92e, 0x92722c85, 0xa2bfe8a1, 0xa81a664b, 0xc24b8b70, 0xc76c51a3, 0xd192e819, 0xd6990624, 0xf40e3585, 0x106aa070, 0x19a4c116, 0x1e376c08, 0x2748774c, 0x34b0bcb5, 0x391c0cb3, 0x4ed8aa4a, 0x5b9cca4f, 0x682e6ff3, 0x748f82ee, 0x78a5636f, 0x84c87814, 0x8cc70208, 0x90befffa, 0xa4506ceb, 0xbef9a3f7, 0xc67178f2 };`
+- [L28–32](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L28-L32) **declaration** `const unsigned int CSHA::sm_H256[8] = { 0x6a09e667, 0xbb67ae85, 0x3c6ef372, 0xa54ff53a, 0x510e527f, 0x9b05688c, 0x1f83d9ab, 0x5be0cd19 };`
+
+
+## Conditional compilation and directives
+- [L10](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L10) `#ifdef _DEBUG`
+- [L11](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L11) `#define new DEBUG_NEW`
+- [L12](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L12) `#endif`
+
+
+## Function list
+- [L35–41](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L35-L41) `CSHA::CSHA()` → [`CSHA`](../../../symbols/ea.md#sym-ea423f9b25d68f35a5244a81aa9521cacf3d325c)
+- [L44–82](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L44-L82) `void CSHA::AddData(char const* pcData, int iDataLength)` → [`AddData`](../../../symbols/f9.md#sym-f9f377e70df74b97dd2edaeb4308174cf2a276ee)
+- [L86–123](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L86-L123) `void CSHA::FinalDigest(char* pcDigest)` → [`FinalDigest`](../../../symbols/77.md#sym-77ff096095a328543416ee6d3cd9ae8597a536ee)
+- [L126–134](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L126-L134) `void CSHA::Reset()` → [`Reset`](../../../symbols/44.md#sym-44c57abd888a66b36d4b7c902134063e4a097223)
+- [L138–266](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L138-L266) `void CSHA::Transform()` → [`Transform`](../../../symbols/de.md#sym-dea51bb13a4467c505ee6181171375f497334d54)
+
+
+### CSHA::CSHA — [L35–41](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L35-L41)
+
+`CSHA::CSHA()`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L37](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L37) **binary_expression** `i<SHA256LENGTH`
+- [L37](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L37) **for_statement** `for(int i=0; i<SHA256LENGTH; i++)`
+- [L37](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L37) **init_declarator** `i=0`
+- [L37](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L37) **update_expression** `i++`
+- [L38](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L38) **assignment_expression** `m_auiBuf[i] = sm_H256[i]`
+- [L39](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L39) **assignment_expression** `m_auiBits[0] = 0`
+- [L40](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L40) **assignment_expression** `m_auiBits[1] = 0`
+
+
+### CSHA::AddData — [L44–82](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L44-L82)
+
+`void CSHA::AddData(char const* pcData, int iDataLength)`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L46](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L46) **binary_expression** `iDataLength < 1`
+- [L46](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L46) **if_statement** `if(iDataLength < 1)`
+- [L47](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L47) **call_expression** `runtime_error(string("<string>"))`
+- [L47](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L47) **call_expression** `string("<string>")`
+- [L47](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L47) **throw_statement** `throw runtime_error(string("<string>"));`
+- [L50](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L50) **assignment_expression** `uiT = m_auiBits[0]`
+- [L51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L51) **assignment_expression** `m_auiBits[0] = uiT + ((unsigned int)iDataLength << 3)`
+- [L51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L51) **binary_expression** `(m_auiBits[0] = uiT + ((unsigned int)iDataLength << 3)) < uiT`
+- [L51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L51) **binary_expression** `(unsigned int)iDataLength << 3`
+- [L51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L51) **binary_expression** `uiT + ((unsigned int)iDataLength << 3)`
+- [L51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L51) **cast_expression** `(unsigned int)iDataLength`
+- [L51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L51) **if_statement** `if((m_auiBits[0] = uiT + ((unsigned int)iDataLength << 3)) < uiT)`
+- [L52](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L52) **update_expression** `m_auiBits[1]++`
+- [L53](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L53) **assignment_expression** `m_auiBits[1] += iDataLength >> 29`
+- [L53](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L53) **binary_expression** `iDataLength >> 29`
+- [L54](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L54) **assignment_expression** `uiT = (uiT >> 3) & 0x3f`
+- [L54](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L54) **binary_expression** `(uiT >> 3) & 0x3f`
+- [L54](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L54) **binary_expression** `uiT >> 3`
+- [L56](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L56) **binary_expression** `uiT != 0`
+- [L56](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L56) **if_statement** `if(uiT != 0)`
+- [L58](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L58) **binary_expression** `(unsigned char *)m_aucIn + uiT`
+- [L58](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L58) **cast_expression** `(unsigned char *)m_aucIn`
+- [L58](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L58) **init_declarator** `*puc = (unsigned char *)m_aucIn + uiT`
+- [L59](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L59) **assignment_expression** `uiT = BLOCKSIZE - uiT`
+- [L59](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L59) **binary_expression** `BLOCKSIZE - uiT`
+- [L60](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L60) **binary_expression** `iDataLength < (int)uiT`
+- [L60](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L60) **cast_expression** `(int)uiT`
+- [L60](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L60) **if_statement** `if(iDataLength < (int)uiT)`
+- [L62](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L62) **call_expression** `memcpy(puc, pcData, iDataLength)`
+- [L63](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L63) **return_statement** `return;`
+- [L65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L65) **call_expression** `memcpy(puc, pcData, uiT)`
+- [L66](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L66) **call_expression** `Transform()`
+- [L67](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L67) **assignment_expression** `pcData += uiT`
+- [L68](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L68) **assignment_expression** `iDataLength -= uiT`
+- [L71](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L71) **binary_expression** `iDataLength >= BLOCKSIZE`
+- [L71](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L71) **while_statement** `while(iDataLength >= BLOCKSIZE)`
+- [L73](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L73) **call_expression** `memcpy(m_aucIn, pcData, BLOCKSIZE)`
+- [L74](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L74) **call_expression** `Transform()`
+- [L75](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L75) **assignment_expression** `pcData += BLOCKSIZE`
+- [L76](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L76) **assignment_expression** `iDataLength -= BLOCKSIZE`
+- [L79](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L79) **call_expression** `memcpy(m_aucIn, pcData, iDataLength)`
+- [L81](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L81) **assignment_expression** `m_bAddData = true`
+
+
+### CSHA::FinalDigest — [L86–123](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L86-L123)
+
+`void CSHA::FinalDigest(char* pcDigest)`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L89](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L89) **binary_expression** `false == m_bAddData`
+- [L89](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L89) **if_statement** `if(false == m_bAddData)`
+- [L90](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L90) **call_expression** `runtime_error(string("<string>"))`
+- [L90](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L90) **call_expression** `string("<string>")`
+- [L90](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L90) **throw_statement** `throw runtime_error(string("<string>"));`
+- [L94](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L94) **assignment_expression** `uiCount = (m_auiBits[0] >> 3) & 0x3F`
+- [L94](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L94) **binary_expression** `(m_auiBits[0] >> 3) & 0x3F`
+- [L94](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L94) **binary_expression** `m_auiBits[0] >> 3`
+- [L97](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L97) **assignment_expression** `puc = m_aucIn + uiCount`
+- [L97](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L97) **binary_expression** `m_aucIn + uiCount`
+- [L98](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L98) **assignment_expression** `*puc++ = 0x80`
+- [L98](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L98) **update_expression** `puc++`
+- [L100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L100) **assignment_expression** `uiCount = BLOCKSIZE - uiCount - 1`
+- [L100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L100) **binary_expression** `BLOCKSIZE - uiCount`
+- [L100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L100) **binary_expression** `BLOCKSIZE - uiCount - 1`
+- [L102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L102) **binary_expression** `uiCount < 8`
+- [L102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L102) **if_statement** `if(uiCount < 8)`
+- [L105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L105) **call_expression** `memset(puc, 0, uiCount)`
+- [L106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L106) **call_expression** `Transform()`
+- [L108](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L108) **binary_expression** `BLOCKSIZE-8`
+- [L108](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L108) **call_expression** `memset(m_aucIn, 0, BLOCKSIZE-8)`
+- [L113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L113) **binary_expression** `uiCount - 8`
+- [L113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L113) **call_expression** `memset(puc, 0, uiCount - 8)`
+- [L116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L116) **binary_expression** `BLOCKSIZE-8`
+- [L116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L116) **call_expression** `Word2Bytes(m_auiBits[1], &m_aucIn[BLOCKSIZE-8])`
+- [L117](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L117) **binary_expression** `BLOCKSIZE-4`
+- [L117](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L117) **call_expression** `Word2Bytes(m_auiBits[0], &m_aucIn[BLOCKSIZE-4])`
+- [L118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L118) **call_expression** `Transform()`
+- [L119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L119) **assignment_expression** `pcDigest+=4`
+- [L119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L119) **binary_expression** `i<SHA256LENGTH`
+- [L119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L119) **for_statement** `for(int i=0; i<SHA256LENGTH; i++,pcDigest+=4)`
+- [L119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L119) **init_declarator** `i=0`
+- [L119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L119) **update_expression** `i++`
+- [L120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L120) **call_expression** `Word2Bytes(m_auiBuf[i], reinterpret_cast<unsigned char*>(pcDigest))`
+- [L120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L120) **call_expression** `reinterpret_cast<unsigned char*>(pcDigest)`
+- [L122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L122) **call_expression** `Reset()`
+
+
+### CSHA::Reset — [L126–134](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L126-L134)
+
+`void CSHA::Reset()`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L128) **binary_expression** `i<SHA256LENGTH`
+- [L128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L128) **for_statement** `for(int i=0; i<SHA256LENGTH; i++)`
+- [L128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L128) **init_declarator** `i=0`
+- [L128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L128) **update_expression** `i++`
+- [L129](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L129) **assignment_expression** `m_auiBuf[i] = sm_H256[i]`
+- [L130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L130) **assignment_expression** `m_auiBits[0] = 0`
+- [L131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L131) **assignment_expression** `m_auiBits[1] = 0`
+- [L133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L133) **assignment_expression** `m_bAddData = false`
+
+
+### CSHA::Transform — [L138–266](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L138-L266)
+
+`void CSHA::Transform()`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L141](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L141) **init_declarator** `* pucIn = m_aucIn`
+- [L144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L144) **assignment_expression** `i=0`
+- [L144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L144) **assignment_expression** `pucIn+=4`
+- [L144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L144) **binary_expression** `i<16`
+- [L144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L144) **for_statement** `for(i=0; i<16; i++,pucIn+=4)`
+- [L144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L144) **update_expression** `i++`
+- [L145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L145) **call_expression** `Bytes2Word(pucIn, auiW[i])`
+- [L146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L146) **assignment_expression** `i=16`
+- [L146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L146) **binary_expression** `i<64`
+- [L146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L146) **for_statement** `for(i=16; i<64; i++)`
+- [L146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L146) **update_expression** `i++`
+- [L147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L147) **assignment_expression** `auiW[i] = sig1(auiW[i-2]) + auiW[i-7] + sig0(auiW[i-15]) + auiW[i-16]`
+- [L147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L147) **binary_expression** `i-15`
+- [L147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L147) **binary_expression** `i-16`
+- [L147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L147) **binary_expression** `i-2`
+- [L147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L147) **binary_expression** `i-7`
+- [L147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L147) **binary_expression** `sig1(auiW[i-2]) + auiW[i-7]`
+- [L147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L147) **binary_expression** `sig1(auiW[i-2]) + auiW[i-7] + sig0(auiW[i-15])`
+- [L147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L147) **binary_expression** `sig1(auiW[i-2]) + auiW[i-7] + sig0(auiW[i-15]) + auiW[i-16]`
+- [L147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L147) **call_expression** `sig0(auiW[i-15])`
+- [L147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L147) **call_expression** `sig1(auiW[i-2])`
+- [L152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L152) **assignment_expression** `a = m_auiBuf[0]`
+- [L153](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L153) **assignment_expression** `b = m_auiBuf[1]`
+- [L154](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L154) **assignment_expression** `c = m_auiBuf[2]`
+- [L155](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L155) **assignment_expression** `d = m_auiBuf[3]`
+- [L156](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L156) **assignment_expression** `e = m_auiBuf[4]`
+- [L157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L157) **assignment_expression** `f = m_auiBuf[5]`
+- [L158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L158) **assignment_expression** `g = m_auiBuf[6]`
+- [L159](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L159) **assignment_expression** `h = m_auiBuf[7]`
+- [L160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L160) **assignment_expression** `d += t`
+- [L160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L160) **assignment_expression** `h = t + SIG0(a) + MAJ(a, b, c)`
+- [L160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L160) **assignment_expression** `t = h + SIG1(e) + CH(e, f, g) + sm_K256[0] + auiW[0]`
+- [L160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L160) **binary_expression** `h + SIG1(e)`
+- [L160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L160) **binary_expression** `h + SIG1(e) + CH(e, f, g)`
+- [L160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L160) **binary_expression** `h + SIG1(e) + CH(e, f, g) + sm_K256[0]`
+- [L160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L160) **binary_expression** `h + SIG1(e) + CH(e, f, g) + sm_K256[0] + auiW[0]`
+- [L160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L160) **binary_expression** `t + SIG0(a)`
+- [L160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L160) **binary_expression** `t + SIG0(a) + MAJ(a, b, c)`
+- [L160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L160) **call_expression** `CH(e, f, g)`
+- [L160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L160) **call_expression** `MAJ(a, b, c)`
+- [L160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L160) **call_expression** `SIG0(a)`
+- [L160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L160) **call_expression** `SIG1(e)`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L161) **assignment_expression** `c += t`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L161) **assignment_expression** `g = t + SIG0(h) + MAJ(h, a, b)`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L161) **assignment_expression** `t = g + SIG1(d) + CH(d, e, f) + sm_K256[1] + auiW[1]`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L161) **binary_expression** `g + SIG1(d)`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L161) **binary_expression** `g + SIG1(d) + CH(d, e, f)`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L161) **binary_expression** `g + SIG1(d) + CH(d, e, f) + sm_K256[1]`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L161) **binary_expression** `g + SIG1(d) + CH(d, e, f) + sm_K256[1] + auiW[1]`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L161) **binary_expression** `t + SIG0(h)`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L161) **binary_expression** `t + SIG0(h) + MAJ(h, a, b)`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L161) **call_expression** `CH(d, e, f)`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L161) **call_expression** `MAJ(h, a, b)`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L161) **call_expression** `SIG0(h)`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L161) **call_expression** `SIG1(d)`
+- [L162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L162) **assignment_expression** `b += t`
+- [L162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L162) **assignment_expression** `f = t + SIG0(g) + MAJ(g, h, a)`
+- [L162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L162) **assignment_expression** `t = f + SIG1(c) + CH(c, d, e) + sm_K256[2] + auiW[2]`
+- [L162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L162) **binary_expression** `f + SIG1(c)`
+- [L162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L162) **binary_expression** `f + SIG1(c) + CH(c, d, e)`
+- [L162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L162) **binary_expression** `f + SIG1(c) + CH(c, d, e) + sm_K256[2]`
+- [L162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L162) **binary_expression** `f + SIG1(c) + CH(c, d, e) + sm_K256[2] + auiW[2]`
+- [L162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L162) **binary_expression** `t + SIG0(g)`
+- [L162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L162) **binary_expression** `t + SIG0(g) + MAJ(g, h, a)`
+- [L162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L162) **call_expression** `CH(c, d, e)`
+- [L162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L162) **call_expression** `MAJ(g, h, a)`
+- [L162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L162) **call_expression** `SIG0(g)`
+- [L162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L162) **call_expression** `SIG1(c)`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L163) **assignment_expression** `a += t`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L163) **assignment_expression** `e = t + SIG0(f) + MAJ(f, g, h)`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L163) **assignment_expression** `t = e + SIG1(b) + CH(b, c, d) + sm_K256[3] + auiW[3]`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L163) **binary_expression** `e + SIG1(b)`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L163) **binary_expression** `e + SIG1(b) + CH(b, c, d)`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L163) **binary_expression** `e + SIG1(b) + CH(b, c, d) + sm_K256[3]`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L163) **binary_expression** `e + SIG1(b) + CH(b, c, d) + sm_K256[3] + auiW[3]`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L163) **binary_expression** `t + SIG0(f)`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L163) **binary_expression** `t + SIG0(f) + MAJ(f, g, h)`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L163) **call_expression** `CH(b, c, d)`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L163) **call_expression** `MAJ(f, g, h)`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L163) **call_expression** `SIG0(f)`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L163) **call_expression** `SIG1(b)`
+- [L164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L164) **assignment_expression** `d = t + SIG0(e) + MAJ(e, f, g)`
+- [L164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L164) **assignment_expression** `h += t`
+- [L164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L164) **assignment_expression** `t = d + SIG1(a) + CH(a, b, c) + sm_K256[4] + auiW[4]`
+- [L164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L164) **binary_expression** `d + SIG1(a)`
+- [L164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L164) **binary_expression** `d + SIG1(a) + CH(a, b, c)`
+- [L164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L164) **binary_expression** `d + SIG1(a) + CH(a, b, c) + sm_K256[4]`
+- [L164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L164) **binary_expression** `d + SIG1(a) + CH(a, b, c) + sm_K256[4] + auiW[4]`
+- [L164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L164) **binary_expression** `t + SIG0(e)`
+- [L164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L164) **binary_expression** `t + SIG0(e) + MAJ(e, f, g)`
+- [L164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L164) **call_expression** `CH(a, b, c)`
+- [L164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L164) **call_expression** `MAJ(e, f, g)`
+- [L164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L164) **call_expression** `SIG0(e)`
+- [L164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L164) **call_expression** `SIG1(a)`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L165) **assignment_expression** `c = t + SIG0(d) + MAJ(d, e, f)`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L165) **assignment_expression** `g += t`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L165) **assignment_expression** `t = c + SIG1(h) + CH(h, a, b) + sm_K256[5] + auiW[5]`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L165) **binary_expression** `c + SIG1(h)`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L165) **binary_expression** `c + SIG1(h) + CH(h, a, b)`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L165) **binary_expression** `c + SIG1(h) + CH(h, a, b) + sm_K256[5]`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L165) **binary_expression** `c + SIG1(h) + CH(h, a, b) + sm_K256[5] + auiW[5]`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L165) **binary_expression** `t + SIG0(d)`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L165) **binary_expression** `t + SIG0(d) + MAJ(d, e, f)`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L165) **call_expression** `CH(h, a, b)`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L165) **call_expression** `MAJ(d, e, f)`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L165) **call_expression** `SIG0(d)`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L165) **call_expression** `SIG1(h)`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L166) **assignment_expression** `b = t + SIG0(c) + MAJ(c, d, e)`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L166) **assignment_expression** `f += t`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L166) **assignment_expression** `t = b + SIG1(g) + CH(g, h, a) + sm_K256[6] + auiW[6]`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L166) **binary_expression** `b + SIG1(g)`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L166) **binary_expression** `b + SIG1(g) + CH(g, h, a)`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L166) **binary_expression** `b + SIG1(g) + CH(g, h, a) + sm_K256[6]`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L166) **binary_expression** `b + SIG1(g) + CH(g, h, a) + sm_K256[6] + auiW[6]`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L166) **binary_expression** `t + SIG0(c)`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L166) **binary_expression** `t + SIG0(c) + MAJ(c, d, e)`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L166) **call_expression** `CH(g, h, a)`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L166) **call_expression** `MAJ(c, d, e)`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L166) **call_expression** `SIG0(c)`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L166) **call_expression** `SIG1(g)`
+- [L167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L167) **assignment_expression** `a = t + SIG0(b) + MAJ(b, c, d)`
+- [L167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L167) **assignment_expression** `e += t`
+- [L167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L167) **assignment_expression** `t = a + SIG1(f) + CH(f, g, h) + sm_K256[7] + auiW[7]`
+- [L167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L167) **binary_expression** `a + SIG1(f)`
+- [L167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L167) **binary_expression** `a + SIG1(f) + CH(f, g, h)`
+- [L167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L167) **binary_expression** `a + SIG1(f) + CH(f, g, h) + sm_K256[7]`
+- [L167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L167) **binary_expression** `a + SIG1(f) + CH(f, g, h) + sm_K256[7] + auiW[7]`
+- [L167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L167) **binary_expression** `t + SIG0(b)`
+- [L167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L167) **binary_expression** `t + SIG0(b) + MAJ(b, c, d)`
+- [L167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L167) **call_expression** `CH(f, g, h)`
+- [L167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L167) **call_expression** `MAJ(b, c, d)`
+- [L167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L167) **call_expression** `SIG0(b)`
+- [L167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L167) **call_expression** `SIG1(f)`
+- [L169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L169) **assignment_expression** `d += t`
+- [L169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L169) **assignment_expression** `h = t + SIG0(a) + MAJ(a, b, c)`
+- [L169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L169) **assignment_expression** `t = h + SIG1(e) + CH(e, f, g) + sm_K256[8] + auiW[8]`
+- [L169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L169) **binary_expression** `h + SIG1(e)`
+- [L169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L169) **binary_expression** `h + SIG1(e) + CH(e, f, g)`
+- [L169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L169) **binary_expression** `h + SIG1(e) + CH(e, f, g) + sm_K256[8]`
+- [L169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L169) **binary_expression** `h + SIG1(e) + CH(e, f, g) + sm_K256[8] + auiW[8]`
+- [L169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L169) **binary_expression** `t + SIG0(a)`
+- [L169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L169) **binary_expression** `t + SIG0(a) + MAJ(a, b, c)`
+- [L169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L169) **call_expression** `CH(e, f, g)`
+- [L169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L169) **call_expression** `MAJ(a, b, c)`
+- [L169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L169) **call_expression** `SIG0(a)`
+- [L169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L169) **call_expression** `SIG1(e)`
+- [L170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L170) **assignment_expression** `c += t`
+- [L170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L170) **assignment_expression** `g = t + SIG0(h) + MAJ(h, a, b)`
+- [L170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L170) **assignment_expression** `t = g + SIG1(d) + CH(d, e, f) + sm_K256[9] + auiW[9]`
+- [L170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L170) **binary_expression** `g + SIG1(d)`
+- [L170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L170) **binary_expression** `g + SIG1(d) + CH(d, e, f)`
+- [L170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L170) **binary_expression** `g + SIG1(d) + CH(d, e, f) + sm_K256[9]`
+- [L170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L170) **binary_expression** `g + SIG1(d) + CH(d, e, f) + sm_K256[9] + auiW[9]`
+- [L170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L170) **binary_expression** `t + SIG0(h)`
+- [L170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L170) **binary_expression** `t + SIG0(h) + MAJ(h, a, b)`
+- [L170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L170) **call_expression** `CH(d, e, f)`
+- [L170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L170) **call_expression** `MAJ(h, a, b)`
+- [L170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L170) **call_expression** `SIG0(h)`
+- [L170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L170) **call_expression** `SIG1(d)`
+- [L171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L171) **assignment_expression** `b += t`
+- [L171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L171) **assignment_expression** `f = t + SIG0(g) + MAJ(g, h, a)`
+- [L171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L171) **assignment_expression** `t = f + SIG1(c) + CH(c, d, e) + sm_K256[10] + auiW[10]`
+- [L171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L171) **binary_expression** `f + SIG1(c)`
+- [L171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L171) **binary_expression** `f + SIG1(c) + CH(c, d, e)`
+- [L171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L171) **binary_expression** `f + SIG1(c) + CH(c, d, e) + sm_K256[10]`
+- [L171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L171) **binary_expression** `f + SIG1(c) + CH(c, d, e) + sm_K256[10] + auiW[10]`
+- [L171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L171) **binary_expression** `t + SIG0(g)`
+- [L171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L171) **binary_expression** `t + SIG0(g) + MAJ(g, h, a)`
+- [L171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L171) **call_expression** `CH(c, d, e)`
+- [L171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L171) **call_expression** `MAJ(g, h, a)`
+- [L171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L171) **call_expression** `SIG0(g)`
+- [L171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L171) **call_expression** `SIG1(c)`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L172) **assignment_expression** `a += t`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L172) **assignment_expression** `e = t + SIG0(f) + MAJ(f, g, h)`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L172) **assignment_expression** `t = e + SIG1(b) + CH(b, c, d) + sm_K256[11] + auiW[11]`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L172) **binary_expression** `e + SIG1(b)`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L172) **binary_expression** `e + SIG1(b) + CH(b, c, d)`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L172) **binary_expression** `e + SIG1(b) + CH(b, c, d) + sm_K256[11]`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L172) **binary_expression** `e + SIG1(b) + CH(b, c, d) + sm_K256[11] + auiW[11]`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L172) **binary_expression** `t + SIG0(f)`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L172) **binary_expression** `t + SIG0(f) + MAJ(f, g, h)`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L172) **call_expression** `CH(b, c, d)`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L172) **call_expression** `MAJ(f, g, h)`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L172) **call_expression** `SIG0(f)`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L172) **call_expression** `SIG1(b)`
+- [L173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L173) **assignment_expression** `d = t + SIG0(e) + MAJ(e, f, g)`
+- [L173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L173) **assignment_expression** `h += t`
+- [L173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L173) **assignment_expression** `t = d + SIG1(a) + CH(a, b, c) + sm_K256[12] + auiW[12]`
+- [L173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L173) **binary_expression** `d + SIG1(a)`
+- [L173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L173) **binary_expression** `d + SIG1(a) + CH(a, b, c)`
+- [L173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L173) **binary_expression** `d + SIG1(a) + CH(a, b, c) + sm_K256[12]`
+- [L173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L173) **binary_expression** `d + SIG1(a) + CH(a, b, c) + sm_K256[12] + auiW[12]`
+- [L173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L173) **binary_expression** `t + SIG0(e)`
+- [L173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L173) **binary_expression** `t + SIG0(e) + MAJ(e, f, g)`
+- [L173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L173) **call_expression** `CH(a, b, c)`
+- [L173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L173) **call_expression** `MAJ(e, f, g)`
+- [L173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L173) **call_expression** `SIG0(e)`
+- [L173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L173) **call_expression** `SIG1(a)`
+- [L174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L174) **assignment_expression** `c = t + SIG0(d) + MAJ(d, e, f)`
+- [L174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L174) **assignment_expression** `g += t`
+- [L174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L174) **assignment_expression** `t = c + SIG1(h) + CH(h, a, b) + sm_K256[13] + auiW[13]`
+- [L174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L174) **binary_expression** `c + SIG1(h)`
+- [L174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L174) **binary_expression** `c + SIG1(h) + CH(h, a, b)`
+- [L174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L174) **binary_expression** `c + SIG1(h) + CH(h, a, b) + sm_K256[13]`
+- [L174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L174) **binary_expression** `c + SIG1(h) + CH(h, a, b) + sm_K256[13] + auiW[13]`
+- [L174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L174) **binary_expression** `t + SIG0(d)`
+- [L174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L174) **binary_expression** `t + SIG0(d) + MAJ(d, e, f)`
+- [L174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L174) **call_expression** `CH(h, a, b)`
+- [L174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L174) **call_expression** `MAJ(d, e, f)`
+- [L174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L174) **call_expression** `SIG0(d)`
+- [L174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L174) **call_expression** `SIG1(h)`
+- [L175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L175) **assignment_expression** `b = t + SIG0(c) + MAJ(c, d, e)`
+- [L175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L175) **assignment_expression** `f += t`
+- [L175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L175) **assignment_expression** `t = b + SIG1(g) + CH(g, h, a) + sm_K256[14] + auiW[14]`
+- [L175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L175) **binary_expression** `b + SIG1(g)`
+- [L175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L175) **binary_expression** `b + SIG1(g) + CH(g, h, a)`
+- [L175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L175) **binary_expression** `b + SIG1(g) + CH(g, h, a) + sm_K256[14]`
+- [L175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L175) **binary_expression** `b + SIG1(g) + CH(g, h, a) + sm_K256[14] + auiW[14]`
+- [L175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L175) **binary_expression** `t + SIG0(c)`
+- [L175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L175) **binary_expression** `t + SIG0(c) + MAJ(c, d, e)`
+- [L175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L175) **call_expression** `CH(g, h, a)`
+- [L175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L175) **call_expression** `MAJ(c, d, e)`
+- [L175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L175) **call_expression** `SIG0(c)`
+- [L175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L175) **call_expression** `SIG1(g)`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L176) **assignment_expression** `a = t + SIG0(b) + MAJ(b, c, d)`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L176) **assignment_expression** `e += t`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L176) **assignment_expression** `t = a + SIG1(f) + CH(f, g, h) + sm_K256[15] + auiW[15]`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L176) **binary_expression** `a + SIG1(f)`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L176) **binary_expression** `a + SIG1(f) + CH(f, g, h)`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L176) **binary_expression** `a + SIG1(f) + CH(f, g, h) + sm_K256[15]`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L176) **binary_expression** `a + SIG1(f) + CH(f, g, h) + sm_K256[15] + auiW[15]`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L176) **binary_expression** `t + SIG0(b)`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L176) **binary_expression** `t + SIG0(b) + MAJ(b, c, d)`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L176) **call_expression** `CH(f, g, h)`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L176) **call_expression** `MAJ(b, c, d)`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L176) **call_expression** `SIG0(b)`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L176) **call_expression** `SIG1(f)`
+- [L178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L178) **assignment_expression** `d += t`
+- [L178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L178) **assignment_expression** `h = t + SIG0(a) + MAJ(a, b, c)`
+- [L178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L178) **assignment_expression** `t = h + SIG1(e) + CH(e, f, g) + sm_K256[16] + auiW[16]`
+- [L178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L178) **binary_expression** `h + SIG1(e)`
+- [L178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L178) **binary_expression** `h + SIG1(e) + CH(e, f, g)`
+- [L178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L178) **binary_expression** `h + SIG1(e) + CH(e, f, g) + sm_K256[16]`
+- [L178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L178) **binary_expression** `h + SIG1(e) + CH(e, f, g) + sm_K256[16] + auiW[16]`
+- [L178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L178) **binary_expression** `t + SIG0(a)`
+- [L178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L178) **binary_expression** `t + SIG0(a) + MAJ(a, b, c)`
+- [L178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L178) **call_expression** `CH(e, f, g)`
+- [L178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L178) **call_expression** `MAJ(a, b, c)`
+- [L178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L178) **call_expression** `SIG0(a)`
+- [L178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L178) **call_expression** `SIG1(e)`
+- [L179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L179) **assignment_expression** `c += t`
+- [L179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L179) **assignment_expression** `g = t + SIG0(h) + MAJ(h, a, b)`
+- [L179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L179) **assignment_expression** `t = g + SIG1(d) + CH(d, e, f) + sm_K256[17] + auiW[17]`
+- [L179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L179) **binary_expression** `g + SIG1(d)`
+- [L179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L179) **binary_expression** `g + SIG1(d) + CH(d, e, f)`
+- [L179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L179) **binary_expression** `g + SIG1(d) + CH(d, e, f) + sm_K256[17]`
+- [L179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L179) **binary_expression** `g + SIG1(d) + CH(d, e, f) + sm_K256[17] + auiW[17]`
+- [L179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L179) **binary_expression** `t + SIG0(h)`
+- [L179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L179) **binary_expression** `t + SIG0(h) + MAJ(h, a, b)`
+- [L179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L179) **call_expression** `CH(d, e, f)`
+- [L179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L179) **call_expression** `MAJ(h, a, b)`
+- [L179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L179) **call_expression** `SIG0(h)`
+- [L179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L179) **call_expression** `SIG1(d)`
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L180) **assignment_expression** `b += t`
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L180) **assignment_expression** `f = t + SIG0(g) + MAJ(g, h, a)`
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L180) **assignment_expression** `t = f + SIG1(c) + CH(c, d, e) + sm_K256[18] + auiW[18]`
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L180) **binary_expression** `f + SIG1(c)`
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L180) **binary_expression** `f + SIG1(c) + CH(c, d, e)`
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L180) **binary_expression** `f + SIG1(c) + CH(c, d, e) + sm_K256[18]`
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L180) **binary_expression** `f + SIG1(c) + CH(c, d, e) + sm_K256[18] + auiW[18]`
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L180) **binary_expression** `t + SIG0(g)`
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L180) **binary_expression** `t + SIG0(g) + MAJ(g, h, a)`
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L180) **call_expression** `CH(c, d, e)`
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L180) **call_expression** `MAJ(g, h, a)`
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L180) **call_expression** `SIG0(g)`
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L180) **call_expression** `SIG1(c)`
+- [L181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L181) **assignment_expression** `a += t`
+- [L181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L181) **assignment_expression** `e = t + SIG0(f) + MAJ(f, g, h)`
+- [L181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L181) **assignment_expression** `t = e + SIG1(b) + CH(b, c, d) + sm_K256[19] + auiW[19]`
+- [L181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L181) **binary_expression** `e + SIG1(b)`
+- [L181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L181) **binary_expression** `e + SIG1(b) + CH(b, c, d)`
+- [L181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L181) **binary_expression** `e + SIG1(b) + CH(b, c, d) + sm_K256[19]`
+- [L181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L181) **binary_expression** `e + SIG1(b) + CH(b, c, d) + sm_K256[19] + auiW[19]`
+- [L181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L181) **binary_expression** `t + SIG0(f)`
+- [L181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L181) **binary_expression** `t + SIG0(f) + MAJ(f, g, h)`
+- [L181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L181) **call_expression** `CH(b, c, d)`
+- [L181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L181) **call_expression** `MAJ(f, g, h)`
+- [L181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L181) **call_expression** `SIG0(f)`
+- [L181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L181) **call_expression** `SIG1(b)`
+- [L182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L182) **assignment_expression** `d = t + SIG0(e) + MAJ(e, f, g)`
+- [L182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L182) **assignment_expression** `h += t`
+- [L182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L182) **assignment_expression** `t = d + SIG1(a) + CH(a, b, c) + sm_K256[20] + auiW[20]`
+- [L182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L182) **binary_expression** `d + SIG1(a)`
+- [L182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L182) **binary_expression** `d + SIG1(a) + CH(a, b, c)`
+- [L182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L182) **binary_expression** `d + SIG1(a) + CH(a, b, c) + sm_K256[20]`
+- [L182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L182) **binary_expression** `d + SIG1(a) + CH(a, b, c) + sm_K256[20] + auiW[20]`
+- [L182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L182) **binary_expression** `t + SIG0(e)`
+- [L182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L182) **binary_expression** `t + SIG0(e) + MAJ(e, f, g)`
+- [L182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L182) **call_expression** `CH(a, b, c)`
+- [L182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L182) **call_expression** `MAJ(e, f, g)`
+- [L182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L182) **call_expression** `SIG0(e)`
+- [L182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L182) **call_expression** `SIG1(a)`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L183) **assignment_expression** `c = t + SIG0(d) + MAJ(d, e, f)`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L183) **assignment_expression** `g += t`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L183) **assignment_expression** `t = c + SIG1(h) + CH(h, a, b) + sm_K256[21] + auiW[21]`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L183) **binary_expression** `c + SIG1(h)`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L183) **binary_expression** `c + SIG1(h) + CH(h, a, b)`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L183) **binary_expression** `c + SIG1(h) + CH(h, a, b) + sm_K256[21]`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L183) **binary_expression** `c + SIG1(h) + CH(h, a, b) + sm_K256[21] + auiW[21]`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L183) **binary_expression** `t + SIG0(d)`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L183) **binary_expression** `t + SIG0(d) + MAJ(d, e, f)`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L183) **call_expression** `CH(h, a, b)`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L183) **call_expression** `MAJ(d, e, f)`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L183) **call_expression** `SIG0(d)`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L183) **call_expression** `SIG1(h)`
+- [L184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L184) **assignment_expression** `b = t + SIG0(c) + MAJ(c, d, e)`
+- [L184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L184) **assignment_expression** `f += t`
+- [L184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L184) **assignment_expression** `t = b + SIG1(g) + CH(g, h, a) + sm_K256[22] + auiW[22]`
+- [L184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L184) **binary_expression** `b + SIG1(g)`
+- [L184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L184) **binary_expression** `b + SIG1(g) + CH(g, h, a)`
+- [L184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L184) **binary_expression** `b + SIG1(g) + CH(g, h, a) + sm_K256[22]`
+- [L184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L184) **binary_expression** `b + SIG1(g) + CH(g, h, a) + sm_K256[22] + auiW[22]`
+- [L184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L184) **binary_expression** `t + SIG0(c)`
+- [L184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L184) **binary_expression** `t + SIG0(c) + MAJ(c, d, e)`
+- [L184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L184) **call_expression** `CH(g, h, a)`
+- [L184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L184) **call_expression** `MAJ(c, d, e)`
+- [L184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L184) **call_expression** `SIG0(c)`
+- [L184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L184) **call_expression** `SIG1(g)`
+- [L185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L185) **assignment_expression** `a = t + SIG0(b) + MAJ(b, c, d)`
+- [L185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L185) **assignment_expression** `e += t`
+- [L185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L185) **assignment_expression** `t = a + SIG1(f) + CH(f, g, h) + sm_K256[23] + auiW[23]`
+- [L185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L185) **binary_expression** `a + SIG1(f)`
+- [L185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L185) **binary_expression** `a + SIG1(f) + CH(f, g, h)`
+- [L185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L185) **binary_expression** `a + SIG1(f) + CH(f, g, h) + sm_K256[23]`
+- [L185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L185) **binary_expression** `a + SIG1(f) + CH(f, g, h) + sm_K256[23] + auiW[23]`
+- [L185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L185) **binary_expression** `t + SIG0(b)`
+- [L185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L185) **binary_expression** `t + SIG0(b) + MAJ(b, c, d)`
+- [L185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L185) **call_expression** `CH(f, g, h)`
+- [L185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L185) **call_expression** `MAJ(b, c, d)`
+- [L185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L185) **call_expression** `SIG0(b)`
+- [L185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L185) **call_expression** `SIG1(f)`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L187) **assignment_expression** `d += t`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L187) **assignment_expression** `h = t + SIG0(a) + MAJ(a, b, c)`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L187) **assignment_expression** `t = h + SIG1(e) + CH(e, f, g) + sm_K256[24] + auiW[24]`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L187) **binary_expression** `h + SIG1(e)`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L187) **binary_expression** `h + SIG1(e) + CH(e, f, g)`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L187) **binary_expression** `h + SIG1(e) + CH(e, f, g) + sm_K256[24]`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L187) **binary_expression** `h + SIG1(e) + CH(e, f, g) + sm_K256[24] + auiW[24]`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L187) **binary_expression** `t + SIG0(a)`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L187) **binary_expression** `t + SIG0(a) + MAJ(a, b, c)`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L187) **call_expression** `CH(e, f, g)`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L187) **call_expression** `MAJ(a, b, c)`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L187) **call_expression** `SIG0(a)`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L187) **call_expression** `SIG1(e)`
+- [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L188) **assignment_expression** `c += t`
+- [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L188) **assignment_expression** `g = t + SIG0(h) + MAJ(h, a, b)`
+- [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L188) **assignment_expression** `t = g + SIG1(d) + CH(d, e, f) + sm_K256[25] + auiW[25]`
+- [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L188) **binary_expression** `g + SIG1(d)`
+- [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L188) **binary_expression** `g + SIG1(d) + CH(d, e, f)`
+- [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L188) **binary_expression** `g + SIG1(d) + CH(d, e, f) + sm_K256[25]`
+- [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L188) **binary_expression** `g + SIG1(d) + CH(d, e, f) + sm_K256[25] + auiW[25]`
+- [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L188) **binary_expression** `t + SIG0(h)`
+- [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L188) **binary_expression** `t + SIG0(h) + MAJ(h, a, b)`
+- [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L188) **call_expression** `CH(d, e, f)`
+- [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L188) **call_expression** `MAJ(h, a, b)`
+- [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L188) **call_expression** `SIG0(h)`
+- [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L188) **call_expression** `SIG1(d)`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L189) **assignment_expression** `b += t`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L189) **assignment_expression** `f = t + SIG0(g) + MAJ(g, h, a)`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L189) **assignment_expression** `t = f + SIG1(c) + CH(c, d, e) + sm_K256[26] + auiW[26]`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L189) **binary_expression** `f + SIG1(c)`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L189) **binary_expression** `f + SIG1(c) + CH(c, d, e)`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L189) **binary_expression** `f + SIG1(c) + CH(c, d, e) + sm_K256[26]`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L189) **binary_expression** `f + SIG1(c) + CH(c, d, e) + sm_K256[26] + auiW[26]`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L189) **binary_expression** `t + SIG0(g)`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L189) **binary_expression** `t + SIG0(g) + MAJ(g, h, a)`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L189) **call_expression** `CH(c, d, e)`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L189) **call_expression** `MAJ(g, h, a)`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L189) **call_expression** `SIG0(g)`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L189) **call_expression** `SIG1(c)`
+- [L190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L190) **assignment_expression** `a += t`
+- [L190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L190) **assignment_expression** `e = t + SIG0(f) + MAJ(f, g, h)`
+- [L190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L190) **assignment_expression** `t = e + SIG1(b) + CH(b, c, d) + sm_K256[27] + auiW[27]`
+- [L190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L190) **binary_expression** `e + SIG1(b)`
+- [L190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L190) **binary_expression** `e + SIG1(b) + CH(b, c, d)`
+- [L190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L190) **binary_expression** `e + SIG1(b) + CH(b, c, d) + sm_K256[27]`
+- [L190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L190) **binary_expression** `e + SIG1(b) + CH(b, c, d) + sm_K256[27] + auiW[27]`
+- [L190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L190) **binary_expression** `t + SIG0(f)`
+- [L190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L190) **binary_expression** `t + SIG0(f) + MAJ(f, g, h)`
+- [L190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L190) **call_expression** `CH(b, c, d)`
+- [L190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L190) **call_expression** `MAJ(f, g, h)`
+- [L190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L190) **call_expression** `SIG0(f)`
+- [L190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L190) **call_expression** `SIG1(b)`
+- [L191](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L191) **assignment_expression** `d = t + SIG0(e) + MAJ(e, f, g)`
+- [L191](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L191) **assignment_expression** `h += t`
+- [L191](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L191) **assignment_expression** `t = d + SIG1(a) + CH(a, b, c) + sm_K256[28] + auiW[28]`
+- [L191](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L191) **binary_expression** `d + SIG1(a)`
+- [L191](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L191) **binary_expression** `d + SIG1(a) + CH(a, b, c)`
+- [L191](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L191) **binary_expression** `d + SIG1(a) + CH(a, b, c) + sm_K256[28]`
+- [L191](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L191) **binary_expression** `d + SIG1(a) + CH(a, b, c) + sm_K256[28] + auiW[28]`
+- [L191](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L191) **binary_expression** `t + SIG0(e)`
+- [L191](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L191) **binary_expression** `t + SIG0(e) + MAJ(e, f, g)`
+- [L191](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L191) **call_expression** `CH(a, b, c)`
+- [L191](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L191) **call_expression** `MAJ(e, f, g)`
+- [L191](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L191) **call_expression** `SIG0(e)`
+- [L191](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L191) **call_expression** `SIG1(a)`
+- [L192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L192) **assignment_expression** `c = t + SIG0(d) + MAJ(d, e, f)`
+- [L192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L192) **assignment_expression** `g += t`
+- [L192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L192) **assignment_expression** `t = c + SIG1(h) + CH(h, a, b) + sm_K256[29] + auiW[29]`
+- [L192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L192) **binary_expression** `c + SIG1(h)`
+- [L192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L192) **binary_expression** `c + SIG1(h) + CH(h, a, b)`
+- [L192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L192) **binary_expression** `c + SIG1(h) + CH(h, a, b) + sm_K256[29]`
+- [L192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L192) **binary_expression** `c + SIG1(h) + CH(h, a, b) + sm_K256[29] + auiW[29]`
+- [L192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L192) **binary_expression** `t + SIG0(d)`
+- [L192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L192) **binary_expression** `t + SIG0(d) + MAJ(d, e, f)`
+- [L192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L192) **call_expression** `CH(h, a, b)`
+- [L192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L192) **call_expression** `MAJ(d, e, f)`
+- [L192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L192) **call_expression** `SIG0(d)`
+- [L192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L192) **call_expression** `SIG1(h)`
+- [L193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L193) **assignment_expression** `b = t + SIG0(c) + MAJ(c, d, e)`
+- [L193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L193) **assignment_expression** `f += t`
+- [L193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L193) **assignment_expression** `t = b + SIG1(g) + CH(g, h, a) + sm_K256[30] + auiW[30]`
+- [L193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L193) **binary_expression** `b + SIG1(g)`
+- [L193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L193) **binary_expression** `b + SIG1(g) + CH(g, h, a)`
+- [L193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L193) **binary_expression** `b + SIG1(g) + CH(g, h, a) + sm_K256[30]`
+- [L193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L193) **binary_expression** `b + SIG1(g) + CH(g, h, a) + sm_K256[30] + auiW[30]`
+- [L193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L193) **binary_expression** `t + SIG0(c)`
+- [L193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L193) **binary_expression** `t + SIG0(c) + MAJ(c, d, e)`
+- [L193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L193) **call_expression** `CH(g, h, a)`
+- [L193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L193) **call_expression** `MAJ(c, d, e)`
+- [L193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L193) **call_expression** `SIG0(c)`
+- [L193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L193) **call_expression** `SIG1(g)`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L194) **assignment_expression** `a = t + SIG0(b) + MAJ(b, c, d)`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L194) **assignment_expression** `e += t`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L194) **assignment_expression** `t = a + SIG1(f) + CH(f, g, h) + sm_K256[31] + auiW[31]`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L194) **binary_expression** `a + SIG1(f)`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L194) **binary_expression** `a + SIG1(f) + CH(f, g, h)`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L194) **binary_expression** `a + SIG1(f) + CH(f, g, h) + sm_K256[31]`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L194) **binary_expression** `a + SIG1(f) + CH(f, g, h) + sm_K256[31] + auiW[31]`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L194) **binary_expression** `t + SIG0(b)`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L194) **binary_expression** `t + SIG0(b) + MAJ(b, c, d)`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L194) **call_expression** `CH(f, g, h)`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L194) **call_expression** `MAJ(b, c, d)`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L194) **call_expression** `SIG0(b)`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L194) **call_expression** `SIG1(f)`
+- [L196](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L196) **assignment_expression** `d += t`
+- [L196](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L196) **assignment_expression** `h = t + SIG0(a) + MAJ(a, b, c)`
+- [L196](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L196) **assignment_expression** `t = h + SIG1(e) + CH(e, f, g) + sm_K256[32] + auiW[32]`
+- [L196](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L196) **binary_expression** `h + SIG1(e)`
+- [L196](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L196) **binary_expression** `h + SIG1(e) + CH(e, f, g)`
+- [L196](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L196) **binary_expression** `h + SIG1(e) + CH(e, f, g) + sm_K256[32]`
+- [L196](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L196) **binary_expression** `h + SIG1(e) + CH(e, f, g) + sm_K256[32] + auiW[32]`
+- [L196](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L196) **binary_expression** `t + SIG0(a)`
+- [L196](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L196) **binary_expression** `t + SIG0(a) + MAJ(a, b, c)`
+- [L196](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L196) **call_expression** `CH(e, f, g)`
+- [L196](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L196) **call_expression** `MAJ(a, b, c)`
+- [L196](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L196) **call_expression** `SIG0(a)`
+- [L196](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L196) **call_expression** `SIG1(e)`
+- [L197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L197) **assignment_expression** `c += t`
+- [L197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L197) **assignment_expression** `g = t + SIG0(h) + MAJ(h, a, b)`
+- [L197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L197) **assignment_expression** `t = g + SIG1(d) + CH(d, e, f) + sm_K256[33] + auiW[33]`
+- [L197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L197) **binary_expression** `g + SIG1(d)`
+- [L197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L197) **binary_expression** `g + SIG1(d) + CH(d, e, f)`
+- [L197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L197) **binary_expression** `g + SIG1(d) + CH(d, e, f) + sm_K256[33]`
+- [L197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L197) **binary_expression** `g + SIG1(d) + CH(d, e, f) + sm_K256[33] + auiW[33]`
+- [L197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L197) **binary_expression** `t + SIG0(h)`
+- [L197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L197) **binary_expression** `t + SIG0(h) + MAJ(h, a, b)`
+- [L197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L197) **call_expression** `CH(d, e, f)`
+- [L197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L197) **call_expression** `MAJ(h, a, b)`
+- [L197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L197) **call_expression** `SIG0(h)`
+- [L197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L197) **call_expression** `SIG1(d)`
+- [L198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L198) **assignment_expression** `b += t`
+- [L198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L198) **assignment_expression** `f = t + SIG0(g) + MAJ(g, h, a)`
+- [L198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L198) **assignment_expression** `t = f + SIG1(c) + CH(c, d, e) + sm_K256[34] + auiW[34]`
+- [L198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L198) **binary_expression** `f + SIG1(c)`
+- [L198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L198) **binary_expression** `f + SIG1(c) + CH(c, d, e)`
+- [L198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L198) **binary_expression** `f + SIG1(c) + CH(c, d, e) + sm_K256[34]`
+- [L198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L198) **binary_expression** `f + SIG1(c) + CH(c, d, e) + sm_K256[34] + auiW[34]`
+- [L198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L198) **binary_expression** `t + SIG0(g)`
+- [L198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L198) **binary_expression** `t + SIG0(g) + MAJ(g, h, a)`
+- [L198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L198) **call_expression** `CH(c, d, e)`
+- [L198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L198) **call_expression** `MAJ(g, h, a)`
+- [L198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L198) **call_expression** `SIG0(g)`
+- [L198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L198) **call_expression** `SIG1(c)`
+- [L199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L199) **assignment_expression** `a += t`
+- [L199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L199) **assignment_expression** `e = t + SIG0(f) + MAJ(f, g, h)`
+- [L199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L199) **assignment_expression** `t = e + SIG1(b) + CH(b, c, d) + sm_K256[35] + auiW[35]`
+- [L199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L199) **binary_expression** `e + SIG1(b)`
+- [L199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L199) **binary_expression** `e + SIG1(b) + CH(b, c, d)`
+- [L199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L199) **binary_expression** `e + SIG1(b) + CH(b, c, d) + sm_K256[35]`
+- [L199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L199) **binary_expression** `e + SIG1(b) + CH(b, c, d) + sm_K256[35] + auiW[35]`
+- [L199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L199) **binary_expression** `t + SIG0(f)`
+- [L199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L199) **binary_expression** `t + SIG0(f) + MAJ(f, g, h)`
+- [L199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L199) **call_expression** `CH(b, c, d)`
+- [L199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L199) **call_expression** `MAJ(f, g, h)`
+- [L199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L199) **call_expression** `SIG0(f)`
+- [L199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L199) **call_expression** `SIG1(b)`
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L200) **assignment_expression** `d = t + SIG0(e) + MAJ(e, f, g)`
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L200) **assignment_expression** `h += t`
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L200) **assignment_expression** `t = d + SIG1(a) + CH(a, b, c) + sm_K256[36] + auiW[36]`
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L200) **binary_expression** `d + SIG1(a)`
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L200) **binary_expression** `d + SIG1(a) + CH(a, b, c)`
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L200) **binary_expression** `d + SIG1(a) + CH(a, b, c) + sm_K256[36]`
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L200) **binary_expression** `d + SIG1(a) + CH(a, b, c) + sm_K256[36] + auiW[36]`
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L200) **binary_expression** `t + SIG0(e)`
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L200) **binary_expression** `t + SIG0(e) + MAJ(e, f, g)`
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L200) **call_expression** `CH(a, b, c)`
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L200) **call_expression** `MAJ(e, f, g)`
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L200) **call_expression** `SIG0(e)`
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L200) **call_expression** `SIG1(a)`
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L201) **assignment_expression** `c = t + SIG0(d) + MAJ(d, e, f)`
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L201) **assignment_expression** `g += t`
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L201) **assignment_expression** `t = c + SIG1(h) + CH(h, a, b) + sm_K256[37] + auiW[37]`
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L201) **binary_expression** `c + SIG1(h)`
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L201) **binary_expression** `c + SIG1(h) + CH(h, a, b)`
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L201) **binary_expression** `c + SIG1(h) + CH(h, a, b) + sm_K256[37]`
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L201) **binary_expression** `c + SIG1(h) + CH(h, a, b) + sm_K256[37] + auiW[37]`
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L201) **binary_expression** `t + SIG0(d)`
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L201) **binary_expression** `t + SIG0(d) + MAJ(d, e, f)`
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L201) **call_expression** `CH(h, a, b)`
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L201) **call_expression** `MAJ(d, e, f)`
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L201) **call_expression** `SIG0(d)`
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L201) **call_expression** `SIG1(h)`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L202) **assignment_expression** `b = t + SIG0(c) + MAJ(c, d, e)`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L202) **assignment_expression** `f += t`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L202) **assignment_expression** `t = b + SIG1(g) + CH(g, h, a) + sm_K256[38] + auiW[38]`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L202) **binary_expression** `b + SIG1(g)`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L202) **binary_expression** `b + SIG1(g) + CH(g, h, a)`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L202) **binary_expression** `b + SIG1(g) + CH(g, h, a) + sm_K256[38]`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L202) **binary_expression** `b + SIG1(g) + CH(g, h, a) + sm_K256[38] + auiW[38]`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L202) **binary_expression** `t + SIG0(c)`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L202) **binary_expression** `t + SIG0(c) + MAJ(c, d, e)`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L202) **call_expression** `CH(g, h, a)`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L202) **call_expression** `MAJ(c, d, e)`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L202) **call_expression** `SIG0(c)`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L202) **call_expression** `SIG1(g)`
+- [L203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L203) **assignment_expression** `a = t + SIG0(b) + MAJ(b, c, d)`
+- [L203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L203) **assignment_expression** `e += t`
+- [L203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L203) **assignment_expression** `t = a + SIG1(f) + CH(f, g, h) + sm_K256[39] + auiW[39]`
+- [L203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L203) **binary_expression** `a + SIG1(f)`
+- [L203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L203) **binary_expression** `a + SIG1(f) + CH(f, g, h)`
+- [L203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L203) **binary_expression** `a + SIG1(f) + CH(f, g, h) + sm_K256[39]`
+- [L203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L203) **binary_expression** `a + SIG1(f) + CH(f, g, h) + sm_K256[39] + auiW[39]`
+- [L203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L203) **binary_expression** `t + SIG0(b)`
+- [L203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L203) **binary_expression** `t + SIG0(b) + MAJ(b, c, d)`
+- [L203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L203) **call_expression** `CH(f, g, h)`
+- [L203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L203) **call_expression** `MAJ(b, c, d)`
+- [L203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L203) **call_expression** `SIG0(b)`
+- [L203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L203) **call_expression** `SIG1(f)`
+- [L205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L205) **assignment_expression** `d += t`
+- [L205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L205) **assignment_expression** `h = t + SIG0(a) + MAJ(a, b, c)`
+- [L205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L205) **assignment_expression** `t = h + SIG1(e) + CH(e, f, g) + sm_K256[40] + auiW[40]`
+- [L205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L205) **binary_expression** `h + SIG1(e)`
+- [L205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L205) **binary_expression** `h + SIG1(e) + CH(e, f, g)`
+- [L205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L205) **binary_expression** `h + SIG1(e) + CH(e, f, g) + sm_K256[40]`
+- [L205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L205) **binary_expression** `h + SIG1(e) + CH(e, f, g) + sm_K256[40] + auiW[40]`
+- [L205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L205) **binary_expression** `t + SIG0(a)`
+- [L205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L205) **binary_expression** `t + SIG0(a) + MAJ(a, b, c)`
+- [L205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L205) **call_expression** `CH(e, f, g)`
+- [L205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L205) **call_expression** `MAJ(a, b, c)`
+- [L205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L205) **call_expression** `SIG0(a)`
+- [L205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L205) **call_expression** `SIG1(e)`
+- [L206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L206) **assignment_expression** `c += t`
+- [L206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L206) **assignment_expression** `g = t + SIG0(h) + MAJ(h, a, b)`
+- [L206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L206) **assignment_expression** `t = g + SIG1(d) + CH(d, e, f) + sm_K256[41] + auiW[41]`
+- [L206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L206) **binary_expression** `g + SIG1(d)`
+- [L206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L206) **binary_expression** `g + SIG1(d) + CH(d, e, f)`
+- [L206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L206) **binary_expression** `g + SIG1(d) + CH(d, e, f) + sm_K256[41]`
+- [L206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L206) **binary_expression** `g + SIG1(d) + CH(d, e, f) + sm_K256[41] + auiW[41]`
+- [L206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L206) **binary_expression** `t + SIG0(h)`
+- [L206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L206) **binary_expression** `t + SIG0(h) + MAJ(h, a, b)`
+- [L206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L206) **call_expression** `CH(d, e, f)`
+- [L206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L206) **call_expression** `MAJ(h, a, b)`
+- [L206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L206) **call_expression** `SIG0(h)`
+- [L206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L206) **call_expression** `SIG1(d)`
+- [L207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L207) **assignment_expression** `b += t`
+- [L207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L207) **assignment_expression** `f = t + SIG0(g) + MAJ(g, h, a)`
+- [L207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L207) **assignment_expression** `t = f + SIG1(c) + CH(c, d, e) + sm_K256[42] + auiW[42]`
+- [L207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L207) **binary_expression** `f + SIG1(c)`
+- [L207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L207) **binary_expression** `f + SIG1(c) + CH(c, d, e)`
+- [L207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L207) **binary_expression** `f + SIG1(c) + CH(c, d, e) + sm_K256[42]`
+- [L207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L207) **binary_expression** `f + SIG1(c) + CH(c, d, e) + sm_K256[42] + auiW[42]`
+- [L207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L207) **binary_expression** `t + SIG0(g)`
+- [L207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L207) **binary_expression** `t + SIG0(g) + MAJ(g, h, a)`
+- [L207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L207) **call_expression** `CH(c, d, e)`
+- [L207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L207) **call_expression** `MAJ(g, h, a)`
+- [L207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L207) **call_expression** `SIG0(g)`
+- [L207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L207) **call_expression** `SIG1(c)`
+- [L208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L208) **assignment_expression** `a += t`
+- [L208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L208) **assignment_expression** `e = t + SIG0(f) + MAJ(f, g, h)`
+- [L208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L208) **assignment_expression** `t = e + SIG1(b) + CH(b, c, d) + sm_K256[43] + auiW[43]`
+- [L208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L208) **binary_expression** `e + SIG1(b)`
+- [L208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L208) **binary_expression** `e + SIG1(b) + CH(b, c, d)`
+- [L208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L208) **binary_expression** `e + SIG1(b) + CH(b, c, d) + sm_K256[43]`
+- [L208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L208) **binary_expression** `e + SIG1(b) + CH(b, c, d) + sm_K256[43] + auiW[43]`
+- [L208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L208) **binary_expression** `t + SIG0(f)`
+- [L208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L208) **binary_expression** `t + SIG0(f) + MAJ(f, g, h)`
+- [L208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L208) **call_expression** `CH(b, c, d)`
+- [L208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L208) **call_expression** `MAJ(f, g, h)`
+- [L208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L208) **call_expression** `SIG0(f)`
+- [L208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L208) **call_expression** `SIG1(b)`
+- [L209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L209) **assignment_expression** `d = t + SIG0(e) + MAJ(e, f, g)`
+- [L209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L209) **assignment_expression** `h += t`
+- [L209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L209) **assignment_expression** `t = d + SIG1(a) + CH(a, b, c) + sm_K256[44] + auiW[44]`
+- [L209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L209) **binary_expression** `d + SIG1(a)`
+- [L209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L209) **binary_expression** `d + SIG1(a) + CH(a, b, c)`
+- [L209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L209) **binary_expression** `d + SIG1(a) + CH(a, b, c) + sm_K256[44]`
+- [L209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L209) **binary_expression** `d + SIG1(a) + CH(a, b, c) + sm_K256[44] + auiW[44]`
+- [L209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L209) **binary_expression** `t + SIG0(e)`
+- [L209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L209) **binary_expression** `t + SIG0(e) + MAJ(e, f, g)`
+- [L209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L209) **call_expression** `CH(a, b, c)`
+- [L209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L209) **call_expression** `MAJ(e, f, g)`
+- [L209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L209) **call_expression** `SIG0(e)`
+- [L209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L209) **call_expression** `SIG1(a)`
+- [L210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L210) **assignment_expression** `c = t + SIG0(d) + MAJ(d, e, f)`
+- [L210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L210) **assignment_expression** `g += t`
+- [L210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L210) **assignment_expression** `t = c + SIG1(h) + CH(h, a, b) + sm_K256[45] + auiW[45]`
+- [L210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L210) **binary_expression** `c + SIG1(h)`
+- [L210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L210) **binary_expression** `c + SIG1(h) + CH(h, a, b)`
+- [L210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L210) **binary_expression** `c + SIG1(h) + CH(h, a, b) + sm_K256[45]`
+- [L210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L210) **binary_expression** `c + SIG1(h) + CH(h, a, b) + sm_K256[45] + auiW[45]`
+- [L210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L210) **binary_expression** `t + SIG0(d)`
+- [L210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L210) **binary_expression** `t + SIG0(d) + MAJ(d, e, f)`
+- [L210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L210) **call_expression** `CH(h, a, b)`
+- [L210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L210) **call_expression** `MAJ(d, e, f)`
+- [L210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L210) **call_expression** `SIG0(d)`
+- [L210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L210) **call_expression** `SIG1(h)`
+- [L211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L211) **assignment_expression** `b = t + SIG0(c) + MAJ(c, d, e)`
+- [L211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L211) **assignment_expression** `f += t`
+- [L211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L211) **assignment_expression** `t = b + SIG1(g) + CH(g, h, a) + sm_K256[46] + auiW[46]`
+- [L211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L211) **binary_expression** `b + SIG1(g)`
+- [L211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L211) **binary_expression** `b + SIG1(g) + CH(g, h, a)`
+- [L211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L211) **binary_expression** `b + SIG1(g) + CH(g, h, a) + sm_K256[46]`
+- [L211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L211) **binary_expression** `b + SIG1(g) + CH(g, h, a) + sm_K256[46] + auiW[46]`
+- [L211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L211) **binary_expression** `t + SIG0(c)`
+- [L211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L211) **binary_expression** `t + SIG0(c) + MAJ(c, d, e)`
+- [L211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L211) **call_expression** `CH(g, h, a)`
+- [L211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L211) **call_expression** `MAJ(c, d, e)`
+- [L211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L211) **call_expression** `SIG0(c)`
+- [L211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L211) **call_expression** `SIG1(g)`
+- [L212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L212) **assignment_expression** `a = t + SIG0(b) + MAJ(b, c, d)`
+- [L212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L212) **assignment_expression** `e += t`
+- [L212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L212) **assignment_expression** `t = a + SIG1(f) + CH(f, g, h) + sm_K256[47] + auiW[47]`
+- [L212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L212) **binary_expression** `a + SIG1(f)`
+- [L212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L212) **binary_expression** `a + SIG1(f) + CH(f, g, h)`
+- [L212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L212) **binary_expression** `a + SIG1(f) + CH(f, g, h) + sm_K256[47]`
+- [L212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L212) **binary_expression** `a + SIG1(f) + CH(f, g, h) + sm_K256[47] + auiW[47]`
+- [L212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L212) **binary_expression** `t + SIG0(b)`
+- [L212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L212) **binary_expression** `t + SIG0(b) + MAJ(b, c, d)`
+- [L212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L212) **call_expression** `CH(f, g, h)`
+- [L212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L212) **call_expression** `MAJ(b, c, d)`
+- [L212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L212) **call_expression** `SIG0(b)`
+- [L212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L212) **call_expression** `SIG1(f)`
+- [L214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L214) **assignment_expression** `d += t`
+- [L214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L214) **assignment_expression** `h = t + SIG0(a) + MAJ(a, b, c)`
+- [L214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L214) **assignment_expression** `t = h + SIG1(e) + CH(e, f, g) + sm_K256[48] + auiW[48]`
+- [L214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L214) **binary_expression** `h + SIG1(e)`
+- [L214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L214) **binary_expression** `h + SIG1(e) + CH(e, f, g)`
+- [L214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L214) **binary_expression** `h + SIG1(e) + CH(e, f, g) + sm_K256[48]`
+- [L214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L214) **binary_expression** `h + SIG1(e) + CH(e, f, g) + sm_K256[48] + auiW[48]`
+- [L214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L214) **binary_expression** `t + SIG0(a)`
+- [L214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L214) **binary_expression** `t + SIG0(a) + MAJ(a, b, c)`
+- [L214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L214) **call_expression** `CH(e, f, g)`
+- [L214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L214) **call_expression** `MAJ(a, b, c)`
+- [L214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L214) **call_expression** `SIG0(a)`
+- [L214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L214) **call_expression** `SIG1(e)`
+- [L215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L215) **assignment_expression** `c += t`
+- [L215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L215) **assignment_expression** `g = t + SIG0(h) + MAJ(h, a, b)`
+- [L215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L215) **assignment_expression** `t = g + SIG1(d) + CH(d, e, f) + sm_K256[49] + auiW[49]`
+- [L215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L215) **binary_expression** `g + SIG1(d)`
+- [L215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L215) **binary_expression** `g + SIG1(d) + CH(d, e, f)`
+- [L215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L215) **binary_expression** `g + SIG1(d) + CH(d, e, f) + sm_K256[49]`
+- [L215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L215) **binary_expression** `g + SIG1(d) + CH(d, e, f) + sm_K256[49] + auiW[49]`
+- [L215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L215) **binary_expression** `t + SIG0(h)`
+- [L215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L215) **binary_expression** `t + SIG0(h) + MAJ(h, a, b)`
+- [L215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L215) **call_expression** `CH(d, e, f)`
+- [L215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L215) **call_expression** `MAJ(h, a, b)`
+- [L215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L215) **call_expression** `SIG0(h)`
+- [L215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L215) **call_expression** `SIG1(d)`
+- [L216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L216) **assignment_expression** `b += t`
+- [L216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L216) **assignment_expression** `f = t + SIG0(g) + MAJ(g, h, a)`
+- [L216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L216) **assignment_expression** `t = f + SIG1(c) + CH(c, d, e) + sm_K256[50] + auiW[50]`
+- [L216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L216) **binary_expression** `f + SIG1(c)`
+- [L216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L216) **binary_expression** `f + SIG1(c) + CH(c, d, e)`
+- [L216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L216) **binary_expression** `f + SIG1(c) + CH(c, d, e) + sm_K256[50]`
+- [L216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L216) **binary_expression** `f + SIG1(c) + CH(c, d, e) + sm_K256[50] + auiW[50]`
+- [L216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L216) **binary_expression** `t + SIG0(g)`
+- [L216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L216) **binary_expression** `t + SIG0(g) + MAJ(g, h, a)`
+- [L216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L216) **call_expression** `CH(c, d, e)`
+- [L216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L216) **call_expression** `MAJ(g, h, a)`
+- [L216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L216) **call_expression** `SIG0(g)`
+- [L216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L216) **call_expression** `SIG1(c)`
+- [L217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L217) **assignment_expression** `a += t`
+- [L217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L217) **assignment_expression** `e = t + SIG0(f) + MAJ(f, g, h)`
+- [L217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L217) **assignment_expression** `t = e + SIG1(b) + CH(b, c, d) + sm_K256[51] + auiW[51]`
+- [L217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L217) **binary_expression** `e + SIG1(b)`
+- [L217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L217) **binary_expression** `e + SIG1(b) + CH(b, c, d)`
+- [L217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L217) **binary_expression** `e + SIG1(b) + CH(b, c, d) + sm_K256[51]`
+- [L217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L217) **binary_expression** `e + SIG1(b) + CH(b, c, d) + sm_K256[51] + auiW[51]`
+- [L217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L217) **binary_expression** `t + SIG0(f)`
+- [L217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L217) **binary_expression** `t + SIG0(f) + MAJ(f, g, h)`
+- [L217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L217) **call_expression** `CH(b, c, d)`
+- [L217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L217) **call_expression** `MAJ(f, g, h)`
+- [L217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L217) **call_expression** `SIG0(f)`
+- [L217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L217) **call_expression** `SIG1(b)`
+- [L218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L218) **assignment_expression** `d = t + SIG0(e) + MAJ(e, f, g)`
+- [L218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L218) **assignment_expression** `h += t`
+- [L218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L218) **assignment_expression** `t = d + SIG1(a) + CH(a, b, c) + sm_K256[52] + auiW[52]`
+- [L218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L218) **binary_expression** `d + SIG1(a)`
+- [L218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L218) **binary_expression** `d + SIG1(a) + CH(a, b, c)`
+- [L218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L218) **binary_expression** `d + SIG1(a) + CH(a, b, c) + sm_K256[52]`
+- [L218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L218) **binary_expression** `d + SIG1(a) + CH(a, b, c) + sm_K256[52] + auiW[52]`
+- [L218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L218) **binary_expression** `t + SIG0(e)`
+- [L218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L218) **binary_expression** `t + SIG0(e) + MAJ(e, f, g)`
+- [L218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L218) **call_expression** `CH(a, b, c)`
+- [L218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L218) **call_expression** `MAJ(e, f, g)`
+- [L218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L218) **call_expression** `SIG0(e)`
+- [L218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L218) **call_expression** `SIG1(a)`
+- [L219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L219) **assignment_expression** `c = t + SIG0(d) + MAJ(d, e, f)`
+- [L219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L219) **assignment_expression** `g += t`
+- [L219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L219) **assignment_expression** `t = c + SIG1(h) + CH(h, a, b) + sm_K256[53] + auiW[53]`
+- [L219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L219) **binary_expression** `c + SIG1(h)`
+- [L219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L219) **binary_expression** `c + SIG1(h) + CH(h, a, b)`
+- [L219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L219) **binary_expression** `c + SIG1(h) + CH(h, a, b) + sm_K256[53]`
+- [L219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L219) **binary_expression** `c + SIG1(h) + CH(h, a, b) + sm_K256[53] + auiW[53]`
+- [L219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L219) **binary_expression** `t + SIG0(d)`
+- [L219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L219) **binary_expression** `t + SIG0(d) + MAJ(d, e, f)`
+- [L219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L219) **call_expression** `CH(h, a, b)`
+- [L219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L219) **call_expression** `MAJ(d, e, f)`
+- [L219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L219) **call_expression** `SIG0(d)`
+- [L219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L219) **call_expression** `SIG1(h)`
+- [L220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L220) **assignment_expression** `b = t + SIG0(c) + MAJ(c, d, e)`
+- [L220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L220) **assignment_expression** `f += t`
+- [L220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L220) **assignment_expression** `t = b + SIG1(g) + CH(g, h, a) + sm_K256[54] + auiW[54]`
+- [L220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L220) **binary_expression** `b + SIG1(g)`
+- [L220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L220) **binary_expression** `b + SIG1(g) + CH(g, h, a)`
+- [L220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L220) **binary_expression** `b + SIG1(g) + CH(g, h, a) + sm_K256[54]`
+- [L220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L220) **binary_expression** `b + SIG1(g) + CH(g, h, a) + sm_K256[54] + auiW[54]`
+- [L220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L220) **binary_expression** `t + SIG0(c)`
+- [L220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L220) **binary_expression** `t + SIG0(c) + MAJ(c, d, e)`
+- [L220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L220) **call_expression** `CH(g, h, a)`
+- [L220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L220) **call_expression** `MAJ(c, d, e)`
+- [L220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L220) **call_expression** `SIG0(c)`
+- [L220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L220) **call_expression** `SIG1(g)`
+- [L221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L221) **assignment_expression** `a = t + SIG0(b) + MAJ(b, c, d)`
+- [L221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L221) **assignment_expression** `e += t`
+- [L221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L221) **assignment_expression** `t = a + SIG1(f) + CH(f, g, h) + sm_K256[55] + auiW[55]`
+- [L221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L221) **binary_expression** `a + SIG1(f)`
+- [L221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L221) **binary_expression** `a + SIG1(f) + CH(f, g, h)`
+- [L221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L221) **binary_expression** `a + SIG1(f) + CH(f, g, h) + sm_K256[55]`
+- [L221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L221) **binary_expression** `a + SIG1(f) + CH(f, g, h) + sm_K256[55] + auiW[55]`
+- [L221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L221) **binary_expression** `t + SIG0(b)`
+- [L221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L221) **binary_expression** `t + SIG0(b) + MAJ(b, c, d)`
+- [L221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L221) **call_expression** `CH(f, g, h)`
+- [L221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L221) **call_expression** `MAJ(b, c, d)`
+- [L221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L221) **call_expression** `SIG0(b)`
+- [L221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L221) **call_expression** `SIG1(f)`
+- [L223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L223) **assignment_expression** `d += t`
+- [L223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L223) **assignment_expression** `h = t + SIG0(a) + MAJ(a, b, c)`
+- [L223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L223) **assignment_expression** `t = h + SIG1(e) + CH(e, f, g) + sm_K256[56] + auiW[56]`
+- [L223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L223) **binary_expression** `h + SIG1(e)`
+- [L223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L223) **binary_expression** `h + SIG1(e) + CH(e, f, g)`
+- [L223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L223) **binary_expression** `h + SIG1(e) + CH(e, f, g) + sm_K256[56]`
+- [L223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L223) **binary_expression** `h + SIG1(e) + CH(e, f, g) + sm_K256[56] + auiW[56]`
+- [L223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L223) **binary_expression** `t + SIG0(a)`
+- [L223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L223) **binary_expression** `t + SIG0(a) + MAJ(a, b, c)`
+- [L223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L223) **call_expression** `CH(e, f, g)`
+- [L223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L223) **call_expression** `MAJ(a, b, c)`
+- [L223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L223) **call_expression** `SIG0(a)`
+- [L223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L223) **call_expression** `SIG1(e)`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L224) **assignment_expression** `c += t`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L224) **assignment_expression** `g = t + SIG0(h) + MAJ(h, a, b)`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L224) **assignment_expression** `t = g + SIG1(d) + CH(d, e, f) + sm_K256[57] + auiW[57]`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L224) **binary_expression** `g + SIG1(d)`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L224) **binary_expression** `g + SIG1(d) + CH(d, e, f)`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L224) **binary_expression** `g + SIG1(d) + CH(d, e, f) + sm_K256[57]`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L224) **binary_expression** `g + SIG1(d) + CH(d, e, f) + sm_K256[57] + auiW[57]`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L224) **binary_expression** `t + SIG0(h)`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L224) **binary_expression** `t + SIG0(h) + MAJ(h, a, b)`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L224) **call_expression** `CH(d, e, f)`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L224) **call_expression** `MAJ(h, a, b)`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L224) **call_expression** `SIG0(h)`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L224) **call_expression** `SIG1(d)`
+- [L225](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/SHA.CPP#L225) **assignment_expression** `b += t`

@@ -1,0 +1,222 @@
+# RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h
+
+Source: [RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h)
+
+- Encoding: `utf-8-sig`; lines: 178
+- Parsed function definitions: 0; syntax errors: 0
+- Project membership: [RanSource/Lib_Client/Lib_Client.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/Lib_Client.vcxproj)
+- Purpose evidence: implementation signatures, declarations, control flow, exact static expressions and calls below; the [directory inventory](../../../../DIRECTORY_INDEX.md) supplies subsystem context.
+
+Generated static syntax evidence. Expressions retain casts, operators and numeric literals, with string/sensitive values redacted. A call/name link is a candidate, not an executed or compiler-resolved edge. Preprocessor alternatives may be inactive.
+
+## Types, fields, declarations, enumerators and macros
+- [L5–10](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L5-L10) **enum_specifier** `EMEVENT_MOVEMAP_FB`
+- [L7](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L7) **enumerator** `EMEVENT_MOVEMAP_FB_FAIL = 0`
+- [L8](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L8) **enumerator** `EMEVENT_MOVEMAP_FB_CONDITION = 1`
+- [L9](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L9) **enumerator** `EMEVENT_MOVEMAP_FB_OK = 2`
+- [L13–19](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L13-L19) **enum_specifier** `EMREQ_CHARINFO_FB`
+- [L15](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L15) **enumerator** `EMREQ_CHARINFO_FB_INVALID_TARGET = 0`
+- [L16](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L16) **enumerator** `EMREQ_CHARINFO_FB_TIMEDELAY = 1`
+- [L17](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L17) **enumerator** `EMREQ_CHARINFO_FB_WEARINFO = 2`
+- [L18](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L18) **enumerator** `EMREQ_CHARINFO_FB_OK = 3`
+- [L22–29](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L22-L29) **enum_specifier** `EMREQ_CHANGE_BIKE_COLOR_FB`
+- [L24](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L24) **enumerator** `EMREQ_CHANGE_BIKE_COLOR_FB_CHANGE_FAIL = 0`
+- [L25](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L25) **enumerator** `EMREQ_CHANGE_BIKE_COLOR_FB_INVALID_CARD = 1`
+- [L26](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L26) **enumerator** `EMREQ_CHANGE_BIKE_COLOR_FB_VEHICLE_INACTIVE = 2`
+- [L27](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L27) **enumerator** `EMREQ_CHANGE_BIKE_COLOR_FB_VEHICLE_NOT_BIKE = 3`
+- [L28](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L28) **enumerator** `EMREQ_CHANGE_BIKE_COLOR_FB_CHANGE_DONE = 4`
+- [L32–37](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L32-L37) **enum_specifier** `EMFB_CHANGE_SCALE`
+- [L34](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L34) **enumerator** `EMFB_CHANGE_SCALE_FAIL = 0`
+- [L35](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L35) **enumerator** `EMFB_CHANGE_SCALE_OK = 1`
+- [L36](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L36) **enumerator** `EMFB_CHANGE_SCALE_NOT_CARD = 2`
+- [L40–46](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L40-L46) **enum_specifier** `EMFB_ITEM_COLOR_CHANGE`
+- [L42](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L42) **enumerator** `EMFB_ITEM_COLOR_CHANGE_FAILED = 0`
+- [L43](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L43) **enumerator** `EMFB_ITEM_COLOR_CHANGE_NOT_CARD = 1`
+- [L44](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L44) **enumerator** `EMFB_ITEM_COLOR_CHANGE_SLOT_ERROR = 2`
+- [L45](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L45) **enumerator** `EMFB_ITEM_COLOR_CHANGE_DONE = 3`
+- [L49–59](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L49-L59) **enum_specifier** `EMFB_ITEM_WRAP`
+- [L51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L51) **enumerator** `EMFB_ITEM_WRAP_FAILED = 0`
+- [L52](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L52) **enumerator** `EMFB_ITEM_WRAP_TARGET_NOT_VALID = 1`
+- [L53](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L53) **enumerator** `EMFB_ITEM_WRAP_TARGET_HAVE_DISGUISE = 2`
+- [L54](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L54) **enumerator** `EMFB_ITEM_WRAP_HOLD_INVALID = 3`
+- [L55](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L55) **enumerator** `EMFB_ITEM_WRAP_HOLD_NOT_WRAPPER = 4`
+- [L56](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L56) **enumerator** `EMFB_ITEM_WRAP_HOLD_NOT_BOX = 5`
+- [L57](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L57) **enumerator** `EMFB_ITEM_WRAP_TARGET_NO_NEED = 6`
+- [L58](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L58) **enumerator** `EMFB_ITEM_WRAP_DONE = 7`
+- [L62–67](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L62-L67) **enum_specifier** `EMFB_ITEM_UNWRAP`
+- [L64](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L64) **enumerator** `EMFB_ITEM_UNWRAP_FAILED = 0`
+- [L65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L65) **enumerator** `EMFB_ITEM_UNWRAP_TARGET_NOT_VALID = 1`
+- [L66](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L66) **enumerator** `EMFB_ITEM_UNWRAP_DONE = 2`
+- [L70–80](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L70-L80) **enum_specifier** `EMFB_CHANGE_SCHOOL`
+- [L72](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L72) **enumerator** `EMFB_CHANGE_SCHOOL_FAILED = 0`
+- [L73](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L73) **enumerator** `EMFB_CHANGE_SCHOOL_NOT_CARD = 1`
+- [L74](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L74) **enumerator** `EMFB_CHANGE_SCHOOL_NOT_SELECTED = 2`
+- [L75](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L75) **enumerator** `EMFB_CHANGE_SCHOOL_REQ_CLEAN_QUEST = 3`
+- [L76](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L76) **enumerator** `EMFB_CHANGE_SCHOOL_REQ_CLEAN_GUILD = 4`
+- [L77](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L77) **enumerator** `EMFB_CHANGE_SCHOOL_REQ_MAX_LEVEL = 5`
+- [L78](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L78) **enumerator** `EMFB_CHANGE_SCHOOL_SAME_SCHOOL = 6`
+- [L79](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L79) **enumerator** `EMFB_CHANGE_SCHOOL_DONE = 7`
+- [L83–95](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L83-L95) **enum_specifier** `EMFB_EQUIPMENT_LOCK_ENABLE`
+- [L85](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L85) **enumerator** `EMFB_EQUIPMENT_LOCK_ENABLE_FAILED = 0`
+- [L86](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L86) **enumerator** `EMFB_EQUIPMENT_LOCK_ENABLE_NOT_CARD = 1`
+- [L87](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L87) **enumerator** `EMFB_EQUIPMENT_LOCK_ENABLE_ALREADY_ENABLED = 2`
+- [L88](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L88) **enumerator** `EMFB_EQUIPMENT_LOCK_ENABLE_KEY_EMPTY = 3`
+- [L89](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L89) **enumerator** `EMFB_EQUIPMENT_LOCK_ENABLE_KEY_SIZE = 4`
+- [L90](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L90) **enumerator** `EMFB_EQUIPMENT_LOCK_ENABLE_KEY_NOT_SAME = 5`
+- [L91](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L91) **enumerator** `EMFB_EQUIPMENT_LOCK_ENABLE_KEY_NUMBER_ONLY = 6`
+- [L92](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L92) **enumerator** `EMFB_EQUIPMENT_LOCK_ENABLE_ALREADY_ENABLED_DB = 7`
+- [L93](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L93) **enumerator** `EMFB_EQUIPMENT_LOCK_ENABLE_CHAR_NOT_EXIST = 8`
+- [L94](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L94) **enumerator** `EMFB_EQUIPMENT_LOCK_ENABLE_DONE = 9`
+- [L98–108](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L98-L108) **enum_specifier** `EMFB_EQUIPMENT_LOCK_INPUT`
+- [L100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L100) **enumerator** `EMFB_EQUIPMENT_LOCK_INPUT_FAILED = 0`
+- [L101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L101) **enumerator** `EMFB_EQUIPMENT_LOCK_INPUT_NOT_ENABLED = 1`
+- [L102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L102) **enumerator** `EMFB_EQUIPMENT_LOCK_INPUT_KEY_EMPTY = 2`
+- [L103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L103) **enumerator** `EMFB_EQUIPMENT_LOCK_INPUT_KEY_SIZE = 3`
+- [L104](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L104) **enumerator** `EMFB_EQUIPMENT_LOCK_INPUT_KEY_NUMBER_ONLY = 4`
+- [L105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L105) **enumerator** `EMFB_EQUIPMENT_LOCK_INPUT_DATA_NOT_EXIST = 5`
+- [L106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L106) **enumerator** `EMFB_EQUIPMENT_LOCK_INPUT_TIMER = 6`
+- [L107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L107) **enumerator** `EMFB_EQUIPMENT_LOCK_INPUT_DONE = 7`
+- [L111–118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L111-L118) **enum_specifier** `EMFB_EQUIPMENT_LOCK_RECOVER`
+- [L113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L113) **enumerator** `EMFB_EQUIPMENT_LOCK_RECOVER_FAILED = 0`
+- [L114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L114) **enumerator** `EMFB_EQUIPMENT_LOCK_RECOVER_NOT_ENABLED = 1`
+- [L115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L115) **enumerator** `EMFB_EQUIPMENT_LOCK_RECOVER_NOT_CARD = 2`
+- [L116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L116) **enumerator** `EMFB_EQUIPMENT_LOCK_RECOVER_NOT_EXIST = 3`
+- [L117](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L117) **enumerator** `EMFB_EQUIPMENT_LOCK_RECOVER_DONE = 4`
+- [L121–131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L121-L131) **enum_specifier** `EMFB_EQUIPMENT_LOCK_RECOVER_CHANGE`
+- [L123](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L123) **enumerator** `EMFB_EQUIPMENT_LOCK_RECOVER_CHANGE_FAILED = 0`
+- [L124](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L124) **enumerator** `EMFB_EQUIPMENT_LOCK_RECOVER_CHANGE_KEY_EMPTY = 1`
+- [L125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L125) **enumerator** `EMFB_EQUIPMENT_LOCK_RECOVER_CHANGE_KEY_SIZE = 2`
+- [L126](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L126) **enumerator** `EMFB_EQUIPMENT_LOCK_RECOVER_CHANGE_KEY_NOT_SAME = 3`
+- [L127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L127) **enumerator** `EMFB_EQUIPMENT_LOCK_RECOVER_CHANGE_KEY_NUMBER_ONLY = 4`
+- [L128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L128) **enumerator** `EMFB_EQUIPMENT_LOCK_RECOVER_CHANGE_NOT_ENABLED = 5`
+- [L129](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L129) **enumerator** `EMFB_EQUIPMENT_LOCK_RECOVER_CHANGE_NOT_FOUND = 6`
+- [L130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L130) **enumerator** `EMFB_EQUIPMENT_LOCK_RECOVER_CHANGE_DONE = 7`
+- [L134–140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L134-L140) **enum_specifier** `EMFB_EQUIPMENT_LOCK_RECOVER_DELETE`
+- [L136](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L136) **enumerator** `EMFB_EQUIPMENT_LOCK_RECOVER_DELETE_FAILED = 0`
+- [L137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L137) **enumerator** `EMFB_EQUIPMENT_LOCK_RECOVER_DELETE_NOT_FOUND = 1`
+- [L138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L138) **enumerator** `EMFB_EQUIPMENT_LOCK_RECOVER_DELETE_NOT_ENABLED = 2`
+- [L139](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L139) **enumerator** `EMFB_EQUIPMENT_LOCK_RECOVER_DELETE_DONE = 3`
+- [L143–157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L143-L157) **enum_specifier** `EMFB_ITEM_TRANSFER`
+- [L145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L145) **enumerator** `EMFB_ITEM_TRANSFER_FAILED = 0`
+- [L146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L146) **enumerator** `EMFB_ITEM_TRANSFER_NOT_CARD = 1`
+- [L147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L147) **enumerator** `EMFB_ITEM_TRANSFER_INVALID_ITEM = 2`
+- [L148](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L148) **enumerator** `EMFB_ITEM_TRANSFER_INVALID_ITEM_TYPE = 3`
+- [L149](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L149) **enumerator** `EMFB_ITEM_TRANSFER_TIME_LIMIT = 4`
+- [L150](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L150) **enumerator** `EMFB_ITEM_TRANSFER_DISGUISE = 5`
+- [L151](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L151) **enumerator** `EMFB_ITEM_TRANSFER_SUIT_MISMATCH = 6`
+- [L152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L152) **enumerator** `EMFB_ITEM_TRANSFER_ATTACK_MISMATCH = 7`
+- [L153](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L153) **enumerator** `EMFB_ITEM_TRANSFER_COST = 8`
+- [L154](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L154) **enumerator** `EMFB_ITEM_TRANSFER_HAVE_DISGUISE = 9`
+- [L155](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L155) **enumerator** `EMFB_ITEM_TRANSFER_NOT_TRANSFER_ITEM = 10`
+- [L156](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L156) **enumerator** `EMFB_ITEM_TRANSFER_DONE = 11`
+- [L160–167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L160-L167) **enum_specifier** `EMREQ_CHANGE_CAR_COLOR_FB`
+- [L162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L162) **enumerator** `EMREQ_CHANGE_CAR_COLOR_FB_CHANGE_FAIL = 0`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L163) **enumerator** `EMREQ_CHANGE_CAR_COLOR_FB_INVALID_CARD = 1`
+- [L164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L164) **enumerator** `EMREQ_CHANGE_CAR_COLOR_FB_VEHICLE_INACTIVE = 2`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L165) **enumerator** `EMREQ_CHANGE_CAR_COLOR_FB_VEHICLE_NOT_CAR = 3`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L166) **enumerator** `EMREQ_CHANGE_CAR_COLOR_FB_CHANGE_DONE = 4`
+- [L170–178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L170-L178) **enum_specifier** `EMALLVEHICLE_REQ_ENABLE_BOOSTER_FB`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L172) **enumerator** `EMALLVEHICLE_REQ_ENABLE_BOOSTER_FB_OK = 0`
+- [L173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L173) **enumerator** `EMALLVEHICLE_REQ_ENABLE_BOOSTER_FB_FAIL = 1`
+- [L174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L174) **enumerator** `EMALLVEHICLE_REQ_ENABLE_BOOSTER_FB_INVALID_CARD = 2`
+- [L175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L175) **enumerator** `EMALLVEHICLE_REQ_ENABLE_BOOSTER_FB_INVALID_ITEM = 3`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L176) **enumerator** `EMALLVEHICLE_REQ_ENABLE_BOOSTER_FB_INVALID_TYPE = 4`
+- [L177](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L177) **enumerator** `EMALLVEHICLE_REQ_ENABLE_BOOSTER_FB_ALREADY_ENABLED = 5`
+
+## Lexical fallback (review macro or parser coverage)
+- [L7](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L7) `EMEVENT_MOVEMAP_FB_FAIL = 0,`
+- [L8](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L8) `EMEVENT_MOVEMAP_FB_CONDITION = 1,`
+- [L9](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L9) `EMEVENT_MOVEMAP_FB_OK = 2,`
+- [L15](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L15) `EMREQ_CHARINFO_FB_INVALID_TARGET = 0,`
+- [L16](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L16) `EMREQ_CHARINFO_FB_TIMEDELAY = 1,`
+- [L17](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L17) `EMREQ_CHARINFO_FB_WEARINFO = 2,`
+- [L18](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L18) `EMREQ_CHARINFO_FB_OK = 3,`
+- [L24](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L24) `EMREQ_CHANGE_BIKE_COLOR_FB_CHANGE_FAIL = 0,`
+- [L25](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L25) `EMREQ_CHANGE_BIKE_COLOR_FB_INVALID_CARD = 1,`
+- [L26](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L26) `EMREQ_CHANGE_BIKE_COLOR_FB_VEHICLE_INACTIVE = 2,`
+- [L27](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L27) `EMREQ_CHANGE_BIKE_COLOR_FB_VEHICLE_NOT_BIKE = 3,`
+- [L28](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L28) `EMREQ_CHANGE_BIKE_COLOR_FB_CHANGE_DONE = 4,`
+- [L34](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L34) `EMFB_CHANGE_SCALE_FAIL = 0,`
+- [L35](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L35) `EMFB_CHANGE_SCALE_OK = 1,`
+- [L36](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L36) `EMFB_CHANGE_SCALE_NOT_CARD = 2,`
+- [L42](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L42) `EMFB_ITEM_COLOR_CHANGE_FAILED = 0,`
+- [L43](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L43) `EMFB_ITEM_COLOR_CHANGE_NOT_CARD = 1,`
+- [L44](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L44) `EMFB_ITEM_COLOR_CHANGE_SLOT_ERROR = 2,`
+- [L45](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L45) `EMFB_ITEM_COLOR_CHANGE_DONE = 3,`
+- [L51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L51) `EMFB_ITEM_WRAP_FAILED = 0,`
+- [L52](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L52) `EMFB_ITEM_WRAP_TARGET_NOT_VALID = 1,`
+- [L53](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L53) `EMFB_ITEM_WRAP_TARGET_HAVE_DISGUISE = 2,`
+- [L54](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L54) `EMFB_ITEM_WRAP_HOLD_INVALID = 3,`
+- [L55](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L55) `EMFB_ITEM_WRAP_HOLD_NOT_WRAPPER = 4,`
+- [L56](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L56) `EMFB_ITEM_WRAP_HOLD_NOT_BOX = 5,`
+- [L57](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L57) `EMFB_ITEM_WRAP_TARGET_NO_NEED = 6,`
+- [L58](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L58) `EMFB_ITEM_WRAP_DONE = 7,`
+- [L64](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L64) `EMFB_ITEM_UNWRAP_FAILED = 0,`
+- [L65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L65) `EMFB_ITEM_UNWRAP_TARGET_NOT_VALID = 1,`
+- [L66](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L66) `EMFB_ITEM_UNWRAP_DONE = 2,`
+- [L72](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L72) `EMFB_CHANGE_SCHOOL_FAILED = 0,`
+- [L73](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L73) `EMFB_CHANGE_SCHOOL_NOT_CARD = 1,`
+- [L74](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L74) `EMFB_CHANGE_SCHOOL_NOT_SELECTED = 2,`
+- [L75](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L75) `EMFB_CHANGE_SCHOOL_REQ_CLEAN_QUEST = 3,`
+- [L76](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L76) `EMFB_CHANGE_SCHOOL_REQ_CLEAN_GUILD = 4,`
+- [L77](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L77) `EMFB_CHANGE_SCHOOL_REQ_MAX_LEVEL = 5,`
+- [L78](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L78) `EMFB_CHANGE_SCHOOL_SAME_SCHOOL = 6,`
+- [L79](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L79) `EMFB_CHANGE_SCHOOL_DONE = 7,`
+- [L85](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L85) `EMFB_EQUIPMENT_LOCK_ENABLE_FAILED = 0,`
+- [L86](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L86) `EMFB_EQUIPMENT_LOCK_ENABLE_NOT_CARD = 1,`
+- [L87](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L87) `EMFB_EQUIPMENT_LOCK_ENABLE_ALREADY_ENABLED = 2,`
+- [L88](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L88) `EMFB_EQUIPMENT_LOCK_ENABLE_KEY_EMPTY = 3,`
+- [L89](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L89) `EMFB_EQUIPMENT_LOCK_ENABLE_KEY_SIZE = 4,`
+- [L90](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L90) `EMFB_EQUIPMENT_LOCK_ENABLE_KEY_NOT_SAME = 5,`
+- [L91](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L91) `EMFB_EQUIPMENT_LOCK_ENABLE_KEY_NUMBER_ONLY = 6,`
+- [L92](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L92) `EMFB_EQUIPMENT_LOCK_ENABLE_ALREADY_ENABLED_DB = 7,`
+- [L93](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L93) `EMFB_EQUIPMENT_LOCK_ENABLE_CHAR_NOT_EXIST = 8,`
+- [L94](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L94) `EMFB_EQUIPMENT_LOCK_ENABLE_DONE = 9,`
+- [L100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L100) `EMFB_EQUIPMENT_LOCK_INPUT_FAILED = 0,`
+- [L101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L101) `EMFB_EQUIPMENT_LOCK_INPUT_NOT_ENABLED = 1,`
+- [L102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L102) `EMFB_EQUIPMENT_LOCK_INPUT_KEY_EMPTY = 2,`
+- [L103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L103) `EMFB_EQUIPMENT_LOCK_INPUT_KEY_SIZE = 3,`
+- [L104](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L104) `EMFB_EQUIPMENT_LOCK_INPUT_KEY_NUMBER_ONLY = 4,`
+- [L105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L105) `EMFB_EQUIPMENT_LOCK_INPUT_DATA_NOT_EXIST = 5,`
+- [L106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L106) `EMFB_EQUIPMENT_LOCK_INPUT_TIMER = 6,`
+- [L107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L107) `EMFB_EQUIPMENT_LOCK_INPUT_DONE = 7,`
+- [L113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L113) `EMFB_EQUIPMENT_LOCK_RECOVER_FAILED = 0,`
+- [L114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L114) `EMFB_EQUIPMENT_LOCK_RECOVER_NOT_ENABLED = 1,`
+- [L115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L115) `EMFB_EQUIPMENT_LOCK_RECOVER_NOT_CARD = 2,`
+- [L116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L116) `EMFB_EQUIPMENT_LOCK_RECOVER_NOT_EXIST = 3,`
+- [L117](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L117) `EMFB_EQUIPMENT_LOCK_RECOVER_DONE = 4,`
+- [L123](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L123) `EMFB_EQUIPMENT_LOCK_RECOVER_CHANGE_FAILED = 0,`
+- [L124](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L124) `EMFB_EQUIPMENT_LOCK_RECOVER_CHANGE_KEY_EMPTY = 1,`
+- [L125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L125) `EMFB_EQUIPMENT_LOCK_RECOVER_CHANGE_KEY_SIZE = 2,`
+- [L126](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L126) `EMFB_EQUIPMENT_LOCK_RECOVER_CHANGE_KEY_NOT_SAME = 3,`
+- [L127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L127) `EMFB_EQUIPMENT_LOCK_RECOVER_CHANGE_KEY_NUMBER_ONLY = 4,`
+- [L128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L128) `EMFB_EQUIPMENT_LOCK_RECOVER_CHANGE_NOT_ENABLED = 5,`
+- [L129](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L129) `EMFB_EQUIPMENT_LOCK_RECOVER_CHANGE_NOT_FOUND = 6,`
+- [L130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L130) `EMFB_EQUIPMENT_LOCK_RECOVER_CHANGE_DONE = 7,`
+- [L136](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L136) `EMFB_EQUIPMENT_LOCK_RECOVER_DELETE_FAILED = 0,`
+- [L137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L137) `EMFB_EQUIPMENT_LOCK_RECOVER_DELETE_NOT_FOUND = 1,`
+- [L138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L138) `EMFB_EQUIPMENT_LOCK_RECOVER_DELETE_NOT_ENABLED = 2,`
+- [L139](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L139) `EMFB_EQUIPMENT_LOCK_RECOVER_DELETE_DONE = 3,`
+- [L145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L145) `EMFB_ITEM_TRANSFER_FAILED = 0,`
+- [L146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L146) `EMFB_ITEM_TRANSFER_NOT_CARD = 1,`
+- [L147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L147) `EMFB_ITEM_TRANSFER_INVALID_ITEM = 2,`
+- [L148](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L148) `EMFB_ITEM_TRANSFER_INVALID_ITEM_TYPE = 3,`
+- [L149](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L149) `EMFB_ITEM_TRANSFER_TIME_LIMIT = 4,`
+- [L150](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L150) `EMFB_ITEM_TRANSFER_DISGUISE = 5,`
+- [L151](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L151) `EMFB_ITEM_TRANSFER_SUIT_MISMATCH = 6,`
+- [L152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L152) `EMFB_ITEM_TRANSFER_ATTACK_MISMATCH = 7,`
+- [L153](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L153) `EMFB_ITEM_TRANSFER_COST = 8,`
+- [L154](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L154) `EMFB_ITEM_TRANSFER_HAVE_DISGUISE = 9,`
+- [L155](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L155) `EMFB_ITEM_TRANSFER_NOT_TRANSFER_ITEM = 10,`
+- [L156](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L156) `EMFB_ITEM_TRANSFER_DONE = 11,`
+- [L162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L162) `EMREQ_CHANGE_CAR_COLOR_FB_CHANGE_FAIL = 0,`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L163) `EMREQ_CHANGE_CAR_COLOR_FB_INVALID_CARD = 1,`
+- [L164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L164) `EMREQ_CHANGE_CAR_COLOR_FB_VEHICLE_INACTIVE = 2,`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L165) `EMREQ_CHANGE_CAR_COLOR_FB_VEHICLE_NOT_CAR = 3,`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L166) `EMREQ_CHANGE_CAR_COLOR_FB_CHANGE_DONE = 4,`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L172) `EMALLVEHICLE_REQ_ENABLE_BOOSTER_FB_OK = 0,`
+- [L173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L173) `EMALLVEHICLE_REQ_ENABLE_BOOSTER_FB_FAIL = 1,`
+- [L174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L174) `EMALLVEHICLE_REQ_ENABLE_BOOSTER_FB_INVALID_CARD = 2,`
+- [L175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L175) `EMALLVEHICLE_REQ_ENABLE_BOOSTER_FB_INVALID_ITEM = 3,`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L176) `EMALLVEHICLE_REQ_ENABLE_BOOSTER_FB_INVALID_TYPE = 4,`
+- [L177](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLContrlPcMsgEnum.h#L177) `EMALLVEHICLE_REQ_ENABLE_BOOSTER_FB_ALREADY_ENABLED = 5,`

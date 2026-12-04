@@ -1,0 +1,232 @@
+# RanSource/Lib_Helper/ReportCtrl.h
+
+Source: [RanSource/Lib_Helper/ReportCtrl.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h)
+
+- Encoding: `utf-8-sig`; lines: 298
+- Parsed function definitions: 0; syntax errors: 10
+- Project membership: [RanSource/Lib_Helper/Lib_Helper.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/Lib_Helper.vcxproj)
+- Purpose evidence: implementation signatures, declarations, control flow, exact static expressions and calls below; the [directory inventory](../../../DIRECTORY_INDEX.md) supplies subsystem context.
+
+Generated static syntax evidence. Expressions retain casts, operators and numeric literals, with string/sensitive values redacted. A call/name link is a candidate, not an executed or compiler-resolved edge. Preprocessor alternatives may be inactive.
+
+## Types, fields, declarations, enumerators and macros
+- [L43–44](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L43-L44) **preproc_def** `#define __REPORTCTRL_H__`
+- [L51–52](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L51-L52) **preproc_def** `#define WM_ON_CHKBOX (WM_APP + 10000)`
+- [L56–57](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L56-L57) **preproc_def** `#define WM_ITEM_SORTED (WM_APP + 10001)`
+- [L61–62](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L61-L62) **preproc_def** `#define WM_EDIT_COMMITTED (WM_APP + 10002)`
+- [L64–65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L64-L65) **preproc_def** `#define RC_CHKBOX_NONE 0 // No checkbox displayed`
+- [L65–66](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L65-L66) **preproc_def** `#define RC_CHKBOX_NORMAL 1 // Normal, multiple check allowed`
+- [L66–67](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L66-L67) **preproc_def** `#define RC_CHKBOX_SINGLE 2 // Single check only`
+- [L67–68](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L67-L68) **preproc_def** `#define RC_CHKBOX_DISABLED 3 // Disabled, cannot be checked/unchecked by user input,`
+- [L73–74](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L73-L74) **preproc_def** `#define RC_ITEM_NONE 0x0000 // Void, indicates invalid items only`
+- [L74–75](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L74-L75) **preproc_def** `#define RC_ITEM_ALL 0x0001 // All items regardless of states`
+- [L75–76](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L75-L76) **preproc_def** `#define RC_ITEM_SELECTED 0x0002 // Selected items`
+- [L76–77](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L76-L77) **preproc_def** `#define RC_ITEM_UNSELECTED 0x0004 // Unselected items`
+- [L77–78](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L77-L78) **preproc_def** `#define RC_ITEM_CHECKED 0x0008 // Checked items`
+- [L78–79](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L78-L79) **preproc_def** `#define RC_ITEM_UNCHECKED 0x0010 // Unchecked items`
+- [L79–80](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L79-L80) **preproc_def** `#define RC_ITEM_FOCUSED 0x0020 // Focused item`
+- [L80–81](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L80-L81) **preproc_def** `#define RC_ITEM_UNFOCUSED 0x0040 // Unfocused items`
+- [L83–84](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L83-L84) **preproc_def** `#define RC_INVERT_SELECTION 0 // Invert item selection`
+- [L84–85](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L84-L85) **preproc_def** `#define RC_INVERT_CHECKMARK 1 // Invert item check mark`
+- [L87–88](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L87-L88) **preproc_def** `#define COLOR_INVALID 0xffffffff`
+- [L93–289](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L93-L289) **class_specifier** `CReportCtrl`
+- [L100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L100) **declaration** `CReportCtrl();`
+- [L101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L101) **declaration** `virtual ~CReportCtrl();`
+- [L106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L106) **field_declaration** `virtual BOOL Create(CWnd* pParentWnd, UINT nID, LPCRECT lpRect = NULL, DWORD dwStyle = WS_BORDER \| WS_TABSTOP);`
+- [L112](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L112) **field_declaration** `BOOL SetColumnHeader(const CString& strHeadings);`
+- [L113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L113) **field_declaration** `int GetColumnCount() const;`
+- [L114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L114) **field_declaration** `BOOL DeleteAllColumns();`
+- [L115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L115) **field_declaration** `CString GetHeaderText(int nColumn) const;`
+- [L116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L116) **field_declaration** `BOOL SetHeaderText(int nColumn, LPCTSTR lpText);`
+- [L117](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L117) **field_declaration** `BOOL HasColumnHeader() const;`
+- [L118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L118) **field_declaration** `const CHeaderCtrl* GetHeaderCtrl() const;`
+- [L125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L125) **field_declaration** `BOOL SetHeaderImage(int nColumn, int nImageIndex, BOOL bLeftSide = TRUE);`
+- [L126](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L126) **field_declaration** `int GetHeaderImage(int nColumn) const;`
+- [L127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L127) **field_declaration** `CImageList* SetHeaderImageList(UINT nBitmapID, COLORREF crMask = RGB(255, 0, 255));`
+- [L128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L128) **field_declaration** `CImageList* SetHeaderImageList(CImageList* pImageList);`
+- [L131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L131) **field_declaration** `BOOL SetItemImage(int nItem, int nSubItem, int nImageIndex);`
+- [L132](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L132) **field_declaration** `int GetItemImage(int nItem, int nSubItem) const;`
+- [L133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L133) **field_declaration** `CImageList* SetImageList(UINT nBitmapID, COLORREF crMask = RGB(255, 0, 255));`
+- [L134](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L134) **field_declaration** `CImageList* SetImageList(CImageList* pImageList);`
+- [L135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L135) **field_declaration** `CImageList* GetImageList() const;`
+- [L138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L138) **field_declaration** `void SetItemTextColor(int nItem = -1, int nSubItem = -1, COLORREF color = COLOR_INVALID, BOOL bRedraw = TRUE);`
+- [L139](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L139) **field_declaration** `COLORREF GetItemTextColor(int nItem, int nSubItem) const;`
+- [L140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L140) **field_declaration** `void SetItemBkColor(int nItem = -1, int nSubItem = -1, COLORREF color = COLOR_INVALID, BOOL bRedraw = TRUE);`
+- [L141](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L141) **field_declaration** `COLORREF GetItemBkColor(int nItem, int nSubItem) const;`
+- [L147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L147) **field_declaration** `void ResizeToFitParent();`
+- [L148](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L148) **field_declaration** `void SetGridLines(BOOL bSet = TRUE);`
+- [L149](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L149) **field_declaration** `void SetCheckboxeStyle(int nStyle = RC_CHKBOX_NORMAL);`
+- [L150](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L150) **field_declaration** `int GetCheckboxStyle() const;`
+- [L151](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L151) **field_declaration** `BOOL IsSortable() const;`
+- [L152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L152) **field_declaration** `BOOL SetSortable(BOOL bSet);`
+- [L153](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L153) **field_declaration** `BOOL IsEditable() const;`
+- [L154](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L154) **field_declaration** `void SetEditable(BOOL bSet = TRUE);`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L161) **field_declaration** `int GetFirstItem(DWORD dwStates = RC_ITEM_ALL, int nStartAfter = -1) const;`
+- [L162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L162) **field_declaration** `int GetLastItem(DWORD dwStates = RC_ITEM_ALL, int nStartBefore = -1) const;`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L163) **field_declaration** `int GetItemCount(DWORD dwStates = RC_ITEM_ALL) const;`
+- [L164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L164) **field_declaration** `DWORD GetItemStates(int nItem) const;`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L165) **field_declaration** `BOOL ExamItemStates(int nItem, DWORD dwStates) const;`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L166) **field_declaration** `BOOL SetItemStates(int nItem, DWORD dwNewStates);`
+- [L167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L167) **field_declaration** `int SetAllItemStates(DWORD dwOldStates, DWORD dwNewStates);`
+- [L168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L168) **field_declaration** `void InvertItems(int nType);`
+- [L171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L171) **field_declaration** `int InsertItemEx(int nItem, LPCTSTR lpText, ...);`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L172) **field_declaration** `BOOL DeleteItem(int nItem, BOOL bSelectNextItem = FALSE);`
+- [L173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L173) **field_declaration** `int DeleteAllItems(DWORD dwStates = RC_ITEM_ALL);`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L176) **field_declaration** `int MoveUp(int nItem, int nCount = 1);`
+- [L177](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L177) **field_declaration** `int MoveDown(int nItem, int nCount = 1);`
+- [L178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L178) **field_declaration** `int MoveToTop(int nItem);`
+- [L179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L179) **field_declaration** `int MoveToBottom(int nItem);`
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L180) **field_declaration** `int MoveTo(int nItem, int nNewPosition);`
+- [L181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L181) **field_declaration** `BOOL SwapItems(int nItem1, int nItem2);`
+- [L184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L184) **field_declaration** `BOOL SetItemText(int nItem, int nSubItem, INT val);`
+- [L185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L185) **field_declaration** `BOOL SetItemText(int nItem, int nSubItem, UINT val);`
+- [L186](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L186) **field_declaration** `BOOL SetItemText(int nItem, int nSubItem, LONG val);`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L187) **field_declaration** `BOOL SetItemText(int nItem, int nSubItem, ULONG val);`
+- [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L188) **field_declaration** `BOOL SetItemText(int nItem, int nSubItem, TCHAR val);`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L189) **field_declaration** `BOOL SetItemText(int nItem, int nSubItem, DOUBLE val, int nPrecision = -1);`
+- [L190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L190) **field_declaration** `BOOL SetItemText(int nItem, int nSubItem, const COleDateTime& dateTime, DWORD dwFlags = 0);`
+- [L193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L193) **field_declaration** `BOOL IsSortAscending() const;`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L194) **field_declaration** `int GetSortedColumn() const;`
+- [L195](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L195) **field_declaration** `void SortItems(int nColumn, BOOL bAscending);`
+- [L196](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L196) **field_declaration** `void SetSortSeparator(LPCTSTR lpSortSeparator = NULL);`
+- [L197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L197) **field_declaration** `LPCTSTR GetSortSeparator() const;`
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L200) **field_declaration** `BOOL StartEdit(int nItem, int nSubItem);`
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L201) **field_declaration** `BOOL EndEdit(BOOL bCommit = TRUE);`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L202) **field_declaration** `CEdit* GetEditControl();`
+- [L208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L208) **field_declaration** `int InsertColumn(int nCol, LPCTSTR lpColumnHeading, int nFormat = LVCFMT_LEFT, int nWidth = -1, int nSubItem = -1);`
+- [L209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L209) **field_declaration** `int InsertColumn(int nCol, const LVCOLUMN* pColumn);`
+- [L210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L210) **field_declaration** `BOOL DeleteColumn(int nCol);`
+- [L211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L211) **field_declaration** `BOOL SetCheck(int nItem, BOOL bCheck = TRUE);`
+- [L212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L212) **field_declaration** `BOOL SetItem(int nItem, int nSubItem, UINT nMask, LPCTSTR lpszItem, int nImage, UINT nState, UINT nStateMask, LPARAM lParam);`
+- [L213](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L213) **field_declaration** `BOOL SetItem(const LVITEM* pItem);`
+- [L214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L214) **field_declaration** `BOOL GetItem(LVITEM* pItem) const;`
+- [L215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L215) **field_declaration** `DWORD GetItemData(int nItem) const;`
+- [L216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L216) **field_declaration** `BOOL SetItemData(int nItem, DWORD dwData);`
+- [L217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L217) **field_declaration** `DWORD SetExtendedStyle(DWORD dwNewStyle);`
+- [L218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L218) **field_declaration** `BOOL ModifyStyle(DWORD dwRemove, DWORD dwAdd, UINT nFlags = 0);`
+- [L219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L219) **field_declaration** `BOOL ModifyStyleEx(DWORD dwRemove, DWORD dwAdd, UINT nFlags = 0);`
+- [L220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L220) **field_declaration** `int InsertItem(UINT nMask, int nItem, LPCTSTR lpItem, UINT nState, UINT nStateMask, int nImage, LPARAM lParam);`
+- [L221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L221) **field_declaration** `int InsertItem(int nItem, LPCTSTR lpItem, int nImage);`
+- [L222](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L222) **field_declaration** `int InsertItem(const LVITEM* pItem);`
+- [L223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L223) **field_declaration** `int InsertItem(int nIndex, LPCTSTR lpText);`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L224) **field_declaration** `BOOL SetItemText(int nItem, int nSubItem, LPCTSTR lpText);`
+- [L229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L229) **field_declaration** `BOOL _IsValidIndex(int nIndex) const;`
+- [L230](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L230) **field_declaration** `BOOL _ItemCheckMonitor(int nIndex, BOOL bBefore, BOOL bAfter, UINT nMsg);`
+- [L231](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L231) **field_declaration** `BOOL _IsEditVisible() const;`
+- [L232](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L232) **field_declaration** `void _MouseClkMonitor(UINT nMsg, UINT nFlags, CPoint point, BOOL bTriggerEdit);`
+- [L233](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L233) **field_declaration** `static void _StringSplit(const CString &str, CStringArray& arr, TCHAR chDelimitior);`
+- [L234](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L234) **field_declaration** `void _UnsetSortedColumn();`
+- [L235](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L235) **field_declaration** `BOOL _SetItemStatesNoVerify(int nItem, DWORD dwNewStates);`
+- [L236](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L236) **field_declaration** `void _EnsureSingleCheck(int nItem);`
+- [L237](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L237) **field_declaration** `DWORD _GetHeaderTextFormat(int nColumn) const;`
+- [L238](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L238) **field_declaration** `void _UpdateColumn(int nColumn, BOOL bInsert);`
+- [L239](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L239) **field_declaration** `void _AllocItemMemory(int nItem);`
+- [L240](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L240) **field_declaration** `void _FreeItemMemory(int nItem);`
+- [L241](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L241) **field_declaration** `BOOL _PartialSort(int nStart, int nEnd);`
+- [L242](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L242) **field_declaration** `int _FindSeparator(int nStartAfter, int nColumn) const;`
+- [L243](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L243) **field_declaration** `void _QuickSortRecursive(int* pArr, int nLow, int nHigh);`
+- [L244](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L244) **field_declaration** `int _CompareItems(int nItem1, int nItem2);`
+- [L247](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L247) **field_declaration** `CEdit* m_pWndEdit;`
+- [L248](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L248) **field_declaration** `LPTSTR m_pszSeparator;`
+- [L249](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L249) **field_declaration** `BOOL m_bAllowEdit;`
+- [L250](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L250) **field_declaration** `POINT m_ptEditting;`
+- [L251](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L251) **field_declaration** `int m_nChkStyle;`
+- [L252](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L252) **field_declaration** `DWORD m_dwPrevEditFmt;`
+- [L253](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L253) **field_declaration** `CImageList m_imgList;`
+- [L254](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L254) **field_declaration** `CImageList m_headerImgList;`
+- [L255](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L255) **field_declaration** `int m_nSortCol;`
+- [L256](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L256) **field_declaration** `BOOL m_bSortAscending;`
+- [L265](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L265) **field_declaration** `virtual BOOL PreTranslateMessage(MSG* pMsg);`
+- [L267](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L267) **field_declaration** `virtual BOOL PreCreateWindow(CREATESTRUCT& cs);`
+- [L268](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L268) **field_declaration** `virtual void PreSubclassWindow();`
+- [L276](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L276) **field_declaration** `afx_msg void OnColumnclick(NMHDR* pNMHDR, LRESULT* pResult);`
+- [L277](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L277) **field_declaration** `afx_msg void OnLButtonDown(UINT nFlags, CPoint point);`
+- [L278](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L278) **field_declaration** `afx_msg int OnCreate(LPCREATESTRUCT lpCreateStruct);`
+- [L279](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L279) **field_declaration** `afx_msg void OnDestroy();`
+- [L280](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L280) **field_declaration** `afx_msg void OnLButtonDblClk(UINT nFlags, CPoint point);`
+- [L281](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L281) **field_declaration** `afx_msg void OnMButtonDown(UINT nFlags, CPoint point);`
+- [L282](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L282) **field_declaration** `afx_msg void OnMButtonDblClk(UINT nFlags, CPoint point);`
+- [L283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L283) **field_declaration** `afx_msg void OnRButtonDown(UINT nFlags, CPoint point);`
+- [L284](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L284) **field_declaration** `afx_msg void OnRButtonDblClk(UINT nFlags, CPoint point);`
+- [L285](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L285) **field_declaration** `afx_msg void OnCustomDraw(NMHDR* pNMHDR, LRESULT* pResult);`
+- [L288](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L288) **declaration** `DECLARE_MESSAGE_MAP()`
+
+## Conditional compilation and directives
+- [L42](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L42) `#ifndef __REPORTCTRL_H__`
+- [L43](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L43) `#define __REPORTCTRL_H__`
+- [L51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L51) `#define WM_ON_CHKBOX (WM_APP + 10000)`
+- [L56](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L56) `#define WM_ITEM_SORTED (WM_APP + 10001)`
+- [L61](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L61) `#define WM_EDIT_COMMITTED (WM_APP + 10002)`
+- [L64](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L64) `#define RC_CHKBOX_NONE 0`
+- [L65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L65) `#define RC_CHKBOX_NORMAL 1`
+- [L66](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L66) `#define RC_CHKBOX_SINGLE 2`
+- [L67](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L67) `#define RC_CHKBOX_DISABLED 3`
+- [L73](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L73) `#define RC_ITEM_NONE 0x0000`
+- [L74](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L74) `#define RC_ITEM_ALL 0x0001`
+- [L75](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L75) `#define RC_ITEM_SELECTED 0x0002`
+- [L76](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L76) `#define RC_ITEM_UNSELECTED 0x0004`
+- [L77](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L77) `#define RC_ITEM_CHECKED 0x0008`
+- [L78](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L78) `#define RC_ITEM_UNCHECKED 0x0010`
+- [L79](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L79) `#define RC_ITEM_FOCUSED 0x0020`
+- [L80](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L80) `#define RC_ITEM_UNFOCUSED 0x0040`
+- [L83](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L83) `#define RC_INVERT_SELECTION 0`
+- [L84](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L84) `#define RC_INVERT_CHECKMARK 1`
+- [L87](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L87) `#define COLOR_INVALID 0xffffffff`
+- [L298](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L298) `#endif`
+
+## Global, member initializer and inline expression evidence
+- [L106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L106) **binary_expression** `WS_BORDER \| WS_TABSTOP`
+- [L127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L127) **call_expression** `RGB(255, 0, 255)`
+- [L133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L133) **call_expression** `RGB(255, 0, 255)`
+
+## Call-name cross-reference candidates
+- [`RGB`](../../symbols/df.md#sym-df447551b3bb65ff6caf663b288904709cbe550e): [L127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L127), [L133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L133)
+
+## Lexical fallback (review macro or parser coverage)
+- [L118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L118) `const CHeaderCtrl* GetHeaderCtrl() const;`
+- [L125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L125) `BOOL SetHeaderImage(int nColumn, int nImageIndex, BOOL bLeftSide = TRUE);`
+- [L128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L128) `CImageList* SetHeaderImageList(CImageList* pImageList);`
+- [L134](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L134) `CImageList* SetImageList(CImageList* pImageList);`
+- [L135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L135) `CImageList* GetImageList() const;`
+- [L138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L138) `void SetItemTextColor(int nItem = -1, int nSubItem = -1, COLORREF color = COLOR_INVALID, BOOL bRedraw = TRUE);`
+- [L140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L140) `void SetItemBkColor(int nItem = -1, int nSubItem = -1, COLORREF color = COLOR_INVALID, BOOL bRedraw = TRUE);`
+- [L148](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L148) `void SetGridLines(BOOL bSet = TRUE);`
+- [L149](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L149) `void SetCheckboxeStyle(int nStyle = RC_CHKBOX_NORMAL);`
+- [L154](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L154) `void SetEditable(BOOL bSet = TRUE);`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L161) `int GetFirstItem(DWORD dwStates = RC_ITEM_ALL, int nStartAfter = -1) const;`
+- [L162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L162) `int GetLastItem(DWORD dwStates = RC_ITEM_ALL, int nStartBefore = -1) const;`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L163) `int GetItemCount(DWORD dwStates = RC_ITEM_ALL) const;`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L172) `BOOL DeleteItem(int nItem, BOOL bSelectNextItem = FALSE);`
+- [L173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L173) `int DeleteAllItems(DWORD dwStates = RC_ITEM_ALL);`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L176) `int MoveUp(int nItem, int nCount = 1);`
+- [L177](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L177) `int MoveDown(int nItem, int nCount = 1);`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L189) `BOOL SetItemText(int nItem, int nSubItem, DOUBLE val, int nPrecision = -1);`
+- [L190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L190) `BOOL SetItemText(int nItem, int nSubItem, const COleDateTime& dateTime, DWORD dwFlags = 0);`
+- [L196](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L196) `void SetSortSeparator(LPCTSTR lpSortSeparator = NULL);`
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L201) `BOOL EndEdit(BOOL bCommit = TRUE);`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L202) `CEdit* GetEditControl();`
+- [L208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L208) `int InsertColumn(int nCol, LPCTSTR lpColumnHeading, int nFormat = LVCFMT_LEFT, int nWidth = -1, int nSubItem = -1);`
+- [L209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L209) `int InsertColumn(int nCol, const LVCOLUMN* pColumn);`
+- [L211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L211) `BOOL SetCheck(int nItem, BOOL bCheck = TRUE);`
+- [L213](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L213) `BOOL SetItem(const LVITEM* pItem);`
+- [L214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L214) `BOOL GetItem(LVITEM* pItem) const;`
+- [L218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L218) `BOOL ModifyStyle(DWORD dwRemove, DWORD dwAdd, UINT nFlags = 0);`
+- [L219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L219) `BOOL ModifyStyleEx(DWORD dwRemove, DWORD dwAdd, UINT nFlags = 0);`
+- [L222](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L222) `int InsertItem(const LVITEM* pItem);`
+- [L243](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L243) `void _QuickSortRecursive(int* pArr, int nLow, int nHigh);`
+- [L247](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L247) `CEdit* m_pWndEdit;`
+- [L265](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L265) `virtual BOOL PreTranslateMessage(MSG* pMsg);`
+- [L276](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L276) `afx_msg void OnColumnclick(NMHDR* pNMHDR, LRESULT* pResult);`
+- [L285](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L285) `afx_msg void OnCustomDraw(NMHDR* pNMHDR, LRESULT* pResult);`
+
+## Parser issue locations
+- [L276](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L276) ERROR
+- [L277](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L277) ERROR
+- [L278](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L278) ERROR
+- [L279](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L279) ERROR
+- [L280](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L280) ERROR
+- [L281](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L281) ERROR
+- [L282](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L282) ERROR
+- [L283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L283) ERROR
+- [L284](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L284) ERROR
+- [L285](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/ReportCtrl.h#L285) ERROR

@@ -1,0 +1,936 @@
+# RanSource/Lib_Client/G-Logic/GLSkillExData.cpp — part 2
+
+[Back to file index](GLSkillExData.cpp.md)
+
+- [L666](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L666) **assignment_expression** `emTARGBODY01 = EMEFFECTIME(dwDATA)`
+- [L666](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L666) **binary_expression** `SFile >> dwDATA`
+- [L666](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L666) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L667](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L667) **binary_expression** `i<EMELEMENT_OLDMAX`
+- [L667](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L667) **for_statement** `for ( int i=0; i<EMELEMENT_OLDMAX; ++i )`
+- [L667](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L667) **init_declarator** `i=0`
+- [L667](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L667) **update_expression** `++i`
+- [L668](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L668) **binary_expression** `SFile >> strTARGBODY01[i]`
+- [L670](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L670) **assignment_expression** `emTARGBODY02 = EMEFFECTIME(dwDATA)`
+- [L670](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L670) **binary_expression** `SFile >> dwDATA`
+- [L670](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L670) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L671](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L671) **binary_expression** `i<EMELEMENT_OLDMAX`
+- [L671](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L671) **for_statement** `for ( int i=0; i<EMELEMENT_OLDMAX; ++i )`
+- [L671](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L671) **init_declarator** `i=0`
+- [L671](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L671) **update_expression** `++i`
+- [L672](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L672) **binary_expression** `SFile >> strTARGBODY02[i]`
+- [L674](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L674) **binary_expression** `SFile >> strHOLDOUT`
+- [L676](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L676) **binary_expression** `SFile >> sICONINDEX.dwID`
+- [L677](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L677) **binary_expression** `SFile >> strICONFILE`
+- [L679](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L679) **binary_expression** `SFile >> strCOMMENTS`
+- [L681](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L681) **return_statement** `return TRUE;`
+
+
+### SEXT_DATA_105::LOAD — [L684–739](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L684-L739)
+
+`BOOL SEXT_DATA_105::LOAD ( basestream &SFile )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L687](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L687) **assignment_expression** `emANIMTYPE = EMANI_MAINTYPE(dwDATA)`
+- [L687](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L687) **binary_expression** `SFile >> dwDATA`
+- [L687](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L687) **call_expression** `EMANI_MAINTYPE(dwDATA)`
+- [L688](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L688) **assignment_expression** `emANISTYPE = EMANI_SUBTYPE(dwDATA)`
+- [L688](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L688) **binary_expression** `SFile >> dwDATA`
+- [L688](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L688) **call_expression** `EMANI_SUBTYPE(dwDATA)`
+- [L690](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L690) **binary_expression** `SFile >> fDELAY4DAMAGE`
+- [L691](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L691) **assignment_expression** `emTARG = EMEFFECTIME(dwDATA)`
+- [L691](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L691) **binary_expression** `SFile >> dwDATA`
+- [L691](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L691) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L692](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L692) **assignment_expression** `emTARG_POSA = EMEFFECTPOS(dwDATA)`
+- [L692](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L692) **binary_expression** `SFile >> dwDATA`
+- [L692](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L692) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L693](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L693) **assignment_expression** `emTARG_POSB = EMEFFECTPOS(dwDATA)`
+- [L693](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L693) **binary_expression** `SFile >> dwDATA`
+- [L693](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L693) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L694](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L694) **binary_expression** `SFile >> bTARG_ONE`
+- [L696](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L696) **binary_expression** `i<EMELEMENT_OLDMAX`
+- [L696](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L696) **for_statement** `for ( int i=0; i<EMELEMENT_OLDMAX; ++i )`
+- [L696](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L696) **init_declarator** `i=0`
+- [L696](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L696) **update_expression** `++i`
+- [L697](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L697) **binary_expression** `SFile >> strTARG[i]`
+- [L699](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L699) **assignment_expression** `emSELFZONE01 = EMEFFECTIME(dwDATA)`
+- [L699](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L699) **binary_expression** `SFile >> dwDATA`
+- [L699](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L699) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L700](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L700) **assignment_expression** `emSELFZONE01_POS = EMEFFECTPOS(dwDATA)`
+- [L700](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L700) **binary_expression** `SFile >> dwDATA`
+- [L700](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L700) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L701](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L701) **binary_expression** `i<EMELEMENT_OLDMAX`
+- [L701](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L701) **for_statement** `for ( int i=0; i<EMELEMENT_OLDMAX; ++i )`
+- [L701](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L701) **init_declarator** `i=0`
+- [L701](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L701) **update_expression** `++i`
+- [L702](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L702) **binary_expression** `SFile >> strSELFZONE01[i]`
+- [L704](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L704) **assignment_expression** `emSELFZONE02 = EMEFFECTIME(dwDATA)`
+- [L704](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L704) **binary_expression** `SFile >> dwDATA`
+- [L704](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L704) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L705](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L705) **assignment_expression** `emSELFZONE02_POS = EMEFFECTPOS(dwDATA)`
+- [L705](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L705) **binary_expression** `SFile >> dwDATA`
+- [L705](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L705) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L706](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L706) **binary_expression** `i<EMELEMENT_OLDMAX`
+- [L706](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L706) **for_statement** `for ( int i=0; i<EMELEMENT_OLDMAX; ++i )`
+- [L706](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L706) **init_declarator** `i=0`
+- [L706](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L706) **update_expression** `++i`
+- [L707](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L707) **binary_expression** `SFile >> strSELFZONE02[i]`
+- [L709](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L709) **assignment_expression** `emTARGZONE01 = EMEFFECTIME(dwDATA)`
+- [L709](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L709) **binary_expression** `SFile >> dwDATA`
+- [L709](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L709) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L710](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L710) **assignment_expression** `emTARGZONE01_POS = EMEFFECTPOS(dwDATA)`
+- [L710](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L710) **binary_expression** `SFile >> dwDATA`
+- [L710](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L710) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L711](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L711) **binary_expression** `i<EMELEMENT_OLDMAX`
+- [L711](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L711) **for_statement** `for ( int i=0; i<EMELEMENT_OLDMAX; ++i )`
+- [L711](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L711) **init_declarator** `i=0`
+- [L711](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L711) **update_expression** `++i`
+- [L712](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L712) **binary_expression** `SFile >> strTARGZONE01[i]`
+- [L714](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L714) **assignment_expression** `emTARGZONE02 = EMEFFECTIME(dwDATA)`
+- [L714](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L714) **binary_expression** `SFile >> dwDATA`
+- [L714](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L714) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L715](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L715) **assignment_expression** `emTARGZONE02_POS = EMEFFECTPOS(dwDATA)`
+- [L715](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L715) **binary_expression** `SFile >> dwDATA`
+- [L715](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L715) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L716](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L716) **binary_expression** `i<EMELEMENT_OLDMAX`
+- [L716](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L716) **for_statement** `for ( int i=0; i<EMELEMENT_OLDMAX; ++i )`
+- [L716](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L716) **init_declarator** `i=0`
+- [L716](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L716) **update_expression** `++i`
+- [L717](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L717) **binary_expression** `SFile >> strTARGZONE02[i]`
+- [L719](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L719) **assignment_expression** `emSELFBODY = EMEFFECTIME(dwDATA)`
+- [L719](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L719) **binary_expression** `SFile >> dwDATA`
+- [L719](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L719) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L720](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L720) **binary_expression** `i<EMELEMENT_OLDMAX`
+- [L720](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L720) **for_statement** `for ( int i=0; i<EMELEMENT_OLDMAX; ++i )`
+- [L720](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L720) **init_declarator** `i=0`
+- [L720](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L720) **update_expression** `++i`
+- [L721](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L721) **binary_expression** `SFile >> strSELFBODY[i]`
+- [L723](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L723) **assignment_expression** `emTARGBODY01 = EMEFFECTIME(dwDATA)`
+- [L723](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L723) **binary_expression** `SFile >> dwDATA`
+- [L723](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L723) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L724](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L724) **binary_expression** `i<EMELEMENT_OLDMAX`
+- [L724](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L724) **for_statement** `for ( int i=0; i<EMELEMENT_OLDMAX; ++i )`
+- [L724](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L724) **init_declarator** `i=0`
+- [L724](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L724) **update_expression** `++i`
+- [L725](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L725) **binary_expression** `SFile >> strTARGBODY01[i]`
+- [L727](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L727) **assignment_expression** `emTARGBODY02 = EMEFFECTIME(dwDATA)`
+- [L727](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L727) **binary_expression** `SFile >> dwDATA`
+- [L727](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L727) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L728](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L728) **binary_expression** `i<EMELEMENT_OLDMAX`
+- [L728](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L728) **for_statement** `for ( int i=0; i<EMELEMENT_OLDMAX; ++i )`
+- [L728](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L728) **init_declarator** `i=0`
+- [L728](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L728) **update_expression** `++i`
+- [L729](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L729) **binary_expression** `SFile >> strTARGBODY02[i]`
+- [L731](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L731) **binary_expression** `SFile >> strHOLDOUT`
+- [L733](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L733) **binary_expression** `SFile >> sICONINDEX.dwID`
+- [L734](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L734) **binary_expression** `SFile >> strICONFILE`
+- [L736](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L736) **binary_expression** `SFile >> strCOMMENTS`
+- [L738](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L738) **return_statement** `return TRUE;`
+
+
+### SEXT_DATA_106::LOAD — [L741–796](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L741-L796)
+
+`BOOL SEXT_DATA_106::LOAD ( basestream &SFile )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L744](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L744) **assignment_expression** `emANIMTYPE = EMANI_MAINTYPE(dwDATA)`
+- [L744](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L744) **binary_expression** `SFile >> dwDATA`
+- [L744](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L744) **call_expression** `EMANI_MAINTYPE(dwDATA)`
+- [L745](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L745) **assignment_expression** `emANISTYPE = EMANI_SUBTYPE(dwDATA)`
+- [L745](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L745) **binary_expression** `SFile >> dwDATA`
+- [L745](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L745) **call_expression** `EMANI_SUBTYPE(dwDATA)`
+- [L747](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L747) **binary_expression** `SFile >> fDELAY4DAMAGE`
+- [L748](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L748) **assignment_expression** `emTARG = EMEFFECTIME(dwDATA)`
+- [L748](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L748) **binary_expression** `SFile >> dwDATA`
+- [L748](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L748) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L749](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L749) **assignment_expression** `emTARG_POSA = EMEFFECTPOS(dwDATA)`
+- [L749](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L749) **binary_expression** `SFile >> dwDATA`
+- [L749](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L749) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L750](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L750) **assignment_expression** `emTARG_POSB = EMEFFECTPOS(dwDATA)`
+- [L750](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L750) **binary_expression** `SFile >> dwDATA`
+- [L750](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L750) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L751](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L751) **binary_expression** `SFile >> bTARG_ONE`
+- [L753](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L753) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L753](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L753) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L753](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L753) **init_declarator** `i=0`
+- [L753](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L753) **update_expression** `++i`
+- [L754](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L754) **binary_expression** `SFile >> strTARG[i]`
+- [L756](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L756) **assignment_expression** `emSELFZONE01 = EMEFFECTIME(dwDATA)`
+- [L756](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L756) **binary_expression** `SFile >> dwDATA`
+- [L756](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L756) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L757](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L757) **assignment_expression** `emSELFZONE01_POS = EMEFFECTPOS(dwDATA)`
+- [L757](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L757) **binary_expression** `SFile >> dwDATA`
+- [L757](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L757) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L758](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L758) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L758](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L758) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L758](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L758) **init_declarator** `i=0`
+- [L758](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L758) **update_expression** `++i`
+- [L759](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L759) **binary_expression** `SFile >> strSELFZONE01[i]`
+- [L761](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L761) **assignment_expression** `emSELFZONE02 = EMEFFECTIME(dwDATA)`
+- [L761](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L761) **binary_expression** `SFile >> dwDATA`
+- [L761](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L761) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L762](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L762) **assignment_expression** `emSELFZONE02_POS = EMEFFECTPOS(dwDATA)`
+- [L762](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L762) **binary_expression** `SFile >> dwDATA`
+- [L762](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L762) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L763](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L763) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L763](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L763) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L763](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L763) **init_declarator** `i=0`
+- [L763](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L763) **update_expression** `++i`
+- [L764](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L764) **binary_expression** `SFile >> strSELFZONE02[i]`
+- [L766](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L766) **assignment_expression** `emTARGZONE01 = EMEFFECTIME(dwDATA)`
+- [L766](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L766) **binary_expression** `SFile >> dwDATA`
+- [L766](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L766) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L767](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L767) **assignment_expression** `emTARGZONE01_POS = EMEFFECTPOS(dwDATA)`
+- [L767](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L767) **binary_expression** `SFile >> dwDATA`
+- [L767](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L767) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L768](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L768) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L768](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L768) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L768](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L768) **init_declarator** `i=0`
+- [L768](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L768) **update_expression** `++i`
+- [L769](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L769) **binary_expression** `SFile >> strTARGZONE01[i]`
+- [L771](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L771) **assignment_expression** `emTARGZONE02 = EMEFFECTIME(dwDATA)`
+- [L771](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L771) **binary_expression** `SFile >> dwDATA`
+- [L771](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L771) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L772](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L772) **assignment_expression** `emTARGZONE02_POS = EMEFFECTPOS(dwDATA)`
+- [L772](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L772) **binary_expression** `SFile >> dwDATA`
+- [L772](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L772) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L773](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L773) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L773](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L773) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L773](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L773) **init_declarator** `i=0`
+- [L773](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L773) **update_expression** `++i`
+- [L774](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L774) **binary_expression** `SFile >> strTARGZONE02[i]`
+- [L776](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L776) **assignment_expression** `emSELFBODY = EMEFFECTIME(dwDATA)`
+- [L776](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L776) **binary_expression** `SFile >> dwDATA`
+- [L776](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L776) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L777](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L777) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L777](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L777) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L777](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L777) **init_declarator** `i=0`
+- [L777](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L777) **update_expression** `++i`
+- [L778](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L778) **binary_expression** `SFile >> strSELFBODY[i]`
+- [L780](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L780) **assignment_expression** `emTARGBODY01 = EMEFFECTIME(dwDATA)`
+- [L780](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L780) **binary_expression** `SFile >> dwDATA`
+- [L780](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L780) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L781](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L781) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L781](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L781) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L781](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L781) **init_declarator** `i=0`
+- [L781](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L781) **update_expression** `++i`
+- [L782](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L782) **binary_expression** `SFile >> strTARGBODY01[i]`
+- [L784](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L784) **assignment_expression** `emTARGBODY02 = EMEFFECTIME(dwDATA)`
+- [L784](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L784) **binary_expression** `SFile >> dwDATA`
+- [L784](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L784) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L785](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L785) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L785](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L785) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L785](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L785) **init_declarator** `i=0`
+- [L785](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L785) **update_expression** `++i`
+- [L786](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L786) **binary_expression** `SFile >> strTARGBODY02[i]`
+- [L788](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L788) **binary_expression** `SFile >> strHOLDOUT`
+- [L790](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L790) **binary_expression** `SFile >> sICONINDEX.dwID`
+- [L791](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L791) **binary_expression** `SFile >> strICONFILE`
+- [L793](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L793) **binary_expression** `SFile >> strCOMMENTS`
+- [L795](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L795) **return_statement** `return TRUE;`
+
+
+### SEXT_DATA_107::LOAD — [L798–850](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L798-L850)
+
+`BOOL SEXT_DATA_107::LOAD ( basestream &SFile )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L800](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L800) **init_declarator** `dwDATA(0)`
+- [L801](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L801) **assignment_expression** `emANIMTYPE = EMANI_MAINTYPE(dwDATA)`
+- [L801](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L801) **binary_expression** `SFile >> dwDATA`
+- [L801](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L801) **call_expression** `EMANI_MAINTYPE(dwDATA)`
+- [L802](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L802) **assignment_expression** `emANISTYPE = EMANI_SUBTYPE(dwDATA)`
+- [L802](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L802) **binary_expression** `SFile >> dwDATA`
+- [L802](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L802) **call_expression** `EMANI_SUBTYPE(dwDATA)`
+- [L803](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L803) **binary_expression** `SFile >> sICONINDEX.dwID`
+- [L804](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L804) **binary_expression** `SFile >> strICONFILE`
+- [L805](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L805) **binary_expression** `SFile >> strCOMMENTS`
+- [L806](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L806) **assignment_expression** `emTARG = EMEFFECTIME(dwDATA)`
+- [L806](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L806) **binary_expression** `SFile >> dwDATA`
+- [L806](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L806) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L807](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L807) **assignment_expression** `emTARG_POSA = EMEFFECTPOS(dwDATA)`
+- [L807](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L807) **binary_expression** `SFile >> dwDATA`
+- [L807](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L807) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L808](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L808) **assignment_expression** `emTARG_POSB = EMEFFECTPOS(dwDATA)`
+- [L808](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L808) **binary_expression** `SFile >> dwDATA`
+- [L808](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L808) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L809](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L809) **binary_expression** `SFile >> fDELAY4DAMAGE`
+- [L810](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L810) **binary_expression** `SFile >> strHOLDOUT`
+- [L812](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L812) **assignment_expression** `emSELFZONE01 = EMEFFECTIME(dwDATA)`
+- [L812](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L812) **binary_expression** `SFile >> dwDATA`
+- [L812](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L812) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L813](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L813) **assignment_expression** `emSELFZONE01_POS = EMEFFECTPOS(dwDATA)`
+- [L813](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L813) **binary_expression** `SFile >> dwDATA`
+- [L813](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L813) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L814](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L814) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L814](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L814) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L814](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L814) **init_declarator** `i=0`
+- [L814](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L814) **update_expression** `++i`
+- [L815](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L815) **binary_expression** `SFile >> strSELFZONE01[i]`
+- [L817](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L817) **assignment_expression** `emSELFZONE02 = EMEFFECTIME(dwDATA)`
+- [L817](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L817) **binary_expression** `SFile >> dwDATA`
+- [L817](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L817) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L818](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L818) **assignment_expression** `emSELFZONE02_POS = EMEFFECTPOS(dwDATA)`
+- [L818](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L818) **binary_expression** `SFile >> dwDATA`
+- [L818](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L818) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L819](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L819) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L819](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L819) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L819](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L819) **init_declarator** `i=0`
+- [L819](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L819) **update_expression** `++i`
+- [L820](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L820) **binary_expression** `SFile >> strSELFZONE02[i]`
+- [L822](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L822) **binary_expression** `SFile >> bTARG_ONE`
+- [L824](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L824) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L824](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L824) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L824](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L824) **init_declarator** `i=0`
+- [L824](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L824) **update_expression** `++i`
+- [L825](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L825) **binary_expression** `SFile >> strTARG[i]`
+- [L827](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L827) **assignment_expression** `emTARGZONE01 = EMEFFECTIME(dwDATA)`
+- [L827](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L827) **binary_expression** `SFile >> dwDATA`
+- [L827](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L827) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L828](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L828) **assignment_expression** `emTARGZONE01_POS = EMEFFECTPOS(dwDATA)`
+- [L828](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L828) **binary_expression** `SFile >> dwDATA`
+- [L828](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L828) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L829](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L829) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L829](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L829) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L829](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L829) **init_declarator** `i=0`
+- [L829](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L829) **update_expression** `++i`
+- [L830](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L830) **binary_expression** `SFile >> strTARGZONE01[i]`
+- [L832](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L832) **assignment_expression** `emTARGZONE02 = EMEFFECTIME(dwDATA)`
+- [L832](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L832) **binary_expression** `SFile >> dwDATA`
+- [L832](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L832) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L833](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L833) **assignment_expression** `emTARGZONE02_POS = EMEFFECTPOS(dwDATA)`
+- [L833](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L833) **binary_expression** `SFile >> dwDATA`
+- [L833](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L833) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L834](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L834) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L834](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L834) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L834](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L834) **init_declarator** `i=0`
+- [L834](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L834) **update_expression** `++i`
+- [L835](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L835) **binary_expression** `SFile >> strTARGZONE02[i]`
+- [L837](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L837) **assignment_expression** `emTARGBODY01 = EMEFFECTIME(dwDATA)`
+- [L837](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L837) **binary_expression** `SFile >> dwDATA`
+- [L837](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L837) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L838](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L838) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L838](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L838) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L838](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L838) **init_declarator** `i=0`
+- [L838](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L838) **update_expression** `++i`
+- [L839](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L839) **binary_expression** `SFile >> strTARGBODY01[i]`
+- [L841](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L841) **assignment_expression** `emTARGBODY02 = EMEFFECTIME(dwDATA)`
+- [L841](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L841) **binary_expression** `SFile >> dwDATA`
+- [L841](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L841) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L842](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L842) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L842](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L842) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L842](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L842) **init_declarator** `i=0`
+- [L842](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L842) **update_expression** `++i`
+- [L843](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L843) **binary_expression** `SFile >> strTARGBODY02[i]`
+- [L845](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L845) **assignment_expression** `emSELFBODY = EMEFFECTIME(dwDATA)`
+- [L845](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L845) **binary_expression** `SFile >> dwDATA`
+- [L845](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L845) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L846](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L846) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L846](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L846) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L846](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L846) **init_declarator** `i=0`
+- [L846](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L846) **update_expression** `++i`
+- [L847](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L847) **binary_expression** `SFile >> strSELFBODY[i]`
+- [L849](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L849) **return_statement** `return TRUE;`
+
+
+### SEXT_DATA_108::LOAD — [L852–906](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L852-L906)
+
+`BOOL SEXT_DATA_108::LOAD ( basestream &SFile )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L854](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L854) **init_declarator** `dwDATA(0)`
+- [L855](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L855) **assignment_expression** `emANIMTYPE = EMANI_MAINTYPE(dwDATA)`
+- [L855](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L855) **binary_expression** `SFile >> dwDATA`
+- [L855](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L855) **call_expression** `EMANI_MAINTYPE(dwDATA)`
+- [L856](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L856) **assignment_expression** `emANISTYPE = EMANI_SUBTYPE(dwDATA)`
+- [L856](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L856) **binary_expression** `SFile >> dwDATA`
+- [L856](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L856) **call_expression** `EMANI_SUBTYPE(dwDATA)`
+- [L857](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L857) **binary_expression** `SFile >> dwVal`
+- [L859](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L859) **binary_expression** `SFile >> sICONINDEX.dwID`
+- [L860](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L860) **binary_expression** `SFile >> strICONFILE`
+- [L861](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L861) **binary_expression** `SFile >> strCOMMENTS`
+- [L862](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L862) **assignment_expression** `emTARG = EMEFFECTIME(dwDATA)`
+- [L862](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L862) **binary_expression** `SFile >> dwDATA`
+- [L862](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L862) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L863](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L863) **assignment_expression** `emTARG_POSA = EMEFFECTPOS(dwDATA)`
+- [L863](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L863) **binary_expression** `SFile >> dwDATA`
+- [L863](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L863) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L864](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L864) **assignment_expression** `emTARG_POSB = EMEFFECTPOS(dwDATA)`
+- [L864](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L864) **binary_expression** `SFile >> dwDATA`
+- [L864](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L864) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L865](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L865) **binary_expression** `SFile >> fDELAY4DAMAGE`
+- [L866](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L866) **binary_expression** `SFile >> strHOLDOUT`
+- [L868](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L868) **assignment_expression** `emSELFZONE01 = EMEFFECTIME(dwDATA)`
+- [L868](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L868) **binary_expression** `SFile >> dwDATA`
+- [L868](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L868) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L869](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L869) **assignment_expression** `emSELFZONE01_POS = EMEFFECTPOS(dwDATA)`
+- [L869](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L869) **binary_expression** `SFile >> dwDATA`
+- [L869](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L869) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L870](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L870) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L870](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L870) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L870](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L870) **init_declarator** `i=0`
+- [L870](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L870) **update_expression** `++i`
+- [L871](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L871) **binary_expression** `SFile >> strSELFZONE01[i]`
+- [L873](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L873) **assignment_expression** `emSELFZONE02 = EMEFFECTIME(dwDATA)`
+- [L873](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L873) **binary_expression** `SFile >> dwDATA`
+- [L873](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L873) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L874](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L874) **assignment_expression** `emSELFZONE02_POS = EMEFFECTPOS(dwDATA)`
+- [L874](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L874) **binary_expression** `SFile >> dwDATA`
+- [L874](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L874) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L875](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L875) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L875](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L875) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L875](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L875) **init_declarator** `i=0`
+- [L875](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L875) **update_expression** `++i`
+- [L876](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L876) **binary_expression** `SFile >> strSELFZONE02[i]`
+- [L878](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L878) **binary_expression** `SFile >> bTARG_ONE`
+- [L880](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L880) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L880](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L880) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L880](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L880) **init_declarator** `i=0`
+- [L880](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L880) **update_expression** `++i`
+- [L881](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L881) **binary_expression** `SFile >> strTARG[i]`
+- [L883](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L883) **assignment_expression** `emTARGZONE01 = EMEFFECTIME(dwDATA)`
+- [L883](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L883) **binary_expression** `SFile >> dwDATA`
+- [L883](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L883) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L884](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L884) **assignment_expression** `emTARGZONE01_POS = EMEFFECTPOS(dwDATA)`
+- [L884](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L884) **binary_expression** `SFile >> dwDATA`
+- [L884](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L884) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L885](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L885) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L885](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L885) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L885](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L885) **init_declarator** `i=0`
+- [L885](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L885) **update_expression** `++i`
+- [L886](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L886) **binary_expression** `SFile >> strTARGZONE01[i]`
+- [L888](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L888) **assignment_expression** `emTARGZONE02 = EMEFFECTIME(dwDATA)`
+- [L888](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L888) **binary_expression** `SFile >> dwDATA`
+- [L888](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L888) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L889](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L889) **assignment_expression** `emTARGZONE02_POS = EMEFFECTPOS(dwDATA)`
+- [L889](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L889) **binary_expression** `SFile >> dwDATA`
+- [L889](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L889) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L890](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L890) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L890](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L890) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L890](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L890) **init_declarator** `i=0`
+- [L890](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L890) **update_expression** `++i`
+- [L891](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L891) **binary_expression** `SFile >> strTARGZONE02[i]`
+- [L893](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L893) **assignment_expression** `emTARGBODY01 = EMEFFECTIME(dwDATA)`
+- [L893](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L893) **binary_expression** `SFile >> dwDATA`
+- [L893](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L893) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L894](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L894) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L894](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L894) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L894](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L894) **init_declarator** `i=0`
+- [L894](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L894) **update_expression** `++i`
+- [L895](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L895) **binary_expression** `SFile >> strTARGBODY01[i]`
+- [L897](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L897) **assignment_expression** `emTARGBODY02 = EMEFFECTIME(dwDATA)`
+- [L897](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L897) **binary_expression** `SFile >> dwDATA`
+- [L897](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L897) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L898](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L898) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L898](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L898) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L898](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L898) **init_declarator** `i=0`
+- [L898](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L898) **update_expression** `++i`
+- [L899](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L899) **binary_expression** `SFile >> strTARGBODY02[i]`
+- [L901](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L901) **assignment_expression** `emSELFBODY = EMEFFECTIME(dwDATA)`
+- [L901](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L901) **binary_expression** `SFile >> dwDATA`
+- [L901](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L901) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L902](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L902) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L902](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L902) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L902](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L902) **init_declarator** `i=0`
+- [L902](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L902) **update_expression** `++i`
+- [L903](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L903) **binary_expression** `SFile >> strSELFBODY[i]`
+- [L905](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L905) **return_statement** `return TRUE;`
+
+
+### SEXT_DATA_109::LOAD — [L908–976](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L908-L976)
+
+`BOOL SEXT_DATA_109::LOAD ( basestream &SFile )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L910](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L910) **init_declarator** `dwDATA(0)`
+- [L911](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L911) **assignment_expression** `emANIMTYPE = EMANI_MAINTYPE(dwDATA)`
+- [L911](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L911) **binary_expression** `SFile >> dwDATA`
+- [L911](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L911) **call_expression** `EMANI_MAINTYPE(dwDATA)`
+- [L912](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L912) **assignment_expression** `emANISTYPE = EMANI_SUBTYPE(dwDATA)`
+- [L912](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L912) **binary_expression** `SFile >> dwDATA`
+- [L912](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L912) **call_expression** `EMANI_SUBTYPE(dwDATA)`
+- [L913](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L913) **binary_expression** `SFile >> dwVal`
+- [L915](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L915) **binary_expression** `SFile >> sICONINDEX.dwID`
+- [L916](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L916) **binary_expression** `SFile >> strICONFILE`
+- [L917](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L917) **binary_expression** `SFile >> strCOMMENTS`
+- [L918](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L918) **assignment_expression** `emTARG = EMEFFECTIME(dwDATA)`
+- [L918](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L918) **binary_expression** `SFile >> dwDATA`
+- [L918](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L918) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L919](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L919) **assignment_expression** `emTARG_POSA = EMEFFECTPOS(dwDATA)`
+- [L919](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L919) **binary_expression** `SFile >> dwDATA`
+- [L919](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L919) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L920](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L920) **assignment_expression** `emTARG_POSB = EMEFFECTPOS(dwDATA)`
+- [L920](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L920) **binary_expression** `SFile >> dwDATA`
+- [L920](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L920) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L921](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L921) **binary_expression** `SFile >> fDELAY4DAMAGE`
+- [L922](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L922) **binary_expression** `SFile >> strHOLDOUT`
+- [L924](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L924) **assignment_expression** `emSELFZONE01 = EMEFFECTIME(dwDATA)`
+- [L924](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L924) **binary_expression** `SFile >> dwDATA`
+- [L924](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L924) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L925](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L925) **assignment_expression** `emSELFZONE01_POS = EMEFFECTPOS(dwDATA)`
+- [L925](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L925) **binary_expression** `SFile >> dwDATA`
+- [L925](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L925) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L926](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L926) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L926](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L926) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L926](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L926) **init_declarator** `i=0`
+- [L926](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L926) **update_expression** `++i`
+- [L927](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L927) **binary_expression** `SFile >> strSELFZONE01[i]`
+- [L929](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L929) **assignment_expression** `emSELFZONE02 = EMEFFECTIME(dwDATA)`
+- [L929](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L929) **binary_expression** `SFile >> dwDATA`
+- [L929](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L929) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L930](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L930) **assignment_expression** `emSELFZONE02_POS = EMEFFECTPOS(dwDATA)`
+- [L930](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L930) **binary_expression** `SFile >> dwDATA`
+- [L930](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L930) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L931](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L931) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L931](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L931) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L931](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L931) **init_declarator** `i=0`
+- [L931](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L931) **update_expression** `++i`
+- [L932](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L932) **binary_expression** `SFile >> strSELFZONE02[i]`
+- [L934](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L934) **binary_expression** `SFile >> bTARG_ONE`
+- [L936](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L936) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L936](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L936) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L936](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L936) **init_declarator** `i=0`
+- [L936](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L936) **update_expression** `++i`
+- [L937](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L937) **binary_expression** `SFile >> strTARG[i]`
+- [L939](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L939) **assignment_expression** `emTARGZONE01 = EMEFFECTIME(dwDATA)`
+- [L939](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L939) **binary_expression** `SFile >> dwDATA`
+- [L939](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L939) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L940](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L940) **assignment_expression** `emTARGZONE01_POS = EMEFFECTPOS(dwDATA)`
+- [L940](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L940) **binary_expression** `SFile >> dwDATA`
+- [L940](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L940) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L941](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L941) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L941](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L941) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L941](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L941) **init_declarator** `i=0`
+- [L941](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L941) **update_expression** `++i`
+- [L942](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L942) **binary_expression** `SFile >> strTARGZONE01[i]`
+- [L944](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L944) **assignment_expression** `emTARGZONE02 = EMEFFECTIME(dwDATA)`
+- [L944](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L944) **binary_expression** `SFile >> dwDATA`
+- [L944](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L944) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L945](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L945) **assignment_expression** `emTARGZONE02_POS = EMEFFECTPOS(dwDATA)`
+- [L945](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L945) **binary_expression** `SFile >> dwDATA`
+- [L945](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L945) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L946](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L946) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L946](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L946) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L946](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L946) **init_declarator** `i=0`
+- [L946](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L946) **update_expression** `++i`
+- [L947](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L947) **binary_expression** `SFile >> strTARGZONE02[i]`
+- [L949](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L949) **assignment_expression** `emTARGBODY01 = EMEFFECTIME(dwDATA)`
+- [L949](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L949) **binary_expression** `SFile >> dwDATA`
+- [L949](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L949) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L950](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L950) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L950](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L950) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L950](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L950) **init_declarator** `i=0`
+- [L950](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L950) **update_expression** `++i`
+- [L951](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L951) **binary_expression** `SFile >> strTARGBODY01[i]`
+- [L953](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L953) **assignment_expression** `emTARGBODY02 = EMEFFECTIME(dwDATA)`
+- [L953](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L953) **binary_expression** `SFile >> dwDATA`
+- [L953](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L953) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L954](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L954) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L954](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L954) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L954](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L954) **init_declarator** `i=0`
+- [L954](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L954) **update_expression** `++i`
+- [L955](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L955) **binary_expression** `SFile >> strTARGBODY02[i]`
+- [L957](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L957) **assignment_expression** `emSELFBODY = EMEFFECTIME(dwDATA)`
+- [L957](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L957) **binary_expression** `SFile >> dwDATA`
+- [L957](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L957) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L958](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L958) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L958](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L958) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L958](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L958) **init_declarator** `i=0`
+- [L958](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L958) **update_expression** `++i`
+- [L959](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L959) **binary_expression** `SFile >> strSELFBODY[i]`
+- [L962](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L962) **binary_expression** `SFile >> sADDSKILL.dwID`
+- [L963](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L963) **binary_expression** `SFile >> dwADDSKILLLEVEL`
+- [L965](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L965) **assignment_expression** `emTARGZONE03 = EMEFFECTIME(dwDATA)`
+- [L965](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L965) **binary_expression** `SFile >> dwDATA`
+- [L965](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L965) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L966](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L966) **assignment_expression** `emTARGZONE03_POS = EMEFFECTPOS(dwDATA)`
+- [L966](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L966) **binary_expression** `SFile >> dwDATA`
+- [L966](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L966) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L967](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L967) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L967](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L967) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L967](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L967) **init_declarator** `i=0`
+- [L967](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L967) **update_expression** `++i`
+- [L968](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L968) **binary_expression** `SFile >> strTARGZONE03[i]`
+- [L970](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L970) **assignment_expression** `emSELFZONE03 = EMEFFECTIME(dwDATA)`
+- [L970](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L970) **binary_expression** `SFile >> dwDATA`
+- [L970](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L970) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L971](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L971) **assignment_expression** `emSELFZONE03_POS = EMEFFECTPOS(dwDATA)`
+- [L971](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L971) **binary_expression** `SFile >> dwDATA`
+- [L971](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L971) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L972](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L972) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L972](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L972) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L972](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L972) **init_declarator** `i=0`
+- [L972](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L972) **update_expression** `++i`
+- [L973](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L973) **binary_expression** `SFile >> strSELFZONE03[i]`
+- [L975](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L975) **return_statement** `return TRUE;`
+
+
+### SEXT_DATA::LOAD — [L978–1045](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L978-L1045)
+
+`BOOL SEXT_DATA::LOAD ( basestream &SFile )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L980](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L980) **init_declarator** `dwDATA(0)`
+- [L981](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L981) **assignment_expression** `emANIMTYPE = EMANI_MAINTYPE(dwDATA)`
+- [L981](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L981) **binary_expression** `SFile >> dwDATA`
+- [L981](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L981) **call_expression** `EMANI_MAINTYPE(dwDATA)`
+- [L982](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L982) **assignment_expression** `emANISTYPE = EMANI_SUBTYPE(dwDATA)`
+- [L982](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L982) **binary_expression** `SFile >> dwDATA`
+- [L982](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L982) **call_expression** `EMANI_SUBTYPE(dwDATA)`
+- [L983](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L983) **binary_expression** `SFile >> dwVal`
+- [L985](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L985) **binary_expression** `SFile >> sICONINDEX.dwID`
+- [L986](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L986) **binary_expression** `SFile >> strICONFILE`
+- [L987](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L987) **binary_expression** `SFile >> strCOMMENTS`
+- [L988](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L988) **assignment_expression** `emTARG = EMEFFECTIME(dwDATA)`
+- [L988](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L988) **binary_expression** `SFile >> dwDATA`
+- [L988](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L988) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L989](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L989) **assignment_expression** `emTARG_POSA = EMEFFECTPOS(dwDATA)`
+- [L989](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L989) **binary_expression** `SFile >> dwDATA`
+- [L989](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L989) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L990](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L990) **assignment_expression** `emTARG_POSB = EMEFFECTPOS(dwDATA)`
+- [L990](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L990) **binary_expression** `SFile >> dwDATA`
+- [L990](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L990) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L991](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L991) **binary_expression** `SFile >> fDELAY4DAMAGE`
+- [L992](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L992) **binary_expression** `SFile >> strHOLDOUT`
+- [L994](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L994) **assignment_expression** `emSELFZONE01 = EMEFFECTIME(dwDATA)`
+- [L994](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L994) **binary_expression** `SFile >> dwDATA`
+- [L994](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L994) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L995](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L995) **assignment_expression** `emSELFZONE01_POS = EMEFFECTPOS(dwDATA)`
+- [L995](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L995) **binary_expression** `SFile >> dwDATA`
+- [L995](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L995) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L996](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L996) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L996](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L996) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L996](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L996) **init_declarator** `i=0`
+- [L996](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L996) **update_expression** `++i`
+- [L997](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L997) **binary_expression** `SFile >> strSELFZONE01[i]`
+- [L999](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L999) **assignment_expression** `emSELFZONE02 = EMEFFECTIME(dwDATA)`
+- [L999](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L999) **binary_expression** `SFile >> dwDATA`
+- [L999](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L999) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L1000](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1000) **assignment_expression** `emSELFZONE02_POS = EMEFFECTPOS(dwDATA)`
+- [L1000](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1000) **binary_expression** `SFile >> dwDATA`
+- [L1000](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1000) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L1001](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1001) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L1001](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1001) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L1001](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1001) **init_declarator** `i=0`
+- [L1001](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1001) **update_expression** `++i`
+- [L1002](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1002) **binary_expression** `SFile >> strSELFZONE02[i]`
+- [L1004](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1004) **assignment_expression** `emSELFZONE03 = EMEFFECTIME(dwDATA)`
+- [L1004](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1004) **binary_expression** `SFile >> dwDATA`
+- [L1004](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1004) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L1005](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1005) **assignment_expression** `emSELFZONE03_POS = EMEFFECTPOS(dwDATA)`
+- [L1005](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1005) **binary_expression** `SFile >> dwDATA`
+- [L1005](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1005) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L1006](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1006) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L1006](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1006) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L1006](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1006) **init_declarator** `i=0`
+- [L1006](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1006) **update_expression** `++i`
+- [L1007](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1007) **binary_expression** `SFile >> strSELFZONE03[i]`
+- [L1009](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1009) **binary_expression** `SFile >> bTARG_ONE`
+- [L1011](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1011) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L1011](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1011) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L1011](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1011) **init_declarator** `i=0`
+- [L1011](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1011) **update_expression** `++i`
+- [L1012](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1012) **binary_expression** `SFile >> strTARG[i]`
+- [L1014](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1014) **assignment_expression** `emTARGZONE01 = EMEFFECTIME(dwDATA)`
+- [L1014](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1014) **binary_expression** `SFile >> dwDATA`
+- [L1014](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1014) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L1015](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1015) **assignment_expression** `emTARGZONE01_POS = EMEFFECTPOS(dwDATA)`
+- [L1015](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1015) **binary_expression** `SFile >> dwDATA`
+- [L1015](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1015) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L1016](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1016) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L1016](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1016) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L1016](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1016) **init_declarator** `i=0`
+- [L1016](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1016) **update_expression** `++i`
+- [L1017](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1017) **binary_expression** `SFile >> strTARGZONE01[i]`
+- [L1019](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1019) **assignment_expression** `emTARGZONE02 = EMEFFECTIME(dwDATA)`
+- [L1019](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1019) **binary_expression** `SFile >> dwDATA`
+- [L1019](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1019) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L1020](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1020) **assignment_expression** `emTARGZONE02_POS = EMEFFECTPOS(dwDATA)`
+- [L1020](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1020) **binary_expression** `SFile >> dwDATA`
+- [L1020](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1020) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L1021](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1021) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L1021](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1021) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L1021](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1021) **init_declarator** `i=0`
+- [L1021](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1021) **update_expression** `++i`
+- [L1022](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1022) **binary_expression** `SFile >> strTARGZONE02[i]`
+- [L1024](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1024) **assignment_expression** `emTARGZONE03 = EMEFFECTIME(dwDATA)`
+- [L1024](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1024) **binary_expression** `SFile >> dwDATA`
+- [L1024](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1024) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L1025](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1025) **assignment_expression** `emTARGZONE03_POS = EMEFFECTPOS(dwDATA)`
+- [L1025](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1025) **binary_expression** `SFile >> dwDATA`
+- [L1025](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1025) **call_expression** `EMEFFECTPOS(dwDATA)`
+- [L1026](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1026) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L1026](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1026) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L1026](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1026) **init_declarator** `i=0`
+- [L1026](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1026) **update_expression** `++i`
+- [L1027](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1027) **binary_expression** `SFile >> strTARGZONE03[i]`
+- [L1029](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1029) **assignment_expression** `emTARGBODY01 = EMEFFECTIME(dwDATA)`
+- [L1029](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1029) **binary_expression** `SFile >> dwDATA`
+- [L1029](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1029) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L1030](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1030) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L1030](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1030) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L1030](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1030) **init_declarator** `i=0`
+- [L1030](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1030) **update_expression** `++i`
+- [L1031](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1031) **binary_expression** `SFile >> strTARGBODY01[i]`
+- [L1033](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1033) **assignment_expression** `emTARGBODY02 = EMEFFECTIME(dwDATA)`
+- [L1033](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1033) **binary_expression** `SFile >> dwDATA`
+- [L1033](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1033) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L1034](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1034) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L1034](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1034) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L1034](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1034) **init_declarator** `i=0`
+- [L1034](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1034) **update_expression** `++i`
+- [L1035](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1035) **binary_expression** `SFile >> strTARGBODY02[i]`
+- [L1037](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1037) **assignment_expression** `emSELFBODY = EMEFFECTIME(dwDATA)`
+- [L1037](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1037) **binary_expression** `SFile >> dwDATA`
+- [L1037](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1037) **call_expression** `EMEFFECTIME(dwDATA)`
+- [L1038](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1038) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L1038](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1038) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L1038](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1038) **init_declarator** `i=0`
+- [L1038](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1038) **update_expression** `++i`
+- [L1039](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1039) **binary_expression** `SFile >> strSELFBODY[i]`
+- [L1041](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1041) **binary_expression** `SFile >> sADDSKILL.dwID`
+- [L1042](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1042) **binary_expression** `SFile >> dwADDSKILLLEVEL`
+- [L1044](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1044) **return_statement** `return TRUE;`
+
+
+### SEXT_DATA::operator= — [L1047–1114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1047-L1114)
+
+`SEXT_DATA& SEXT_DATA::operator= ( const SEXT_DATA &value )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L1049](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1049) **assignment_expression** `emANIMTYPE = value.emANIMTYPE`
+- [L1050](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1050) **assignment_expression** `emANISTYPE = value.emANISTYPE`
+- [L1051](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1051) **assignment_expression** `dwVal = value.dwVal`
+- [L1053](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1053) **assignment_expression** `fDELAY4DAMAGE = value.fDELAY4DAMAGE`
+- [L1054](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1054) **assignment_expression** `emTARG = value.emTARG`
+- [L1055](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1055) **assignment_expression** `emTARG_POSA = value.emTARG_POSA`
+- [L1056](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1056) **assignment_expression** `emTARG_POSB = value.emTARG_POSB`
+- [L1057](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1057) **assignment_expression** `bTARG_ONE = value.bTARG_ONE`
+- [L1058](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1058) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L1058](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1058) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L1058](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1058) **init_declarator** `i=0`
+- [L1058](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1058) **update_expression** `++i`
+- [L1059](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1059) **assignment_expression** `strTARG[i] = value.strTARG[i]`
+- [L1061](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1061) **assignment_expression** `emSELFZONE01 = value.emSELFZONE01`
+- [L1062](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1062) **assignment_expression** `emSELFZONE01_POS = value.emSELFZONE01_POS`
+- [L1063](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1063) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L1063](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1063) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L1063](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1063) **init_declarator** `i=0`
+- [L1063](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1063) **update_expression** `++i`
+- [L1064](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1064) **assignment_expression** `strSELFZONE01[i] = value.strSELFZONE01[i]`
+- [L1066](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1066) **assignment_expression** `emSELFZONE02 = value.emSELFZONE02`
+- [L1067](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1067) **assignment_expression** `emSELFZONE02_POS = value.emSELFZONE02_POS`
+- [L1068](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1068) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L1068](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1068) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L1068](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1068) **init_declarator** `i=0`
+- [L1068](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1068) **update_expression** `++i`
+- [L1069](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1069) **assignment_expression** `strSELFZONE02[i] = value.strSELFZONE02[i]`
+- [L1071](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1071) **assignment_expression** `emSELFZONE03 = value.emSELFZONE03`
+- [L1072](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1072) **assignment_expression** `emSELFZONE03_POS = value.emSELFZONE03_POS`
+- [L1073](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1073) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L1073](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1073) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L1073](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1073) **init_declarator** `i=0`
+- [L1073](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1073) **update_expression** `++i`
+- [L1074](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1074) **assignment_expression** `strSELFZONE03[i] = value.strSELFZONE03[i]`
+- [L1076](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1076) **assignment_expression** `emTARGZONE01 = value.emTARGZONE01`
+- [L1077](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1077) **assignment_expression** `emTARGZONE01_POS = value.emTARGZONE01_POS`
+- [L1078](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1078) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L1078](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1078) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L1078](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1078) **init_declarator** `i=0`
+- [L1078](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1078) **update_expression** `++i`
+- [L1079](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1079) **assignment_expression** `strTARGZONE01[i] = value.strTARGZONE01[i]`
+- [L1081](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1081) **assignment_expression** `emTARGZONE02 = value.emTARGZONE02`
+- [L1082](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1082) **assignment_expression** `emTARGZONE02_POS = value.emTARGZONE02_POS`
+- [L1083](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1083) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L1083](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1083) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L1083](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1083) **init_declarator** `i=0`
+- [L1083](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1083) **update_expression** `++i`
+- [L1084](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1084) **assignment_expression** `strTARGZONE02[i] = value.strTARGZONE02[i]`
+- [L1086](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1086) **assignment_expression** `emTARGZONE03 = value.emTARGZONE03`
+- [L1087](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1087) **assignment_expression** `emTARGZONE03_POS = value.emTARGZONE03_POS`
+- [L1088](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1088) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L1088](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1088) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L1088](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1088) **init_declarator** `i=0`
+- [L1088](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1088) **update_expression** `++i`
+- [L1089](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1089) **assignment_expression** `strTARGZONE03[i] = value.strTARGZONE03[i]`
+- [L1091](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1091) **assignment_expression** `emSELFBODY = value.emSELFBODY`
+- [L1092](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1092) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L1092](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1092) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L1092](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1092) **init_declarator** `i=0`
+- [L1092](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1092) **update_expression** `++i`
+- [L1093](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1093) **assignment_expression** `strSELFBODY[i] = value.strSELFBODY[i]`
+- [L1095](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1095) **assignment_expression** `emTARGBODY01 = value.emTARGBODY01`
+- [L1096](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1096) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L1096](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1096) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L1096](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1096) **init_declarator** `i=0`
+- [L1096](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1096) **update_expression** `++i`
+- [L1097](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1097) **assignment_expression** `strTARGBODY01[i] = value.strTARGBODY01[i]`
+- [L1099](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1099) **assignment_expression** `emTARGBODY02 = value.emTARGBODY02`
+- [L1100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1100) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L1100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1100) **for_statement** `for ( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L1100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1100) **init_declarator** `i=0`
+- [L1100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1100) **update_expression** `++i`
+- [L1101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1101) **assignment_expression** `strTARGBODY02[i] = value.strTARGBODY02[i]`
+- [L1103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1103) **assignment_expression** `strHOLDOUT = value.strHOLDOUT`
+- [L1105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1105) **assignment_expression** `sICONINDEX = value.sICONINDEX`
+- [L1106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1106) **assignment_expression** `strICONFILE = value.strICONFILE`
+- [L1108](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1108) **assignment_expression** `strCOMMENTS = value.strCOMMENTS`
+- [L1110](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1110) **assignment_expression** `sADDSKILL = value.sADDSKILL`
+- [L1111](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1111) **assignment_expression** `dwADDSKILLLEVEL = value.dwADDSKILLLEVEL`
+- [L1113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1113) **return_statement** `return *this;`
+
+
+### SEXT_DATA::SaveCsvHead — [L1116–1183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1116-L1183)
+
+`VOID SEXT_DATA::SaveCsvHead ( std::fstream &SFile )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L1118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1118) **binary_expression** `SFile << "<string>"`
+- [L1118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1118) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1119) **binary_expression** `SFile << "<string>"`
+- [L1119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1119) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1120) **binary_expression** `SFile << "<string>"`
+- [L1120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1120) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1122) **binary_expression** `SFile << "<string>"`
+- [L1122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1122) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1123](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1123) **binary_expression** `SFile << "<string>"`
+- [L1123](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1123) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1124](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1124) **binary_expression** `SFile << "<string>"`
+- [L1124](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1124) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1125) **binary_expression** `SFile << "<string>"`
+- [L1125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1125) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1126](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1126) **binary_expression** `SFile << "<string>"`
+- [L1126](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1126) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1127) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L1127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1127) **for_statement** `for( int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L1127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1127) **init_declarator** `i=0`
+- [L1127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1127) **update_expression** `++i`
+- [L1128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1128) **binary_expression** `SFile << "<string>"`
+- [L1128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1128) **binary_expression** `SFile << "<string>" << i+1`
+- [L1128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1128) **binary_expression** `SFile << "<string>" << i+1 << "<string>"`
+- [L1128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1128) **binary_expression** `i+1`
+- [L1130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1130) **binary_expression** `SFile << "<string>"`
+- [L1130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1130) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1131) **binary_expression** `SFile << "<string>"`
+- [L1131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1131) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1132](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1132) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L1132](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1132) **for_statement** `for(int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L1132](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1132) **init_declarator** `i=0`
+- [L1132](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1132) **update_expression** `++i`
+- [L1133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1133) **binary_expression** `SFile << "<string>"`
+- [L1133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1133) **binary_expression** `SFile << "<string>" << i+1`
+- [L1133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1133) **binary_expression** `SFile << "<string>" << i+1 << "<string>"`
+- [L1133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1133) **binary_expression** `i+1`
+- [L1135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1135) **binary_expression** `SFile << "<string>"`
+- [L1135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1135) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1136](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1136) **binary_expression** `SFile << "<string>"`
+- [L1136](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1136) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1137) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L1137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1137) **for_statement** `for(int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L1137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1137) **init_declarator** `i=0`
+- [L1137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1137) **update_expression** `++i`
+- [L1138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1138) **binary_expression** `SFile << "<string>"`
+- [L1138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1138) **binary_expression** `SFile << "<string>" << i+1`
+- [L1138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1138) **binary_expression** `SFile << "<string>" << i+1 << "<string>"`
+- [L1138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1138) **binary_expression** `i+1`
+- [L1140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1140) **binary_expression** `SFile << "<string>"`
+- [L1140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1140) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1141](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1141) **binary_expression** `SFile << "<string>"`
+- [L1141](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1141) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1142) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L1142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1142) **for_statement** `for(int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L1142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1142) **init_declarator** `i=0`
+- [L1142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1142) **update_expression** `++i`
+- [L1143](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1143) **binary_expression** `SFile << "<string>"`
+- [L1143](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1143) **binary_expression** `SFile << "<string>" << i+1`
+- [L1143](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1143) **binary_expression** `SFile << "<string>" << i+1 << "<string>"`
+- [L1143](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1143) **binary_expression** `i+1`
+- [L1145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1145) **binary_expression** `SFile << "<string>"`
+- [L1145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1145) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1146) **binary_expression** `SFile << "<string>"`
+- [L1146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1146) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1147) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L1147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1147) **for_statement** `for(int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L1147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1147) **init_declarator** `i=0`
+- [L1147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1147) **update_expression** `++i`
+- [L1148](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1148) **binary_expression** `SFile << "<string>"`
+- [L1148](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1148) **binary_expression** `SFile << "<string>" << i+1`
+- [L1148](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1148) **binary_expression** `SFile << "<string>" << i+1 << "<string>"`
+- [L1148](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1148) **binary_expression** `i+1`
+- [L1150](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1150) **binary_expression** `SFile << "<string>"`
+- [L1150](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1150) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1151](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1151) **binary_expression** `SFile << "<string>"`
+- [L1151](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1151) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1152) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L1152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1152) **for_statement** `for(int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L1152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1152) **init_declarator** `i=0`
+- [L1152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1152) **update_expression** `++i`
+- [L1153](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1153) **binary_expression** `SFile << "<string>"`
+- [L1153](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1153) **binary_expression** `SFile << "<string>" << i+1`
+- [L1153](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1153) **binary_expression** `SFile << "<string>" << i+1 << "<string>"`
+- [L1153](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1153) **binary_expression** `i+1`
+- [L1155](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1155) **binary_expression** `SFile << "<string>"`
+- [L1155](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1155) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1156](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1156) **binary_expression** `SFile << "<string>"`
+- [L1156](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1156) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1157) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L1157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1157) **for_statement** `for(int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L1157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1157) **init_declarator** `i=0`
+- [L1157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1157) **update_expression** `++i`
+- [L1158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1158) **binary_expression** `SFile << "<string>"`
+- [L1158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1158) **binary_expression** `SFile << "<string>" << i+1`
+- [L1158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1158) **binary_expression** `SFile << "<string>" << i+1 << "<string>"`
+- [L1158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1158) **binary_expression** `i+1`
+- [L1160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1160) **binary_expression** `SFile << "<string>"`
+- [L1160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1160) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1161) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L1161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1161) **for_statement** `for(int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L1161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1161) **init_declarator** `i=0`
+- [L1161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1161) **update_expression** `++i`
+- [L1162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1162) **binary_expression** `SFile << "<string>"`
+- [L1162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1162) **binary_expression** `SFile << "<string>" << i+1`
+- [L1162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1162) **binary_expression** `SFile << "<string>" << i+1 << "<string>"`
+- [L1162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1162) **binary_expression** `i+1`
+- [L1164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1164) **binary_expression** `SFile << "<string>"`
+- [L1164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1164) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1165) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L1165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1165) **for_statement** `for(int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L1165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1165) **init_declarator** `i=0`
+- [L1165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1165) **update_expression** `++i`
+- [L1166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1166) **binary_expression** `SFile << "<string>"`
+- [L1166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1166) **binary_expression** `SFile << "<string>" << i+1`
+- [L1166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1166) **binary_expression** `SFile << "<string>" << i+1 << "<string>"`
+- [L1166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1166) **binary_expression** `i+1`
+- [L1168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1168) **binary_expression** `SFile << "<string>"`
+- [L1168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1168) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1169) **binary_expression** `i<EMELEMENT_MAXNUM`
+- [L1169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1169) **for_statement** `for(int i=0; i<EMELEMENT_MAXNUM; ++i )`
+- [L1169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1169) **init_declarator** `i=0`
+- [L1169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1169) **update_expression** `++i`
+- [L1170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1170) **binary_expression** `SFile << "<string>"`
+- [L1170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1170) **binary_expression** `SFile << "<string>" << i+1`
+- [L1170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1170) **binary_expression** `SFile << "<string>" << i+1 << "<string>"`
+- [L1170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1170) **binary_expression** `i+1`
+- [L1172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1172) **binary_expression** `SFile << "<string>"`
+- [L1172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1172) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1174) **binary_expression** `SFile << "<string>"`
+- [L1174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1174) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1175) **binary_expression** `SFile << "<string>"`
+- [L1175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1175) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1176) **binary_expression** `SFile << "<string>"`
+- [L1176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1176) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1178) **binary_expression** `SFile << "<string>"`
+- [L1178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1178) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1180) **binary_expression** `SFile << "<string>"`
+- [L1180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1180) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1181) **binary_expression** `SFile << "<string>"`
+- [L1181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1181) **binary_expression** `SFile << "<string>" << "<string>"`
+- [L1182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1182) **binary_expression** `SFile << "<string>"`
+- [L1182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1182) **binary_expression** `SFile << "<string>" << "<string>"`
+
+
+### SEXT_DATA::SaveCsv — [L1185–1252](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1185-L1252)
+
+`VOID SEXT_DATA::SaveCsv ( std::fstream &SFile )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L1187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkillExData.cpp#L1187) **binary_expression** `SFile << emANIMTYPE`

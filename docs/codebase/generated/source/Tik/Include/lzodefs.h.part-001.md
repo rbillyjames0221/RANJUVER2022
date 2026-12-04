@@ -1,0 +1,924 @@
+# RanSource/Tik/Include/lzodefs.h — part 1
+
+[Back to file index](lzodefs.h.md)
+
+## Types, fields, declarations, enumerators and macros
+- [L38–39](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L38-L39) **preproc_def** `#define __LZODEFS_H_INCLUDED 1`
+- [L41–42](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L41-L42) **preproc_def** `# define __CYGWIN__ __CYGWIN32__`
+- [L44–45](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L44-L45) **preproc_def** `# define __IBMC__ __IBMCPP__`
+- [L47–48](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L47-L48) **preproc_def** `# define __INTEL_COMPILER __ICL`
+- [L50–51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L50-L51) **preproc_def** `# define _ALL_SOURCE 1`
+- [L54–55](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L54-L55) **preproc_def** `# define __LONG_MAX__ 9223372036854775807L`
+- [L79–80](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L79-L80) **preproc_def** `#define LZO_0xffffL 0xfffful`
+- [L80–81](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L80-L81) **preproc_def** `#define LZO_0xffffffffL 0xfffffffful`
+- [L82–83](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L82-L83) **preproc_def** `#define LZO_0xffffL 65535ul`
+- [L83–84](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L83-L84) **preproc_def** `#define LZO_0xffffffffL 4294967295ul`
+- [L102–103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L102-L103) **preproc_def** `# define MSDOS 1`
+- [L105–106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L105-L106) **preproc_def** `# define _MSDOS 1`
+- [L110–111](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L110-L111) **preproc_def** `# define __AZTEC_C__ __VERSION`
+- [L113–114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L113-L114) **preproc_def** `# define __DOS__ 1`
+- [L119–120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L119-L120) **preproc_def** `# define ptrdiff_t long`
+- [L120–121](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L120-L121) **preproc_def** `# define _PTRDIFF_T_DEFINED`
+- [L126–127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L126-L127) **preproc_def** `# define __LZO_RENAME_A 1`
+- [L129–130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L129-L130) **preproc_def** `# define __LZO_RENAME_A 1`
+- [L131–132](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L131-L132) **preproc_def** `# define __LZO_RENAME_B 1`
+- [L134–135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L134-L135) **preproc_def** `# define __LZO_RENAME_A 1`
+- [L136–137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L136-L137) **preproc_def** `# define __LZO_RENAME_A 1`
+- [L139–140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L139-L140) **preproc_def** `# define __far far`
+- [L142–143](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L142-L143) **preproc_def** `# define __near near`
+- [L147–148](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L147-L148) **preproc_def** `# define __cdecl cdecl`
+- [L150–151](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L150-L151) **preproc_def** `# define __far far`
+- [L153–154](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L153-L154) **preproc_def** `# define __huge huge`
+- [L156–157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L156-L157) **preproc_def** `# define __near near`
+- [L159–160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L159-L160) **preproc_def** `# define __pascal pascal`
+- [L162–163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L162-L163) **preproc_def** `# define __huge huge`
+- [L166–167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L166-L167) **preproc_def** `# define __cdecl _cdecl`
+- [L169–170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L169-L170) **preproc_def** `# define __far _far`
+- [L172–173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L172-L173) **preproc_def** `# define __huge _huge`
+- [L175–176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L175-L176) **preproc_def** `# define __near _near`
+- [L178–179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L178-L179) **preproc_def** `# define __pascal _pascal`
+- [L182–183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L182-L183) **preproc_def** `# define __cdecl cdecl`
+- [L185–186](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L185-L186) **preproc_def** `# define __pascal pascal`
+- [L193–194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L193-L194) **preproc_def** `# define LZO_BROKEN_CDECL_ALT_SYNTAX 1`
+- [L196–197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L196-L197) **preproc_def** `# define LZO_BROKEN_INTEGRAL_CONSTANTS 1`
+- [L199–200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L199-L200) **preproc_def** `# define LZO_BROKEN_INTEGRAL_PROMOTION 1`
+- [L200–201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L200-L201) **preproc_def** `# define LZO_BROKEN_SIZEOF 1`
+- [L203–204](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L203-L204) **preproc_def** `# define LZO_BROKEN_INTEGRAL_CONSTANTS 1`
+- [L206–207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L206-L207) **preproc_def** `# define LZO_BROKEN_CDECL_ALT_SYNTAX 1`
+- [L207–208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L207-L208) **preproc_def** `# define LZO_BROKEN_INTEGRAL_CONSTANTS 1`
+- [L208–209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L208-L209) **preproc_def** `# define LZO_BROKEN_INTEGRAL_PROMOTION 1`
+- [L211–212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L211-L212) **preproc_def** `# define LZO_BROKEN_SIZEOF 1`
+- [L214–215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L214-L215) **preproc_def** `# define LZO_BROKEN_CDECL_ALT_SYNTAX 1`
+- [L217–218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L217-L218) **preproc_def** `# define LZO_BROKEN_CDECL_ALT_SYNTAX 1`
+- [L218–219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L218-L219) **preproc_def** `# define LZO_BROKEN_SIZEOF 1`
+- [L222–223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L222-L223) **preproc_def** `# define LZO_BROKEN_INTEGRAL_CONSTANTS 1`
+- [L224–225](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L224-L225) **preproc_function_def** `#define LZO_CPP_STRINGIZE(x) #x`
+- [L225–226](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L225-L226) **preproc_function_def** `#define LZO_CPP_MACRO_EXPAND(x) LZO_CPP_STRINGIZE(x)`
+- [L226–227](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L226-L227) **preproc_function_def** `#define LZO_CPP_CONCAT2(a,b) a ## b`
+- [L227–228](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L227-L228) **preproc_function_def** `#define LZO_CPP_CONCAT3(a,b,c) a ## b ## c`
+- [L228–229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L228-L229) **preproc_function_def** `#define LZO_CPP_CONCAT4(a,b,c,d) a ## b ## c ## d`
+- [L229–230](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L229-L230) **preproc_function_def** `#define LZO_CPP_CONCAT5(a,b,c,d,e) a ## b ## c ## d ## e`
+- [L230–231](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L230-L231) **preproc_function_def** `#define LZO_CPP_ECONCAT2(a,b) LZO_CPP_CONCAT2(a,b)`
+- [L231–232](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L231-L232) **preproc_function_def** `#define LZO_CPP_ECONCAT3(a,b,c) LZO_CPP_CONCAT3(a,b,c)`
+- [L232–233](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L232-L233) **preproc_function_def** `#define LZO_CPP_ECONCAT4(a,b,c,d) LZO_CPP_CONCAT4(a,b,c,d)`
+- [L233–234](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L233-L234) **preproc_function_def** `#define LZO_CPP_ECONCAT5(a,b,c,d,e) LZO_CPP_CONCAT5(a,b,c,d,e)`
+- [L234–235](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L234-L235) **preproc_function_def** `#define __LZO_MASK_GEN(o,b) (((((o) << ((b)-1)) - (o)) << 1) + (o))`
+- [L237–238](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L237-L238) **preproc_def** `# define __STDC_CONSTANT_MACROS 1`
+- [L240–241](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L240-L241) **preproc_def** `# define __STDC_LIMIT_MACROS 1`
+- [L244–245](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L244-L245) **preproc_def** `# define LZO_EXTERN_C extern "<string>"`
+- [L246–247](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L246-L247) **preproc_def** `# define LZO_EXTERN_C extern`
+- [L250–251](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L250-L251) **preproc_def** `# define LZO_INFO_OS "<string>"`
+- [L252–253](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L252-L253) **preproc_def** `# define LZO_INFO_OS "<string>"`
+- [L254–255](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L254-L255) **preproc_def** `# define LZO_OS_CYGWIN 1`
+- [L255–256](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L255-L256) **preproc_def** `# define LZO_INFO_OS "<string>"`
+- [L257–258](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L257-L258) **preproc_def** `# define LZO_OS_EMX 1`
+- [L258–259](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L258-L259) **preproc_def** `# define LZO_INFO_OS "<string>"`
+- [L260–261](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L260-L261) **preproc_def** `# define LZO_OS_BEOS 1`
+- [L261–262](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L261-L262) **preproc_def** `# define LZO_INFO_OS "<string>"`
+- [L263–264](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L263-L264) **preproc_def** `# define LZO_OS_LYNXOS 1`
+- [L264–265](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L264-L265) **preproc_def** `# define LZO_INFO_OS "<string>"`
+- [L266–267](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L266-L267) **preproc_def** `# define LZO_OS_OS400 1`
+- [L267–268](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L267-L268) **preproc_def** `# define LZO_INFO_OS "<string>"`
+- [L269–270](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L269-L270) **preproc_def** `# define LZO_OS_QNX 1`
+- [L270–271](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L270-L271) **preproc_def** `# define LZO_INFO_OS "<string>"`
+- [L272–273](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L272-L273) **preproc_def** `# define LZO_OS_DOS32 1`
+- [L273–274](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L273-L274) **preproc_def** `# define LZO_INFO_OS "<string>"`
+- [L275–276](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L275-L276) **preproc_def** `# define LZO_OS_DOS16 1`
+- [L276–277](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L276-L277) **preproc_def** `# define LZO_INFO_OS "<string>"`
+- [L278–279](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L278-L279) **preproc_def** `# define LZO_OS_DOS32 1`
+- [L279–280](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L279-L280) **preproc_def** `# define LZO_INFO_OS "<string>"`
+- [L282–283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L282-L283) **preproc_def** `# define LZO_OS_OS216 1`
+- [L283–284](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L283-L284) **preproc_def** `# define LZO_INFO_OS "<string>"`
+- [L285–286](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L285-L286) **preproc_def** `# define LZO_OS_OS2 1`
+- [L286–287](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L286-L287) **preproc_def** `# define LZO_INFO_OS "<string>"`
+- [L291–292](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L291-L292) **preproc_def** `# define LZO_OS_WIN64 1`
+- [L292–293](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L292-L293) **preproc_def** `# define LZO_INFO_OS "<string>"`
+- [L294–295](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L294-L295) **preproc_def** `# define LZO_OS_WIN32 1`
+- [L295–296](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L295-L296) **preproc_def** `# define LZO_INFO_OS "<string>"`
+- [L297–298](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L297-L298) **preproc_def** `# define LZO_OS_WIN32 1`
+- [L298–299](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L298-L299) **preproc_def** `# define LZO_INFO_OS "<string>"`
+- [L301–302](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L301-L302) **preproc_def** `# define LZO_OS_WIN16 1`
+- [L302–303](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L302-L303) **preproc_def** `# define LZO_INFO_OS "<string>"`
+- [L304–305](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L304-L305) **preproc_def** `# define LZO_OS_WIN32 1`
+- [L305–306](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L305-L306) **preproc_def** `# define LZO_INFO_OS "<string>"`
+- [L311–312](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L311-L312) **preproc_def** `# define LZO_OS_DOS16 1`
+- [L312–313](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L312-L313) **preproc_def** `# define LZO_INFO_OS "<string>"`
+- [L314–315](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L314-L315) **preproc_def** `# define LZO_OS_DOS32 1`
+- [L315–316](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L315-L316) **preproc_def** `# define LZO_INFO_OS "<string>"`
+- [L321–322](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L321-L322) **preproc_def** `# define LZO_OS_DOS16 1`
+- [L322–323](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L322-L323) **preproc_def** `# define LZO_INFO_OS "<string>"`
+- [L324–325](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L324-L325) **preproc_def** `# define LZO_OS_WIN32 1`
+- [L325–326](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L325-L326) **preproc_def** `# define LZO_INFO_OS "<string>"`
+- [L330–331](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L330-L331) **preproc_def** `# define LZO_OS_PALMOS 1`
+- [L331–332](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L331-L332) **preproc_def** `# define LZO_INFO_OS "<string>"`
+- [L333–334](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L333-L334) **preproc_def** `# define LZO_OS_TOS 1`
+- [L334–335](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L334-L335) **preproc_def** `# define LZO_INFO_OS "<string>"`
+- [L336–337](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L336-L337) **preproc_def** `# define LZO_OS_MACCLASSIC 1`
+- [L337–338](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L337-L338) **preproc_def** `# define LZO_INFO_OS "<string>"`
+- [L339–340](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L339-L340) **preproc_def** `# define LZO_OS_VMS 1`
+- [L340–341](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L340-L341) **preproc_def** `# define LZO_INFO_OS "<string>"`
+- [L342–343](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L342-L343) **preproc_def** `# define LZO_OS_CONSOLE 1`
+- [L343–344](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L343-L344) **preproc_def** `# define LZO_OS_CONSOLE_PS2 1`
+- [L344–345](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L344-L345) **preproc_def** `# define LZO_INFO_OS "<string>"`
+- [L345–346](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L345-L346) **preproc_def** `# define LZO_INFO_OS_CONSOLE "<string>"`
+- [L347–348](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L347-L348) **preproc_def** `# define LZO_OS_CONSOLE 1`
+- [L348–349](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L348-L349) **preproc_def** `# define LZO_OS_CONSOLE_PSP 1`
+- [L349–350](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L349-L350) **preproc_def** `# define LZO_INFO_OS "<string>"`
+- [L350–351](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L350-L351) **preproc_def** `# define LZO_INFO_OS_CONSOLE "<string>"`
+- [L352–353](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L352-L353) **preproc_def** `# define LZO_OS_POSIX 1`
+- [L353–354](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L353-L354) **preproc_def** `# define LZO_INFO_OS "<string>"`
+- [L357–358](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L357-L358) **preproc_def** `# define LZO_OS_POSIX_AIX 1`
+- [L358–359](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L358-L359) **preproc_def** `# define LZO_INFO_OS_POSIX "<string>"`
+- [L360–361](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L360-L361) **preproc_def** `# define LZO_OS_POSIX_FREEBSD 1`
+- [L361–362](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L361-L362) **preproc_def** `# define LZO_INFO_OS_POSIX "<string>"`
+- [L363–364](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L363-L364) **preproc_def** `# define LZO_OS_POSIX_HPUX 1`
+- [L364–365](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L364-L365) **preproc_def** `# define LZO_INFO_OS_POSIX "<string>"`
+- [L366–367](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L366-L367) **preproc_def** `# define LZO_OS_POSIX_INTERIX 1`
+- [L367–368](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L367-L368) **preproc_def** `# define LZO_INFO_OS_POSIX "<string>"`
+- [L369–370](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L369-L370) **preproc_def** `# define LZO_OS_POSIX_IRIX 1`
+- [L370–371](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L370-L371) **preproc_def** `# define LZO_INFO_OS_POSIX "<string>"`
+- [L372–373](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L372-L373) **preproc_def** `# define LZO_OS_POSIX_LINUX 1`
+- [L373–374](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L373-L374) **preproc_def** `# define LZO_INFO_OS_POSIX "<string>"`
+- [L375–376](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L375-L376) **preproc_def** `# define LZO_OS_POSIX_MACOSX 1`
+- [L376–377](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L376-L377) **preproc_def** `# define LZO_INFO_OS_POSIX "<string>"`
+- [L378–379](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L378-L379) **preproc_def** `# define LZO_OS_POSIX_NETBSD 1`
+- [L379–380](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L379-L380) **preproc_def** `# define LZO_INFO_OS_POSIX "<string>"`
+- [L381–382](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L381-L382) **preproc_def** `# define LZO_OS_POSIX_OPENBSD 1`
+- [L382–383](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L382-L383) **preproc_def** `# define LZO_INFO_OS_POSIX "<string>"`
+- [L384–385](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L384-L385) **preproc_def** `# define LZO_OS_POSIX_OSF 1`
+- [L385–386](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L385-L386) **preproc_def** `# define LZO_INFO_OS_POSIX "<string>"`
+- [L388–389](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L388-L389) **preproc_def** `# define LZO_OS_POSIX_SOLARIS 1`
+- [L389–390](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L389-L390) **preproc_def** `# define LZO_INFO_OS_POSIX "<string>"`
+- [L391–392](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L391-L392) **preproc_def** `# define LZO_OS_POSIX_SUNOS 1`
+- [L392–393](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L392-L393) **preproc_def** `# define LZO_INFO_OS_POSIX "<string>"`
+- [L395–396](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L395-L396) **preproc_def** `# define LZO_OS_POSIX_ULTRIX 1`
+- [L396–397](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L396-L397) **preproc_def** `# define LZO_INFO_OS_POSIX "<string>"`
+- [L398–399](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L398-L399) **preproc_def** `# define LZO_OS_POSIX_UNKNOWN 1`
+- [L399–400](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L399-L400) **preproc_def** `# define LZO_INFO_OS_POSIX "<string>"`
+- [L420–421](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L420-L421) **preproc_def** `# define LZO_CC_CILLY 1`
+- [L421–422](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L421-L422) **preproc_def** `# define LZO_INFO_CC "<string>"`
+- [L423–424](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L423-L424) **preproc_def** `# define LZO_INFO_CCVER LZO_CPP_MACRO_EXPAND(__CILLY__)`
+- [L425–426](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L425-L426) **preproc_def** `# define LZO_INFO_CCVER "<string>"`
+- [L428–429](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L428-L429) **preproc_def** `# define LZO_CC_SDCC 1`
+- [L429–430](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L429-L430) **preproc_def** `# define LZO_INFO_CC "<string>"`
+- [L430–431](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L430-L431) **preproc_def** `# define LZO_INFO_CCVER LZO_CPP_MACRO_EXPAND(SDCC)`
+- [L432–433](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L432-L433) **preproc_def** `# define LZO_CC_PATHSCALE (__PATHCC__ * 0x10000L + __PATHCC_MINOR__ * 0x100 + __PATHCC_PATCHLEVEL__)`
+- [L433–434](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L433-L434) **preproc_def** `# define LZO_INFO_CC "<string>"`
+- [L434–435](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L434-L435) **preproc_def** `# define LZO_INFO_CCVER __PATHSCALE__`
+- [L436–437](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L436-L437) **preproc_def** `# define LZO_CC_INTELC 1`
+- [L437–438](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L437-L438) **preproc_def** `# define LZO_INFO_CC "<string>"`
+- [L438–439](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L438-L439) **preproc_def** `# define LZO_INFO_CCVER LZO_CPP_MACRO_EXPAND(__INTEL_COMPILER)`
+- [L440–441](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L440-L441) **preproc_def** `# define LZO_CC_PELLESC 1`
+- [L441–442](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L441-L442) **preproc_def** `# define LZO_INFO_CC "<string>"`
+- [L442–443](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L442-L443) **preproc_def** `# define LZO_INFO_CCVER LZO_CPP_MACRO_EXPAND(__POCC__)`
+- [L444–445](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L444-L445) **preproc_def** `# define LZO_CC_LLVM 1`
+- [L445–446](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L445-L446) **preproc_def** `# define LZO_INFO_CC "<string>"`
+- [L446–447](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L446-L447) **preproc_def** `# define LZO_INFO_CCVER __VERSION__`
+- [L449–450](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L449-L450) **preproc_def** `# define LZO_CC_GNUC (__GNUC__ * 0x10000L + __GNUC_MINOR__ * 0x100 + __GNUC_PATCHLEVEL__)`
+- [L451–452](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L451-L452) **preproc_def** `# define LZO_CC_GNUC (__GNUC__ * 0x10000L + __GNUC_MINOR__ * 0x100)`
+- [L453–454](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L453-L454) **preproc_def** `# define LZO_CC_GNUC (__GNUC__ * 0x10000L)`
+- [L455–456](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L455-L456) **preproc_def** `# define LZO_INFO_CC "<string>"`
+- [L456–457](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L456-L457) **preproc_def** `# define LZO_INFO_CCVER __VERSION__`
+- [L458–459](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L458-L459) **preproc_def** `# define LZO_CC_AZTECC 1`
+- [L459–460](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L459-L460) **preproc_def** `# define LZO_INFO_CC "<string>"`
+- [L460–461](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L460-L461) **preproc_def** `# define LZO_INFO_CCVER LZO_CPP_MACRO_EXPAND(__AZTEC_C__)`
+- [L462–463](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L462-L463) **preproc_def** `# define LZO_CC_BORLANDC 1`
+- [L463–464](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L463-L464) **preproc_def** `# define LZO_INFO_CC "<string>"`
+- [L464–465](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L464-L465) **preproc_def** `# define LZO_INFO_CCVER LZO_CPP_MACRO_EXPAND(__BORLANDC__)`
+- [L466–467](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L466-L467) **preproc_def** `# define LZO_CC_DMC 1`
+- [L467–468](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L467-L468) **preproc_def** `# define LZO_INFO_CC "<string>"`
+- [L468–469](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L468-L469) **preproc_def** `# define LZO_INFO_CCVER LZO_CPP_MACRO_EXPAND(__DMC__)`
+- [L470–471](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L470-L471) **preproc_def** `# define LZO_CC_DECC 1`
+- [L471–472](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L471-L472) **preproc_def** `# define LZO_INFO_CC "<string>"`
+- [L472–473](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L472-L473) **preproc_def** `# define LZO_INFO_CCVER LZO_CPP_MACRO_EXPAND(__DECC)`
+- [L474–475](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L474-L475) **preproc_def** `# define LZO_CC_HIGHC 1`
+- [L475–476](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L475-L476) **preproc_def** `# define LZO_INFO_CC "<string>"`
+- [L476–477](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L476-L477) **preproc_def** `# define LZO_INFO_CCVER "<string>"`
+- [L478–479](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L478-L479) **preproc_def** `# define LZO_CC_IBMC 1`
+- [L479–480](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L479-L480) **preproc_def** `# define LZO_INFO_CC "<string>"`
+- [L480–481](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L480-L481) **preproc_def** `# define LZO_INFO_CCVER LZO_CPP_MACRO_EXPAND(__IBMC__)`
+- [L482–483](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L482-L483) **preproc_def** `# define LZO_CC_KEILC 1`
+- [L483–484](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L483-L484) **preproc_def** `# define LZO_INFO_CC "<string>"`
+- [L484–485](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L484-L485) **preproc_def** `# define LZO_INFO_CCVER LZO_CPP_MACRO_EXPAND(__C166__)`
+- [L486–487](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L486-L487) **preproc_def** `# define LZO_CC_LCCWIN32 1`
+- [L487–488](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L487-L488) **preproc_def** `# define LZO_INFO_CC "<string>"`
+- [L488–489](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L488-L489) **preproc_def** `# define LZO_INFO_CCVER "<string>"`
+- [L490–491](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L490-L491) **preproc_def** `# define LZO_CC_LCC 1`
+- [L491–492](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L491-L492) **preproc_def** `# define LZO_INFO_CC "<string>"`
+- [L493–494](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L493-L494) **preproc_def** `# define LZO_INFO_CCVER LZO_CPP_MACRO_EXPAND(__LCC_VERSION__)`
+- [L495–496](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L495-L496) **preproc_def** `# define LZO_INFO_CCVER "<string>"`
+- [L498–499](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L498-L499) **preproc_def** `# define LZO_CC_MSC 1`
+- [L499–500](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L499-L500) **preproc_def** `# define LZO_INFO_CC "<string>"`
+- [L501–502](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L501-L502) **preproc_def** `# define LZO_INFO_CCVER LZO_CPP_MACRO_EXPAND(_MSC_VER) "<string>" LZO_CPP_MACRO_EXPAND(_MSC_FULL_VER)`
+- [L503–504](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L503-L504) **preproc_def** `# define LZO_INFO_CCVER LZO_CPP_MACRO_EXPAND(_MSC_VER)`
+- [L506–507](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L506-L507) **preproc_def** `# define LZO_CC_MWERKS 1`
+- [L507–508](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L507-L508) **preproc_def** `# define LZO_INFO_CC "<string>"`
+- [L508–509](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L508-L509) **preproc_def** `# define LZO_INFO_CCVER LZO_CPP_MACRO_EXPAND(__MWERKS__)`
+- [L510–511](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L510-L511) **preproc_def** `# define LZO_CC_NDPC 1`
+- [L511–512](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L511-L512) **preproc_def** `# define LZO_INFO_CC "<string>"`
+- [L512–513](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L512-L513) **preproc_def** `# define LZO_INFO_CCVER "<string>"`
+- [L514–515](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L514-L515) **preproc_def** `# define LZO_CC_PACIFICC 1`
+- [L515–516](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L515-L516) **preproc_def** `# define LZO_INFO_CC "<string>"`
+- [L516–517](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L516-L517) **preproc_def** `# define LZO_INFO_CCVER LZO_CPP_MACRO_EXPAND(__PACIFIC__)`
+- [L518–519](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L518-L519) **preproc_def** `# define LZO_CC_PGI 1`
+- [L519–520](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L519-L520) **preproc_def** `# define LZO_INFO_CC "<string>"`
+- [L520–521](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L520-L521) **preproc_def** `# define LZO_INFO_CCVER "<string>"`
+- [L522–523](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L522-L523) **preproc_def** `# define LZO_CC_PUREC 1`
+- [L523–524](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L523-L524) **preproc_def** `# define LZO_INFO_CC "<string>"`
+- [L524–525](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L524-L525) **preproc_def** `# define LZO_INFO_CCVER LZO_CPP_MACRO_EXPAND(__PUREC__)`
+- [L526–527](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L526-L527) **preproc_def** `# define LZO_CC_SYMANTECC 1`
+- [L527–528](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L527-L528) **preproc_def** `# define LZO_INFO_CC "<string>"`
+- [L528–529](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L528-L529) **preproc_def** `# define LZO_INFO_CCVER LZO_CPP_MACRO_EXPAND(__SC__)`
+- [L530–531](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L530-L531) **preproc_def** `# define LZO_CC_SUNPROC 1`
+- [L531–532](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L531-L532) **preproc_def** `# define LZO_INFO_CC "<string>"`
+- [L532–533](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L532-L533) **preproc_def** `# define LZO_INFO_CCVER "<string>"`
+- [L534–535](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L534-L535) **preproc_def** `# define LZO_CC_TINYC 1`
+- [L535–536](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L535-L536) **preproc_def** `# define LZO_INFO_CC "<string>"`
+- [L536–537](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L536-L537) **preproc_def** `# define LZO_INFO_CCVER LZO_CPP_MACRO_EXPAND(__TINYC__)`
+- [L538–539](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L538-L539) **preproc_def** `# define LZO_CC_TOPSPEEDC 1`
+- [L539–540](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L539-L540) **preproc_def** `# define LZO_INFO_CC "<string>"`
+- [L540–541](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L540-L541) **preproc_def** `# define LZO_INFO_CCVER LZO_CPP_MACRO_EXPAND(__TSC__)`
+- [L542–543](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L542-L543) **preproc_def** `# define LZO_CC_WATCOMC 1`
+- [L543–544](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L543-L544) **preproc_def** `# define LZO_INFO_CC "<string>"`
+- [L544–545](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L544-L545) **preproc_def** `# define LZO_INFO_CCVER LZO_CPP_MACRO_EXPAND(__WATCOMC__)`
+- [L546–547](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L546-L547) **preproc_def** `# define LZO_CC_TURBOC 1`
+- [L547–548](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L547-L548) **preproc_def** `# define LZO_INFO_CC "<string>"`
+- [L548–549](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L548-L549) **preproc_def** `# define LZO_INFO_CCVER LZO_CPP_MACRO_EXPAND(__TURBOC__)`
+- [L550–551](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L550-L551) **preproc_def** `# define LZO_CC_ZORTECHC 1`
+- [L551–552](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L551-L552) **preproc_def** `# define LZO_INFO_CC "<string>"`
+- [L553–554](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L553-L554) **preproc_def** `# define LZO_INFO_CCVER "<string>"`
+- [L555–556](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L555-L556) **preproc_def** `# define LZO_INFO_CCVER LZO_CPP_MACRO_EXPAND(__ZTC__)`
+- [L558–559](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L558-L559) **preproc_def** `# define LZO_CC_UNKNOWN 1`
+- [L559–560](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L559-L560) **preproc_def** `# define LZO_INFO_CC "<string>"`
+- [L560–561](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L560-L561) **preproc_def** `# define LZO_INFO_CCVER "<string>"`
+- [L567–568](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L567-L568) **preproc_def** `# define LZO_INFO_ARCH "<string>"`
+- [L569–570](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L569-L570) **preproc_def** `# define LZO_ARCH_I086 1`
+- [L570–571](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L570-L571) **preproc_def** `# define LZO_ARCH_IA16 1`
+- [L571–572](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L571-L572) **preproc_def** `# define LZO_INFO_ARCH "<string>"`
+- [L573–574](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L573-L574) **preproc_def** `# define LZO_ARCH_ALPHA 1`
+- [L574–575](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L574-L575) **preproc_def** `# define LZO_INFO_ARCH "<string>"`
+- [L576–577](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L576-L577) **preproc_def** `# define LZO_ARCH_AMD64 1`
+- [L577–578](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L577-L578) **preproc_def** `# define LZO_INFO_ARCH "<string>"`
+- [L579–580](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L579-L580) **preproc_def** `# define LZO_ARCH_ARM 1`
+- [L580–581](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L580-L581) **preproc_def** `# define LZO_ARCH_ARM_THUMB 1`
+- [L581–582](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L581-L582) **preproc_def** `# define LZO_INFO_ARCH "<string>"`
+- [L583–584](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L583-L584) **preproc_def** `# define LZO_ARCH_ARM 1`
+- [L584–585](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L584-L585) **preproc_def** `# define LZO_INFO_ARCH "<string>"`
+- [L586–587](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L586-L587) **preproc_def** `# define LZO_ARCH_AVR 1`
+- [L587–588](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L587-L588) **preproc_def** `# define LZO_INFO_ARCH "<string>"`
+- [L589–590](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L589-L590) **preproc_def** `# define LZO_ARCH_BLACKFIN 1`
+- [L590–591](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L590-L591) **preproc_def** `# define LZO_INFO_ARCH "<string>"`
+- [L592–593](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L592-L593) **preproc_def** `# define LZO_ARCH_C166 1`
+- [L593–594](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L593-L594) **preproc_def** `# define LZO_INFO_ARCH "<string>"`
+- [L595–596](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L595-L596) **preproc_def** `# define LZO_ARCH_CRIS 1`
+- [L596–597](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L596-L597) **preproc_def** `# define LZO_INFO_ARCH "<string>"`
+- [L598–599](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L598-L599) **preproc_def** `# define LZO_ARCH_H8300 1`
+- [L599–600](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L599-L600) **preproc_def** `# define LZO_INFO_ARCH "<string>"`
+- [L601–602](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L601-L602) **preproc_def** `# define LZO_ARCH_HPPA 1`
+- [L602–603](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L602-L603) **preproc_def** `# define LZO_INFO_ARCH "<string>"`
+- [L604–605](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L604-L605) **preproc_def** `# define LZO_ARCH_I386 1`
+- [L605–606](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L605-L606) **preproc_def** `# define LZO_ARCH_IA32 1`
+- [L606–607](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L606-L607) **preproc_def** `# define LZO_INFO_ARCH "<string>"`
+- [L608–609](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L608-L609) **preproc_def** `# define LZO_ARCH_I386 1`
+- [L609–610](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L609-L610) **preproc_def** `# define LZO_ARCH_IA32 1`
+- [L610–611](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L610-L611) **preproc_def** `# define LZO_INFO_ARCH "<string>"`
+- [L612–613](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L612-L613) **preproc_def** `# define LZO_ARCH_I386 1`
+- [L613–614](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L613-L614) **preproc_def** `# define LZO_ARCH_IA32 1`
+- [L614–615](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L614-L615) **preproc_def** `# define LZO_INFO_ARCH "<string>"`
+- [L616–617](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L616-L617) **preproc_def** `# define LZO_ARCH_IA64 1`
+- [L617–618](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L617-L618) **preproc_def** `# define LZO_INFO_ARCH "<string>"`
+- [L619–620](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L619-L620) **preproc_def** `# define LZO_ARCH_M16C 1`
+- [L620–621](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L620-L621) **preproc_def** `# define LZO_INFO_ARCH "<string>"`
+- [L622–623](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L622-L623) **preproc_def** `# define LZO_ARCH_M32R 1`
+- [L623–624](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L623-L624) **preproc_def** `# define LZO_INFO_ARCH "<string>"`
+- [L625–626](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L625-L626) **preproc_def** `# define LZO_ARCH_M68K 1`
+- [L626–627](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L626-L627) **preproc_def** `# define LZO_INFO_ARCH "<string>"`
+- [L628–629](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L628-L629) **preproc_def** `# define LZO_ARCH_MCS251 1`
+- [L629–630](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L629-L630) **preproc_def** `# define LZO_INFO_ARCH "<string>"`
+- [L631–632](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L631-L632) **preproc_def** `# define LZO_ARCH_MCS51 1`
+- [L632–633](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L632-L633) **preproc_def** `# define LZO_INFO_ARCH "<string>"`
+- [L634–635](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L634-L635) **preproc_def** `# define LZO_ARCH_MIPS 1`
+- [L635–636](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L635-L636) **preproc_def** `# define LZO_INFO_ARCH "<string>"`
+- [L637–638](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L637-L638) **preproc_def** `# define LZO_ARCH_MSP430 1`
+- [L638–639](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L638-L639) **preproc_def** `# define LZO_INFO_ARCH "<string>"`
+- [L640–641](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L640-L641) **preproc_def** `# define LZO_ARCH_POWERPC 1`
+- [L641–642](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L641-L642) **preproc_def** `# define LZO_INFO_ARCH "<string>"`
+- [L643–644](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L643-L644) **preproc_def** `# define LZO_ARCH_S390 1`
+- [L644–645](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L644-L645) **preproc_def** `# define LZO_INFO_ARCH "<string>"`
+- [L646–647](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L646-L647) **preproc_def** `# define LZO_ARCH_SH 1`
+- [L647–648](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L647-L648) **preproc_def** `# define LZO_INFO_ARCH "<string>"`
+- [L649–650](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L649-L650) **preproc_def** `# define LZO_ARCH_SPARC 1`
+- [L650–651](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L650-L651) **preproc_def** `# define LZO_INFO_ARCH "<string>"`
+- [L652–653](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L652-L653) **preproc_def** `# define LZO_ARCH_Z80 1`
+- [L653–654](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L653-L654) **preproc_def** `# define LZO_INFO_ARCH "<string>"`
+- [L655–656](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L655-L656) **preproc_def** `# define LZO_ARCH_UNKNOWN 1`
+- [L656–657](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L656-L657) **preproc_def** `# define LZO_INFO_ARCH "<string>"`
+- [L669–670](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L669-L670) **preproc_def** `# define LZO_ARCH_I086PM 1`
+- [L670–671](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L670-L671) **preproc_def** `# define LZO_ARCH_IA16PM 1`
+- [L672–673](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L672-L673) **preproc_def** `# define LZO_ARCH_I086PM 1`
+- [L673–674](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L673-L674) **preproc_def** `# define LZO_ARCH_IA16PM 1`
+- [L675–676](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L675-L676) **preproc_def** `# define LZO_ARCH_I086PM 1`
+- [L676–677](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L676-L677) **preproc_def** `# define LZO_ARCH_IA16PM 1`
+- [L678–679](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L678-L679) **preproc_def** `# define LZO_ARCH_I086PM 1`
+- [L679–680](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L679-L680) **preproc_def** `# define LZO_ARCH_IA16PM 1`
+- [L712–713](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L712-L713) **preproc_def** `# define LZO_MM_TINY 1`
+- [L714–715](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L714-L715) **preproc_def** `# define LZO_MM_HUGE 1`
+- [L716–717](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L716-L717) **preproc_def** `# define LZO_MM_SMALL 1`
+- [L718–719](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L718-L719) **preproc_def** `# define LZO_MM_MEDIUM 1`
+- [L720–721](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L720-L721) **preproc_def** `# define LZO_MM_COMPACT 1`
+- [L722–723](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L722-L723) **preproc_def** `# define LZO_MM_LARGE 1`
+- [L725–726](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L725-L726) **preproc_def** `# define LZO_MM_LARGE 1`
+- [L727–728](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L727-L728) **preproc_def** `# define LZO_MM_MEDIUM 1`
+- [L729–730](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L729-L730) **preproc_def** `# define LZO_MM_COMPACT 1`
+- [L731–732](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L731-L732) **preproc_def** `# define LZO_MM_SMALL 1`
+- [L734–735](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L734-L735) **preproc_def** `# define LZO_MM_LARGE 1`
+- [L738–739](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L738-L739) **preproc_def** `#define LZO_HAVE_MM_HUGE_PTR 1`
+- [L739–740](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L739-L740) **preproc_def** `#define LZO_HAVE_MM_HUGE_ARRAY 1`
+- [L768](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L768) **declaration** `extern void __near __cdecl _AHSHIFT(void);`
+- [L769–770](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L769-L770) **preproc_def** `# define LZO_MM_AHSHIFT ((unsigned) _AHSHIFT)`
+- [L771](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L771) **declaration** `extern void __near __cdecl _AHSHIFT(void);`
+- [L772–773](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L772-L773) **preproc_def** `# define LZO_MM_AHSHIFT ((unsigned) _AHSHIFT)`
+- [L774](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L774) **declaration** `extern void __near __cdecl _AHSHIFT(void);`
+- [L775–776](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L775-L776) **preproc_def** `# define LZO_MM_AHSHIFT ((unsigned) _AHSHIFT)`
+- [L777](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L777) **declaration** `extern void __near __cdecl _AHSHIFT(void);`
+- [L778–779](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L778-L779) **preproc_def** `# define LZO_MM_AHSHIFT ((unsigned) _AHSHIFT)`
+- [L780–781](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L780-L781) **preproc_def** `# define LZO_MM_AHSHIFT 12`
+- [L782](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L782) **declaration** `extern unsigned char _HShift;`
+- [L783–784](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L783-L784) **preproc_def** `# define LZO_MM_AHSHIFT ((unsigned) _HShift)`
+- [L794–795](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L794-L795) **preproc_def** `# define LZO_MM_SMALL 1`
+- [L796–797](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L796-L797) **preproc_def** `# define LZO_MM_SMALL 1`
+- [L798–799](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L798-L799) **preproc_def** `# define LZO_MM_LARGE 1`
+- [L800–801](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L800-L801) **preproc_def** `# define LZO_MM_TINY 1`
+- [L802–803](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L802-L803) **preproc_def** `# define LZO_MM_XTINY 1`
+- [L804–805](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L804-L805) **preproc_def** `# define LZO_MM_XSMALL 1`
+- [L812–813](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L812-L813) **preproc_def** `# define LZO_MM_SMALL 1`
+- [L814–815](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L814-L815) **preproc_def** `# define LZO_MM_LARGE 1`
+- [L816–817](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L816-L817) **preproc_def** `# define LZO_MM_TINY 1`
+- [L818–819](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L818-L819) **preproc_def** `# define LZO_MM_XTINY 1`
+- [L820–821](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L820-L821) **preproc_def** `# define LZO_MM_XSMALL 1`
+- [L828–829](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L828-L829) **preproc_def** `# define LZO_MM_SMALL 1`
+- [L830–831](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L830-L831) **preproc_def** `# define LZO_MM_LARGE 1`
+- [L832–833](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L832-L833) **preproc_def** `# define LZO_MM_TINY 1`
+- [L834–835](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L834-L835) **preproc_def** `# define LZO_MM_XTINY 1`
+- [L836–837](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L836-L837) **preproc_def** `# define LZO_MM_XSMALL 1`
+- [L841–842](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L841-L842) **preproc_def** `# define LZO_MM_FLAT 1`
+- [L844–845](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L844-L845) **preproc_def** `# define LZO_INFO_MM "<string>"`
+- [L846–847](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L846-L847) **preproc_def** `# define LZO_INFO_MM "<string>"`
+- [L848–849](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L848-L849) **preproc_def** `# define LZO_INFO_MM "<string>"`
+- [L850–851](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L850-L851) **preproc_def** `# define LZO_INFO_MM "<string>"`
+- [L852–853](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L852-L853) **preproc_def** `# define LZO_INFO_MM "<string>"`
+- [L854–855](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L854-L855) **preproc_def** `# define LZO_INFO_MM "<string>"`
+- [L856–857](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L856-L857) **preproc_def** `# define LZO_INFO_MM "<string>"`
+- [L862–863](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L862-L863) **preproc_def** `# define LZO_SIZEOF_SHORT (SIZEOF_SHORT)`
+- [L865–866](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L865-L866) **preproc_def** `# define LZO_SIZEOF_INT (SIZEOF_INT)`
+- [L868–869](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L868-L869) **preproc_def** `# define LZO_SIZEOF_LONG (SIZEOF_LONG)`
+- [L871–872](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L871-L872) **preproc_def** `# define LZO_SIZEOF_LONG_LONG (SIZEOF_LONG_LONG)`
+- [L874–875](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L874-L875) **preproc_def** `# define LZO_SIZEOF___INT16 (SIZEOF___INT16)`
+- [L877–878](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L877-L878) **preproc_def** `# define LZO_SIZEOF___INT32 (SIZEOF___INT32)`
+- [L880–881](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L880-L881) **preproc_def** `# define LZO_SIZEOF___INT64 (SIZEOF___INT64)`
+- [L883–884](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L883-L884) **preproc_def** `# define LZO_SIZEOF_VOID_P (SIZEOF_VOID_P)`
+- [L886–887](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L886-L887) **preproc_def** `# define LZO_SIZEOF_SIZE_T (SIZEOF_SIZE_T)`
+- [L889–890](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L889-L890) **preproc_def** `# define LZO_SIZEOF_PTRDIFF_T (SIZEOF_PTRDIFF_T)`
+- [L891–892](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L891-L892) **preproc_function_def** `#define __LZO_LSR(x,b) (((x)+0ul) >> (b))`
+- [L894–895](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L894-L895) **preproc_def** `# define LZO_SIZEOF_SHORT 2`
+- [L896–897](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L896-L897) **preproc_def** `# define LZO_SIZEOF_SHORT 1`
+- [L898–899](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L898-L899) **preproc_def** `# define LZO_SIZEOF_SHORT 2`
+- [L900–901](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L900-L901) **preproc_def** `# define LZO_SIZEOF_SHORT 4`
+- [L902–903](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L902-L903) **preproc_def** `# define LZO_SIZEOF_SHORT 8`
+- [L904–905](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L904-L905) **preproc_def** `# define LZO_SIZEOF_SHORT 16`
+- [L911–912](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L911-L912) **preproc_def** `# define LZO_SIZEOF_INT 2`
+- [L913–914](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L913-L914) **preproc_def** `# define LZO_SIZEOF_INT 4`
+- [L915–916](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L915-L916) **preproc_def** `# define LZO_SIZEOF_INT 1`
+- [L917–918](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L917-L918) **preproc_def** `# define LZO_SIZEOF_INT 2`
+- [L919–920](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L919-L920) **preproc_def** `# define LZO_SIZEOF_INT 4`
+- [L921–922](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L921-L922) **preproc_def** `# define LZO_SIZEOF_INT 8`
+- [L923–924](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L923-L924) **preproc_def** `# define LZO_SIZEOF_INT 16`
+- [L930–931](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L930-L931) **preproc_def** `# define LZO_SIZEOF_LONG 4`
+- [L932–933](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L932-L933) **preproc_def** `# define LZO_SIZEOF_LONG 1`
+- [L934–935](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L934-L935) **preproc_def** `# define LZO_SIZEOF_LONG 2`
+- [L936–937](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L936-L937) **preproc_def** `# define LZO_SIZEOF_LONG 4`
+- [L938–939](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L938-L939) **preproc_def** `# define LZO_SIZEOF_LONG 8`
+- [L940–941](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L940-L941) **preproc_def** `# define LZO_SIZEOF_LONG 16`
+- [L950–951](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L950-L951) **preproc_def** `# define LZO_SIZEOF_LONG_LONG LZO_SIZEOF_LONG`
+- [L960–961](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L960-L961) **preproc_def** `# define LZO_SIZEOF_LONG_LONG 8`
+- [L962–963](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L962-L963) **preproc_def** `# define LZO_SIZEOF_LONG_LONG 8`
+- [L964–965](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L964-L965) **preproc_def** `# define LZO_SIZEOF_LONG_LONG 8`
+- [L966–967](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L966-L967) **preproc_def** `# define LZO_SIZEOF___INT64 8`
+- [L968–969](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L968-L969) **preproc_def** `# define LZO_SIZEOF_LONG_LONG 8`
+- [L970–971](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L970-L971) **preproc_def** `# define LZO_SIZEOF_LONG_LONG 8`
+- [L972–973](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L972-L973) **preproc_def** `# define LZO_SIZEOF_LONG_LONG 8`
+- [L974–975](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L974-L975) **preproc_def** `# define LZO_SIZEOF_LONG_LONG 8`
+- [L976–977](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L976-L977) **preproc_def** `# define LZO_SIZEOF___INT64 8`
+- [L978–979](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L978-L979) **preproc_def** `# define LZO_SIZEOF___INT64 8`
+- [L980–981](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L980-L981) **preproc_def** `# define LZO_SIZEOF___INT64 8`
+- [L982–983](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L982-L983) **preproc_def** `# define LZO_SIZEOF___INT64 8`
+- [L984–985](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L984-L985) **preproc_def** `# define LZO_SIZEOF___INT64 8`
+- [L986–987](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L986-L987) **preproc_def** `# define LZO_SIZEOF_LONG_LONG 8`
+- [L988–989](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L988-L989) **preproc_def** `# define LZO_SIZEOF_LONG_LONG 8`
+- [L991–992](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L991-L992) **preproc_def** `# define LZO_SIZEOF_LONG_LONG 8`
+- [L1005–1006](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1005-L1006) **preproc_def** `# define __LZO_WORDSIZE 2`
+- [L1007–1008](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1007-L1008) **preproc_def** `# define LZO_SIZEOF_VOID_P 2`
+- [L1009–1010](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1009-L1010) **preproc_def** `# define LZO_SIZEOF_VOID_P 4`
+- [L1014–1015](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1014-L1015) **preproc_def** `# define __LZO_WORDSIZE 1`
+- [L1015–1016](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1015-L1016) **preproc_def** `# define LZO_SIZEOF_VOID_P 2`
+- [L1017–1018](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1017-L1018) **preproc_def** `# define LZO_SIZEOF_VOID_P 2`
+- [L1020–1021](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1020-L1021) **preproc_def** `# define __LZO_WORDSIZE 4`
+- [L1021–1022](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1021-L1022) **preproc_def** `# define LZO_SIZEOF_VOID_P 2`
+- [L1023–1024](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1023-L1024) **preproc_def** `# define __LZO_WORDSIZE 4`
+- [L1024–1025](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1024-L1025) **preproc_def** `# define LZO_SIZEOF_VOID_P 4`
+- [L1026–1027](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1026-L1027) **preproc_def** `# define __LZO_WORDSIZE 2`
+- [L1027–1028](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1027-L1028) **preproc_def** `# define LZO_SIZEOF_VOID_P 2`
+- [L1030–1031](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1030-L1031) **preproc_def** `# define LZO_SIZEOF_SIZE_T LZO_SIZEOF_INT`
+- [L1031–1032](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1031-L1032) **preproc_def** `# define LZO_SIZEOF_PTRDIFF_T LZO_SIZEOF_INT`
+- [L1034–1035](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1034-L1035) **preproc_def** `# define __LZO_WORDSIZE 2`
+- [L1036–1037](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1036-L1037) **preproc_def** `# define LZO_SIZEOF_VOID_P 4`
+- [L1038–1039](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1038-L1039) **preproc_def** `# define LZO_SIZEOF_VOID_P 2`
+- [L1041–1042](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1041-L1042) **preproc_def** `# define __LZO_WORDSIZE 8`
+- [L1042–1043](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1042-L1043) **preproc_def** `# define LZO_SIZEOF_VOID_P 4`
+- [L1044–1045](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1044-L1045) **preproc_def** `# define __LZO_WORDSIZE 8`
+- [L1045–1046](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1045-L1046) **preproc_def** `# define LZO_SIZEOF_VOID_P 8`
+- [L1047–1048](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1047-L1048) **preproc_def** `# define LZO_SIZEOF_VOID_P LZO_SIZEOF_LONG`
+- [L1048–1049](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1048-L1049) **preproc_def** `# define LZO_SIZEOF_SIZE_T LZO_SIZEOF_LONG`
+- [L1049–1050](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1049-L1050) **preproc_def** `# define LZO_SIZEOF_PTRDIFF_T LZO_SIZEOF_LONG`
+- [L1051–1052](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1051-L1052) **preproc_def** `# define __LZO_WORDSIZE LZO_SIZEOF_LONG`
+- [L1052–1053](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1052-L1053) **preproc_def** `# define LZO_SIZEOF_VOID_P 16`
+- [L1053–1054](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1053-L1054) **preproc_def** `# define LZO_SIZEOF_SIZE_T LZO_SIZEOF_LONG`
+- [L1054–1055](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1054-L1055) **preproc_def** `# define LZO_SIZEOF_PTRDIFF_T LZO_SIZEOF_LONG`
+- [L1056–1057](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1056-L1057) **preproc_def** `# define LZO_SIZEOF_VOID_P 8`
+- [L1057–1058](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1057-L1058) **preproc_def** `# define LZO_SIZEOF_SIZE_T LZO_SIZEOF_LONG`
+- [L1058–1059](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1058-L1059) **preproc_def** `# define LZO_SIZEOF_PTRDIFF_T LZO_SIZEOF_LONG`
+- [L1060–1061](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1060-L1061) **preproc_def** `# define LZO_SIZEOF_VOID_P LZO_SIZEOF_LONG`
+- [L1065–1066](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1065-L1066) **preproc_def** `# define LZO_WORDSIZE __LZO_WORDSIZE`
+- [L1067–1068](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1067-L1068) **preproc_def** `# define LZO_WORDSIZE LZO_SIZEOF_VOID_P`
+- [L1072–1073](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1072-L1073) **preproc_def** `# define LZO_SIZEOF_SIZE_T 2`
+- [L1074–1075](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1074-L1075) **preproc_def** `# define LZO_SIZEOF_SIZE_T LZO_SIZEOF_VOID_P`
+- [L1080–1081](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1080-L1081) **preproc_def** `# define LZO_SIZEOF_PTRDIFF_T LZO_SIZEOF_VOID_P`
+- [L1083–1084](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1083-L1084) **preproc_def** `# define LZO_SIZEOF_PTRDIFF_T 4`
+- [L1085–1086](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1085-L1086) **preproc_def** `# define LZO_SIZEOF_PTRDIFF_T 2`
+- [L1091–1092](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1091-L1092) **preproc_def** `# define LZO_SIZEOF_PTRDIFF_T LZO_SIZEOF_SIZE_T`
+- [L1096–1097](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1096-L1097) **preproc_def** `# define LZO_ABI_LITTLE_ENDIAN 1`
+- [L1098–1099](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1098-L1099) **preproc_def** `# define LZO_ABI_BIG_ENDIAN 1`
+- [L1100–1101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1100-L1101) **preproc_def** `# define LZO_ABI_BIG_ENDIAN 1`
+- [L1102–1103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1102-L1103) **preproc_def** `# define LZO_ABI_LITTLE_ENDIAN 1`
+- [L1104–1105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1104-L1105) **preproc_def** `# define LZO_ABI_BIG_ENDIAN 1`
+- [L1106–1107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1106-L1107) **preproc_def** `# define LZO_ABI_LITTLE_ENDIAN 1`
+- [L1113–1114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1113-L1114) **preproc_def** `# define LZO_INFO_ABI_ENDIAN "<string>"`
+- [L1115–1116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1115-L1116) **preproc_def** `# define LZO_INFO_ABI_ENDIAN "<string>"`
+- [L1117–1118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1117-L1118) **preproc_def** `# define LZO_INFO_ABI_ENDIAN "<string>"`
+- [L1120–1121](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1120-L1121) **preproc_def** `# define LZO_ABI_I8LP16 1`
+- [L1121–1122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1121-L1122) **preproc_def** `# define LZO_INFO_ABI_PM "<string>"`
+- [L1123–1124](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1123-L1124) **preproc_def** `# define LZO_ABI_ILP16 1`
+- [L1124–1125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1124-L1125) **preproc_def** `# define LZO_INFO_ABI_PM "<string>"`
+- [L1126–1127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1126-L1127) **preproc_def** `# define LZO_ABI_ILP32 1`
+- [L1127–1128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1127-L1128) **preproc_def** `# define LZO_INFO_ABI_PM "<string>"`
+- [L1129–1130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1129-L1130) **preproc_def** `# define LZO_ABI_LLP64 1`
+- [L1130–1131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1130-L1131) **preproc_def** `# define LZO_INFO_ABI_PM "<string>"`
+- [L1132–1133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1132-L1133) **preproc_def** `# define LZO_ABI_LP64 1`
+- [L1133–1134](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1133-L1134) **preproc_def** `# define LZO_INFO_ABI_PM "<string>"`
+- [L1135–1136](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1135-L1136) **preproc_def** `# define LZO_ABI_ILP64 1`
+- [L1136–1137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1136-L1137) **preproc_def** `# define LZO_INFO_ABI_PM "<string>"`
+- [L1138–1139](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1138-L1139) **preproc_def** `# define LZO_ABI_IP32L64 1`
+- [L1139–1140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1139-L1140) **preproc_def** `# define LZO_INFO_ABI_PM "<string>"`
+- [L1143–1144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1143-L1144) **preproc_def** `# define LZO_INFO_LIBC "<string>"`
+- [L1145–1146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1145-L1146) **preproc_def** `# define LZO_INFO_LIBC "<string>"`
+- [L1147–1148](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1147-L1148) **preproc_def** `# define LZO_INFO_LIBC "<string>"`
+- [L1149–1150](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1149-L1150) **preproc_def** `# define LZO_INFO_LIBC "<string>"`
+- [L1151–1152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1151-L1152) **preproc_def** `# define LZO_INFO_LIBC "<string>"`
+- [L1153–1154](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1153-L1154) **preproc_def** `# define LZO_LIBC_DIETLIBC 1`
+- [L1154–1155](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1154-L1155) **preproc_def** `# define LZO_INFO_LIBC "<string>"`
+- [L1156–1157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1156-L1157) **preproc_def** `# define LZO_LIBC_NEWLIB 1`
+- [L1157–1158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1157-L1158) **preproc_def** `# define LZO_INFO_LIBC "<string>"`
+- [L1160–1161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1160-L1161) **preproc_def** `# define LZO_LIBC_UCLIBC (__UCLIBC_MAJOR__ * 0x10000L + __UCLIBC_MINOR__ * 0x100 + __UCLIBC_SUBLEVEL__)`
+- [L1162–1163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1162-L1163) **preproc_def** `# define LZO_LIBC_UCLIBC 0x00090bL`
+- [L1164–1165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1164-L1165) **preproc_def** `# define LZO_INFO_LIBC "<string>"`
+- [L1166–1167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1166-L1167) **preproc_def** `# define LZO_LIBC_GLIBC (__GLIBC__ * 0x10000L + __GLIBC_MINOR__ * 0x100)`
+- [L1167–1168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1167-L1168) **preproc_def** `# define LZO_INFO_LIBC "<string>"`
+- [L1169–1170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1169-L1170) **preproc_def** `# define LZO_LIBC_MSL __MSL__`
+- [L1170–1171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1170-L1171) **preproc_def** `# define LZO_INFO_LIBC "<string>"`
+- [L1172–1173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1172-L1173) **preproc_def** `# define LZO_LIBC_DEFAULT 1`
+- [L1173–1174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1173-L1174) **preproc_def** `# define LZO_INFO_LIBC "<string>"`
+- [L1177–1178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1177-L1178) **preproc_def** `# define __lzo_gnuc_extension__ __extension__`
+- [L1179–1180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1179-L1180) **preproc_def** `# define __lzo_gnuc_extension__ __extension__`
+- [L1181–1182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1181-L1182) **preproc_def** `# define __lzo_gnuc_extension__`
+- [L1184–1185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1184-L1185) **preproc_function_def** `# define lzo_alignof(e) __alignof__(e)`
+- [L1186–1187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1186-L1187) **preproc_function_def** `# define lzo_alignof(e) __alignof__(e)`
+- [L1188–1189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1188-L1189) **preproc_function_def** `# define lzo_alignof(e) __alignof(e)`
+- [L1192–1193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1192-L1193) **preproc_def** `# define __lzo_inline inline`
+- [L1194–1195](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1194-L1195) **preproc_def** `# define __lzo_inline __inline`
+- [L1196–1197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1196-L1197) **preproc_def** `# define __lzo_inline __inline__`
+- [L1198–1199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1198-L1199) **preproc_def** `# define __lzo_inline __inline`
+- [L1200–1201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1200-L1201) **preproc_def** `# define __lzo_inline __inline`
+- [L1202–1203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1202-L1203) **preproc_def** `# define __lzo_inline __inline`
+- [L1204–1205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1204-L1205) **preproc_def** `# define __lzo_inline __inline`
+- [L1206–1207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1206-L1207) **preproc_def** `# define __lzo_inline inline`
+- [L1209–1210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1209-L1210) **preproc_def** `# define __lzo_forceinline __inline__ __attribute__((__always_inline__))`
+- [L1211–1212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1211-L1212) **preproc_def** `# define __lzo_forceinline __forceinline`
+- [L1213–1214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1213-L1214) **preproc_def** `# define __lzo_forceinline __inline__ __attribute__((__always_inline__))`
+- [L1215–1216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1215-L1216) **preproc_def** `# define __lzo_forceinline __inline__ __attribute__((__always_inline__))`
+- [L1217–1218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1217-L1218) **preproc_def** `# define __lzo_forceinline __forceinline`
+- [L1220–1221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1220-L1221) **preproc_def** `# define __lzo_noinline __attribute__((__noinline__))`
+- [L1222–1223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1222-L1223) **preproc_def** `# define __lzo_noinline __declspec(noinline)`
+- [L1224–1225](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1224-L1225) **preproc_def** `# define __lzo_noinline __attribute__((__noinline__))`
+- [L1226–1227](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1226-L1227) **preproc_def** `# define __lzo_noinline __attribute__((__noinline__))`
+- [L1228–1229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1228-L1229) **preproc_def** `# define __lzo_noinline __declspec(noinline)`
+- [L1232–1233](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1232-L1233) **preproc_def** `# define __lzo_noinline __declspec(noinline)`
+- [L1239–1240](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1239-L1240) **preproc_def** `# define __lzo_noreturn __attribute__((__noreturn__))`
+- [L1241–1242](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1241-L1242) **preproc_def** `# define __lzo_noreturn __declspec(noreturn)`
+- [L1243–1244](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1243-L1244) **preproc_def** `# define __lzo_noreturn __attribute__((__noreturn__))`
+- [L1245–1246](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1245-L1246) **preproc_def** `# define __lzo_noreturn __attribute__((__noreturn__))`
+- [L1247–1248](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1247-L1248) **preproc_def** `# define __lzo_noreturn __declspec(noreturn)`
+- [L1250–1251](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1250-L1251) **preproc_def** `# define __lzo_constructor __attribute__((__constructor__,__used__))`
+- [L1252–1253](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1252-L1253) **preproc_def** `# define __lzo_constructor __attribute__((__constructor__))`
+- [L1254–1255](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1254-L1255) **preproc_def** `# define __lzo_constructor __attribute__((__constructor__))`
+- [L1257–1258](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1257-L1258) **preproc_def** `# define __lzo_destructor __attribute__((__destructor__,__used__))`
+- [L1259–1260](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1259-L1260) **preproc_def** `# define __lzo_destructor __attribute__((__destructor__))`
+- [L1261–1262](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1261-L1262) **preproc_def** `# define __lzo_destructor __attribute__((__destructor__))`
+- [L1267–1268](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1267-L1268) **preproc_function_def** `# define __lzo_likely(e) (__builtin_expect(!!(e),1))`
+- [L1268–1269](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1268-L1269) **preproc_function_def** `# define __lzo_unlikely(e) (__builtin_expect(!!(e),0))`
+- [L1270–1271](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1270-L1271) **preproc_function_def** `# define __lzo_likely(e) (__builtin_expect(!!(e),1))`
+- [L1271–1272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1271-L1272) **preproc_function_def** `# define __lzo_unlikely(e) (__builtin_expect(!!(e),0))`
+- [L1273–1274](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1273-L1274) **preproc_function_def** `# define __lzo_likely(e) (__builtin_expect(!!(e),1))`
+- [L1274–1275](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1274-L1275) **preproc_function_def** `# define __lzo_unlikely(e) (__builtin_expect(!!(e),0))`
+- [L1276–1277](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1276-L1277) **preproc_function_def** `# define __lzo_likely(e) (e)`
+- [L1277–1278](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1277-L1278) **preproc_function_def** `# define __lzo_unlikely(e) (e)`
+- [L1281–1282](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1281-L1282) **preproc_function_def** `# define LZO_UNUSED(var) ((void) &var)`
+- [L1283–1284](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1283-L1284) **preproc_function_def** `# define LZO_UNUSED(var) if (&var) ; else`
+- [L1285–1286](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1285-L1286) **preproc_function_def** `# define LZO_UNUSED(var) ((void) var)`
+- [L1287–1288](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1287-L1288) **preproc_function_def** `# define LZO_UNUSED(var) if (&var) ; else`
+- [L1289–1290](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1289-L1290) **preproc_function_def** `# define LZO_UNUSED(var) {extern int __lzo_unused[1-2*!(sizeof(var)>0)];}`
+- [L1291–1292](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1291-L1292) **preproc_function_def** `# define LZO_UNUSED(var) ((void) sizeof(var))`
+- [L1293–1294](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1293-L1294) **preproc_function_def** `# define LZO_UNUSED(var) ((void) var)`
+- [L1295–1296](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1295-L1296) **preproc_function_def** `# define LZO_UNUSED(var) ((void) &var)`
+- [L1300–1301](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1300-L1301) **preproc_function_def** `# define LZO_UNUSED_FUNC(func) ((void) func)`
+- [L1302–1303](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1302-L1303) **preproc_function_def** `# define LZO_UNUSED_FUNC(func) if (func) ; else`
+- [L1304–1305](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1304-L1305) **preproc_function_def** `# define LZO_UNUSED_FUNC(func) ((void) &func)`
+- [L1306–1307](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1306-L1307) **preproc_function_def** `# define LZO_UNUSED_FUNC(func) if (func) ; else`
+- [L1308–1309](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1308-L1309) **preproc_function_def** `# define LZO_UNUSED_FUNC(func) ((void) &func)`
+- [L1310–1311](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1310-L1311) **preproc_function_def** `# define LZO_UNUSED_FUNC(func) {extern int __lzo_unused[1-2*!(sizeof((int)func)>0)];}`
+- [L1312–1313](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1312-L1313) **preproc_function_def** `# define LZO_UNUSED_FUNC(func) ((void) func)`
+- [L1317–1318](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1317-L1318) **preproc_function_def** `# define LZO_UNUSED_LABEL(l) switch(0) case 1:goto l`
+- [L1319–1320](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1319-L1320) **preproc_function_def** `# define LZO_UNUSED_LABEL(l) if (0) goto l`
+- [L1321–1322](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1321-L1322) **preproc_function_def** `# define LZO_UNUSED_LABEL(l) switch(0) case 1:goto l`
+- [L1326–1327](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1326-L1327) **preproc_function_def** `# define LZO_COMPILE_TIME_ASSERT_HEADER(e) extern int __lzo_cta[1-!(e)];`
+- [L1328–1329](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1328-L1329) **preproc_function_def** `# define LZO_COMPILE_TIME_ASSERT_HEADER(e) extern int __lzo_cta[1u-2*!(e)];`
+- [L1330–1331](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1330-L1331) **preproc_function_def** `# define LZO_COMPILE_TIME_ASSERT_HEADER(e) extern int __lzo_cta[1-!(e)];`
+- [L1332–1333](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1332-L1333) **preproc_function_def** `# define LZO_COMPILE_TIME_ASSERT_HEADER(e) extern int __lzo_cta[1-2*!(e)];`
+- [L1337–1338](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1337-L1338) **preproc_function_def** `# define LZO_COMPILE_TIME_ASSERT(e) {typedef int __lzo_cta_t[1-!(e)];}`
+- [L1339–1340](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1339-L1340) **preproc_function_def** `# define LZO_COMPILE_TIME_ASSERT(e) switch(0) case 1:case !(e):break;`
+- [L1341–1342](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1341-L1342) **preproc_function_def** `# define LZO_COMPILE_TIME_ASSERT(e) switch(0) case 1:case !(e):break;`
+- [L1343–1344](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1343-L1344) **preproc_function_def** `# define LZO_COMPILE_TIME_ASSERT(e) switch(0) case 1:case !(e):break;`
+- [L1345–1346](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1345-L1346) **preproc_function_def** `# define LZO_COMPILE_TIME_ASSERT(e) {typedef int __lzo_cta_t[1-2*!(e)];}`
+- [L1351–1352](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1351-L1352) **preproc_def** `# define __lzo_cdecl __cdecl`
+- [L1352–1353](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1352-L1353) **preproc_def** `# define __lzo_cdecl_atexit`
+- [L1353–1354](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1353-L1354) **preproc_def** `# define __lzo_cdecl_main __cdecl`
+- [L1355–1356](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1355-L1356) **preproc_def** `# define __lzo_cdecl_qsort __pascal`
+- [L1357–1358](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1357-L1358) **preproc_def** `# define __lzo_cdecl_qsort _stdcall`
+- [L1359–1360](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1359-L1360) **preproc_def** `# define __lzo_cdecl_qsort __cdecl`
+- [L1362–1363](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1362-L1363) **preproc_def** `# define __lzo_cdecl __cdecl`
+- [L1364–1365](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1364-L1365) **preproc_def** `# define __lzo_cdecl __cdecl`
+- [L1365–1366](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1365-L1366) **preproc_def** `# define __lzo_cdecl_atexit __cdecl`
+- [L1366–1367](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1366-L1367) **preproc_def** `# define __lzo_cdecl_main __cdecl`
+- [L1367–1368](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1367-L1368) **preproc_def** `# define __lzo_cdecl_qsort __cdecl`
+- [L1371–1372](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1371-L1372) **preproc_def** `# define __lzo_cdecl_sighandler __pascal`
+- [L1373–1374](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1373-L1374) **preproc_def** `# define __lzo_cdecl_sighandler _stdcall`
+- [L1375–1376](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1375-L1376) **preproc_def** `# define __lzo_cdecl_sighandler __clrcall`
+- [L1378–1379](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1378-L1379) **preproc_def** `# define __lzo_cdecl_sighandler _far _cdecl _loadds`
+- [L1380–1381](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1380-L1381) **preproc_def** `# define __lzo_cdecl_sighandler _far _cdecl`
+- [L1382–1383](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1382-L1383) **preproc_def** `# define __lzo_cdecl_sighandler _cdecl`
+- [L1385–1386](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1385-L1386) **preproc_def** `# define __lzo_cdecl_sighandler __cdecl`
+- [L1388–1389](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1388-L1389) **preproc_def** `# define __lzo_cdecl cdecl`
+- [L1391–1392](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1391-L1392) **preproc_def** `# define __lzo_cdecl`
+- [L1394–1395](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1394-L1395) **preproc_def** `# define __lzo_cdecl_atexit`
+- [L1397–1398](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1397-L1398) **preproc_def** `# define __lzo_cdecl_main`
+- [L1400–1401](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1400-L1401) **preproc_def** `# define __lzo_cdecl_qsort`
+- [L1403–1404](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1403-L1404) **preproc_def** `# define __lzo_cdecl_sighandler`
+- [L1406–1407](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1406-L1407) **preproc_def** `# define __lzo_cdecl_va __lzo_cdecl`
+- [L1413–1414](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1413-L1414) **preproc_def** `# define LZO_HAVE_WINDOWS_H 1`
+- [L1417–1418](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1417-L1418) **preproc_def** `# define LZO_OPT_AVOID_UINT_INDEX 1`
+- [L1418–1419](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1418-L1419) **preproc_def** `# define LZO_OPT_AVOID_SHORT 1`
+- [L1419–1420](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1419-L1420) **preproc_def** `# define LZO_OPT_AVOID_USHORT 1`
+- [L1421–1422](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1421-L1422) **preproc_def** `# define LZO_OPT_AVOID_INT_INDEX 1`
+- [L1422–1423](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1422-L1423) **preproc_def** `# define LZO_OPT_AVOID_UINT_INDEX 1`
+- [L1423–1424](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1423-L1424) **preproc_def** `# define LZO_OPT_UNALIGNED16 1`
+- [L1424–1425](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1424-L1425) **preproc_def** `# define LZO_OPT_UNALIGNED32 1`
+- [L1425–1426](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1425-L1426) **preproc_def** `# define LZO_OPT_UNALIGNED64 1`
+- [L1428–1429](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1428-L1429) **preproc_def** `# define LZO_OPT_AVOID_SHORT 1`
+- [L1429–1430](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1429-L1430) **preproc_def** `# define LZO_OPT_AVOID_USHORT 1`
+- [L1431–1432](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1431-L1432) **preproc_def** `# define LZO_OPT_UNALIGNED16 1`
+- [L1432–1433](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1432-L1433) **preproc_def** `# define LZO_OPT_UNALIGNED32 1`
+- [L1434–1435](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1434-L1435) **preproc_def** `# define LZO_OPT_UNALIGNED16 1`
+- [L1435–1436](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1435-L1436) **preproc_def** `# define LZO_OPT_UNALIGNED32 1`
+- [L1437–1438](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1437-L1438) **preproc_def** `# define LZO_OPT_AVOID_INT_INDEX 1`
+- [L1438–1439](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1438-L1439) **preproc_def** `# define LZO_OPT_AVOID_UINT_INDEX 1`
+- [L1439–1440](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1439-L1440) **preproc_def** `# define LZO_OPT_PREFER_POSTINC 1`
+- [L1441–1442](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1441-L1442) **preproc_def** `# define LZO_OPT_PREFER_POSTINC 1`
+- [L1442–1443](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1442-L1443) **preproc_def** `# define LZO_OPT_PREFER_PREDEC 1`
+- [L1444–1445](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1444-L1445) **preproc_def** `# define LZO_OPT_UNALIGNED16 1`
+- [L1445–1446](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1445-L1446) **preproc_def** `# define LZO_OPT_UNALIGNED32 1`
+- [L1448–1449](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1448-L1449) **preproc_def** `# define LZO_OPT_AVOID_UINT_INDEX 1`
+- [L1450–1451](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1450-L1451) **preproc_def** `# define LZO_OPT_PREFER_PREINC 1`
+- [L1451–1452](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1451-L1452) **preproc_def** `# define LZO_OPT_PREFER_PREDEC 1`
+- [L1453–1454](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1453-L1454) **preproc_def** `# define LZO_OPT_UNALIGNED16 1`
+- [L1454–1455](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1454-L1455) **preproc_def** `# define LZO_OPT_UNALIGNED32 1`
+- [L1457–1458](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1457-L1458) **preproc_def** `# define LZO_OPT_UNALIGNED16 1`
+- [L1458–1459](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1458-L1459) **preproc_def** `# define LZO_OPT_UNALIGNED32 1`
+- [L1460–1461](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1460-L1461) **preproc_def** `# define LZO_OPT_UNALIGNED64 1`
+- [L1463–1464](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1463-L1464) **preproc_def** `# define LZO_OPT_PREFER_POSTINC 1`
+- [L1464–1465](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1464-L1465) **preproc_def** `# define LZO_OPT_PREFER_PREDEC 1`
+- [L1468–1469](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1468-L1469) **preproc_def** `# define LZO_CFG_NO_INLINE_ASM 1`
+- [L1473–1474](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1473-L1474) **preproc_def** `# define LZO_CFG_NO_UNALIGNED 1`
+- [L1483–1484](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1483-L1484) **preproc_def** `# define LZO_ASM_SYNTAX_MSC 1`
+- [L1486–1487](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1486-L1487) **preproc_def** `# define LZO_ASM_SYNTAX_GNUC 1`
+- [L1488–1489](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1488-L1489) **preproc_def** `# define LZO_ASM_SYNTAX_GNUC 1`
+- [L1492–1493](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1492-L1493) **preproc_def** `# define __LZO_ASM_CLOBBER "<string>"`
+- [L1494–1495](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1494-L1495) **preproc_def** `# define __LZO_ASM_CLOBBER "<string>"`
+- [L1496–1497](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1496-L1497) **preproc_def** `# define __LZO_ASM_CLOBBER "<string>", "<string>"`
+- [L1501–1502](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1501-L1502) **preproc_def** `# define __LZO_INFOSTR_MM "<string>"`
+- [L1503–1504](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1503-L1504) **preproc_def** `# define __LZO_INFOSTR_MM "<string>" LZO_INFO_MM`
+- [L1505–1506](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1505-L1506) **preproc_def** `# define __LZO_INFOSTR_MM "<string>"`
+- [L1509–1510](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1509-L1510) **preproc_def** `# define __LZO_INFOSTR_PM "<string>" LZO_INFO_ABI_PM`
+- [L1511–1512](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1511-L1512) **preproc_def** `# define __LZO_INFOSTR_PM "<string>"`
+- [L1515–1516](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1515-L1516) **preproc_def** `# define __LZO_INFOSTR_ENDIAN "<string>" LZO_INFO_ABI_ENDIAN`
+- [L1517–1518](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1517-L1518) **preproc_def** `# define __LZO_INFOSTR_ENDIAN "<string>"`
+- [L1521–1522](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1521-L1522) **preproc_def** `# define __LZO_INFOSTR_OSNAME LZO_INFO_OS "<string>" LZO_INFO_OS_CONSOLE`
+- [L1523–1524](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1523-L1524) **preproc_def** `# define __LZO_INFOSTR_OSNAME LZO_INFO_OS "<string>" LZO_INFO_OS_POSIX`
+- [L1525–1526](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1525-L1526) **preproc_def** `# define __LZO_INFOSTR_OSNAME LZO_INFO_OS`
+- [L1529–1530](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1529-L1530) **preproc_def** `# define __LZO_INFOSTR_LIBC "<string>" LZO_INFO_LIBC`
+- [L1531–1532](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1531-L1532) **preproc_def** `# define __LZO_INFOSTR_LIBC "<string>"`
+- [L1535–1536](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1535-L1536) **preproc_def** `# define __LZO_INFOSTR_CCVER "<string>" LZO_INFO_CCVER`
+- [L1537–1538](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1537-L1538) **preproc_def** `# define __LZO_INFOSTR_CCVER "<string>"`
+- [L1539–1542](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1539-L1542) **preproc_def** `#define LZO_INFO_STRING \ LZO_INFO_ARCH __LZO_INFOSTR_MM __LZO_INFOSTR_PM __LZO_INFOSTR_ENDIAN \ "<string>" __LZO_INFOSTR_OSNAME __LZO_INFOSTR_LIBC "<string>" LZO_INFO_CC __LZO_INFOSTR_CCVER`
+
+
+## Conditional compilation and directives
+- [L37](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L37) `#ifndef __LZODEFS_H_INCLUDED`
+- [L38](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L38) `#define __LZODEFS_H_INCLUDED 1`
+- [L40](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L40) `#if defined(__CYGWIN32__) && !defined(__CYGWIN__)`
+- [L41](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L41) `# define __CYGWIN__ __CYGWIN32__`
+- [L42](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L42) `#endif`
+- [L43](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L43) `#if defined(__IBMCPP__) && !defined(__IBMC__)`
+- [L44](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L44) `# define __IBMC__ __IBMCPP__`
+- [L45](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L45) `#endif`
+- [L46](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L46) `#if defined(__ICL) && defined(_WIN32) && !defined(__INTEL_COMPILER)`
+- [L47](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L47) `# define __INTEL_COMPILER __ICL`
+- [L48](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L48) `#endif`
+- [L49](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L49) `#if 1 && defined(__INTERIX) && defined(__GNUC__) && !defined(_ALL_SOURCE)`
+- [L50](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L50) `# define _ALL_SOURCE 1`
+- [L51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L51) `#endif`
+- [L52](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L52) `#if defined(__mips__) && defined(__R5900__)`
+- [L53](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L53) `# if !defined(__LONG_MAX__)`
+- [L54](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L54) `# define __LONG_MAX__ 9223372036854775807L`
+- [L55](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L55) `# endif`
+- [L56](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L56) `#endif`
+- [L57](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L57) `#if defined(__INTEL_COMPILER) && defined(__linux__)`
+- [L59](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L59) `#endif`
+- [L60](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L60) `#if defined(__KEIL__) && defined(__C166__)`
+- [L62](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L62) `#elif 0 && defined(__C251__)`
+- [L64](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L64) `#endif`
+- [L65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L65) `#if defined(_MSC_VER) && !defined(__INTEL_COMPILER) && !defined(__MWERKS__)`
+- [L66](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L66) `# if (_MSC_VER >= 1300)`
+- [L68](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L68) `# endif`
+- [L69](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L69) `#endif`
+- [L70](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L70) `#if 0 && defined(__WATCOMC__)`
+- [L71](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L71) `# if (__WATCOMC__ >= 1050) && (__WATCOMC__ < 1060)`
+- [L73](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L73) `# endif`
+- [L74](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L74) `#endif`
+- [L75](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L75) `#if defined(__BORLANDC__) && defined(__MSDOS__) && !defined(__FLAT__)`
+- [L77](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L77) `#endif`
+- [L78](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L78) `#if 0`
+- [L79](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L79) `#define LZO_0xffffL 0xfffful`
+- [L80](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L80) `#define LZO_0xffffffffL 0xfffffffful`
+- [L81](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L81) `#else`
+- [L82](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L82) `#define LZO_0xffffL 65535ul`
+- [L83](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L83) `#define LZO_0xffffffffL 4294967295ul`
+- [L84](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L84) `#endif`
+- [L85](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L85) `#if (LZO_0xffffL == LZO_0xffffffffL)`
+- [L87](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L87) `#endif`
+- [L88](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L88) `#if (16ul * 16384ul != 262144ul)`
+- [L90](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L90) `#endif`
+- [L91](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L91) `#if 0`
+- [L92](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L92) `#if (32767 >= 4294967295ul)`
+- [L94](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L94) `#endif`
+- [L95](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L95) `#if (65535u >= 4294967295ul)`
+- [L97](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L97) `#endif`
+- [L98](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L98) `#endif`
+- [L99](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L99) `#if (UINT_MAX == LZO_0xffffL)`
+- [L100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L100) `#if defined(__ZTC__) && defined(__I86__) && !defined(__OS2__)`
+- [L101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L101) `# if !defined(MSDOS)`
+- [L102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L102) `# define MSDOS 1`
+- [L103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L103) `# endif`
+- [L104](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L104) `# if !defined(_MSDOS)`
+- [L105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L105) `# define _MSDOS 1`
+- [L106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L106) `# endif`
+- [L107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L107) `#elif 0 && defined(__VERSION) && defined(MB_LEN_MAX)`
+- [L108](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L108) `# if (__VERSION == 520) && (MB_LEN_MAX == 1)`
+- [L109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L109) `# if !defined(__AZTEC_C__)`
+- [L110](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L110) `# define __AZTEC_C__ __VERSION`
+- [L111](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L111) `# endif`
+- [L112](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L112) `# if !defined(__DOS__)`
+- [L113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L113) `# define __DOS__ 1`
+- [L114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L114) `# endif`
+- [L115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L115) `# endif`
+- [L116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L116) `#endif`
+- [L117](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L117) `#endif`
+- [L118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L118) `#if defined(_MSC_VER) && defined(M_I86HM) && (UINT_MAX == LZO_0xffffL)`
+- [L119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L119) `# define ptrdiff_t long`
+- [L120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L120) `# define _PTRDIFF_T_DEFINED`
+- [L121](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L121) `#endif`
+- [L122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L122) `#if (UINT_MAX == LZO_0xffffL)`
+- [L123](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L123) `# undef __LZO_RENAME_A`
+- [L124](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L124) `# undef __LZO_RENAME_B`
+- [L125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L125) `# if defined(__AZTEC_C__) && defined(__DOS__)`
+- [L126](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L126) `# define __LZO_RENAME_A 1`
+- [L127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L127) `# elif defined(_MSC_VER) && defined(MSDOS)`
+- [L128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L128) `# if (_MSC_VER < 600)`
+- [L129](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L129) `# define __LZO_RENAME_A 1`
+- [L130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L130) `# elif (_MSC_VER < 700)`
+- [L131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L131) `# define __LZO_RENAME_B 1`
+- [L132](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L132) `# endif`
+- [L133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L133) `# elif defined(__TSC__) && defined(__OS2__)`
+- [L134](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L134) `# define __LZO_RENAME_A 1`
+- [L135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L135) `# elif defined(__MSDOS__) && defined(__TURBOC__) && (__TURBOC__ < 0x0410)`
+- [L136](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L136) `# define __LZO_RENAME_A 1`
+- [L137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L137) `# elif defined(__PACIFIC__) && defined(DOS)`
+- [L138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L138) `# if !defined(__far)`
+- [L139](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L139) `# define __far far`
+- [L140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L140) `# endif`
+- [L141](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L141) `# if !defined(__near)`
+- [L142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L142) `# define __near near`
+- [L143](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L143) `# endif`
+- [L144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L144) `# endif`
+- [L145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L145) `# if defined(__LZO_RENAME_A)`
+- [L146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L146) `# if !defined(__cdecl)`
+- [L147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L147) `# define __cdecl cdecl`
+- [L148](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L148) `# endif`
+- [L149](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L149) `# if !defined(__far)`
+- [L150](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L150) `# define __far far`
+- [L151](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L151) `# endif`
+- [L152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L152) `# if !defined(__huge)`
+- [L153](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L153) `# define __huge huge`
+- [L154](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L154) `# endif`
+- [L155](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L155) `# if !defined(__near)`
+- [L156](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L156) `# define __near near`
+- [L157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L157) `# endif`
+- [L158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L158) `# if !defined(__pascal)`
+- [L159](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L159) `# define __pascal pascal`
+- [L160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L160) `# endif`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L161) `# if !defined(__huge)`
+- [L162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L162) `# define __huge huge`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L163) `# endif`
+- [L164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L164) `# elif defined(__LZO_RENAME_B)`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L165) `# if !defined(__cdecl)`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L166) `# define __cdecl _cdecl`
+- [L167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L167) `# endif`
+- [L168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L168) `# if !defined(__far)`
+- [L169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L169) `# define __far _far`
+- [L170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L170) `# endif`
+- [L171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L171) `# if !defined(__huge)`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L172) `# define __huge _huge`
+- [L173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L173) `# endif`
+- [L174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L174) `# if !defined(__near)`
+- [L175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L175) `# define __near _near`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L176) `# endif`
+- [L177](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L177) `# if !defined(__pascal)`
+- [L178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L178) `# define __pascal _pascal`
+- [L179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L179) `# endif`
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L180) `# elif (defined(__PUREC__) \|\| defined(__TURBOC__)) && defined(__TOS__)`
+- [L181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L181) `# if !defined(__cdecl)`
+- [L182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L182) `# define __cdecl cdecl`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L183) `# endif`
+- [L184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L184) `# if !defined(__pascal)`
+- [L185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L185) `# define __pascal pascal`
+- [L186](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L186) `# endif`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L187) `# endif`
+- [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L188) `# undef __LZO_RENAME_A`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L189) `# undef __LZO_RENAME_B`
+- [L190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L190) `#endif`
+- [L191](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L191) `#if (UINT_MAX == LZO_0xffffL)`
+- [L192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L192) `#if defined(__AZTEC_C__) && defined(__DOS__)`
+- [L193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L193) `# define LZO_BROKEN_CDECL_ALT_SYNTAX 1`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L194) `#elif defined(_MSC_VER) && defined(MSDOS)`
+- [L195](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L195) `# if (_MSC_VER < 600)`
+- [L196](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L196) `# define LZO_BROKEN_INTEGRAL_CONSTANTS 1`
+- [L197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L197) `# endif`
+- [L198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L198) `# if (_MSC_VER < 700)`
+- [L199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L199) `# define LZO_BROKEN_INTEGRAL_PROMOTION 1`
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L200) `# define LZO_BROKEN_SIZEOF 1`
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L201) `# endif`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L202) `#elif defined(__PACIFIC__) && defined(DOS)`
+- [L203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L203) `# define LZO_BROKEN_INTEGRAL_CONSTANTS 1`
+- [L204](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L204) `#elif defined(__TURBOC__) && defined(__MSDOS__)`
+- [L205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L205) `# if (__TURBOC__ < 0x0150)`
+- [L206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L206) `# define LZO_BROKEN_CDECL_ALT_SYNTAX 1`
+- [L207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L207) `# define LZO_BROKEN_INTEGRAL_CONSTANTS 1`
+- [L208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L208) `# define LZO_BROKEN_INTEGRAL_PROMOTION 1`
+- [L209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L209) `# endif`
+- [L210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L210) `# if (__TURBOC__ < 0x0200)`
+- [L211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L211) `# define LZO_BROKEN_SIZEOF 1`
+- [L212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L212) `# endif`
+- [L213](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L213) `# if (__TURBOC__ < 0x0400) && defined(__cplusplus)`
+- [L214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L214) `# define LZO_BROKEN_CDECL_ALT_SYNTAX 1`
+- [L215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L215) `# endif`
+- [L216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L216) `#elif (defined(__PUREC__) \|\| defined(__TURBOC__)) && defined(__TOS__)`
+- [L217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L217) `# define LZO_BROKEN_CDECL_ALT_SYNTAX 1`
+- [L218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L218) `# define LZO_BROKEN_SIZEOF 1`
+- [L219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L219) `#endif`
+- [L220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L220) `#endif`
+- [L221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L221) `#if defined(__WATCOMC__) && (__WATCOMC__ < 900)`
+- [L222](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L222) `# define LZO_BROKEN_INTEGRAL_CONSTANTS 1`
+- [L223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L223) `#endif`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L224) `#define LZO_CPP_STRINGIZE(x) #x`
+- [L225](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L225) `#define LZO_CPP_MACRO_EXPAND(x) LZO_CPP_STRINGIZE(x)`
+- [L226](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L226) `#define LZO_CPP_CONCAT2(a,b) a ## b`
+- [L227](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L227) `#define LZO_CPP_CONCAT3(a,b,c) a ## b ## c`
+- [L228](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L228) `#define LZO_CPP_CONCAT4(a,b,c,d) a ## b ## c ## d`
+- [L229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L229) `#define LZO_CPP_CONCAT5(a,b,c,d,e) a ## b ## c ## d ## e`
+- [L230](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L230) `#define LZO_CPP_ECONCAT2(a,b) LZO_CPP_CONCAT2(a,b)`
+- [L231](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L231) `#define LZO_CPP_ECONCAT3(a,b,c) LZO_CPP_CONCAT3(a,b,c)`
+- [L232](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L232) `#define LZO_CPP_ECONCAT4(a,b,c,d) LZO_CPP_CONCAT4(a,b,c,d)`
+- [L233](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L233) `#define LZO_CPP_ECONCAT5(a,b,c,d,e) LZO_CPP_CONCAT5(a,b,c,d,e)`
+- [L234](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L234) `#define __LZO_MASK_GEN(o,b) (((((o) << ((b)-1)) - (o)) << 1) + (o))`
+- [L235](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L235) `#if 1 && defined(__cplusplus)`
+- [L236](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L236) `# if !defined(__STDC_CONSTANT_MACROS)`
+- [L237](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L237) `# define __STDC_CONSTANT_MACROS 1`
+- [L238](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L238) `# endif`
+- [L239](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L239) `# if !defined(__STDC_LIMIT_MACROS)`
+- [L240](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L240) `# define __STDC_LIMIT_MACROS 1`
+- [L241](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L241) `# endif`
+- [L242](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L242) `#endif`
+- [L243](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L243) `#if defined(__cplusplus)`
+- [L244](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L244) `# define LZO_EXTERN_C extern "<string>"`
+- [L245](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L245) `#else`
+- [L246](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L246) `# define LZO_EXTERN_C extern`
+- [L247](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L247) `#endif`
+- [L248](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L248) `#if !defined(__LZO_OS_OVERRIDE)`
+- [L249](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L249) `#if defined(LZO_OS_FREESTANDING)`
+- [L250](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L250) `# define LZO_INFO_OS "<string>"`
+- [L251](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L251) `#elif defined(LZO_OS_EMBEDDED)`
+- [L252](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L252) `# define LZO_INFO_OS "<string>"`
+- [L253](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L253) `#elif defined(__CYGWIN__) && defined(__GNUC__)`
+- [L254](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L254) `# define LZO_OS_CYGWIN 1`
+- [L255](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L255) `# define LZO_INFO_OS "<string>"`
+- [L256](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L256) `#elif defined(__EMX__) && defined(__GNUC__)`
+- [L257](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L257) `# define LZO_OS_EMX 1`
+- [L258](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L258) `# define LZO_INFO_OS "<string>"`
+- [L259](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L259) `#elif defined(__BEOS__)`
+- [L260](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L260) `# define LZO_OS_BEOS 1`
+- [L261](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L261) `# define LZO_INFO_OS "<string>"`
+- [L262](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L262) `#elif defined(__Lynx__)`
+- [L263](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L263) `# define LZO_OS_LYNXOS 1`
+- [L264](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L264) `# define LZO_INFO_OS "<string>"`
+- [L265](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L265) `#elif defined(__OS400__)`
+- [L266](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L266) `# define LZO_OS_OS400 1`
+- [L267](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L267) `# define LZO_INFO_OS "<string>"`
+- [L268](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L268) `#elif defined(__QNX__)`
+- [L269](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L269) `# define LZO_OS_QNX 1`
+- [L270](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L270) `# define LZO_INFO_OS "<string>"`
+- [L271](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L271) `#elif defined(__BORLANDC__) && defined(__DPMI32__) && (__BORLANDC__ >= 0x0460)`
+- [L272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L272) `# define LZO_OS_DOS32 1`
+- [L273](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L273) `# define LZO_INFO_OS "<string>"`
+- [L274](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L274) `#elif defined(__BORLANDC__) && defined(__DPMI16__)`
+- [L275](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L275) `# define LZO_OS_DOS16 1`
+- [L276](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L276) `# define LZO_INFO_OS "<string>"`
+- [L277](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L277) `#elif defined(__ZTC__) && defined(DOS386)`
+- [L278](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L278) `# define LZO_OS_DOS32 1`
+- [L279](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L279) `# define LZO_INFO_OS "<string>"`
+- [L280](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L280) `#elif defined(__OS2__) \|\| defined(__OS2V2__)`
+- [L281](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L281) `# if (UINT_MAX == LZO_0xffffL)`
+- [L282](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L282) `# define LZO_OS_OS216 1`
+- [L283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L283) `# define LZO_INFO_OS "<string>"`
+- [L284](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L284) `# elif (UINT_MAX == LZO_0xffffffffL)`
+- [L285](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L285) `# define LZO_OS_OS2 1`
+- [L286](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L286) `# define LZO_INFO_OS "<string>"`
+- [L287](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L287) `# else`
+- [L289](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L289) `# endif`
+- [L290](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L290) `#elif defined(__WIN64__) \|\| defined(_WIN64) \|\| defined(WIN64)`
+- [L291](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L291) `# define LZO_OS_WIN64 1`
+- [L292](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L292) `# define LZO_INFO_OS "<string>"`
+- [L293](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L293) `#elif defined(__WIN32__) \|\| defined(_WIN32) \|\| defined(WIN32) \|\| defined(__WINDOWS_386__)`
+- [L294](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L294) `# define LZO_OS_WIN32 1`
+- [L295](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L295) `# define LZO_INFO_OS "<string>"`
+- [L296](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L296) `#elif defined(__MWERKS__) && defined(__INTEL__)`
+- [L297](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L297) `# define LZO_OS_WIN32 1`
+- [L298](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L298) `# define LZO_INFO_OS "<string>"`
+- [L299](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L299) `#elif defined(__WINDOWS__) \|\| defined(_WINDOWS) \|\| defined(_Windows)`
+- [L300](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L300) `# if (UINT_MAX == LZO_0xffffL)`
+- [L301](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L301) `# define LZO_OS_WIN16 1`
+- [L302](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L302) `# define LZO_INFO_OS "<string>"`
+- [L303](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L303) `# elif (UINT_MAX == LZO_0xffffffffL)`
+- [L304](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L304) `# define LZO_OS_WIN32 1`
+- [L305](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L305) `# define LZO_INFO_OS "<string>"`
+- [L306](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L306) `# else`
+- [L308](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L308) `# endif`
+- [L309](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L309) `#elif defined(__DOS__) \|\| defined(__MSDOS__) \|\| defined(_MSDOS) \|\| defined(MSDOS) \|\| (defined(__PACIFIC__) && defined(DOS))`
+- [L310](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L310) `# if (UINT_MAX == LZO_0xffffL)`
+- [L311](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L311) `# define LZO_OS_DOS16 1`
+- [L312](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L312) `# define LZO_INFO_OS "<string>"`
+- [L313](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L313) `# elif (UINT_MAX == LZO_0xffffffffL)`
+- [L314](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L314) `# define LZO_OS_DOS32 1`
+- [L315](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L315) `# define LZO_INFO_OS "<string>"`
+- [L316](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L316) `# else`
+- [L318](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L318) `# endif`
+- [L319](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L319) `#elif defined(__WATCOMC__)`
+- [L320](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L320) `# if defined(__NT__) && (UINT_MAX == LZO_0xffffL)`
+- [L321](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L321) `# define LZO_OS_DOS16 1`

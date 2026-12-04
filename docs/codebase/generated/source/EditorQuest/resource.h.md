@@ -1,0 +1,624 @@
+# RanSource/EditorQuest/resource.h
+
+Source: [RanSource/EditorQuest/resource.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h)
+
+- Encoding: `utf-8-sig`; lines: 314
+- Parsed function definitions: 0; syntax errors: 0
+- Project membership: [RanSource/EditorQuest/EditorQuest.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/EditorQuest.vcxproj)
+- Purpose evidence: implementation signatures, declarations, control flow, exact static expressions and calls below; the [directory inventory](../../../DIRECTORY_INDEX.md) supplies subsystem context.
+
+Generated static syntax evidence. Expressions retain casts, operators and numeric literals, with string/sensitive values redacted. A call/name link is a candidate, not an executed or compiler-resolved edge. Preprocessor alternatives may be inactive.
+
+## Types, fields, declarations, enumerators and macros
+- [L5–6](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L5-L6) **preproc_def** `#define ID_QUEST_LOAD 3`
+- [L6–7](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L6-L7) **preproc_def** `#define ID_QUEST_SAVE 4`
+- [L7–8](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L7-L8) **preproc_def** `#define ID_QUEST_NEW 5`
+- [L8–9](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L8-L9) **preproc_def** `#define IDD_PAGE_QUEST_TREE 101`
+- [L9–10](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L9-L10) **preproc_def** `#define IDD_EDITORQUEST_DIALOG 102`
+- [L10–11](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L10-L11) **preproc_def** `#define IDD_PAGE_QUEST_BASIC 103`
+- [L11–12](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L11-L12) **preproc_def** `#define IDD_PAGE_QUEST_STEP 104`
+- [L12–13](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L12-L13) **preproc_def** `#define IDR_MAINFRAME 128`
+- [L13–14](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L13-L14) **preproc_def** `#define IDR_MENU_QUEST 129`
+- [L14–15](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L14-L15) **preproc_def** `#define IDD_DIALOG_INPUT 130`
+- [L15–16](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L15-L16) **preproc_def** `#define IDD_DIALOG_ITEMEDIT 131`
+- [L16–17](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L16-L17) **preproc_def** `#define IDD_DIALOG_ITEM 132`
+- [L17–18](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L17-L18) **preproc_def** `#define IDD_DIALOG_CROW 133`
+- [L18–19](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L18-L19) **preproc_def** `#define IDD_DIALOG_MOBGEN 134`
+- [L19–20](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L19-L20) **preproc_def** `#define IDD_DIALOG_SKILL 135`
+- [L20–21](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L20-L21) **preproc_def** `#define IDD_DIALOG_MAP 136`
+- [L21–22](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L21-L22) **preproc_def** `#define IDD_DIALOG_SEARCH 137`
+- [L22–23](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L22-L23) **preproc_def** `#define IDC_STATIC_TOOL 1000`
+- [L23–24](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L23-L24) **preproc_def** `#define IDC_BUTTON_CSV_LOAD 1001`
+- [L24–25](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L24-L25) **preproc_def** `#define IDC_BUTTON_CSV_SAVE 1002`
+- [L25–26](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L25-L26) **preproc_def** `#define IDC_BUTTON_TEXT_IMPORT 1003`
+- [L26–27](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L26-L27) **preproc_def** `#define IDC_BUTTON_TEXT_EXPORT 1004`
+- [L27–28](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L27-L28) **preproc_def** `#define IDC_EDIT_ID 1004`
+- [L28–29](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L28-L29) **preproc_def** `#define IDC_TREE 1005`
+- [L29–30](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L29-L30) **preproc_def** `#define IDC_EDIT_NAME 1005`
+- [L30–31](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L30-L31) **preproc_def** `#define IDC_BUTTON_TEXT_EXPORT2 1005`
+- [L31–32](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L31-L32) **preproc_def** `#define IDC_BUTTON_CLASS_CONVERT 1005`
+- [L32–33](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L32-L33) **preproc_def** `#define IDC_BUTTON_SEARCH 1005`
+- [L33–34](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L33-L34) **preproc_def** `#define IDC_BUTTON_CREATE_NAME 1006`
+- [L34–35](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L34-L35) **preproc_def** `#define IDC_BUTTON_CLASS_CONVERT2 1006`
+- [L35–36](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L35-L36) **preproc_def** `#define IDC_BUTTON_SEARCH_QUEST 1006`
+- [L36–37](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L36-L37) **preproc_def** `#define IDC_BUTTON_CREATE_NAME2 1007`
+- [L37–38](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L37-L38) **preproc_def** `#define IDC_BUTTON_CREATE_ID 1007`
+- [L38–39](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L38-L39) **preproc_def** `#define IDC_BUTTON_SAVE 1007`
+- [L39–40](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L39-L40) **preproc_def** `#define IDC_BUTTON_BACK 1008`
+- [L40–41](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L40-L41) **preproc_def** `#define IDC_LIST_RESULT 1008`
+- [L41–42](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L41-L42) **preproc_def** `#define IDC_BUTTON_CANCEL 1009`
+- [L42–43](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L42-L43) **preproc_def** `#define IDC_BUTTON_NEXT 1010`
+- [L43–44](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L43-L44) **preproc_def** `#define IDC_COMBO_SEARCHTYPE 1010`
+- [L44–45](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L44-L45) **preproc_def** `#define IDC_EDIT_EDITVERSION 1011`
+- [L45–46](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L45-L46) **preproc_def** `#define IDC_EDIT_QUEST_NID 1012`
+- [L46–47](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L46-L47) **preproc_def** `#define IDC_EDIT_QUEST_FILENAME 1013`
+- [L47–48](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L47-L48) **preproc_def** `#define IDC_EDIT_SEARCH 1013`
+- [L48–49](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L48-L49) **preproc_def** `#define IDC_EDIT_TITLE 1014`
+- [L49–50](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L49-L50) **preproc_def** `#define IDC_BUTTON_GO 1014`
+- [L50–51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L50-L51) **preproc_def** `#define IDC_EDIT_COMMENT 1015`
+- [L51–52](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L51-L52) **preproc_def** `#define IDC_CHECK_REPEAT 1016`
+- [L52–53](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L52-L53) **preproc_def** `#define IDC_EDIT_STEP_TITLE 1016`
+- [L53–54](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L53-L54) **preproc_def** `#define IDC_CHECK_AGAIN 1017`
+- [L54–55](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L54-L55) **preproc_def** `#define IDC_CHECK_GIVEUP 1018`
+- [L55–56](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L55-L56) **preproc_def** `#define IDC_EDIT_TALKNPC_COMMENT 1018`
+- [L56–57](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L56-L57) **preproc_def** `#define IDC_CHECK_PARTY 1019`
+- [L57–58](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L57-L58) **preproc_def** `#define IDC_EDIT_GUARDNPC_COMMENT 1019`
+- [L58–59](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L58-L59) **preproc_def** `#define IDC_CHECK_PARTYQUEST 1020`
+- [L59–60](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L59-L60) **preproc_def** `#define IDC_EDIT_DIEMOB_COMMENT 1020`
+- [L60–61](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L60-L61) **preproc_def** `#define IDC_CHECK_ONLYONE_PROG 1021`
+- [L61–62](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L61-L62) **preproc_def** `#define IDC_EDIT_SEL_MID 1021`
+- [L62–63](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L62-L63) **preproc_def** `#define IDC_EDIT_REACH_MAP_COMMENT 1021`
+- [L63–64](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L63-L64) **preproc_def** `#define IDC_CHECK_LIMIT_NONDIE 1022`
+- [L64–65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L64-L65) **preproc_def** `#define IDC_EDIT_SEL_SID 1022`
+- [L65–66](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L65-L66) **preproc_def** `#define IDC_EDIT_GUARD_MAP_COMMENT 1022`
+- [L66–67](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L66-L67) **preproc_def** `#define IDC_EDIT_LIMIT_TIME 1023`
+- [L67–68](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L67-L68) **preproc_def** `#define IDC_EDIT_SEL_NAME 1023`
+- [L68–69](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L68-L69) **preproc_def** `#define IDC_EDIT_REQ_QITEM_COMMENT 1023`
+- [L69–70](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L69-L70) **preproc_def** `#define IDC_EDIT_LIMIT_PARTYNUM 1024`
+- [L70–71](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L70-L71) **preproc_def** `#define IDC_EDIT_BEGIN_MONEY 1025`
+- [L71–72](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L71-L72) **preproc_def** `#define IDC_LIST_SELECT 1025`
+- [L72–73](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L72-L73) **preproc_def** `#define IDC_EDIT_BEGIN_PARTYNUM 1026`
+- [L73–74](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L73-L74) **preproc_def** `#define IDC_COMBO_SCHOOL 1027`
+- [L74–75](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L74-L75) **preproc_def** `#define IDC_EDIT1 1028`
+- [L75–76](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L75-L76) **preproc_def** `#define IDC_EDIT_START_LEVEL 1028`
+- [L76–77](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L76-L77) **preproc_def** `#define IDC_EDIT_MID 1028`
+- [L77–78](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L77-L78) **preproc_def** `#define IDC_EDIT_TALKNPC_MID 1028`
+- [L78–79](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L78-L79) **preproc_def** `#define IDC_EDIT_GENITEM_MID 1028`
+- [L79–80](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L79-L80) **preproc_def** `#define IDC_EDIT2 1029`
+- [L80–81](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L80-L81) **preproc_def** `#define IDC_EDIT_START_ITEM_MID 1029`
+- [L81–82](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L81-L82) **preproc_def** `#define IDC_EDIT_SID 1029`
+- [L82–83](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L82-L83) **preproc_def** `#define IDC_EDIT_TALKNPC_SID 1029`
+- [L83–84](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L83-L84) **preproc_def** `#define IDC_EDIT_GENITEM_SID 1029`
+- [L84–85](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L84-L85) **preproc_def** `#define IDC_EDIT3 1030`
+- [L85–86](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L85-L86) **preproc_def** `#define IDC_EDIT_START_ITEM_SID 1030`
+- [L86–87](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L86-L87) **preproc_def** `#define IDC_EDIT_DAMAGE 1030`
+- [L87–88](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L87-L88) **preproc_def** `#define IDC_EDIT_TALKNPC_NAME 1030`
+- [L88–89](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L88-L89) **preproc_def** `#define IDC_EDIT_GENITEM 1030`
+- [L89–90](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L89-L90) **preproc_def** `#define IDC_STATIC_SEARCH_1 1030`
+- [L90–91](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L90-L91) **preproc_def** `#define IDC_EDIT4 1031`
+- [L91–92](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L91-L92) **preproc_def** `#define IDC_EDIT_START_ITEM_NAME 1031`
+- [L92–93](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L92-L93) **preproc_def** `#define IDC_EDIT_DEFENSE 1031`
+- [L93–94](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L93-L94) **preproc_def** `#define IDC_EDIT_GUARDNPC_MID 1031`
+- [L94–95](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L94-L95) **preproc_def** `#define IDC_EDIT_GEN_NUM 1031`
+- [L95–96](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L95-L96) **preproc_def** `#define IDC_BUTTON1 1032`
+- [L96–97](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L96-L97) **preproc_def** `#define IDC_BUTTON_ITEM_ADD 1032`
+- [L97–98](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L97-L98) **preproc_def** `#define IDC_EDIT_ELECTRIC 1032`
+- [L98–99](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L98-L99) **preproc_def** `#define IDC_BUTTON_STEP_ADD 1032`
+- [L99–100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L99-L100) **preproc_def** `#define IDC_BUTTON_GENITEM 1032`
+- [L100–101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L100-L101) **preproc_def** `#define IDC_BUTTON2 1033`
+- [L101–102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L101-L102) **preproc_def** `#define IDC_BUTTON_ITEM_DEL 1033`
+- [L102–103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L102-L103) **preproc_def** `#define IDC_EDIT_FIRE 1033`
+- [L103–104](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L103-L104) **preproc_def** `#define IDC_BUTTON_STEP_DEL 1033`
+- [L104–105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L104-L105) **preproc_def** `#define IDC_BUTTON_GEN_MOB_ADD 1033`
+- [L105–106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L105-L106) **preproc_def** `#define IDC_EDIT_START_SKILL_MID 1034`
+- [L106–107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L106-L107) **preproc_def** `#define IDC_EDIT_ICE 1034`
+- [L107–108](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L107-L108) **preproc_def** `#define IDC_BUTTON_STEP_MOVEUP 1034`
+- [L108–109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L108-L109) **preproc_def** `#define IDC_EDIT_START_SKILL_SID 1035`
+- [L109–110](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L109-L110) **preproc_def** `#define IDC_EDIT_POISON 1035`
+- [L110–111](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L110-L111) **preproc_def** `#define IDC_BUTTON_STEP_MOVEDOWN 1035`
+- [L111–112](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L111-L112) **preproc_def** `#define IDC_EDIT_START_SKILL_NAME 1036`
+- [L112–113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L112-L113) **preproc_def** `#define IDC_EDIT_SPIRIT 1036`
+- [L113–114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L113-L114) **preproc_def** `#define IDC_EDIT_GUARDNPC_SID 1036`
+- [L114–115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L114-L115) **preproc_def** `#define IDC_BUTTON_SKILL_ADD 1037`
+- [L115–116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L115-L116) **preproc_def** `#define IDC_EDIT_TURNNUM 1037`
+- [L116–117](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L116-L117) **preproc_def** `#define IDC_EDIT_GUARDNPC_NAME 1037`
+- [L117–118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L117-L118) **preproc_def** `#define IDC_BUTTON_SKILL_DEL 1038`
+- [L118–119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L118-L119) **preproc_def** `#define IDC_EDIT_DIEMOB_MID 1038`
+- [L119–120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L119-L120) **preproc_def** `#define IDC_EDIT_START_QUEST_MAP_MID 1039`
+- [L120–121](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L120-L121) **preproc_def** `#define IDC_EDIT_DIEMOB_SID 1039`
+- [L121–122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L121-L122) **preproc_def** `#define IDC_EDIT_START_QUEST_MAP_SID 1040`
+- [L122–123](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L122-L123) **preproc_def** `#define IDC_EDIT_DIEMOB_NAME 1040`
+- [L123–124](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L123-L124) **preproc_def** `#define IDC_EDIT_START_QUEST_MAP_NAME 1041`
+- [L124–125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L124-L125) **preproc_def** `#define IDC_EDIT_DIEMOB_NUM 1041`
+- [L125–126](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L125-L126) **preproc_def** `#define IDC_BUTTON_MAP_ADD 1042`
+- [L126–127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L126-L127) **preproc_def** `#define IDC_EDIT_REACH_MAP_MID 1042`
+- [L127–128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L127-L128) **preproc_def** `#define IDC_BUTTON_MAP_DEL 1043`
+- [L128–129](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L128-L129) **preproc_def** `#define IDC_EDIT_REACH_MAP_SID 1043`
+- [L129–130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L129-L130) **preproc_def** `#define IDC_EDIT_START_QUEST_MAP_X 1044`
+- [L130–131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L130-L131) **preproc_def** `#define IDC_EDIT_REACH_MAP_NAME 1044`
+- [L131–132](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L131-L132) **preproc_def** `#define IDC_EDIT_START_QUEST_MAP_Y 1045`
+- [L132–133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L132-L133) **preproc_def** `#define IDC_EDIT_REACH_PX 1045`
+- [L133–134](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L133-L134) **preproc_def** `#define IDC_EDIT_START_QUEST_MAP_SIZE 1046`
+- [L134–135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L134-L135) **preproc_def** `#define IDC_EDIT_REACH_PY 1046`
+- [L135–136](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L135-L136) **preproc_def** `#define IDC_COMBO_PROGRESS_START 1047`
+- [L136–137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L136-L137) **preproc_def** `#define IDC_EDIT_REACH_RADIUS 1047`
+- [L137–138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L137-L138) **preproc_def** `#define IDC_CHECK_PROGRESS_USE 1048`
+- [L138–139](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L138-L139) **preproc_def** `#define IDC_EDIT_GUARD_MAP_MID 1048`
+- [L139–140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L139-L140) **preproc_def** `#define IDC_EDIT_GIFT_EXP 1049`
+- [L140–141](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L140-L141) **preproc_def** `#define IDC_EDIT_GUARD_MAP_SID 1049`
+- [L141–142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L141-L142) **preproc_def** `#define IDC_EDIT_GIFT_MONEY 1050`
+- [L142–143](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L142-L143) **preproc_def** `#define IDC_EDIT_GUARD_MAP_NAME 1050`
+- [L143–144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L143-L144) **preproc_def** `#define IDC_CHECK_FAIL_TIMEOVER 1051`
+- [L144–145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L144-L145) **preproc_def** `#define IDC_EDIT_GUARD_PX 1051`
+- [L145–146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L145-L146) **preproc_def** `#define IDC_CHECK_FAIL_DIE 1052`
+- [L146–147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L146-L147) **preproc_def** `#define IDC_EDIT_GUARD_PY 1052`
+- [L147–148](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L147-L148) **preproc_def** `#define IDC_CHECK_FAIL_LEAVE 1053`
+- [L148–149](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L148-L149) **preproc_def** `#define IDC_EDIT_GUARD_RADIUS 1053`
+- [L149–150](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L149-L150) **preproc_def** `#define IDC_BUTTON_MAP_ADD_START 1054`
+- [L150–151](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L150-L151) **preproc_def** `#define IDC_EDIT_GUARD_TIME 1054`
+- [L151–152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L151-L152) **preproc_def** `#define IDC_EDIT_MAP_MID_START 1055`
+- [L152–153](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L152-L153) **preproc_def** `#define IDC_STEP_MAP_MID_EDIT 1055`
+- [L153–154](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L153-L154) **preproc_def** `#define IDC_EDIT_MAP_SID_START 1056`
+- [L154–155](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L154-L155) **preproc_def** `#define IDC_STEP_MAP_SID_EDIT 1056`
+- [L155–156](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L155-L156) **preproc_def** `#define IDC_BUTTON_MAP_DEL_START 1057`
+- [L156–157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L156-L157) **preproc_def** `#define IDC_STEP_MAP_NAME 1057`
+- [L157–158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L157-L158) **preproc_def** `#define IDC_EDIT_MAP_NAME_START 1058`
+- [L158–159](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L158-L159) **preproc_def** `#define IDC_STEP_MAP_XPOS_EDIT 1058`
+- [L159–160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L159-L160) **preproc_def** `#define IDC_BUTTON_ALL_MALE 1059`
+- [L160–161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L160-L161) **preproc_def** `#define IDC_STEP_MAP_YPOS_EDIT 1059`
+- [L161–162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L161-L162) **preproc_def** `#define IDC_EDIT_MAP_X_START 1060`
+- [L162–163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L162-L163) **preproc_def** `#define IDC_STEP_MAP_GATE_EDIT 1060`
+- [L163–164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L163-L164) **preproc_def** `#define IDC_EDIT_MAP_Y_START 1061`
+- [L164–165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L164-L165) **preproc_def** `#define IDC_BUTTON_STEP_EDIT 1061`
+- [L165–166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L165-L166) **preproc_def** `#define IDC_EDIT_MAP_GATE_START 1062`
+- [L166–167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L166-L167) **preproc_def** `#define IDC_CHECK_REQ_CLASS_BRAWLER_M 1063`
+- [L167–168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L167-L168) **preproc_def** `#define IDC_CHECK_REQ_CLASS_SWORDSMAN_M 1064`
+- [L168–169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L168-L169) **preproc_def** `#define IDC_CHECK_REQ_CLASS_ARCHER_M 1065`
+- [L169–170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L169-L170) **preproc_def** `#define IDC_CHECK_REQ_CLASS_SHAMAN_M 1066`
+- [L170–171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L170-L171) **preproc_def** `#define IDC_CHECK_REQ_CLASS_EXTREME_M 1067`
+- [L171–172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L171-L172) **preproc_def** `#define IDC_COMBO_PROGRESS_END 1068`
+- [L172–173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L172-L173) **preproc_def** `#define IDC_BUTTON_MAP_ADD_END 1069`
+- [L173–174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L173-L174) **preproc_def** `#define IDC_EDIT_MAP_MID_END 1070`
+- [L174–175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L174-L175) **preproc_def** `#define IDC_EDIT_MAP_SID_END 1071`
+- [L175–176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L175-L176) **preproc_def** `#define IDC_BUTTON_ALL_FEMALE 1072`
+- [L176–177](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L176-L177) **preproc_def** `#define IDC_BUTTON_ALL 1073`
+- [L177–178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L177-L178) **preproc_def** `#define IDC_BUTTON_NOTHING 1074`
+- [L178–179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L178-L179) **preproc_def** `#define IDC_CHECK_REQ_CLASS_SWORDSMAN_F 1075`
+- [L179–180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L179-L180) **preproc_def** `#define IDC_CHECK_REQ_CLASS_BRAWLER_F 1076`
+- [L180–181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L180-L181) **preproc_def** `#define IDC_CHECK_REQ_CLASS_ARCHER_F 1077`
+- [L181–182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L181-L182) **preproc_def** `#define IDC_CHECK_REQ_CLASS_SHAMAN_F 1078`
+- [L182–183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L182-L183) **preproc_def** `#define IDC_CHECK_REQ_CLASS_EXTREME_F 1079`
+- [L183–184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L183-L184) **preproc_def** `#define IDC_BUTTON_MAP_DEL_END 1080`
+- [L184–185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L184-L185) **preproc_def** `#define IDC_EDIT_MAP_NAME_END 1081`
+- [L185–186](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L185-L186) **preproc_def** `#define IDC_EDIT_MAP_X_END 1082`
+- [L186–187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L186-L187) **preproc_def** `#define IDC_EDIT_MAP_Y_END 1083`
+- [L187–188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L187-L188) **preproc_def** `#define IDC_EDIT_MAP_GATE_END 1084`
+- [L188–189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L188-L189) **preproc_def** `#define IDC_COMBO_PROGRESS_FAIL 1085`
+- [L189–190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L189-L190) **preproc_def** `#define IDC_BUTTON_MAP_ADD_FAIL 1086`
+- [L190–191](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L190-L191) **preproc_def** `#define IDC_EDIT_MAP_MID_FAIL 1087`
+- [L191–192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L191-L192) **preproc_def** `#define IDC_EDIT_MAP_SID_FAIL 1088`
+- [L192–193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L192-L193) **preproc_def** `#define IDC_BUTTON_MAP_DEL_FAIL 1089`
+- [L193–194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L193-L194) **preproc_def** `#define IDC_EDIT_MAP_NAME_FAIL 1090`
+- [L194–195](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L194-L195) **preproc_def** `#define IDC_EDIT_MAP_X_FAIL 1091`
+- [L195–196](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L195-L196) **preproc_def** `#define IDC_EDIT_MAP_Y_FAIL 1092`
+- [L196–197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L196-L197) **preproc_def** `#define IDC_EDIT_MAP_GATE_FAIL 1093`
+- [L197–198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L197-L198) **preproc_def** `#define IDC_EDIT_GIFT_SKILLP 1094`
+- [L198–199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L198-L199) **preproc_def** `#define IDC_EDIT_GIFT_STATP 1095`
+- [L199–200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L199-L200) **preproc_def** `#define IDC_EDIT_GIFT_ELEMENT 1096`
+- [L200–201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L200-L201) **preproc_def** `#define IDC_EDIT_GIFT_LIFEP 1097`
+- [L201–202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L201-L202) **preproc_def** `#define IDC_EDIT_GIFT_DISPK 1098`
+- [L202–203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L202-L203) **preproc_def** `#define IDC_EDIT_GIFT_QUEST 1099`
+- [L203–204](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L203-L204) **preproc_def** `#define IDC_LIST_GIFT_ITEM 1100`
+- [L204–205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L204-L205) **preproc_def** `#define IDC_BUTTON_GIFT_ITEM_ADD 1101`
+- [L205–206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L205-L206) **preproc_def** `#define IDC_BUTTON_GIFT_ITEM_DEL 1102`
+- [L206–207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L206-L207) **preproc_def** `#define IDC_BUTTON_GIFT_ITEM_EDIT 1103`
+- [L207–208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L207-L208) **preproc_def** `#define IDC_EDIT_INSERT_MID_ITEM 1104`
+- [L208–209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L208-L209) **preproc_def** `#define IDC_EDIT_INSERT_SID_ITEM 1105`
+- [L209–210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L209-L210) **preproc_def** `#define IDC_BUTTON_GIFT_ITEM_INSERT 1106`
+- [L210–211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L210-L211) **preproc_def** `#define IDC_LIST_GIFT_SKILL 1107`
+- [L211–212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L211-L212) **preproc_def** `#define IDC_LIST_STEP 1107`
+- [L212–213](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L212-L213) **preproc_def** `#define IDC_BUTTON_GIFT_SKILL_ADD 1108`
+- [L213–214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L213-L214) **preproc_def** `#define IDC_EDIT_STEP_COMMENT 1108`
+- [L214–215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L214-L215) **preproc_def** `#define IDC_BUTTON_GIFT_SKILL_DEL 1109`
+- [L215–216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L215-L216) **preproc_def** `#define IDC_BUTTON_TALKNPC 1109`
+- [L216–217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L216-L217) **preproc_def** `#define IDC_BUTTON_MAP_DEL_START2 1110`
+- [L217–218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L217-L218) **preproc_def** `#define IDC_BUTTON_TALKNPC_DEL 1110`
+- [L218–219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L218-L219) **preproc_def** `#define IDC_EDIT_INSERT_MID_SKILL 1111`
+- [L219–220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L219-L220) **preproc_def** `#define IDC_BUTTON_GUARDNPC 1111`
+- [L220–221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L220-L221) **preproc_def** `#define IDC_EDIT_INSERT_SID_SKILL 1112`
+- [L221–222](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L221-L222) **preproc_def** `#define IDC_BUTTON_GUARDNPC_DEL 1112`
+- [L222–223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L222-L223) **preproc_def** `#define IDC_BUTTON_GIFT_SKILL_INSERT 1113`
+- [L223–224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L223-L224) **preproc_def** `#define IDC_BUTTON_DIEMOB 1113`
+- [L224–225](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L224-L225) **preproc_def** `#define IDC_BUTTON_MAP_DEL_END2 1114`
+- [L225–226](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L225-L226) **preproc_def** `#define IDC_BUTTON_DIEMOB_DEL 1114`
+- [L226–227](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L226-L227) **preproc_def** `#define IDC_BUTTON_MAP_DEL_FAIL2 1115`
+- [L227–228](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L227-L228) **preproc_def** `#define IDC_BUTTON_REACH_MAP 1115`
+- [L228–229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L228-L229) **preproc_def** `#define IDC_BUTTON_REACH_MAP_DEL 1116`
+- [L229–230](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L229-L230) **preproc_def** `#define IDC_CHECK_REQ_CLASS_EXTREME_M2 1116`
+- [L230–231](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L230-L231) **preproc_def** `#define IDC_CHECK_REQ_CLASS_GUNNER_M 1116`
+- [L231–232](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L231-L232) **preproc_def** `#define IDC_BUTTON_GUARD_MAP 1117`
+- [L232–233](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L232-L233) **preproc_def** `#define IDC_CHECK_REQ_CLASS_GUNNER_F 1117`
+- [L233–234](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L233-L234) **preproc_def** `#define IDC_BUTTON_GUARD_MAP_DEL 1118`
+- [L234–235](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L234-L235) **preproc_def** `#define IDC_CHECK_REQ_CLASS_ASSASSIN_M 1118`
+- [L235–236](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L235-L236) **preproc_def** `#define IDC_STEP_MAP_EDIT_BUTTON 1119`
+- [L236–237](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L236-L237) **preproc_def** `#define IDC_CHECK_REQ_CLASS_ASSASSIN_F 1119`
+- [L237–238](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L237-L238) **preproc_def** `#define IDC_STEP_MAP_EDIT_DEL 1120`
+- [L238–239](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L238-L239) **preproc_def** `#define IDC_CHECK_REQ_CLASS_TRICKER_M 1120`
+- [L239–240](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L239-L240) **preproc_def** `#define IDC_EDIT_LEVEL 1121`
+- [L240–241](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L240-L241) **preproc_def** `#define IDC_CHECK_REQ_CLASS_TRICKER_F 1121`
+- [L241–242](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L241-L242) **preproc_def** `#define IDC_LIST_ITEM_GAIN 1122`
+- [L242–243](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L242-L243) **preproc_def** `#define IDC_COMBO_SCHOOL2 1122`
+- [L243–244](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L243-L244) **preproc_def** `#define IDC_COMBO_QUEST_AREA 1122`
+- [L244–245](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L244-L245) **preproc_def** `#define IDC_BUTTON_ITEM_ADD_GAIN 1123`
+- [L245–246](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L245-L246) **preproc_def** `#define IDC_BUTTON_ITEM_DEL_GAIN 1124`
+- [L246–247](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L246-L247) **preproc_def** `#define IDC_BUTTON_ITEM_EDIT_GAIN 1125`
+- [L247–248](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L247-L248) **preproc_def** `#define IDC_COMBO_SEARCH 1125`
+- [L248–249](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L248-L249) **preproc_def** `#define IDC_BUTTON_ITEM_INSERT_GAIN 1126`
+- [L249–250](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L249-L250) **preproc_def** `#define IDC_EDIT_INSERT_MID_GAIN 1127`
+- [L250–251](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L250-L251) **preproc_def** `#define IDC_EDIT_INSERT_SID_GAIN 1128`
+- [L251–252](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L251-L252) **preproc_def** `#define IDC_BUTTON_GEN_MOB_DEL 1128`
+- [L252–253](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L252-L253) **preproc_def** `#define IDC_LIST_ITEM_REMOVE 1129`
+- [L253–254](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L253-L254) **preproc_def** `#define IDC_BUTTON_ITEM_ADD_REMOVE 1130`
+- [L254–255](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L254-L255) **preproc_def** `#define IDC_EDIT_GEN_RATE 1130`
+- [L255–256](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L255-L256) **preproc_def** `#define IDC_BUTTON_ITEM_DEL_REMOVE 1131`
+- [L256–257](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L256-L257) **preproc_def** `#define IDC_BUTTON_GEN_MOB_INSERT 1131`
+- [L257–258](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L257-L258) **preproc_def** `#define IDC_EDIT_INSERT_MID 1132`
+- [L258–259](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L258-L259) **preproc_def** `#define IDC_BUTTON_ITEM_INSERT_REMOVE 1133`
+- [L259–260](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L259-L260) **preproc_def** `#define IDC_EDIT_INSERT_SID 1133`
+- [L260–261](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L260-L261) **preproc_def** `#define IDC_EDIT_INSERT_MID_DEL 1134`
+- [L261–262](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L261-L262) **preproc_def** `#define IDC_LIST_GEN_MOB 1134`
+- [L262–263](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L262-L263) **preproc_def** `#define IDC_EDIT_INSERT_SID_DEL 1135`
+- [L263–264](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L263-L264) **preproc_def** `#define IDC_LIST_ITEM_GEN 1136`
+- [L264–265](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L264-L265) **preproc_def** `#define IDC_BUTTON_ITEM_ADD_GEN 1137`
+- [L265–266](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L265-L266) **preproc_def** `#define IDC_BUTTON_ITEM_DEL_GEN 1138`
+- [L266–267](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L266-L267) **preproc_def** `#define IDC_BUTTON_ITEM_EDIT_GEN 1139`
+- [L267–268](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L267-L268) **preproc_def** `#define IDC_BUTTON_ITEM_INSERT_GEN 1140`
+- [L268–269](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L268-L269) **preproc_def** `#define IDC_EDIT_INSERT_MID_GEN 1141`
+- [L269–270](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L269-L270) **preproc_def** `#define IDC_EDIT_INSERT_SID_GEN 1142`
+- [L270–271](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L270-L271) **preproc_def** `#define IDC_STATIC_TITLE 1143`
+- [L271–272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L271-L272) **preproc_def** `#define IDC_STATIC_DESC 1144`
+- [L272–273](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L272-L273) **preproc_def** `#define IDC_STATIC_TALKNPC 1145`
+- [L273–274](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L273-L274) **preproc_def** `#define IDC_STATIC_DEFENDNPC 1146`
+- [L274–275](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L274-L275) **preproc_def** `#define IDC_STATIC_REACHLEVEL 1147`
+- [L275–276](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L275-L276) **preproc_def** `#define IDC_STATIC_REACHLEVEL2 1148`
+- [L276–277](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L276-L277) **preproc_def** `#define IDC_STATIC_KILLMOB 1149`
+- [L277–278](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L277-L278) **preproc_def** `#define IDC_STATIC_KILLMOB2 1150`
+- [L278–279](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L278-L279) **preproc_def** `#define IDC_STATIC_MOVEMAP 1151`
+- [L279–280](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L279-L280) **preproc_def** `#define IDC_STATIC_MOVEMAP2 1152`
+- [L280–281](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L280-L281) **preproc_def** `#define IDC_STATIC_MOVEMAP3 1153`
+- [L281–282](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L281-L282) **preproc_def** `#define IDC_STATIC_REACHMAP 1154`
+- [L282–283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L282-L283) **preproc_def** `#define IDC_STATIC_REACHMAP2 1155`
+- [L283–284](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L283-L284) **preproc_def** `#define IDC_STATIC_REACHMAP3 1156`
+- [L284–285](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L284-L285) **preproc_def** `#define IDC_STATIC_DEFENDMAP 1157`
+- [L285–286](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L285-L286) **preproc_def** `#define IDC_STATIC_DEFENDMAP1 1158`
+- [L286–287](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L286-L287) **preproc_def** `#define IDC_STATIC_DEFENDMAP2 1159`
+- [L287–288](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L287-L288) **preproc_def** `#define IDC_STATIC_DEFENDMAP3 1160`
+- [L288–289](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L288-L289) **preproc_def** `#define IDC_STATIC_ITEMGAIN 1161`
+- [L289–290](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L289-L290) **preproc_def** `#define IDC_STATIC_ITEMGAIN2 1162`
+- [L290–291](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L290-L291) **preproc_def** `#define IDC_STATIC_ITEMDEL 1163`
+- [L291–292](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L291-L292) **preproc_def** `#define IDC_STATIC_ITEMDEL2 1164`
+- [L292–293](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L292-L293) **preproc_def** `#define IDC_STATIC_ITEMGEN 1165`
+- [L293–294](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L293-L294) **preproc_def** `#define IDC_STATIC_ITEMGEN2 1166`
+- [L294–295](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L294-L295) **preproc_def** `#define IDC_BUTTON_STEP_OK 1167`
+- [L295–296](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L295-L296) **preproc_def** `#define IDC_BUTTON_STEP_OK2 1168`
+- [L296–297](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L296-L297) **preproc_def** `#define IDC_BUTTON_STEP_CANCEL 1168`
+- [L297–298](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L297-L298) **preproc_def** `#define ID_FILE_ADD 32771`
+- [L298–299](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L298-L299) **preproc_def** `#define ID_FILE_DEL 32772`
+- [L299–300](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L299-L300) **preproc_def** `#define ID_FILE_COPY 32773`
+- [L300–301](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L300-L301) **preproc_def** `#define ID_FILE_PASTE 32774`
+- [L301–302](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L301-L302) **preproc_def** `#define ID_FILE_PASTEVALUE 32775`
+- [L302–303](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L302-L303) **preproc_def** `#define ID_FILE_QUESTEDIT 32776`
+- [L303–304](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L303-L304) **preproc_def** `#define ID_FILE_QUESTSTEPEDIT 32777`
+- [L309–310](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L309-L310) **preproc_def** `#define _APS_NEXT_RESOURCE_VALUE 135`
+- [L310–311](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L310-L311) **preproc_def** `#define _APS_NEXT_COMMAND_VALUE 32778`
+- [L311–312](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L311-L312) **preproc_def** `#define _APS_NEXT_CONTROL_VALUE 1168`
+- [L312–313](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L312-L313) **preproc_def** `#define _APS_NEXT_SYMED_VALUE 101`
+
+## Conditional compilation and directives
+- [L5](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L5) `#define ID_QUEST_LOAD 3`
+- [L6](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L6) `#define ID_QUEST_SAVE 4`
+- [L7](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L7) `#define ID_QUEST_NEW 5`
+- [L8](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L8) `#define IDD_PAGE_QUEST_TREE 101`
+- [L9](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L9) `#define IDD_EDITORQUEST_DIALOG 102`
+- [L10](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L10) `#define IDD_PAGE_QUEST_BASIC 103`
+- [L11](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L11) `#define IDD_PAGE_QUEST_STEP 104`
+- [L12](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L12) `#define IDR_MAINFRAME 128`
+- [L13](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L13) `#define IDR_MENU_QUEST 129`
+- [L14](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L14) `#define IDD_DIALOG_INPUT 130`
+- [L15](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L15) `#define IDD_DIALOG_ITEMEDIT 131`
+- [L16](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L16) `#define IDD_DIALOG_ITEM 132`
+- [L17](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L17) `#define IDD_DIALOG_CROW 133`
+- [L18](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L18) `#define IDD_DIALOG_MOBGEN 134`
+- [L19](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L19) `#define IDD_DIALOG_SKILL 135`
+- [L20](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L20) `#define IDD_DIALOG_MAP 136`
+- [L21](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L21) `#define IDD_DIALOG_SEARCH 137`
+- [L22](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L22) `#define IDC_STATIC_TOOL 1000`
+- [L23](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L23) `#define IDC_BUTTON_CSV_LOAD 1001`
+- [L24](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L24) `#define IDC_BUTTON_CSV_SAVE 1002`
+- [L25](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L25) `#define IDC_BUTTON_TEXT_IMPORT 1003`
+- [L26](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L26) `#define IDC_BUTTON_TEXT_EXPORT 1004`
+- [L27](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L27) `#define IDC_EDIT_ID 1004`
+- [L28](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L28) `#define IDC_TREE 1005`
+- [L29](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L29) `#define IDC_EDIT_NAME 1005`
+- [L30](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L30) `#define IDC_BUTTON_TEXT_EXPORT2 1005`
+- [L31](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L31) `#define IDC_BUTTON_CLASS_CONVERT 1005`
+- [L32](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L32) `#define IDC_BUTTON_SEARCH 1005`
+- [L33](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L33) `#define IDC_BUTTON_CREATE_NAME 1006`
+- [L34](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L34) `#define IDC_BUTTON_CLASS_CONVERT2 1006`
+- [L35](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L35) `#define IDC_BUTTON_SEARCH_QUEST 1006`
+- [L36](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L36) `#define IDC_BUTTON_CREATE_NAME2 1007`
+- [L37](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L37) `#define IDC_BUTTON_CREATE_ID 1007`
+- [L38](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L38) `#define IDC_BUTTON_SAVE 1007`
+- [L39](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L39) `#define IDC_BUTTON_BACK 1008`
+- [L40](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L40) `#define IDC_LIST_RESULT 1008`
+- [L41](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L41) `#define IDC_BUTTON_CANCEL 1009`
+- [L42](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L42) `#define IDC_BUTTON_NEXT 1010`
+- [L43](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L43) `#define IDC_COMBO_SEARCHTYPE 1010`
+- [L44](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L44) `#define IDC_EDIT_EDITVERSION 1011`
+- [L45](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L45) `#define IDC_EDIT_QUEST_NID 1012`
+- [L46](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L46) `#define IDC_EDIT_QUEST_FILENAME 1013`
+- [L47](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L47) `#define IDC_EDIT_SEARCH 1013`
+- [L48](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L48) `#define IDC_EDIT_TITLE 1014`
+- [L49](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L49) `#define IDC_BUTTON_GO 1014`
+- [L50](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L50) `#define IDC_EDIT_COMMENT 1015`
+- [L51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L51) `#define IDC_CHECK_REPEAT 1016`
+- [L52](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L52) `#define IDC_EDIT_STEP_TITLE 1016`
+- [L53](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L53) `#define IDC_CHECK_AGAIN 1017`
+- [L54](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L54) `#define IDC_CHECK_GIVEUP 1018`
+- [L55](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L55) `#define IDC_EDIT_TALKNPC_COMMENT 1018`
+- [L56](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L56) `#define IDC_CHECK_PARTY 1019`
+- [L57](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L57) `#define IDC_EDIT_GUARDNPC_COMMENT 1019`
+- [L58](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L58) `#define IDC_CHECK_PARTYQUEST 1020`
+- [L59](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L59) `#define IDC_EDIT_DIEMOB_COMMENT 1020`
+- [L60](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L60) `#define IDC_CHECK_ONLYONE_PROG 1021`
+- [L61](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L61) `#define IDC_EDIT_SEL_MID 1021`
+- [L62](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L62) `#define IDC_EDIT_REACH_MAP_COMMENT 1021`
+- [L63](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L63) `#define IDC_CHECK_LIMIT_NONDIE 1022`
+- [L64](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L64) `#define IDC_EDIT_SEL_SID 1022`
+- [L65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L65) `#define IDC_EDIT_GUARD_MAP_COMMENT 1022`
+- [L66](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L66) `#define IDC_EDIT_LIMIT_TIME 1023`
+- [L67](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L67) `#define IDC_EDIT_SEL_NAME 1023`
+- [L68](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L68) `#define IDC_EDIT_REQ_QITEM_COMMENT 1023`
+- [L69](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L69) `#define IDC_EDIT_LIMIT_PARTYNUM 1024`
+- [L70](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L70) `#define IDC_EDIT_BEGIN_MONEY 1025`
+- [L71](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L71) `#define IDC_LIST_SELECT 1025`
+- [L72](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L72) `#define IDC_EDIT_BEGIN_PARTYNUM 1026`
+- [L73](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L73) `#define IDC_COMBO_SCHOOL 1027`
+- [L74](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L74) `#define IDC_EDIT1 1028`
+- [L75](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L75) `#define IDC_EDIT_START_LEVEL 1028`
+- [L76](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L76) `#define IDC_EDIT_MID 1028`
+- [L77](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L77) `#define IDC_EDIT_TALKNPC_MID 1028`
+- [L78](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L78) `#define IDC_EDIT_GENITEM_MID 1028`
+- [L79](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L79) `#define IDC_EDIT2 1029`
+- [L80](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L80) `#define IDC_EDIT_START_ITEM_MID 1029`
+- [L81](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L81) `#define IDC_EDIT_SID 1029`
+- [L82](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L82) `#define IDC_EDIT_TALKNPC_SID 1029`
+- [L83](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L83) `#define IDC_EDIT_GENITEM_SID 1029`
+- [L84](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L84) `#define IDC_EDIT3 1030`
+- [L85](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L85) `#define IDC_EDIT_START_ITEM_SID 1030`
+- [L86](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L86) `#define IDC_EDIT_DAMAGE 1030`
+- [L87](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L87) `#define IDC_EDIT_TALKNPC_NAME 1030`
+- [L88](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L88) `#define IDC_EDIT_GENITEM 1030`
+- [L89](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L89) `#define IDC_STATIC_SEARCH_1 1030`
+- [L90](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L90) `#define IDC_EDIT4 1031`
+- [L91](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L91) `#define IDC_EDIT_START_ITEM_NAME 1031`
+- [L92](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L92) `#define IDC_EDIT_DEFENSE 1031`
+- [L93](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L93) `#define IDC_EDIT_GUARDNPC_MID 1031`
+- [L94](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L94) `#define IDC_EDIT_GEN_NUM 1031`
+- [L95](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L95) `#define IDC_BUTTON1 1032`
+- [L96](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L96) `#define IDC_BUTTON_ITEM_ADD 1032`
+- [L97](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L97) `#define IDC_EDIT_ELECTRIC 1032`
+- [L98](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L98) `#define IDC_BUTTON_STEP_ADD 1032`
+- [L99](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L99) `#define IDC_BUTTON_GENITEM 1032`
+- [L100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L100) `#define IDC_BUTTON2 1033`
+- [L101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L101) `#define IDC_BUTTON_ITEM_DEL 1033`
+- [L102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L102) `#define IDC_EDIT_FIRE 1033`
+- [L103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L103) `#define IDC_BUTTON_STEP_DEL 1033`
+- [L104](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L104) `#define IDC_BUTTON_GEN_MOB_ADD 1033`
+- [L105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L105) `#define IDC_EDIT_START_SKILL_MID 1034`
+- [L106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L106) `#define IDC_EDIT_ICE 1034`
+- [L107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L107) `#define IDC_BUTTON_STEP_MOVEUP 1034`
+- [L108](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L108) `#define IDC_EDIT_START_SKILL_SID 1035`
+- [L109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L109) `#define IDC_EDIT_POISON 1035`
+- [L110](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L110) `#define IDC_BUTTON_STEP_MOVEDOWN 1035`
+- [L111](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L111) `#define IDC_EDIT_START_SKILL_NAME 1036`
+- [L112](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L112) `#define IDC_EDIT_SPIRIT 1036`
+- [L113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L113) `#define IDC_EDIT_GUARDNPC_SID 1036`
+- [L114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L114) `#define IDC_BUTTON_SKILL_ADD 1037`
+- [L115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L115) `#define IDC_EDIT_TURNNUM 1037`
+- [L116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L116) `#define IDC_EDIT_GUARDNPC_NAME 1037`
+- [L117](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L117) `#define IDC_BUTTON_SKILL_DEL 1038`
+- [L118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L118) `#define IDC_EDIT_DIEMOB_MID 1038`
+- [L119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L119) `#define IDC_EDIT_START_QUEST_MAP_MID 1039`
+- [L120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L120) `#define IDC_EDIT_DIEMOB_SID 1039`
+- [L121](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L121) `#define IDC_EDIT_START_QUEST_MAP_SID 1040`
+- [L122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L122) `#define IDC_EDIT_DIEMOB_NAME 1040`
+- [L123](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L123) `#define IDC_EDIT_START_QUEST_MAP_NAME 1041`
+- [L124](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L124) `#define IDC_EDIT_DIEMOB_NUM 1041`
+- [L125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L125) `#define IDC_BUTTON_MAP_ADD 1042`
+- [L126](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L126) `#define IDC_EDIT_REACH_MAP_MID 1042`
+- [L127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L127) `#define IDC_BUTTON_MAP_DEL 1043`
+- [L128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L128) `#define IDC_EDIT_REACH_MAP_SID 1043`
+- [L129](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L129) `#define IDC_EDIT_START_QUEST_MAP_X 1044`
+- [L130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L130) `#define IDC_EDIT_REACH_MAP_NAME 1044`
+- [L131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L131) `#define IDC_EDIT_START_QUEST_MAP_Y 1045`
+- [L132](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L132) `#define IDC_EDIT_REACH_PX 1045`
+- [L133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L133) `#define IDC_EDIT_START_QUEST_MAP_SIZE 1046`
+- [L134](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L134) `#define IDC_EDIT_REACH_PY 1046`
+- [L135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L135) `#define IDC_COMBO_PROGRESS_START 1047`
+- [L136](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L136) `#define IDC_EDIT_REACH_RADIUS 1047`
+- [L137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L137) `#define IDC_CHECK_PROGRESS_USE 1048`
+- [L138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L138) `#define IDC_EDIT_GUARD_MAP_MID 1048`
+- [L139](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L139) `#define IDC_EDIT_GIFT_EXP 1049`
+- [L140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L140) `#define IDC_EDIT_GUARD_MAP_SID 1049`
+- [L141](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L141) `#define IDC_EDIT_GIFT_MONEY 1050`
+- [L142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L142) `#define IDC_EDIT_GUARD_MAP_NAME 1050`
+- [L143](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L143) `#define IDC_CHECK_FAIL_TIMEOVER 1051`
+- [L144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L144) `#define IDC_EDIT_GUARD_PX 1051`
+- [L145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L145) `#define IDC_CHECK_FAIL_DIE 1052`
+- [L146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L146) `#define IDC_EDIT_GUARD_PY 1052`
+- [L147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L147) `#define IDC_CHECK_FAIL_LEAVE 1053`
+- [L148](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L148) `#define IDC_EDIT_GUARD_RADIUS 1053`
+- [L149](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L149) `#define IDC_BUTTON_MAP_ADD_START 1054`
+- [L150](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L150) `#define IDC_EDIT_GUARD_TIME 1054`
+- [L151](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L151) `#define IDC_EDIT_MAP_MID_START 1055`
+- [L152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L152) `#define IDC_STEP_MAP_MID_EDIT 1055`
+- [L153](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L153) `#define IDC_EDIT_MAP_SID_START 1056`
+- [L154](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L154) `#define IDC_STEP_MAP_SID_EDIT 1056`
+- [L155](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L155) `#define IDC_BUTTON_MAP_DEL_START 1057`
+- [L156](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L156) `#define IDC_STEP_MAP_NAME 1057`
+- [L157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L157) `#define IDC_EDIT_MAP_NAME_START 1058`
+- [L158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L158) `#define IDC_STEP_MAP_XPOS_EDIT 1058`
+- [L159](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L159) `#define IDC_BUTTON_ALL_MALE 1059`
+- [L160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L160) `#define IDC_STEP_MAP_YPOS_EDIT 1059`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L161) `#define IDC_EDIT_MAP_X_START 1060`
+- [L162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L162) `#define IDC_STEP_MAP_GATE_EDIT 1060`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L163) `#define IDC_EDIT_MAP_Y_START 1061`
+- [L164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L164) `#define IDC_BUTTON_STEP_EDIT 1061`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L165) `#define IDC_EDIT_MAP_GATE_START 1062`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L166) `#define IDC_CHECK_REQ_CLASS_BRAWLER_M 1063`
+- [L167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L167) `#define IDC_CHECK_REQ_CLASS_SWORDSMAN_M 1064`
+- [L168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L168) `#define IDC_CHECK_REQ_CLASS_ARCHER_M 1065`
+- [L169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L169) `#define IDC_CHECK_REQ_CLASS_SHAMAN_M 1066`
+- [L170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L170) `#define IDC_CHECK_REQ_CLASS_EXTREME_M 1067`
+- [L171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L171) `#define IDC_COMBO_PROGRESS_END 1068`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L172) `#define IDC_BUTTON_MAP_ADD_END 1069`
+- [L173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L173) `#define IDC_EDIT_MAP_MID_END 1070`
+- [L174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L174) `#define IDC_EDIT_MAP_SID_END 1071`
+- [L175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L175) `#define IDC_BUTTON_ALL_FEMALE 1072`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L176) `#define IDC_BUTTON_ALL 1073`
+- [L177](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L177) `#define IDC_BUTTON_NOTHING 1074`
+- [L178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L178) `#define IDC_CHECK_REQ_CLASS_SWORDSMAN_F 1075`
+- [L179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L179) `#define IDC_CHECK_REQ_CLASS_BRAWLER_F 1076`
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L180) `#define IDC_CHECK_REQ_CLASS_ARCHER_F 1077`
+- [L181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L181) `#define IDC_CHECK_REQ_CLASS_SHAMAN_F 1078`
+- [L182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L182) `#define IDC_CHECK_REQ_CLASS_EXTREME_F 1079`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L183) `#define IDC_BUTTON_MAP_DEL_END 1080`
+- [L184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L184) `#define IDC_EDIT_MAP_NAME_END 1081`
+- [L185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L185) `#define IDC_EDIT_MAP_X_END 1082`
+- [L186](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L186) `#define IDC_EDIT_MAP_Y_END 1083`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L187) `#define IDC_EDIT_MAP_GATE_END 1084`
+- [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L188) `#define IDC_COMBO_PROGRESS_FAIL 1085`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L189) `#define IDC_BUTTON_MAP_ADD_FAIL 1086`
+- [L190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L190) `#define IDC_EDIT_MAP_MID_FAIL 1087`
+- [L191](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L191) `#define IDC_EDIT_MAP_SID_FAIL 1088`
+- [L192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L192) `#define IDC_BUTTON_MAP_DEL_FAIL 1089`
+- [L193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L193) `#define IDC_EDIT_MAP_NAME_FAIL 1090`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L194) `#define IDC_EDIT_MAP_X_FAIL 1091`
+- [L195](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L195) `#define IDC_EDIT_MAP_Y_FAIL 1092`
+- [L196](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L196) `#define IDC_EDIT_MAP_GATE_FAIL 1093`
+- [L197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L197) `#define IDC_EDIT_GIFT_SKILLP 1094`
+- [L198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L198) `#define IDC_EDIT_GIFT_STATP 1095`
+- [L199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L199) `#define IDC_EDIT_GIFT_ELEMENT 1096`
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L200) `#define IDC_EDIT_GIFT_LIFEP 1097`
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L201) `#define IDC_EDIT_GIFT_DISPK 1098`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L202) `#define IDC_EDIT_GIFT_QUEST 1099`
+- [L203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L203) `#define IDC_LIST_GIFT_ITEM 1100`
+- [L204](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L204) `#define IDC_BUTTON_GIFT_ITEM_ADD 1101`
+- [L205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L205) `#define IDC_BUTTON_GIFT_ITEM_DEL 1102`
+- [L206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L206) `#define IDC_BUTTON_GIFT_ITEM_EDIT 1103`
+- [L207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L207) `#define IDC_EDIT_INSERT_MID_ITEM 1104`
+- [L208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L208) `#define IDC_EDIT_INSERT_SID_ITEM 1105`
+- [L209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L209) `#define IDC_BUTTON_GIFT_ITEM_INSERT 1106`
+- [L210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L210) `#define IDC_LIST_GIFT_SKILL 1107`
+- [L211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L211) `#define IDC_LIST_STEP 1107`
+- [L212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L212) `#define IDC_BUTTON_GIFT_SKILL_ADD 1108`
+- [L213](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L213) `#define IDC_EDIT_STEP_COMMENT 1108`
+- [L214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L214) `#define IDC_BUTTON_GIFT_SKILL_DEL 1109`
+- [L215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L215) `#define IDC_BUTTON_TALKNPC 1109`
+- [L216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L216) `#define IDC_BUTTON_MAP_DEL_START2 1110`
+- [L217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L217) `#define IDC_BUTTON_TALKNPC_DEL 1110`
+- [L218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L218) `#define IDC_EDIT_INSERT_MID_SKILL 1111`
+- [L219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L219) `#define IDC_BUTTON_GUARDNPC 1111`
+- [L220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L220) `#define IDC_EDIT_INSERT_SID_SKILL 1112`
+- [L221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L221) `#define IDC_BUTTON_GUARDNPC_DEL 1112`
+- [L222](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L222) `#define IDC_BUTTON_GIFT_SKILL_INSERT 1113`
+- [L223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L223) `#define IDC_BUTTON_DIEMOB 1113`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L224) `#define IDC_BUTTON_MAP_DEL_END2 1114`
+- [L225](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L225) `#define IDC_BUTTON_DIEMOB_DEL 1114`
+- [L226](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L226) `#define IDC_BUTTON_MAP_DEL_FAIL2 1115`
+- [L227](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L227) `#define IDC_BUTTON_REACH_MAP 1115`
+- [L228](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L228) `#define IDC_BUTTON_REACH_MAP_DEL 1116`
+- [L229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L229) `#define IDC_CHECK_REQ_CLASS_EXTREME_M2 1116`
+- [L230](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L230) `#define IDC_CHECK_REQ_CLASS_GUNNER_M 1116`
+- [L231](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L231) `#define IDC_BUTTON_GUARD_MAP 1117`
+- [L232](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L232) `#define IDC_CHECK_REQ_CLASS_GUNNER_F 1117`
+- [L233](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L233) `#define IDC_BUTTON_GUARD_MAP_DEL 1118`
+- [L234](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L234) `#define IDC_CHECK_REQ_CLASS_ASSASSIN_M 1118`
+- [L235](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L235) `#define IDC_STEP_MAP_EDIT_BUTTON 1119`
+- [L236](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L236) `#define IDC_CHECK_REQ_CLASS_ASSASSIN_F 1119`
+- [L237](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L237) `#define IDC_STEP_MAP_EDIT_DEL 1120`
+- [L238](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L238) `#define IDC_CHECK_REQ_CLASS_TRICKER_M 1120`
+- [L239](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L239) `#define IDC_EDIT_LEVEL 1121`
+- [L240](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L240) `#define IDC_CHECK_REQ_CLASS_TRICKER_F 1121`
+- [L241](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L241) `#define IDC_LIST_ITEM_GAIN 1122`
+- [L242](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L242) `#define IDC_COMBO_SCHOOL2 1122`
+- [L243](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L243) `#define IDC_COMBO_QUEST_AREA 1122`
+- [L244](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L244) `#define IDC_BUTTON_ITEM_ADD_GAIN 1123`
+- [L245](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L245) `#define IDC_BUTTON_ITEM_DEL_GAIN 1124`
+- [L246](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L246) `#define IDC_BUTTON_ITEM_EDIT_GAIN 1125`
+- [L247](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L247) `#define IDC_COMBO_SEARCH 1125`
+- [L248](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L248) `#define IDC_BUTTON_ITEM_INSERT_GAIN 1126`
+- [L249](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L249) `#define IDC_EDIT_INSERT_MID_GAIN 1127`
+- [L250](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L250) `#define IDC_EDIT_INSERT_SID_GAIN 1128`
+- [L251](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L251) `#define IDC_BUTTON_GEN_MOB_DEL 1128`
+- [L252](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L252) `#define IDC_LIST_ITEM_REMOVE 1129`
+- [L253](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L253) `#define IDC_BUTTON_ITEM_ADD_REMOVE 1130`
+- [L254](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L254) `#define IDC_EDIT_GEN_RATE 1130`
+- [L255](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L255) `#define IDC_BUTTON_ITEM_DEL_REMOVE 1131`
+- [L256](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L256) `#define IDC_BUTTON_GEN_MOB_INSERT 1131`
+- [L257](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L257) `#define IDC_EDIT_INSERT_MID 1132`
+- [L258](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L258) `#define IDC_BUTTON_ITEM_INSERT_REMOVE 1133`
+- [L259](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L259) `#define IDC_EDIT_INSERT_SID 1133`
+- [L260](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L260) `#define IDC_EDIT_INSERT_MID_DEL 1134`
+- [L261](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L261) `#define IDC_LIST_GEN_MOB 1134`
+- [L262](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L262) `#define IDC_EDIT_INSERT_SID_DEL 1135`
+- [L263](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L263) `#define IDC_LIST_ITEM_GEN 1136`
+- [L264](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L264) `#define IDC_BUTTON_ITEM_ADD_GEN 1137`
+- [L265](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L265) `#define IDC_BUTTON_ITEM_DEL_GEN 1138`
+- [L266](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L266) `#define IDC_BUTTON_ITEM_EDIT_GEN 1139`
+- [L267](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L267) `#define IDC_BUTTON_ITEM_INSERT_GEN 1140`
+- [L268](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L268) `#define IDC_EDIT_INSERT_MID_GEN 1141`
+- [L269](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L269) `#define IDC_EDIT_INSERT_SID_GEN 1142`
+- [L270](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L270) `#define IDC_STATIC_TITLE 1143`
+- [L271](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L271) `#define IDC_STATIC_DESC 1144`
+- [L272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L272) `#define IDC_STATIC_TALKNPC 1145`
+- [L273](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L273) `#define IDC_STATIC_DEFENDNPC 1146`
+- [L274](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L274) `#define IDC_STATIC_REACHLEVEL 1147`
+- [L275](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L275) `#define IDC_STATIC_REACHLEVEL2 1148`
+- [L276](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L276) `#define IDC_STATIC_KILLMOB 1149`
+- [L277](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L277) `#define IDC_STATIC_KILLMOB2 1150`
+- [L278](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L278) `#define IDC_STATIC_MOVEMAP 1151`
+- [L279](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L279) `#define IDC_STATIC_MOVEMAP2 1152`
+- [L280](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L280) `#define IDC_STATIC_MOVEMAP3 1153`
+- [L281](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L281) `#define IDC_STATIC_REACHMAP 1154`
+- [L282](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L282) `#define IDC_STATIC_REACHMAP2 1155`
+- [L283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L283) `#define IDC_STATIC_REACHMAP3 1156`
+- [L284](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L284) `#define IDC_STATIC_DEFENDMAP 1157`
+- [L285](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L285) `#define IDC_STATIC_DEFENDMAP1 1158`
+- [L286](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L286) `#define IDC_STATIC_DEFENDMAP2 1159`
+- [L287](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L287) `#define IDC_STATIC_DEFENDMAP3 1160`
+- [L288](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L288) `#define IDC_STATIC_ITEMGAIN 1161`
+- [L289](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L289) `#define IDC_STATIC_ITEMGAIN2 1162`
+- [L290](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L290) `#define IDC_STATIC_ITEMDEL 1163`
+- [L291](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L291) `#define IDC_STATIC_ITEMDEL2 1164`
+- [L292](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L292) `#define IDC_STATIC_ITEMGEN 1165`
+- [L293](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L293) `#define IDC_STATIC_ITEMGEN2 1166`
+- [L294](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L294) `#define IDC_BUTTON_STEP_OK 1167`
+- [L295](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L295) `#define IDC_BUTTON_STEP_OK2 1168`
+- [L296](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L296) `#define IDC_BUTTON_STEP_CANCEL 1168`
+- [L297](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L297) `#define ID_FILE_ADD 32771`
+- [L298](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L298) `#define ID_FILE_DEL 32772`
+- [L299](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L299) `#define ID_FILE_COPY 32773`
+- [L300](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L300) `#define ID_FILE_PASTE 32774`
+- [L301](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L301) `#define ID_FILE_PASTEVALUE 32775`
+- [L302](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L302) `#define ID_FILE_QUESTEDIT 32776`
+- [L303](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L303) `#define ID_FILE_QUESTSTEPEDIT 32777`
+- [L307](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L307) `#ifdef APSTUDIO_INVOKED`
+- [L308](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L308) `#ifndef APSTUDIO_READONLY_SYMBOLS`
+- [L309](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L309) `#define _APS_NEXT_RESOURCE_VALUE 135`
+- [L310](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L310) `#define _APS_NEXT_COMMAND_VALUE 32778`
+- [L311](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L311) `#define _APS_NEXT_CONTROL_VALUE 1168`
+- [L312](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L312) `#define _APS_NEXT_SYMED_VALUE 101`
+- [L313](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L313) `#endif`
+- [L314](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/resource.h#L314) `#endif`

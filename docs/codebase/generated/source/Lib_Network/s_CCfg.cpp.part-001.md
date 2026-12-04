@@ -1,0 +1,951 @@
+# RanSource/Lib_Network/s_CCfg.cpp — part 1
+
+[Back to file index](s_CCfg.cpp.md)
+
+## Includes
+- [L1](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1) `stdafx.h` — relative-exact: [RanSource/Lib_Network/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/stdafx.h)
+- [L2](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L2) `s_CCfg.h` — relative-exact: [RanSource/Lib_Network/s_CCfg.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.h)
+- [L3](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L3) `s_CSystemInfo.h` — relative-exact: [RanSource/Lib_Network/s_CSystemInfo.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CSystemInfo.h)
+
+
+## Types, fields, declarations, enumerators and macros
+- [L6–7](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L6-L7) **preproc_def** `#define new DEBUG_NEW`
+- [L9](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L9) **declaration** `CCfg* CCfg::SelfInstance = NULL;`
+
+
+## Conditional compilation and directives
+- [L5](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L5) `#ifdef _DEBUG`
+- [L6](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L6) `#define new DEBUG_NEW`
+- [L7](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L7) `#endif`
+
+
+## Function list
+- [L11–14](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L11-L14) `CCfg::CCfg()` → [`CCfg`](../../symbols/ba.md#sym-ba2b7ddbe8097f98f9558bd3c201d02d4e906bdd)
+- [L16–20](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L16-L20) `CCfg::CCfg(const TCHAR* filename)` → [`CCfg`](../../symbols/ba.md#sym-ba2b7ddbe8097f98f9558bd3c201d02d4e906bdd)
+- [L22–28](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L22-L28) `CCfg* CCfg::GetInstance()` → [`GetInstance`](../../symbols/c1.md#sym-c1fc191bd74a6f60cd1113917cccf33f6eb445b9)
+- [L30–37](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L30-L37) `void CCfg::ReleaseInstance()` → [`ReleaseInstance`](../../symbols/f0.md#sym-f00a5e45b4c0d24dc3b5433c47d477924cb021a4)
+- [L39–88](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L39-L88) `void CCfg::SetDefault(void)` → [`SetDefault`](../../symbols/dd.md#sym-dde11f0bb814b08558247baebd5ea049cf1d3c89)
+- [L90–92](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L90-L92) `CCfg::~CCfg()` → [`~CCfg`](../../symbols/64.md#sym-64c1b9c18f8e2b4df6d344cd17db4af094293d6e)
+- [L94–133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L94-L133) `int CCfg::Load(const TCHAR* filename)` → [`Load`](../../symbols/dd.md#sym-ddcb77ff769ea54ca622848f6bedd4004fa4f4fa)
+- [L135–1192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L135-L1192) `int CCfg::Process(TCHAR* szLine)` → [`Process`](../../symbols/12.md#sym-12f4c13a6a06f999cc56eb966c94f71ef2658a3f)
+- [L1194–1207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1194-L1207) `F_SERVER_INFO* CCfg::GetFieldServer(int nServerID, int nServerChannel)` → [`GetFieldServer`](../../symbols/08.md#sym-081bc427d4153d4dadeda8faf18786b171b9d16d)
+- [L1209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1209) `void CCfg::SetServerVersion(int nVer)` → [`SetServerVersion`](../../symbols/f0.md#sym-f0b80bde0787247d7f7770eaa73421974f5bf113)
+- [L1210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1210) `void CCfg::SetPatchVersion(int nVer)` → [`SetPatchVersion`](../../symbols/f8.md#sym-f8c7959b8cf48f6f4add118a3c164546c534d616)
+- [L1212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1212) `int CCfg::GetSessionServerPort()` → [`GetSessionServerPort`](../../symbols/05.md#sym-0584b9a21addee428131adf176bf1b7ad904083e)
+- [L1213](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1213) `int CCfg::GetServerVersion()` → [`GetServerVersion`](../../symbols/74.md#sym-7498be02b19f81f617553f519cd480acf32b140e)
+- [L1214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1214) `int CCfg::GetPatchVersion()` → [`GetPatchVersion`](../../symbols/72.md#sym-723aff287a1ca6174e239384913fbcbd39e80fe2)
+- [L1216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1216) `int CCfg::GetServicePort()` → [`GetServicePort`](../../symbols/c4.md#sym-c4e482a242bcc7a56530414b098a12d07038a1ba)
+- [L1217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1217) `int CCfg::GetControlPort()` → [`GetControlPort`](../../symbols/77.md#sym-77254d43d20d4e67b7543f5768f6255d69c1d65b)
+- [L1219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1219) `int CCfg::GetServerGroup()` → [`GetServerGroup`](../../symbols/75.md#sym-75ff3b603db574e413f2df79c7f63527493d9fe8)
+- [L1220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1220) `int CCfg::GetServerNumber()` → [`GetServerNumber`](../../symbols/e0.md#sym-e0a9b3ad31ea7501c9e63cfebe4a16bb11cdc7c1)
+- [L1221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1221) `int CCfg::GetServerField()` → [`GetServerField`](../../symbols/3b.md#sym-3b95577594994793787577ae872e6ef67f3b8500)
+- [L1222](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1222) `int CCfg::GetServerType()` → [`GetServerType`](../../symbols/00.md#sym-00dfd444622699ecae2e2249facd0d65a86bf190)
+- [L1223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1223) `int CCfg::GetServerMaxClient()` → [`GetServerMaxClient`](../../symbols/2e.md#sym-2e356a002b4d4d85b63f25bbb481b79b8358cbc2)
+- [L1225](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1225) `int CCfg::GetServerChannel()` → [`GetServerChannel`](../../symbols/39.md#sym-3938f69e211afa9ffef5e79990a8a43a4be6fc32)
+- [L1226](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1226) `int CCfg::GetServerChannelNumber()` → [`GetServerChannelNumber`](../../symbols/07.md#sym-07f58622af1b21c5065051e2e861aa1ffc0faa3f)
+- [L1227](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1227) `int CCfg::GetServerChannelMaxClient()` → [`GetServerChannelMaxClient`](../../symbols/fb.md#sym-fb63059a5639dab2541b621e99e1b4a349bd8f5a)
+- [L1229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1229) `int CCfg::GetServiceProvider()` → [`GetServiceProvider`](../../symbols/f9.md#sym-f9fe1a2857cc12a122cefeece669f232ac606c2e)
+- [L1230](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1230) `int CCfg::GetMaxThread(void)` → [`GetMaxThread`](../../symbols/e3.md#sym-e32ccb775f06e9b15651917868ab45c4bbb8366b)
+- [L1232](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1232) `const TCHAR* CCfg::GetServerIP()` → [`GetServerIP`](../../symbols/c3.md#sym-c3ed863a9596896cbaf963159a450439ea6b8293)
+- [L1233](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1233) `TCHAR* CCfg::GetAgentIP()` → [`GetAgentIP`](../../symbols/ad.md#sym-adbb4a8f2d167c47c9861b1801add5e815418960)
+- [L1234](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1234) `TCHAR* CCfg::GetSessionServerIP(void)` → [`GetSessionServerIP`](../../symbols/eb.md#sym-eb54e9b1342cf45e92d0d09296983a4a39ad6baf)
+- [L1236](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1236) `bool CCfg::HeartBeatCheck(void)` → [`HeartBeatCheck`](../../symbols/78.md#sym-78594f6a91d896386f98d721dc533b87f1b8a7a9)
+- [L1237](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1237) `bool CCfg::GemeGuardAuth(void)` → [`GemeGuardAuth`](../../symbols/6d.md#sym-6dd48d10d5c71ef704c60f60b33c1169a55be681)
+- [L1238](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1238) `bool CCfg::IsTestServer(void)` → [`IsTestServer`](../../symbols/b2.md#sym-b298e8a01e2f9a338108f61a651cd059f2473d0e)
+- [L1239](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1239) `bool CCfg::AdultCheck(void)` → [`AdultCheck`](../../symbols/2e.md#sym-2e9560381fcc6ddd2c4dd5195dda0c7a5b506b95)
+- [L1240](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1240) `bool CCfg::IsPKServer(void)` → [`IsPKServer`](../../symbols/51.md#sym-518b427990dcbc766f72451ece3738655fd4c8e2)
+- [L1242](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1242) `BOOL CCfg::IsUseIntelTBB(void)` → [`IsUseIntelTBB`](../../symbols/16.md#sym-16d3835efd16c54d9c3588643d6133c883041faf)
+- [L1243](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1243) `BOOL CCfg::IsUserEventThread(void)` → [`IsUserEventThread`](../../symbols/31.md#sym-31ec2cb1242c40e00e32d0a2e9b404d6d1a41a9e)
+- [L1244](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1244) `int CCfg::GetLangSet(void)` → [`GetLangSet`](../../symbols/62.md#sym-62b7e87a53e51f2985c129765388ce96de7c4fb4)
+- [L1248](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1248) `TCHAR* CCfg::GetWhiteRockName(void)` → [`GetWhiteRockName`](../../symbols/ad.md#sym-ad69d12bf8559be9bea2de4b4fc214e772a70a04)
+- [L1249](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1249) `int CCfg::GetWhiteRockPort(void)` → [`GetWhiteRockPort`](../../symbols/f4.md#sym-f47c136e2eb35f1b2f55585a52ee643a9793d3a8)
+- [L1254](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1254) `TCHAR* CCfg::GetUserDBServer(void)` → [`GetUserDBServer`](../../symbols/bb.md#sym-bb3f73ab6c970c8a8b27a1d96786f528d35e419d)
+- [L1255](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1255) `TCHAR* CCfg::GetUserDBUser(void)` → [`GetUserDBUser`](../../symbols/89.md#sym-890dd27ccc75251309c1ec944fc613d40405ef55)
+- [L1256](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1256) `TCHAR* CCfg::GetUserDBPass(void)` → [`GetUserDBPass`](../../symbols/80.md#sym-8066f06b8ce9cff6e7545165307111cd15cd0c36)
+- [L1257](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1257) `TCHAR* CCfg::GetUserDBDatabase(void)` → [`GetUserDBDatabase`](../../symbols/87.md#sym-87eb3556b0f09d7792b4c7d99784a96a2d659518)
+- [L1258](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1258) `int CCfg::GetUserDBResponseTime(void)` → [`GetUserDBResponseTime`](../../symbols/bc.md#sym-bc64e59b24b90422f5e349579f2b773c4ec690f6)
+- [L1259](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1259) `int CCfg::GetUserDBPoolSize()` → [`GetUserDBPoolSize`](../../symbols/46.md#sym-466f1e49a02d85b2fa04e056ec23e572a7782060)
+- [L1262](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1262) `TCHAR* CCfg::GetGameDBServer(void)` → [`GetGameDBServer`](../../symbols/a7.md#sym-a7b750d8cf701186c07c4000f6229e6375e74e5f)
+- [L1263](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1263) `TCHAR* CCfg::GetGameDBUser(void)` → [`GetGameDBUser`](../../symbols/8b.md#sym-8b526ffc0f526a3ff938b246ff31d6706afae05f)
+- [L1264](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1264) `TCHAR* CCfg::GetGameDBPass(void)` → [`GetGameDBPass`](../../symbols/13.md#sym-13cefd37bb414dbf06f20829980406390b731659)
+- [L1265](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1265) `TCHAR* CCfg::GetGameDBDatabase(void)` → [`GetGameDBDatabase`](../../symbols/c7.md#sym-c7477fb95de7cbec79b4143fa6b5d9b1f1c070b3)
+- [L1266](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1266) `int CCfg::GetGameDBResponseTime(void)` → [`GetGameDBResponseTime`](../../symbols/25.md#sym-2509eef508a25857c87bd7c258fc6517a44f59f8)
+- [L1267](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1267) `int CCfg::GetGameDBPoolSize()` → [`GetGameDBPoolSize`](../../symbols/86.md#sym-8698f9ce806f35e73111fcac2655ec6b5cd719de)
+- [L1272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1272) `TCHAR* CCfg::GetUserOdbcName(void)` → [`GetUserOdbcName`](../../symbols/52.md#sym-52f11b6ccb56309749a4f4bb7d0f41824448d04a)
+- [L1273](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1273) `TCHAR* CCfg::GetUserOdbcUser(void)` → [`GetUserOdbcUser`](../../symbols/77.md#sym-771dbac6f25a3159774e068a49ba02fca190c4c0)
+- [L1274](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1274) `TCHAR* CCfg::GetUserOdbcPass(void)` → [`GetUserOdbcPass`](../../symbols/4c.md#sym-4c6a75c39b25f8b3e9970dd092cd9d56c63a943c)
+- [L1275](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1275) `TCHAR* CCfg::GetUserOdbcDatabase(void)` → [`GetUserOdbcDatabase`](../../symbols/50.md#sym-50fe0f3ceef0b81e15b8b03d953bb20e6676e819)
+- [L1276](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1276) `int CCfg::GetUserOdbcResponseTime(void)` → [`GetUserOdbcResponseTime`](../../symbols/ce.md#sym-ced31fac52ec89d3a61d15903bbf202d1adb0689)
+- [L1277](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1277) `int CCfg::GetUserOdbcPoolSize()` → [`GetUserOdbcPoolSize`](../../symbols/25.md#sym-25c7e4eeb4da1d7f5b53574c302d653f6f84573c)
+- [L1280](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1280) `TCHAR* CCfg::GetGameOdbcName(void)` → [`GetGameOdbcName`](../../symbols/53.md#sym-53a2ee0aa3833fafaf6ed5b942dcdf508f748030)
+- [L1281](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1281) `TCHAR* CCfg::GetGameOdbcUser(void)` → [`GetGameOdbcUser`](../../symbols/ba.md#sym-baa106682c7a5975d6f8a2fc455a6908427381b0)
+- [L1282](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1282) `TCHAR* CCfg::GetGameOdbcPass(void)` → [`GetGameOdbcPass`](../../symbols/7b.md#sym-7ba7853ae9b90086a6403a1b660208e072c5bbc9)
+- [L1283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1283) `TCHAR* CCfg::GetGameOdbcDatabase(void)` → [`GetGameOdbcDatabase`](../../symbols/19.md#sym-193284e61dab843a54a2d10520b625a6e26a808f)
+- [L1284](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1284) `int CCfg::GetGameOdbcResponseTime(void)` → [`GetGameOdbcResponseTime`](../../symbols/96.md#sym-9630781ccd5885aa50a43d3303d63fbb304eb7b6)
+- [L1285](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1285) `int CCfg::GetGameOdbcPoolSize()` → [`GetGameOdbcPoolSize`](../../symbols/62.md#sym-6220fb792a8ef0d0338de6ba965a7fb795900470)
+- [L1288](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1288) `TCHAR* CCfg::GetBoardOdbcName(void)` → [`GetBoardOdbcName`](../../symbols/5a.md#sym-5a9991343f2871656fde0aae3091a40b9ff08401)
+- [L1289](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1289) `TCHAR* CCfg::GetBoardOdbcUser(void)` → [`GetBoardOdbcUser`](../../symbols/2a.md#sym-2a2a5680f437d303e5576b9d77855d6049c0d4ee)
+- [L1290](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1290) `TCHAR* CCfg::GetBoardOdbcPass(void)` → [`GetBoardOdbcPass`](../../symbols/23.md#sym-23c15d4ae3fca3dccb4125a46402ab97ca34b3fe)
+- [L1291](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1291) `TCHAR* CCfg::GetBoardOdbcDatabase(void)` → [`GetBoardOdbcDatabase`](../../symbols/a3.md#sym-a3d9a9b34064cd7f306efced09d0aaaf97c30272)
+- [L1292](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1292) `int CCfg::GetBoardOdbcResponseTime(void)` → [`GetBoardOdbcResponseTime`](../../symbols/7e.md#sym-7e1f28dc75e028080cc6e330e9c1a335b3e8ea84)
+- [L1293](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1293) `int CCfg::GetBoardOdbcPoolSize()` → [`GetBoardOdbcPoolSize`](../../symbols/f6.md#sym-f6511d55f8c7993d2db618f1f32bd067d332dedc)
+- [L1296](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1296) `TCHAR* CCfg::GetLogOdbcName(void)` → [`GetLogOdbcName`](../../symbols/d2.md#sym-d26e9789ea239f633a748d9f137c90000505c1ee)
+- [L1297](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1297) `TCHAR* CCfg::GetLogOdbcUser(void)` → [`GetLogOdbcUser`](../../symbols/7a.md#sym-7a86981ba4f4e129ee7bf3a95633733bba5a85ea)
+- [L1298](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1298) `TCHAR* CCfg::GetLogOdbcPass(void)` → [`GetLogOdbcPass`](../../symbols/4c.md#sym-4cb24a81d59ddaf953708e43fdd8e06fb7d397d0)
+- [L1299](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1299) `TCHAR* CCfg::GetLogOdbcDatabase(void)` → [`GetLogOdbcDatabase`](../../symbols/c8.md#sym-c8c481f926c9c44c26e799c144c73daa9304556c)
+- [L1300](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1300) `int CCfg::GetLogOdbcResponseTime(void)` → [`GetLogOdbcResponseTime`](../../symbols/dd.md#sym-dd8cb27406d7ff4ce43cac430b739311ffa10634)
+- [L1301](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1301) `int CCfg::GetLogOdbcPoolSize()` → [`GetLogOdbcPoolSize`](../../symbols/b4.md#sym-b4155f9c3a4b53734812624822f58d9b97e8061d)
+- [L1304](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1304) `TCHAR* CCfg::GetShopOdbcName(void)` → [`GetShopOdbcName`](../../symbols/b7.md#sym-b7a957ade5cdf42fa1a977aa7d164c47196703a6)
+- [L1305](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1305) `TCHAR* CCfg::GetShopOdbcUser(void)` → [`GetShopOdbcUser`](../../symbols/f3.md#sym-f33600dfde44e64f452229b6bf5e7647f6c03c9a)
+- [L1306](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1306) `TCHAR* CCfg::GetShopOdbcPass(void)` → [`GetShopOdbcPass`](../../symbols/6c.md#sym-6c5311b2aae393991539f9d797eeb7d8c68e310c)
+- [L1307](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1307) `TCHAR* CCfg::GetShopOdbcDatabase(void)` → [`GetShopOdbcDatabase`](../../symbols/c0.md#sym-c08bb69211af8b3ef8b8f37a8ac6a8ff73d17d98)
+- [L1308](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1308) `int CCfg::GetShopOdbcResponseTime(void)` → [`GetShopOdbcResponseTime`](../../symbols/01.md#sym-01f22c5693e69dbb6f1436c85df3fa70eeda7bb2)
+- [L1309](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1309) `int CCfg::GetShopOdbcPoolSize()` → [`GetShopOdbcPoolSize`](../../symbols/40.md#sym-40797d59b0b91b88fa5d1c22660e39d9cfd1420d)
+- [L1312](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1312) `TCHAR* CCfg::GetTerraOdbcName(void)` → [`GetTerraOdbcName`](../../symbols/5d.md#sym-5df18b95f3bfce1f21624dbfbe9842255a98d4e1)
+- [L1313](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1313) `TCHAR* CCfg::GetTerraOdbcUser(void)` → [`GetTerraOdbcUser`](../../symbols/ae.md#sym-ae09d8b687df4d805e27e7ee28ede8814bff9cf8)
+- [L1314](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1314) `TCHAR* CCfg::GetTerraOdbcPass(void)` → [`GetTerraOdbcPass`](../../symbols/8b.md#sym-8bb539f0c4b533b5dd168c08951bbf214eae8788)
+- [L1315](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1315) `TCHAR* CCfg::GetTerraOdbcDatabase(void)` → [`GetTerraOdbcDatabase`](../../symbols/af.md#sym-afe85ba39a61773982178e13fd9c56db3e9d2caa)
+- [L1316](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1316) `int CCfg::GetTerraOdbcResponseTime(void)` → [`GetTerraOdbcResponseTime`](../../symbols/26.md#sym-2606919ccbfcc8b4f4076777a717477827a912f2)
+- [L1317](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1317) `int CCfg::GetTerraOdbcPoolSize()` → [`GetTerraOdbcPoolSize`](../../symbols/00.md#sym-0043f3dcde1341e94bdbb3e14082c2a372dac1b4)
+- [L1320](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1320) `TCHAR* CCfg::GetGspOdbcName(void)` → [`GetGspOdbcName`](../../symbols/77.md#sym-778207605598e6973a3223a5b0ee1a2ecb09de57)
+- [L1321](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1321) `TCHAR* CCfg::GetGspOdbcUser(void)` → [`GetGspOdbcUser`](../../symbols/88.md#sym-88743d75d8fa83180be59316f63f05ee0635e90a)
+- [L1322](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1322) `TCHAR* CCfg::GetGspOdbcPass(void)` → [`GetGspOdbcPass`](../../symbols/fe.md#sym-fea3ab2cf7fed33749f12865807a26104572b211)
+- [L1323](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1323) `TCHAR* CCfg::GetGspOdbcDatabase(void)` → [`GetGspOdbcDatabase`](../../symbols/79.md#sym-793f04e2f5d780eb4fec93bb333c301f5cf69ec2)
+- [L1324](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1324) `int CCfg::GetGspOdbcResponseTime(void)` → [`GetGspOdbcResponseTime`](../../symbols/3d.md#sym-3d4a300216c9358828b30a74cb80c46bb9aa9ca8)
+- [L1325](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1325) `int CCfg::GetGspOdbcPoolSize()` → [`GetGspOdbcPoolSize`](../../symbols/f3.md#sym-f3b601e839f01c79561f2ff9b2d1b2e98c2bc47d)
+- [L1328](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1328) `TCHAR* CCfg::GetKorOdbcName(void)` → [`GetKorOdbcName`](../../symbols/e8.md#sym-e8e317cf878e4cab175b68d0c4012631255f7b2f)
+- [L1329](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1329) `TCHAR* CCfg::GetKorOdbcUser(void)` → [`GetKorOdbcUser`](../../symbols/25.md#sym-25f0fedd2acda080e93ab8cdded8d6a006548300)
+- [L1330](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1330) `TCHAR* CCfg::GetKorOdbcPass(void)` → [`GetKorOdbcPass`](../../symbols/7a.md#sym-7ac641ee557916468c7c120026a98b9e02686fee)
+- [L1331](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1331) `TCHAR* CCfg::GetKorOdbcDatabase(void)` → [`GetKorOdbcDatabase`](../../symbols/fc.md#sym-fca6285d11f4630f29bff56916467cace4b99093)
+- [L1332](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1332) `int CCfg::GetKorOdbcResponseTime(void)` → [`GetKorOdbcResponseTime`](../../symbols/57.md#sym-57e8634647c4b1a4609813a6533e6bb8a96679ea)
+- [L1333](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1333) `int CCfg::GetKorOdbcPoolSize()` → [`GetKorOdbcPoolSize`](../../symbols/ca.md#sym-cac63c99fc279bd45233145d00778e3d32962102)
+- [L1336](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1336) `TCHAR* CCfg::GetMyOdbcName(void)` → [`GetMyOdbcName`](../../symbols/c4.md#sym-c4fc392859ab8fb029e6ded401d73c187764af8d)
+- [L1337](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1337) `TCHAR* CCfg::GetMyOdbcUser(void)` → [`GetMyOdbcUser`](../../symbols/1b.md#sym-1b0185d3038051d58a27ae881f8ef7189753b917)
+- [L1338](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1338) `TCHAR* CCfg::GetMyOdbcPass(void)` → [`GetMyOdbcPass`](../../symbols/ea.md#sym-ea6bbb4523577f0150c9f63a24b4c98e36320d44)
+- [L1339](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1339) `TCHAR* CCfg::GetMyOdbcDatabase(void)` → [`GetMyOdbcDatabase`](../../symbols/f9.md#sym-f98f96b05ecca406d268b24e891de5f04a53d445)
+- [L1340](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1340) `int CCfg::GetMyOdbcResponseTime(void)` → [`GetMyOdbcResponseTime`](../../symbols/39.md#sym-3991e5752915a79ec28a689de3b2da47e5a492b8)
+- [L1341](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1341) `int CCfg::GetMyOdbcPoolSize()` → [`GetMyOdbcPoolSize`](../../symbols/7e.md#sym-7ed7bf96663d04329b535b19ac8a9c2ef6b7fbd6)
+- [L1343–1350](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1343-L1350) `bool CCfg::IsPkChannel(int nChannel)` → [`IsPkChannel`](../../symbols/c6.md#sym-c6049dd8e44a798846927c8a9213b51cd0beaeab)
+- [L1353–1356](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1353-L1356) `bool CCfg::IsPKLessServer(void)` → [`IsPKLessServer`](../../symbols/5d.md#sym-5dd970b48c99f2af8a9c4f66cb524615ab22612b)
+- [L1359–1362](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1359-L1362) `WORD CCfg::GetIPClientMax()` → [`GetIPClientMax`](../../symbols/f5.md#sym-f5b849d4ba56dc61bf81f9036e56c8a3d71d2092)
+- [L1364](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L1364) `const TCHAR* CCfg::GetServerName()` → [`GetServerName`](../../symbols/7e.md#sym-7e22e30afada9b353e3ef8a894785e513c752f68)
+
+
+### CCfg::CCfg — [L11–14](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L11-L14)
+
+`CCfg::CCfg()`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L13](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L13) **call_expression** `SetDefault()`
+
+
+### CCfg::CCfg — [L16–20](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L16-L20)
+
+`CCfg::CCfg(const TCHAR* filename)`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L18](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L18) **call_expression** `SetDefault()`
+- [L19](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L19) **call_expression** `Load(filename)`
+
+
+### CCfg::GetInstance — [L22–28](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L22-L28)
+
+`CCfg* CCfg::GetInstance()`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L24](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L24) **binary_expression** `SelfInstance == NULL`
+- [L24](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L24) **if_statement** `if (SelfInstance == NULL)`
+- [L25](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L25) **assignment_expression** `SelfInstance = new CCfg()`
+- [L25](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L25) **new_expression** `new CCfg()`
+- [L27](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L27) **return_statement** `return SelfInstance;`
+
+
+### CCfg::ReleaseInstance — [L30–37](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L30-L37)
+
+`void CCfg::ReleaseInstance()`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L32](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L32) **binary_expression** `SelfInstance != NULL`
+- [L32](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L32) **if_statement** `if (SelfInstance != NULL)`
+- [L34](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L34) **delete_expression** `delete SelfInstance`
+- [L35](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L35) **assignment_expression** `SelfInstance = NULL`
+
+
+### CCfg::SetDefault — [L39–88](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L39-L88)
+
+`void CCfg::SetDefault(void)`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L43](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L43) **assignment_expression** `m_nServerVersion = 0`
+- [L44](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L44) **assignment_expression** `m_nPatchVersion = 0`
+- [L46](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L46) **assignment_expression** `m_nPortService = 5001`
+- [L47](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L47) **assignment_expression** `m_nPortControl = 6001`
+- [L49](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L49) **assignment_expression** `m_nServerType = 0`
+- [L50](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L50) **assignment_expression** `m_nServerGroup = 0`
+- [L51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L51) **assignment_expression** `m_nServerNumber = 0`
+- [L52](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L52) **assignment_expression** `m_nServerField = 0`
+- [L53](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L53) **assignment_expression** `m_nServerChannel = 0`
+- [L54](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L54) **assignment_expression** `m_nServerChannelNumber = 1`
+- [L56](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L56) **assignment_expression** `m_nServerMaxClient = 1000`
+- [L57](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L57) **assignment_expression** `m_nMaxChannelUser = 1000`
+- [L59](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L59) **assignment_expression** `m_nMaxFieldNumber = 0`
+- [L61](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L61) **assignment_expression** `m_nGAMEServerNumber = 0`
+- [L62](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L62) **assignment_expression** `m_nLOGINServerNumber = 0`
+- [L63](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L63) **assignment_expression** `m_nFTPServerNumber = 0`
+- [L64](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L64) **assignment_expression** `m_nSESSIONServerNumber = 0`
+- [L66](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L66) **assignment_expression** `m_bHeartBeat = true`
+- [L67](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L67) **assignment_expression** `m_nServiceProvider = 0`
+- [L68](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L68) **assignment_expression** `m_nMaxThread = 8`
+- [L69](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L69) **assignment_expression** `m_bTestServer = false`
+- [L70](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L70) **assignment_expression** `m_bAdultCheck = false`
+- [L71](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L71) **assignment_expression** `m_bUseIntelTBB = false`
+- [L72](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L72) **assignment_expression** `m_bUseEventThread = false`
+- [L73](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L73) **assignment_expression** `m_bPK = true`
+- [L74](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L74) **assignment_expression** `m_bPkLess = false`
+- [L75](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L75) **assignment_expression** `m_bGameGuardAuth = false`
+- [L77](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L77) **assignment_expression** `m_nLangSet = 0`
+- [L79](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L79) **binary_expression** `i<MAX_CHANNEL_NUMBER`
+- [L79](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L79) **for_statement** `for (int i=0; i<MAX_CHANNEL_NUMBER; i++)`
+- [L79](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L79) **init_declarator** `i=0`
+- [L79](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L79) **update_expression** `i++`
+- [L81](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L81) **assignment_expression** `m_sChannelInfo[i].bPK = true`
+- [L85](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L85) **assignment_expression** `m_wIPClientMax = 0`
+- [L87](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L87) **binary_expression** `sizeof(TCHAR)*DB_SVR_NAME_LENGTH`
+- [L87](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L87) **call_expression** `memset( m_szServerName, 0, sizeof(TCHAR)*DB_SVR_NAME_LENGTH )`
+- [L87](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L87) **sizeof_expression** `sizeof(TCHAR)`
+
+
+### CCfg::~CCfg — [L90–92](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L90-L92)
+
+`CCfg::~CCfg()`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- No extracted operation nodes; read linked source for macro/empty/declaration-only implementation.
+
+
+### CCfg::Load — [L94–133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L94-L133)
+
+`int CCfg::Load(const TCHAR* filename)`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L101) **assignment_expression** `strAppPath = SysInfo.GetAppPath()`
+- [L101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L101) **call_expression** `SysInfo.GetAppPath()`
+- [L102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L102) **assignment_expression** `strAppPath += _T("<string>")`
+- [L102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L102) **call_expression** `_T("<string>")`
+- [L103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L103) **assignment_expression** `strAppPath += filename`
+- [L105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L105) **init_declarator** `*oFile = NULL`
+- [L109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L109) **assignment_expression** `oFile = ::_tfopen(strAppPath.GetString(), _T("<string>"))`
+- [L109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L109) **binary_expression** `(oFile = ::_tfopen(strAppPath.GetString(), _T("<string>"))) == NULL`
+- [L109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L109) **call_expression** `::_tfopen(strAppPath.GetString(), _T("<string>"))`
+- [L109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L109) **call_expression** `_T("<string>")`
+- [L109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L109) **call_expression** `strAppPath.GetString()`
+- [L109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L109) **if_statement** `if ((oFile = ::_tfopen(strAppPath.GetString(), _T("<string>"))) == NULL)`
+- [L118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L118) **return_statement** `return -1;`
+- [L122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L122) **call_expression** `::_fgetts(line, 200, oFile)`
+- [L122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L122) **while_statement** `while (::_fgetts(line, 200, oFile))`
+- [L124](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L124) **call_expression** `Process(line)`
+- [L128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L128) **call_expression** `::fclose( oFile )`
+- [L128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L128) **if_statement** `if (::fclose( oFile ))`
+- [L130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L130) **return_statement** `return -1;`
+- [L132](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L132) **return_statement** `return 0;`
+
+
+### CCfg::Process — [L135–1192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L135-L1192)
+
+`int CCfg::Process(TCHAR* szLine)`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L139](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L139) **call_expression** `_T("<string>")`
+- [L139](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L139) **init_declarator** `seps[] = _T("<string>")`
+- [L143](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L143) **assignment_expression** `token = _tcstok(szLine, seps)`
+- [L143](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L143) **call_expression** `_tcstok(szLine, seps)`
+- [L144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L144) **binary_expression** `token != NULL`
+- [L144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L144) **while_statement** `while (token != NULL)`
+- [L147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L147) **binary_expression** `_tcscmp(token, _T("<string>")) == 0`
+- [L147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L147) **call_expression** `_T("<string>")`
+- [L147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L147) **call_expression** `_tcscmp(token, _T("<string>"))`
+- [L147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L147) **if_statement** `if (_tcscmp(token, _T("<string>")) == 0)`
+- [L149](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L149) **return_statement** `return 0;`
+- [L155](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L155) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L155](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L155) **call_expression** `_tcscmp(token, "<string>")`
+- [L155](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L155) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L158) **assignment_expression** `token = _tcstok(NULL, seps)`
+- [L158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L158) **call_expression** `_tcstok(NULL, seps)`
+- [L159](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L159) **if_statement** `if (token)`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L161) **assignment_expression** `m_bPkLess = true`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L161) **call_expression** `_tstoi(token)`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L161) **if_statement** `if (_tstoi(token))`
+- [L162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L162) **assignment_expression** `m_bPkLess = false`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L166) **return_statement** `return 0;`
+- [L169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L169) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L169) **call_expression** `_tcscmp(token, "<string>")`
+- [L169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L169) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L172) **assignment_expression** `token = ::_tcstok(NULL, seps)`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L172) **call_expression** `::_tcstok(NULL, seps)`
+- [L173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L173) **if_statement** `if (token)`
+- [L175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L175) **assignment_expression** `m_bPK = true`
+- [L175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L175) **call_expression** `::_tstoi(token)`
+- [L175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L175) **if_statement** `if (::_tstoi(token))`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L176) **assignment_expression** `m_bPK = false`
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L180) **return_statement** `return 0;`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L183) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L183) **call_expression** `_tcscmp(token, "<string>")`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L183) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L186](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L186) **assignment_expression** `token = ::_tcstok(NULL, seps)`
+- [L186](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L186) **call_expression** `::_tcstok(NULL, seps)`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L187) **if_statement** `if (token)`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L189) **assignment_expression** `m_bAdultCheck = true`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L189) **call_expression** `::_tstoi(token)`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L189) **if_statement** `if (::_tstoi(token))`
+- [L190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L190) **assignment_expression** `m_bAdultCheck = false`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L194) **return_statement** `return 0;`
+- [L197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L197) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L197) **call_expression** `_tcscmp(token, "<string>")`
+- [L197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L197) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L200) **assignment_expression** `token = ::_tcstok(NULL, seps)`
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L200) **call_expression** `::_tcstok(NULL, seps)`
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L201) **if_statement** `if (token)`
+- [L203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L203) **assignment_expression** `m_bUseIntelTBB = true`
+- [L203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L203) **call_expression** `::_tstoi(token)`
+- [L203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L203) **if_statement** `if (::_tstoi(token))`
+- [L204](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L204) **assignment_expression** `m_bUseIntelTBB = false`
+- [L208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L208) **return_statement** `return 0;`
+- [L211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L211) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L211) **call_expression** `_tcscmp(token, "<string>")`
+- [L211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L211) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L214) **assignment_expression** `token = ::_tcstok(NULL, seps)`
+- [L214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L214) **call_expression** `::_tcstok(NULL, seps)`
+- [L215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L215) **if_statement** `if (token)`
+- [L217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L217) **assignment_expression** `m_bUseEventThread = true`
+- [L217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L217) **call_expression** `::_tstoi(token)`
+- [L217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L217) **if_statement** `if (::_tstoi(token))`
+- [L218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L218) **assignment_expression** `m_bUseEventThread = false`
+- [L222](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L222) **return_statement** `return 0;`
+- [L225](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L225) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L225](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L225) **call_expression** `_tcscmp(token, "<string>")`
+- [L225](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L225) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L228](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L228) **assignment_expression** `token = ::_tcstok(NULL, seps)`
+- [L228](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L228) **call_expression** `::_tcstok(NULL, seps)`
+- [L229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L229) **if_statement** `if (token)`
+- [L231](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L231) **assignment_expression** `m_bTestServer = true`
+- [L231](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L231) **call_expression** `::_tstoi(token)`
+- [L231](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L231) **if_statement** `if (::_tstoi(token))`
+- [L232](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L232) **assignment_expression** `m_bTestServer = false`
+- [L236](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L236) **return_statement** `return 0;`
+- [L239](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L239) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L239](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L239) **call_expression** `_tcscmp(token, "<string>")`
+- [L239](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L239) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L242](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L242) **assignment_expression** `token = ::_tcstok(NULL, seps)`
+- [L242](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L242) **call_expression** `::_tcstok(NULL, seps)`
+- [L243](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L243) **if_statement** `if (token)`
+- [L245](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L245) **assignment_expression** `m_bHeartBeat = true`
+- [L245](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L245) **call_expression** `::_tstoi(token)`
+- [L245](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L245) **if_statement** `if (::_tstoi(token))`
+- [L246](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L246) **assignment_expression** `m_bHeartBeat = false`
+- [L250](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L250) **return_statement** `return 0;`
+- [L253](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L253) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L253](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L253) **call_expression** `_tcscmp(token, "<string>")`
+- [L253](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L253) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L256](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L256) **assignment_expression** `token = ::_tcstok(NULL, seps)`
+- [L256](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L256) **call_expression** `::_tcstok(NULL, seps)`
+- [L257](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L257) **if_statement** `if (token)`
+- [L259](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L259) **assignment_expression** `m_bGameGuardAuth = true`
+- [L259](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L259) **call_expression** `::_tstoi(token)`
+- [L259](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L259) **if_statement** `if (::_tstoi(token))`
+- [L260](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L260) **assignment_expression** `m_bGameGuardAuth = false`
+- [L264](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L264) **return_statement** `return 0;`
+- [L267](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L267) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L267](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L267) **call_expression** `_tcscmp(token, "<string>")`
+- [L267](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L267) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L270](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L270) **assignment_expression** `token = ::_tcstok(NULL, seps)`
+- [L270](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L270) **call_expression** `::_tcstok(NULL, seps)`
+- [L271](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L271) **if_statement** `if (token)`
+- [L272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L272) **assignment_expression** `m_nServerVersion = _tstoi(token)`
+- [L272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L272) **call_expression** `_tstoi(token)`
+- [L274](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L274) **return_statement** `return 0;`
+- [L276](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L276) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L276](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L276) **call_expression** `_tcscmp(token, "<string>")`
+- [L276](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L276) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L279](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L279) **assignment_expression** `token = ::_tcstok(NULL, seps)`
+- [L279](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L279) **call_expression** `::_tcstok(NULL, seps)`
+- [L280](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L280) **if_statement** `if (token)`
+- [L281](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L281) **assignment_expression** `m_nPatchVersion = _tstoi(token)`
+- [L281](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L281) **call_expression** `_tstoi(token)`
+- [L283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L283) **return_statement** `return 0;`
+- [L285](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L285) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L285](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L285) **call_expression** `_tcscmp(token, "<string>")`
+- [L285](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L285) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L288](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L288) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L288](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L288) **call_expression** `::_tcstok(NULL, seps )`
+- [L289](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L289) **if_statement** `if (token)`
+- [L290](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L290) **binary_expression** `DB_SVR_NAME_LENGTH+1`
+- [L290](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L290) **call_expression** `::StringCchCopy(m_szServerName, DB_SVR_NAME_LENGTH+1, token)`
+- [L292](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L292) **return_statement** `return 0;`
+- [L294](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L294) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L294](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L294) **call_expression** `_tcscmp(token, "<string>")`
+- [L294](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L294) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L297](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L297) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L297](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L297) **call_expression** `::_tcstok(NULL, seps )`
+- [L298](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L298) **if_statement** `if (token)`
+- [L299](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L299) **assignment_expression** `m_nServerMaxClient = _tstoi(token)`
+- [L299](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L299) **call_expression** `_tstoi(token)`
+- [L301](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L301) **return_statement** `return 0;`
+- [L303](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L303) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L303](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L303) **call_expression** `_tcscmp(token, "<string>")`
+- [L303](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L303) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L306](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L306) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L306](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L306) **call_expression** `::_tcstok(NULL, seps )`
+- [L307](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L307) **if_statement** `if (token)`
+- [L308](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L308) **assignment_expression** `m_nMaxChannelUser = _tstoi(token)`
+- [L308](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L308) **call_expression** `_tstoi(token)`
+- [L310](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L310) **return_statement** `return 0;`
+- [L313](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L313) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L313](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L313) **call_expression** `_tcscmp(token, "<string>")`
+- [L313](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L313) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L316](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L316) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L316](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L316) **call_expression** `::_tcstok(NULL, seps )`
+- [L317](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L317) **if_statement** `if (token)`
+- [L318](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L318) **binary_expression** `MAX_IP_LENGTH+1`
+- [L318](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L318) **call_expression** `::StringCchCopy(m_szServerIP, MAX_IP_LENGTH+1, token)`
+- [L320](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L320) **return_statement** `return 0;`
+- [L322](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L322) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L322](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L322) **call_expression** `_tcscmp(token, "<string>")`
+- [L322](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L322) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L325](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L325) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L325](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L325) **call_expression** `::_tcstok(NULL, seps )`
+- [L326](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L326) **if_statement** `if (token)`
+- [L327](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L327) **assignment_expression** `m_nPortService = _tstoi(token)`
+- [L327](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L327) **call_expression** `_tstoi(token)`
+- [L329](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L329) **return_statement** `return 0;`
+- [L331](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L331) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L331](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L331) **call_expression** `_tcscmp(token, "<string>")`
+- [L331](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L331) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L334](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L334) **assignment_expression** `token = ::_tcstok(NULL, seps)`
+- [L334](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L334) **call_expression** `::_tcstok(NULL, seps)`
+- [L335](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L335) **if_statement** `if (token)`
+- [L336](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L336) **assignment_expression** `m_nPortControl = _tstoi(token)`
+- [L336](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L336) **call_expression** `_tstoi(token)`
+- [L338](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L338) **return_statement** `return 0;`
+- [L340](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L340) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L340](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L340) **call_expression** `_tcscmp(token, "<string>")`
+- [L340](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L340) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L347](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L347) **assignment_expression** `token = ::_tcstok(NULL, seps)`
+- [L347](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L347) **call_expression** `::_tcstok(NULL, seps)`
+- [L348](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L348) **if_statement** `if (token)`
+- [L349](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L349) **assignment_expression** `m_nServerType = _tstoi(token)`
+- [L349](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L349) **call_expression** `_tstoi(token)`
+- [L351](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L351) **return_statement** `return 0;`
+- [L353](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L353) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L353](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L353) **call_expression** `_tcscmp(token, "<string>")`
+- [L353](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L353) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L356](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L356) **assignment_expression** `token = ::_tcstok(NULL, seps)`
+- [L356](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L356) **call_expression** `::_tcstok(NULL, seps)`
+- [L357](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L357) **if_statement** `if (token)`
+- [L358](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L358) **assignment_expression** `m_nServerGroup = _tstoi(token)`
+- [L358](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L358) **call_expression** `_tstoi(token)`
+- [L360](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L360) **return_statement** `return 0;`
+- [L362](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L362) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L362](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L362) **call_expression** `_tcscmp(token, "<string>")`
+- [L362](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L362) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L365](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L365) **assignment_expression** `token = ::_tcstok(NULL, seps)`
+- [L365](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L365) **call_expression** `::_tcstok(NULL, seps)`
+- [L366](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L366) **if_statement** `if (token)`
+- [L367](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L367) **assignment_expression** `m_nServerNumber = _tstoi(token)`
+- [L367](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L367) **call_expression** `_tstoi(token)`
+- [L369](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L369) **return_statement** `return 0;`
+- [L371](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L371) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L371](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L371) **call_expression** `_tcscmp(token, "<string>")`
+- [L371](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L371) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L374](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L374) **assignment_expression** `token = ::_tcstok(NULL, seps)`
+- [L374](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L374) **call_expression** `::_tcstok(NULL, seps)`
+- [L375](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L375) **if_statement** `if (token)`
+- [L376](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L376) **assignment_expression** `m_nServerField = _tstoi(token)`
+- [L376](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L376) **call_expression** `_tstoi(token)`
+- [L378](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L378) **return_statement** `return 0;`
+- [L380](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L380) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L380](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L380) **call_expression** `_tcscmp(token, "<string>")`
+- [L380](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L380) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L383](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L383) **assignment_expression** `token = ::_tcstok(NULL, seps)`
+- [L383](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L383) **call_expression** `::_tcstok(NULL, seps)`
+- [L384](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L384) **if_statement** `if (token)`
+- [L385](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L385) **assignment_expression** `m_nServerChannel = _tstoi(token)`
+- [L385](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L385) **call_expression** `_tstoi(token)`
+- [L387](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L387) **return_statement** `return 0;`
+- [L389](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L389) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L389](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L389) **call_expression** `_tcscmp(token, "<string>")`
+- [L389](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L389) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L392](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L392) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L392](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L392) **call_expression** `::_tcstok(NULL, seps )`
+- [L393](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L393) **if_statement** `if (token)`
+- [L394](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L394) **assignment_expression** `m_nServerChannelNumber = _tstoi(token)`
+- [L394](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L394) **call_expression** `_tstoi(token)`
+- [L396](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L396) **return_statement** `return 0;`
+- [L398](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L398) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L398](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L398) **call_expression** `_tcscmp(token, "<string>")`
+- [L398](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L398) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L400](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L400) **assignment_expression** `token = ::_tcstok(NULL, seps)`
+- [L400](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L400) **call_expression** `::_tcstok(NULL, seps)`
+- [L401](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L401) **if_statement** `if (token)`
+- [L402](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L402) **assignment_expression** `m_nServiceProvider = ::_tstoi(token)`
+- [L402](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L402) **call_expression** `::_tstoi(token)`
+- [L404](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L404) **return_statement** `return 0;`
+- [L406](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L406) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L406](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L406) **call_expression** `_tcscmp(token, "<string>")`
+- [L406](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L406) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L409](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L409) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L409](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L409) **call_expression** `::_tcstok(NULL, seps )`
+- [L410](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L410) **if_statement** `if (token)`
+- [L411](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L411) **binary_expression** `DB_SVR_NAME_LENGTH+1`
+- [L411](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L411) **call_expression** `::StringCchCopy(m_szWhiteRockServerName, DB_SVR_NAME_LENGTH+1, token)`
+- [L413](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L413) **return_statement** `return 0;`
+- [L415](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L415) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L415](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L415) **call_expression** `_tcscmp(token, "<string>")`
+- [L415](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L415) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L417](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L417) **assignment_expression** `token = ::_tcstok(NULL, seps)`
+- [L417](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L417) **call_expression** `::_tcstok(NULL, seps)`
+- [L418](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L418) **if_statement** `if (token)`
+- [L419](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L419) **assignment_expression** `m_nWhiteRockServerPort = ::_tstoi(token)`
+- [L419](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L419) **call_expression** `::_tstoi(token)`
+- [L421](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L421) **return_statement** `return 0;`
+- [L423](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L423) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L423](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L423) **call_expression** `_tcscmp(token, "<string>")`
+- [L423](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L423) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L425](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L425) **assignment_expression** `token = ::_tcstok(NULL, seps)`
+- [L425](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L425) **call_expression** `::_tcstok(NULL, seps)`
+- [L426](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L426) **if_statement** `if (token)`
+- [L427](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L427) **assignment_expression** `m_nMaxThread = ::_tstoi(token)`
+- [L427](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L427) **call_expression** `::_tstoi(token)`
+- [L429](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L429) **return_statement** `return 0;`
+- [L431](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L431) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L431](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L431) **call_expression** `_tcscmp(token, "<string>")`
+- [L431](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L431) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L433](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L433) **assignment_expression** `token = ::_tcstok(NULL, seps)`
+- [L433](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L433) **call_expression** `::_tcstok(NULL, seps)`
+- [L434](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L434) **if_statement** `if (token)`
+- [L435](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L435) **assignment_expression** `m_nLangSet = ::_tstoi(token)`
+- [L435](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L435) **call_expression** `::_tstoi(token)`
+- [L437](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L437) **return_statement** `return 0;`
+- [L442](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L442) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L442](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L442) **call_expression** `_tcscmp(token, "<string>")`
+- [L442](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L442) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L445](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L445) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L445](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L445) **call_expression** `::_tcstok(NULL, seps )`
+- [L446](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L446) **if_statement** `if (token)`
+- [L447](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L447) **binary_expression** `DB_SVR_NAME_LENGTH+1`
+- [L447](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L447) **call_expression** `::StringCchCopy(m_szUserDBServer, DB_SVR_NAME_LENGTH+1, token)`
+- [L449](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L449) **return_statement** `return 0;`
+- [L451](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L451) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L451](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L451) **call_expression** `_tcscmp(token, "<string>")`
+- [L451](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L451) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L454](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L454) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L454](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L454) **call_expression** `::_tcstok(NULL, seps )`
+- [L455](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L455) **if_statement** `if (token)`
+- [L456](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L456) **binary_expression** `USR_ID_LENGTH+1`
+- [L456](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L456) **call_expression** `::StringCchCopy(m_szUserDBUser, USR_ID_LENGTH+1, token)`
+- [L458](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L458) **return_statement** `return 0;`
+- [L460](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L460) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L460](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L460) **call_expression** `_tcscmp(token, "<string>")`
+- [L460](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L460) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L463](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L463) **assignment_expression** `token = ::_tcstok(NULL, seps)`
+- [L463](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L463) **call_expression** `::_tcstok(NULL, seps)`
+- [L464](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L464) **if_statement** `if (token)`
+- [L465](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L465) **binary_expression** `USR_PASS_LENGTH+1`
+- [L465](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L465) **call_expression** `::StringCchCopy(m_szUserDBPass, USR_PASS_LENGTH+1, token)`
+- [L467](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L467) **return_statement** `return 0;`
+- [L469](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L469) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L469](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L469) **call_expression** `_tcscmp(token, "<string>")`
+- [L469](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L469) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L472](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L472) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L472](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L472) **call_expression** `::_tcstok(NULL, seps )`
+- [L473](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L473) **if_statement** `if (token)`
+- [L474](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L474) **binary_expression** `DB_NAME_LENGTH+1`
+- [L474](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L474) **call_expression** `::StringCchCopy(m_szUserDBDatabase, DB_NAME_LENGTH+1, token)`
+- [L476](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L476) **return_statement** `return 0;`
+- [L478](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L478) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L478](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L478) **call_expression** `_tcscmp(token, "<string>")`
+- [L478](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L478) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L481](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L481) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L481](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L481) **call_expression** `::_tcstok(NULL, seps )`
+- [L482](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L482) **if_statement** `if (token)`
+- [L483](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L483) **assignment_expression** `m_nUserDBPoolSize = ::_tstoi(token)`
+- [L483](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L483) **call_expression** `::_tstoi(token)`
+- [L485](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L485) **return_statement** `return 0;`
+- [L487](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L487) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L487](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L487) **call_expression** `_tcscmp(token, "<string>")`
+- [L487](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L487) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L490](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L490) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L490](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L490) **call_expression** `::_tcstok(NULL, seps )`
+- [L491](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L491) **if_statement** `if (token)`
+- [L492](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L492) **assignment_expression** `m_nUserDBResponseTime = _tstoi(token)`
+- [L492](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L492) **call_expression** `_tstoi(token)`
+- [L494](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L494) **return_statement** `return 0;`
+- [L499](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L499) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L499](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L499) **call_expression** `_tcscmp(token, "<string>")`
+- [L499](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L499) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L502](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L502) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L502](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L502) **call_expression** `::_tcstok(NULL, seps )`
+- [L503](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L503) **if_statement** `if (token)`
+- [L504](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L504) **binary_expression** `DB_SVR_NAME_LENGTH+1`
+- [L504](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L504) **call_expression** `::StringCchCopy(m_szGameDBServer, DB_SVR_NAME_LENGTH+1, token)`
+- [L506](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L506) **return_statement** `return 0;`
+- [L508](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L508) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L508](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L508) **call_expression** `_tcscmp(token, "<string>")`
+- [L508](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L508) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L511](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L511) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L511](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L511) **call_expression** `::_tcstok(NULL, seps )`
+- [L512](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L512) **if_statement** `if (token)`
+- [L513](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L513) **binary_expression** `USR_ID_LENGTH+1`
+- [L513](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L513) **call_expression** `::StringCchCopy(m_szGameDBUser, USR_ID_LENGTH+1, token)`
+- [L515](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L515) **return_statement** `return 0;`
+- [L517](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L517) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L517](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L517) **call_expression** `_tcscmp(token, "<string>")`
+- [L517](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L517) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L520](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L520) **assignment_expression** `token = ::_tcstok(NULL, seps)`
+- [L520](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L520) **call_expression** `::_tcstok(NULL, seps)`
+- [L521](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L521) **if_statement** `if (token)`
+- [L522](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L522) **binary_expression** `USR_PASS_LENGTH+1`
+- [L522](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L522) **call_expression** `::StringCchCopy(m_szGameDBPass, USR_PASS_LENGTH+1, token)`
+- [L524](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L524) **return_statement** `return 0;`
+- [L526](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L526) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L526](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L526) **call_expression** `_tcscmp(token, "<string>")`
+- [L526](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L526) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L529](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L529) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L529](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L529) **call_expression** `::_tcstok(NULL, seps )`
+- [L530](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L530) **if_statement** `if (token)`
+- [L531](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L531) **binary_expression** `DB_NAME_LENGTH+1`
+- [L531](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L531) **call_expression** `::StringCchCopy(m_szGameDBDatabase, DB_NAME_LENGTH+1, token)`
+- [L533](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L533) **return_statement** `return 0;`
+- [L535](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L535) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L535](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L535) **call_expression** `_tcscmp(token, "<string>")`
+- [L535](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L535) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L538](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L538) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L538](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L538) **call_expression** `::_tcstok(NULL, seps )`
+- [L539](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L539) **if_statement** `if (token)`
+- [L540](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L540) **assignment_expression** `m_nGameDBPoolSize = _tstoi(token)`
+- [L540](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L540) **call_expression** `_tstoi(token)`
+- [L542](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L542) **return_statement** `return 0;`
+- [L544](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L544) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L544](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L544) **call_expression** `_tcscmp(token, "<string>")`
+- [L544](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L544) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L547](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L547) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L547](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L547) **call_expression** `::_tcstok(NULL, seps )`
+- [L548](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L548) **if_statement** `if (token)`
+- [L549](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L549) **assignment_expression** `m_nGameDBResponseTime = _tstoi(token)`
+- [L549](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L549) **call_expression** `_tstoi(token)`
+- [L551](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L551) **return_statement** `return 0;`
+- [L556](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L556) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L556](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L556) **call_expression** `_tcscmp(token, "<string>")`
+- [L556](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L556) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L559](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L559) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L559](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L559) **call_expression** `::_tcstok(NULL, seps )`
+- [L560](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L560) **binary_expression** `DB_SVR_NAME_LENGTH+1`
+- [L560](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L560) **call_expression** `StringCchCopy(m_szUserOdbcName, DB_SVR_NAME_LENGTH+1, token)`
+- [L560](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L560) **if_statement** `if (token)`
+- [L561](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L561) **return_statement** `return 0;`
+- [L563](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L563) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L563](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L563) **call_expression** `_tcscmp(token, "<string>")`
+- [L563](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L563) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L566](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L566) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L566](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L566) **call_expression** `::_tcstok(NULL, seps )`
+- [L567](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L567) **binary_expression** `USR_ID_LENGTH+1`
+- [L567](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L567) **call_expression** `StringCchCopy(m_szUserOdbcUser, USR_ID_LENGTH+1, token)`
+- [L567](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L567) **if_statement** `if (token)`
+- [L568](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L568) **return_statement** `return 0;`
+- [L570](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L570) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L570](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L570) **call_expression** `_tcscmp(token, "<string>")`
+- [L570](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L570) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L573](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L573) **assignment_expression** `token = ::_tcstok(NULL, seps)`
+- [L573](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L573) **call_expression** `::_tcstok(NULL, seps)`
+- [L574](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L574) **binary_expression** `USR_PASS_LENGTH+1`
+- [L574](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L574) **call_expression** `StringCchCopy(m_szUserOdbcPass, USR_PASS_LENGTH+1, token)`
+- [L574](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L574) **if_statement** `if (token)`
+- [L575](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L575) **return_statement** `return 0;`
+- [L577](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L577) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L577](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L577) **call_expression** `_tcscmp(token, "<string>")`
+- [L577](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L577) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L580](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L580) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L580](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L580) **call_expression** `::_tcstok(NULL, seps )`
+- [L581](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L581) **binary_expression** `DB_NAME_LENGTH+1`
+- [L581](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L581) **call_expression** `StringCchCopy(m_szUserOdbcDatabase, DB_NAME_LENGTH+1, token)`
+- [L581](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L581) **if_statement** `if (token)`
+- [L582](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L582) **return_statement** `return 0;`
+- [L584](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L584) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L584](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L584) **call_expression** `_tcscmp(token, "<string>")`
+- [L584](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L584) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L587](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L587) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L587](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L587) **call_expression** `::_tcstok(NULL, seps )`
+- [L588](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L588) **assignment_expression** `m_nUserOdbcPoolSize = ::_tstoi(token)`
+- [L588](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L588) **call_expression** `::_tstoi(token)`
+- [L588](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L588) **if_statement** `if (token)`
+- [L589](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L589) **return_statement** `return 0;`
+- [L591](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L591) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L591](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L591) **call_expression** `_tcscmp(token, "<string>")`
+- [L591](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L591) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L594](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L594) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L594](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L594) **call_expression** `::_tcstok(NULL, seps )`
+- [L595](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L595) **assignment_expression** `m_nUserOdbcResponseTime = ::_tstoi(token)`
+- [L595](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L595) **call_expression** `::_tstoi(token)`
+- [L595](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L595) **if_statement** `if (token)`
+- [L596](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L596) **return_statement** `return 0;`
+- [L601](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L601) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L601](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L601) **call_expression** `_tcscmp(token, "<string>")`
+- [L601](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L601) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L604](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L604) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L604](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L604) **call_expression** `::_tcstok(NULL, seps )`
+- [L605](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L605) **binary_expression** `DB_SVR_NAME_LENGTH+1`
+- [L605](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L605) **call_expression** `StringCchCopy(m_szGameOdbcName, DB_SVR_NAME_LENGTH+1, token)`
+- [L605](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L605) **if_statement** `if (token)`
+- [L606](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L606) **return_statement** `return 0;`
+- [L608](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L608) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L608](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L608) **call_expression** `_tcscmp(token, "<string>")`
+- [L608](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L608) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L611](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L611) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L611](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L611) **call_expression** `::_tcstok(NULL, seps )`
+- [L612](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L612) **binary_expression** `USR_ID_LENGTH+1`
+- [L612](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L612) **call_expression** `StringCchCopy(m_szGameOdbcUser, USR_ID_LENGTH+1, token)`
+- [L612](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L612) **if_statement** `if (token)`
+- [L613](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L613) **return_statement** `return 0;`
+- [L615](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L615) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L615](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L615) **call_expression** `_tcscmp(token, "<string>")`
+- [L615](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L615) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L618](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L618) **assignment_expression** `token = ::_tcstok(NULL, seps)`
+- [L618](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L618) **call_expression** `::_tcstok(NULL, seps)`
+- [L619](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L619) **binary_expression** `USR_PASS_LENGTH+1`
+- [L619](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L619) **call_expression** `StringCchCopy(m_szGameOdbcPass, USR_PASS_LENGTH+1, token)`
+- [L619](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L619) **if_statement** `if (token)`
+- [L620](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L620) **return_statement** `return 0;`
+- [L622](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L622) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L622](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L622) **call_expression** `_tcscmp(token, "<string>")`
+- [L622](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L622) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L625](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L625) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L625](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L625) **call_expression** `::_tcstok(NULL, seps )`
+- [L626](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L626) **binary_expression** `DB_NAME_LENGTH+1`
+- [L626](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L626) **call_expression** `StringCchCopy(m_szGameOdbcDatabase, DB_NAME_LENGTH+1, token)`
+- [L626](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L626) **if_statement** `if (token)`
+- [L627](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L627) **return_statement** `return 0;`
+- [L629](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L629) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L629](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L629) **call_expression** `_tcscmp(token, "<string>")`
+- [L629](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L629) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L632](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L632) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L632](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L632) **call_expression** `::_tcstok(NULL, seps )`
+- [L633](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L633) **assignment_expression** `m_nGameOdbcPoolSize = ::_tstoi(token)`
+- [L633](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L633) **call_expression** `::_tstoi(token)`
+- [L633](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L633) **if_statement** `if (token)`
+- [L634](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L634) **return_statement** `return 0;`
+- [L636](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L636) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L636](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L636) **call_expression** `_tcscmp(token, "<string>")`
+- [L636](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L636) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L639](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L639) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L639](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L639) **call_expression** `::_tcstok(NULL, seps )`
+- [L640](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L640) **assignment_expression** `m_nGameOdbcResponseTime = ::_tstoi(token)`
+- [L640](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L640) **call_expression** `::_tstoi(token)`
+- [L640](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L640) **if_statement** `if (token)`
+- [L641](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L641) **return_statement** `return 0;`
+- [L646](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L646) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L646](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L646) **call_expression** `_tcscmp(token, "<string>")`
+- [L646](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L646) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L649](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L649) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L649](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L649) **call_expression** `::_tcstok(NULL, seps )`
+- [L650](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L650) **binary_expression** `DB_SVR_NAME_LENGTH+1`
+- [L650](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L650) **call_expression** `StringCchCopy(m_szBoardOdbcName, DB_SVR_NAME_LENGTH+1, token)`
+- [L650](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L650) **if_statement** `if (token)`
+- [L651](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L651) **return_statement** `return 0;`
+- [L653](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L653) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L653](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L653) **call_expression** `_tcscmp(token, "<string>")`
+- [L653](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L653) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L656](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L656) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L656](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L656) **call_expression** `::_tcstok(NULL, seps )`
+- [L657](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L657) **binary_expression** `USR_ID_LENGTH+1`
+- [L657](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L657) **call_expression** `StringCchCopy(m_szBoardOdbcUser, USR_ID_LENGTH+1, token)`
+- [L657](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L657) **if_statement** `if (token)`
+- [L658](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L658) **return_statement** `return 0;`
+- [L660](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L660) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L660](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L660) **call_expression** `_tcscmp(token, "<string>")`
+- [L660](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L660) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L663](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L663) **assignment_expression** `token = ::_tcstok(NULL, seps)`
+- [L663](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L663) **call_expression** `::_tcstok(NULL, seps)`
+- [L664](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L664) **binary_expression** `USR_PASS_LENGTH+1`
+- [L664](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L664) **call_expression** `StringCchCopy(m_szBoardOdbcPass, USR_PASS_LENGTH+1, token)`
+- [L664](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L664) **if_statement** `if (token)`
+- [L665](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L665) **return_statement** `return 0;`
+- [L667](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L667) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L667](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L667) **call_expression** `_tcscmp(token, "<string>")`
+- [L667](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L667) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L670](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L670) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L670](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L670) **call_expression** `::_tcstok(NULL, seps )`
+- [L671](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L671) **binary_expression** `DB_NAME_LENGTH+1`
+- [L671](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L671) **call_expression** `StringCchCopy(m_szBoardOdbcDatabase, DB_NAME_LENGTH+1, token)`
+- [L671](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L671) **if_statement** `if (token)`
+- [L672](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L672) **return_statement** `return 0;`
+- [L674](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L674) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L674](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L674) **call_expression** `_tcscmp(token, "<string>")`
+- [L674](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L674) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L677](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L677) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L677](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L677) **call_expression** `::_tcstok(NULL, seps )`
+- [L678](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L678) **assignment_expression** `m_nBoardOdbcPoolSize = ::_tstoi(token)`
+- [L678](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L678) **call_expression** `::_tstoi(token)`
+- [L678](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L678) **if_statement** `if (token)`
+- [L679](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L679) **return_statement** `return 0;`
+- [L681](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L681) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L681](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L681) **call_expression** `_tcscmp(token, "<string>")`
+- [L681](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L681) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L684](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L684) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L684](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L684) **call_expression** `::_tcstok(NULL, seps )`
+- [L685](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L685) **assignment_expression** `m_nBoardOdbcResponseTime = ::_tstoi(token)`
+- [L685](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L685) **call_expression** `::_tstoi(token)`
+- [L685](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L685) **if_statement** `if (token)`
+- [L686](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L686) **return_statement** `return 0;`
+- [L691](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L691) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L691](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L691) **call_expression** `_tcscmp(token, "<string>")`
+- [L691](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L691) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L694](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L694) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L694](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L694) **call_expression** `::_tcstok(NULL, seps )`
+- [L695](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L695) **binary_expression** `DB_SVR_NAME_LENGTH+1`
+- [L695](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L695) **call_expression** `StringCchCopy(m_szLogOdbcName, DB_SVR_NAME_LENGTH+1, token)`
+- [L695](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L695) **if_statement** `if (token)`
+- [L696](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L696) **return_statement** `return 0;`
+- [L698](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L698) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L698](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L698) **call_expression** `_tcscmp(token, "<string>")`
+- [L698](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L698) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L701](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L701) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L701](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L701) **call_expression** `::_tcstok(NULL, seps )`
+- [L702](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L702) **binary_expression** `USR_ID_LENGTH+1`
+- [L702](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L702) **call_expression** `StringCchCopy(m_szLogOdbcUser, USR_ID_LENGTH+1, token)`
+- [L702](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L702) **if_statement** `if (token)`
+- [L703](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L703) **return_statement** `return 0;`
+- [L705](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L705) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L705](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L705) **call_expression** `_tcscmp(token, "<string>")`
+- [L705](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L705) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L708](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L708) **assignment_expression** `token = ::_tcstok(NULL, seps)`
+- [L708](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L708) **call_expression** `::_tcstok(NULL, seps)`
+- [L709](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L709) **binary_expression** `USR_PASS_LENGTH+1`
+- [L709](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L709) **call_expression** `StringCchCopy(m_szLogOdbcPass, USR_PASS_LENGTH+1, token)`
+- [L709](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L709) **if_statement** `if (token)`
+- [L710](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L710) **return_statement** `return 0;`
+- [L712](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L712) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L712](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L712) **call_expression** `_tcscmp(token, "<string>")`
+- [L712](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L712) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L715](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L715) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L715](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L715) **call_expression** `::_tcstok(NULL, seps )`
+- [L716](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L716) **binary_expression** `DB_SVR_NAME_LENGTH+1`
+- [L716](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L716) **call_expression** `StringCchCopy(m_szLogOdbcDatabase, DB_SVR_NAME_LENGTH+1, token)`
+- [L716](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L716) **if_statement** `if (token)`
+- [L717](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L717) **return_statement** `return 0;`
+- [L719](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L719) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L719](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L719) **call_expression** `_tcscmp(token, "<string>")`
+- [L719](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L719) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L722](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L722) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L722](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L722) **call_expression** `::_tcstok(NULL, seps )`
+- [L723](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L723) **assignment_expression** `m_nLogOdbcPoolSize = ::_tstoi(token)`
+- [L723](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L723) **call_expression** `::_tstoi(token)`
+- [L723](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L723) **if_statement** `if (token)`
+- [L724](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L724) **return_statement** `return 0;`
+- [L726](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L726) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L726](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L726) **call_expression** `_tcscmp(token, "<string>")`
+- [L726](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L726) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L729](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L729) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L729](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L729) **call_expression** `::_tcstok(NULL, seps )`
+- [L730](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L730) **assignment_expression** `m_nLogOdbcResponseTime = ::_tstoi(token)`
+- [L730](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L730) **call_expression** `::_tstoi(token)`
+- [L730](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L730) **if_statement** `if (token)`
+- [L731](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L731) **return_statement** `return 0;`
+- [L736](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L736) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L736](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L736) **call_expression** `_tcscmp(token, "<string>")`
+- [L736](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L736) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L739](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L739) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L739](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L739) **call_expression** `::_tcstok(NULL, seps )`
+- [L740](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L740) **binary_expression** `DB_SVR_NAME_LENGTH+1`
+- [L740](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L740) **call_expression** `StringCchCopy(m_szShopOdbcName, DB_SVR_NAME_LENGTH+1, token)`
+- [L740](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L740) **if_statement** `if (token)`
+- [L741](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L741) **return_statement** `return 0;`
+- [L743](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L743) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L743](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L743) **call_expression** `_tcscmp(token, "<string>")`
+- [L743](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L743) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L746](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L746) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L746](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L746) **call_expression** `::_tcstok(NULL, seps )`
+- [L747](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L747) **binary_expression** `USR_ID_LENGTH+1`
+- [L747](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L747) **call_expression** `StringCchCopy(m_szShopOdbcUser, USR_ID_LENGTH+1, token)`
+- [L747](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L747) **if_statement** `if (token)`
+- [L748](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L748) **return_statement** `return 0;`
+- [L750](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L750) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L750](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L750) **call_expression** `_tcscmp(token, "<string>")`
+- [L750](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L750) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L753](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L753) **assignment_expression** `token = ::_tcstok(NULL, seps)`
+- [L753](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L753) **call_expression** `::_tcstok(NULL, seps)`
+- [L754](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L754) **binary_expression** `USR_PASS_LENGTH+1`
+- [L754](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L754) **call_expression** `StringCchCopy(m_szShopOdbcPass, USR_PASS_LENGTH+1, token)`
+- [L754](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L754) **if_statement** `if (token)`
+- [L755](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L755) **return_statement** `return 0;`
+- [L757](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L757) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L757](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L757) **call_expression** `_tcscmp(token, "<string>")`
+- [L757](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L757) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L760](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L760) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L760](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L760) **call_expression** `::_tcstok(NULL, seps )`
+- [L761](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L761) **binary_expression** `DB_NAME_LENGTH+1`
+- [L761](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L761) **call_expression** `StringCchCopy(m_szShopOdbcDatabase, DB_NAME_LENGTH+1, token)`
+- [L761](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L761) **if_statement** `if (token)`
+- [L762](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L762) **return_statement** `return 0;`
+- [L764](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L764) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L764](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L764) **call_expression** `_tcscmp(token, "<string>")`
+- [L764](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L764) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L767](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L767) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L767](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L767) **call_expression** `::_tcstok(NULL, seps )`
+- [L768](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L768) **assignment_expression** `m_nShopOdbcPoolSize = ::_tstoi(token)`
+- [L768](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L768) **call_expression** `::_tstoi(token)`
+- [L768](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L768) **if_statement** `if (token)`
+- [L769](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L769) **return_statement** `return 0;`
+- [L771](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L771) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L771](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L771) **call_expression** `_tcscmp(token, "<string>")`
+- [L771](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L771) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L774](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L774) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L774](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L774) **call_expression** `::_tcstok(NULL, seps )`
+- [L775](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L775) **assignment_expression** `m_nShopOdbcResponseTime = ::_tstoi(token)`
+- [L775](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L775) **call_expression** `::_tstoi(token)`
+- [L775](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L775) **if_statement** `if (token)`
+- [L776](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L776) **return_statement** `return 0;`
+- [L781](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L781) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L781](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L781) **call_expression** `_tcscmp(token, "<string>")`
+- [L781](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L781) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L784](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L784) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L784](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L784) **call_expression** `::_tcstok(NULL, seps )`
+- [L785](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L785) **binary_expression** `DB_SVR_NAME_LENGTH+1`
+- [L785](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L785) **call_expression** `StringCchCopy(m_szTerraOdbcName, DB_SVR_NAME_LENGTH+1, token)`
+- [L785](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L785) **if_statement** `if (token)`
+- [L786](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L786) **return_statement** `return 0;`
+- [L788](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L788) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L788](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L788) **call_expression** `_tcscmp(token, "<string>")`
+- [L788](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L788) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L791](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L791) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L791](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L791) **call_expression** `::_tcstok(NULL, seps )`
+- [L792](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L792) **binary_expression** `USR_ID_LENGTH+1`
+- [L792](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L792) **call_expression** `StringCchCopy(m_szTerraOdbcUser, USR_ID_LENGTH+1, token)`
+- [L792](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L792) **if_statement** `if (token)`
+- [L793](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L793) **return_statement** `return 0;`
+- [L795](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L795) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L795](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L795) **call_expression** `_tcscmp(token, "<string>")`
+- [L795](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L795) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L798](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L798) **assignment_expression** `token = ::_tcstok(NULL, seps)`
+- [L798](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L798) **call_expression** `::_tcstok(NULL, seps)`
+- [L799](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L799) **binary_expression** `USR_PASS_LENGTH+1`
+- [L799](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L799) **call_expression** `StringCchCopy(m_szTerraOdbcPass, USR_PASS_LENGTH+1, token)`
+- [L799](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L799) **if_statement** `if (token)`
+- [L800](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L800) **return_statement** `return 0;`
+- [L802](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L802) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L802](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L802) **call_expression** `_tcscmp(token, "<string>")`
+- [L802](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L802) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L805](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L805) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L805](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L805) **call_expression** `::_tcstok(NULL, seps )`
+- [L806](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L806) **binary_expression** `DB_NAME_LENGTH+1`
+- [L806](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L806) **call_expression** `StringCchCopy(m_szTerraOdbcDatabase, DB_NAME_LENGTH+1, token)`
+- [L806](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L806) **if_statement** `if (token)`
+- [L807](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L807) **return_statement** `return 0;`
+- [L809](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L809) **binary_expression** `_tcscmp(token, "<string>") == 0`
+- [L809](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L809) **call_expression** `_tcscmp(token, "<string>")`
+- [L809](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L809) **if_statement** `if (_tcscmp(token, "<string>") == 0)`
+- [L812](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L812) **assignment_expression** `token = ::_tcstok(NULL, seps )`
+- [L812](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L812) **call_expression** `::_tcstok(NULL, seps )`
+- [L813](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L813) **assignment_expression** `m_nTerraOdbcPoolSize = ::_tstoi(token)`
+- [L813](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L813) **call_expression** `::_tstoi(token)`
+- [L813](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L813) **if_statement** `if (token)`
+- [L814](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L814) **return_statement** `return 0;`
+- [L816](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/s_CCfg.cpp#L816) **binary_expression** `_tcscmp(token, "<string>") == 0`

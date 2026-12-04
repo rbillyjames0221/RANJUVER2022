@@ -1,0 +1,63 @@
+# RanSource/Lib_Engine/Common/lua_tinker.cpp — part 2
+
+[Back to file index](lua_tinker.cpp.md)
+
+- [L215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L215) `static void call_stack(lua_State* L, int n)`
+- [L222](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L222) `const char* indent;`
+- [L228](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L228) `else`
+- [L235](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L235) `else`
+- [L243](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L243) `int lua_tinker::on_error(lua_State *L)`
+- [L253](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L253) `void lua_tinker::print_error(lua_State *L, const char* fmt, ...)`
+- [L274](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L274) `else`
+- [L282](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L282) `void lua_tinker::enum_stack(lua_State *L)`
+- [L325](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L325) `char* lua_tinker::read(lua_State *L, int index)`
+- [L331](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L331) `const char* lua_tinker::read(lua_State *L, int index)`
+- [L337](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L337) `char lua_tinker::read(lua_State *L, int index)`
+- [L343](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L343) `unsigned char lua_tinker::read(lua_State *L, int index)`
+- [L349](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L349) `short lua_tinker::read(lua_State *L, int index)`
+- [L355](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L355) `unsigned short lua_tinker::read(lua_State *L, int index)`
+- [L361](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L361) `long lua_tinker::read(lua_State *L, int index)`
+- [L367](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L367) `unsigned long lua_tinker::read(lua_State *L, int index)`
+- [L373](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L373) `int lua_tinker::read(lua_State *L, int index)`
+- [L379](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L379) `unsigned int lua_tinker::read(lua_State *L, int index)`
+- [L385](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L385) `float lua_tinker::read(lua_State *L, int index)`
+- [L391](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L391) `double lua_tinker::read(lua_State *L, int index)`
+- [L397](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L397) `bool lua_tinker::read(lua_State *L, int index)`
+- [L401](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L401) `else`
+- [L406](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L406) `void lua_tinker::read(lua_State *L, int index)`
+- [L412](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L412) `long long lua_tinker::read(lua_State *L, int index)`
+- [L416](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L416) `else`
+- [L420](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L420) `unsigned long long lua_tinker::read(lua_State *L, int index)`
+- [L424](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L424) `else`
+- [L429](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L429) `lua_tinker::table lua_tinker::read(lua_State *L, int index)`
+- [L438](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L438) `void lua_tinker::push(lua_State *L, char ret)`
+- [L444](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L444) `void lua_tinker::push(lua_State *L, unsigned char ret)`
+- [L450](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L450) `void lua_tinker::push(lua_State *L, short ret)`
+- [L456](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L456) `void lua_tinker::push(lua_State *L, unsigned short ret)`
+- [L462](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L462) `void lua_tinker::push(lua_State *L, long ret)`
+- [L468](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L468) `void lua_tinker::push(lua_State *L, unsigned long ret)`
+- [L474](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L474) `void lua_tinker::push(lua_State *L, int ret)`
+- [L480](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L480) `void lua_tinker::push(lua_State *L, unsigned int ret)`
+- [L486](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L486) `void lua_tinker::push(lua_State *L, float ret)`
+- [L492](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L492) `void lua_tinker::push(lua_State *L, double ret)`
+- [L498](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L498) `void lua_tinker::push(lua_State *L, char* ret)`
+- [L504](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L504) `void lua_tinker::push(lua_State *L, const char* ret)`
+- [L510](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L510) `void lua_tinker::push(lua_State *L, bool ret)`
+- [L516](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L516) `void lua_tinker::push(lua_State *L, lua_value* ret)`
+- [L522](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L522) `void lua_tinker::push(lua_State *L, long long ret)`
+- [L530](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L530) `void lua_tinker::push(lua_State *L, unsigned long long ret)`
+- [L539](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L539) `void lua_tinker::push(lua_State *L, lua_tinker::table ret)`
+- [L548](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L548) `void lua_tinker::pop(lua_State *L)`
+- [L554](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L554) `lua_tinker::table lua_tinker::pop(lua_State *L)`
+- [L562](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L562) `static void invoke_parent(lua_State *L)`
+- [L574](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L574) `else`
+- [L584](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L584) `int lua_tinker::meta_get(lua_State *L)`
+- [L612](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L612) `int lua_tinker::meta_set(lua_State *L)`
+- [L633](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L633) `void lua_tinker::push_meta(lua_State *L, const char* name)`
+- [L642](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L642) `lua_tinker::table_obj::table_obj(lua_State* L, int index)`
+- [L652](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L652) `else`
+- [L685](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L685) `else`
+- [L702](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L702) `else`
+- [L711](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L711) `lua_tinker::table::table(lua_State* L)`
+- [L720](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L720) `lua_tinker::table::table(lua_State* L, const char* name)`
+- [L738](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Common/lua_tinker.cpp#L738) `lua_tinker::table::table(lua_State* L, int index)`

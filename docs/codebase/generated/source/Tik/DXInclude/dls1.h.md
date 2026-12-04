@@ -1,0 +1,213 @@
+# RanSource/Tik/DXInclude/dls1.h
+
+Source: [RanSource/Tik/DXInclude/dls1.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h)
+
+- Encoding: `utf-8-sig`; lines: 267
+- Parsed function definitions: 0; syntax errors: 14
+- Project membership: not explicitly resolved from project XML
+- Purpose evidence: implementation signatures, declarations, control flow, exact static expressions and calls below; the [directory inventory](../../../../DIRECTORY_INDEX.md) supplies subsystem context.
+
+Generated static syntax evidence. Expressions retain casts, operators and numeric literals, with string/sensitive values redacted. A call/name link is a candidate, not an executed or compiler-resolved edge. Preprocessor alternatives may be inactive.
+
+## Types, fields, declarations, enumerators and macros
+- [L17–18](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L17-L18) **preproc_def** `#define _INC_DLS1`
+- [L69–70](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L69-L70) **preproc_def** `#define FOURCC_DLS mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L70–71](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L70-L71) **preproc_def** `#define FOURCC_DLID mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L71–72](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L71-L72) **preproc_def** `#define FOURCC_COLH mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L72–73](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L72-L73) **preproc_def** `#define FOURCC_WVPL mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L73–74](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L73-L74) **preproc_def** `#define FOURCC_PTBL mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L74–75](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L74-L75) **preproc_def** `#define FOURCC_PATH mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L75–76](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L75-L76) **preproc_def** `#define FOURCC_wave mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L76–77](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L76-L77) **preproc_def** `#define FOURCC_LINS mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L77–78](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L77-L78) **preproc_def** `#define FOURCC_INS mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L78–79](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L78-L79) **preproc_def** `#define FOURCC_INSH mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L79–80](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L79-L80) **preproc_def** `#define FOURCC_LRGN mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L80–81](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L80-L81) **preproc_def** `#define FOURCC_RGN mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L81–82](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L81-L82) **preproc_def** `#define FOURCC_RGNH mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L82–83](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L82-L83) **preproc_def** `#define FOURCC_LART mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L83–84](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L83-L84) **preproc_def** `#define FOURCC_ART1 mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L84–85](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L84-L85) **preproc_def** `#define FOURCC_WLNK mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L85–86](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L85-L86) **preproc_def** `#define FOURCC_WSMP mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L86–87](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L86-L87) **preproc_def** `#define FOURCC_VERS mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L93–94](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L93-L94) **preproc_def** `#define CONN_SRC_NONE 0x0000`
+- [L94–95](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L94-L95) **preproc_def** `#define CONN_SRC_LFO 0x0001`
+- [L95–96](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L95-L96) **preproc_def** `#define CONN_SRC_KEYONVELOCITY 0x0002`
+- [L96–97](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L96-L97) **preproc_def** `#define CONN_SRC_KEYNUMBER 0x0003`
+- [L97–98](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L97-L98) **preproc_def** `#define CONN_SRC_EG1 0x0004`
+- [L98–99](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L98-L99) **preproc_def** `#define CONN_SRC_EG2 0x0005`
+- [L99–100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L99-L100) **preproc_def** `#define CONN_SRC_PITCHWHEEL 0x0006`
+- [L102–103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L102-L103) **preproc_def** `#define CONN_SRC_CC1 0x0081`
+- [L103–104](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L103-L104) **preproc_def** `#define CONN_SRC_CC7 0x0087`
+- [L104–105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L104-L105) **preproc_def** `#define CONN_SRC_CC10 0x008a`
+- [L105–106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L105-L106) **preproc_def** `#define CONN_SRC_CC11 0x008b`
+- [L108–109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L108-L109) **preproc_def** `#define CONN_DST_NONE 0x0000`
+- [L109–110](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L109-L110) **preproc_def** `#define CONN_DST_ATTENUATION 0x0001`
+- [L110–111](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L110-L111) **preproc_def** `#define CONN_DST_PITCH 0x0003`
+- [L111–112](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L111-L112) **preproc_def** `#define CONN_DST_PAN 0x0004`
+- [L114–115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L114-L115) **preproc_def** `#define CONN_DST_LFO_FREQUENCY 0x0104`
+- [L115–116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L115-L116) **preproc_def** `#define CONN_DST_LFO_STARTDELAY 0x0105`
+- [L118–119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L118-L119) **preproc_def** `#define CONN_DST_EG1_ATTACKTIME 0x0206`
+- [L119–120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L119-L120) **preproc_def** `#define CONN_DST_EG1_DECAYTIME 0x0207`
+- [L120–121](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L120-L121) **preproc_def** `#define CONN_DST_EG1_RELEASETIME 0x0209`
+- [L121–122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L121-L122) **preproc_def** `#define CONN_DST_EG1_SUSTAINLEVEL 0x020a`
+- [L124–125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L124-L125) **preproc_def** `#define CONN_DST_EG2_ATTACKTIME 0x030a`
+- [L125–126](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L125-L126) **preproc_def** `#define CONN_DST_EG2_DECAYTIME 0x030b`
+- [L126–127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L126-L127) **preproc_def** `#define CONN_DST_EG2_RELEASETIME 0x030d`
+- [L127–128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L127-L128) **preproc_def** `#define CONN_DST_EG2_SUSTAINLEVEL 0x030e`
+- [L129–130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L129-L130) **preproc_def** `#define CONN_TRN_NONE 0x0000`
+- [L130–131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L130-L131) **preproc_def** `#define CONN_TRN_CONCAVE 0x0001`
+- [L132–137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L132-L137) **struct_specifier** `_DLSID`
+- [L133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L133) **field_declaration** `ULONG ulData1;`
+- [L134](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L134) **field_declaration** `USHORT usData2;`
+- [L135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L135) **field_declaration** `USHORT usData3;`
+- [L136](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L136) **field_declaration** `BYTE abData4[8];`
+- [L139–142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L139-L142) **struct_specifier** `_DLSVERSION`
+- [L140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L140) **field_declaration** `DWORD dwVersionMS;`
+- [L141](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L141) **field_declaration** `DWORD dwVersionLS;`
+- [L145–151](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L145-L151) **struct_specifier** `_CONNECTION`
+- [L146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L146) **field_declaration** `USHORT usSource;`
+- [L147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L147) **field_declaration** `USHORT usControl;`
+- [L148](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L148) **field_declaration** `USHORT usDestination;`
+- [L149](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L149) **field_declaration** `USHORT usTransform;`
+- [L150](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L150) **field_declaration** `LONG lScale;`
+- [L156–159](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L156-L159) **struct_specifier** `_CONNECTIONLIST`
+- [L157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L157) **field_declaration** `ULONG cbSize;`
+- [L158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L158) **field_declaration** `ULONG cConnections;`
+- [L167–170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L167-L170) **struct_specifier** `_RGNRANGE`
+- [L168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L168) **field_declaration** `USHORT usLow;`
+- [L169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L169) **field_declaration** `USHORT usHigh;`
+- [L172–173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L172-L173) **preproc_def** `#define F_INSTRUMENT_DRUMS 0x80000000`
+- [L174–177](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L174-L177) **struct_specifier** `_MIDILOCALE`
+- [L175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L175) **field_declaration** `ULONG ulBank;`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L176) **field_declaration** `ULONG ulInstrument;`
+- [L184–185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L184-L185) **preproc_def** `#define F_RGN_OPTION_SELFNONEXCLUSIVE 0x0001`
+- [L186–193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L186-L193) **struct_specifier** `_RGNHEADER`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L187) **field_declaration** `RGNRANGE RangeKey;`
+- [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L188) **field_declaration** `RGNRANGE RangeVelocity;`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L189) **field_declaration** `USHORT fusOptions;`
+- [L190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L190) **field_declaration** `USHORT usKeyGroup;`
+- [L195–198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L195-L198) **struct_specifier** `_INSTHEADER`
+- [L196](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L196) **field_declaration** `ULONG cRegions;`
+- [L197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L197) **field_declaration** `MIDILOCALE Locale;`
+- [L200–202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L200-L202) **struct_specifier** `_DLSHEADER`
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L201) **field_declaration** `ULONG cInstruments;`
+- [L212–213](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L212-L213) **preproc_def** `#define WAVELINK_CHANNEL_LEFT 0x0001l`
+- [L213–214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L213-L214) **preproc_def** `#define WAVELINK_CHANNEL_RIGHT 0x0002l`
+- [L215–216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L215-L216) **preproc_def** `#define F_WAVELINK_PHASE_MASTER 0x0001`
+- [L217–222](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L217-L222) **struct_specifier** `_WAVELINK`
+- [L218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L218) **field_declaration** `USHORT fusOptions;`
+- [L219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L219) **field_declaration** `USHORT usPhaseGroup;`
+- [L220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L220) **field_declaration** `ULONG ulChannel;`
+- [L221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L221) **field_declaration** `ULONG ulTableIndex;`
+- [L224–225](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L224-L225) **preproc_def** `#define POOL_CUE_NULL 0xffffffffl`
+- [L226–228](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L226-L228) **struct_specifier** `_POOLCUE`
+- [L227](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L227) **field_declaration** `ULONG ulOffset;`
+- [L230–233](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L230-L233) **struct_specifier** `_POOLTABLE`
+- [L231](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L231) **field_declaration** `ULONG cbSize;`
+- [L232](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L232) **field_declaration** `ULONG cCues;`
+- [L239–240](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L239-L240) **preproc_def** `#define F_WSMP_NO_TRUNCATION 0x0001l`
+- [L240–241](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L240-L241) **preproc_def** `#define F_WSMP_NO_COMPRESSION 0x0002l`
+- [L243–250](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L243-L250) **struct_specifier** `_rwsmp`
+- [L244](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L244) **field_declaration** `ULONG cbSize;`
+- [L245](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L245) **field_declaration** `USHORT usUnityNote;`
+- [L246](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L246) **field_declaration** `SHORT sFineTune;`
+- [L247](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L247) **field_declaration** `LONG lAttenuation;`
+- [L248](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L248) **field_declaration** `ULONG fulOptions;`
+- [L249](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L249) **field_declaration** `ULONG cSampleLoops;`
+- [L257–258](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L257-L258) **preproc_def** `#define WLOOP_TYPE_FORWARD 0`
+- [L259–264](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L259-L264) **struct_specifier** `_rloop`
+- [L260](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L260) **field_declaration** `ULONG cbSize;`
+- [L261](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L261) **field_declaration** `ULONG ulType;`
+- [L262](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L262) **field_declaration** `ULONG ulStart;`
+- [L263](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L263) **field_declaration** `ULONG ulLength;`
+
+## Conditional compilation and directives
+- [L16](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L16) `#ifndef _INC_DLS1`
+- [L17](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L17) `#define _INC_DLS1`
+- [L69](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L69) `#define FOURCC_DLS mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L70](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L70) `#define FOURCC_DLID mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L71](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L71) `#define FOURCC_COLH mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L72](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L72) `#define FOURCC_WVPL mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L73](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L73) `#define FOURCC_PTBL mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L74](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L74) `#define FOURCC_PATH mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L75](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L75) `#define FOURCC_wave mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L76](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L76) `#define FOURCC_LINS mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L77](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L77) `#define FOURCC_INS mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L78](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L78) `#define FOURCC_INSH mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L79](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L79) `#define FOURCC_LRGN mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L80](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L80) `#define FOURCC_RGN mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L81](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L81) `#define FOURCC_RGNH mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L82](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L82) `#define FOURCC_LART mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L83](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L83) `#define FOURCC_ART1 mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L84](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L84) `#define FOURCC_WLNK mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L85](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L85) `#define FOURCC_WSMP mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L86](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L86) `#define FOURCC_VERS mmioFOURCC("<string>","<string>","<string>","<string>")`
+- [L93](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L93) `#define CONN_SRC_NONE 0x0000`
+- [L94](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L94) `#define CONN_SRC_LFO 0x0001`
+- [L95](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L95) `#define CONN_SRC_KEYONVELOCITY 0x0002`
+- [L96](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L96) `#define CONN_SRC_KEYNUMBER 0x0003`
+- [L97](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L97) `#define CONN_SRC_EG1 0x0004`
+- [L98](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L98) `#define CONN_SRC_EG2 0x0005`
+- [L99](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L99) `#define CONN_SRC_PITCHWHEEL 0x0006`
+- [L102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L102) `#define CONN_SRC_CC1 0x0081`
+- [L103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L103) `#define CONN_SRC_CC7 0x0087`
+- [L104](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L104) `#define CONN_SRC_CC10 0x008a`
+- [L105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L105) `#define CONN_SRC_CC11 0x008b`
+- [L108](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L108) `#define CONN_DST_NONE 0x0000`
+- [L109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L109) `#define CONN_DST_ATTENUATION 0x0001`
+- [L110](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L110) `#define CONN_DST_PITCH 0x0003`
+- [L111](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L111) `#define CONN_DST_PAN 0x0004`
+- [L114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L114) `#define CONN_DST_LFO_FREQUENCY 0x0104`
+- [L115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L115) `#define CONN_DST_LFO_STARTDELAY 0x0105`
+- [L118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L118) `#define CONN_DST_EG1_ATTACKTIME 0x0206`
+- [L119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L119) `#define CONN_DST_EG1_DECAYTIME 0x0207`
+- [L120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L120) `#define CONN_DST_EG1_RELEASETIME 0x0209`
+- [L121](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L121) `#define CONN_DST_EG1_SUSTAINLEVEL 0x020a`
+- [L124](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L124) `#define CONN_DST_EG2_ATTACKTIME 0x030a`
+- [L125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L125) `#define CONN_DST_EG2_DECAYTIME 0x030b`
+- [L126](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L126) `#define CONN_DST_EG2_RELEASETIME 0x030d`
+- [L127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L127) `#define CONN_DST_EG2_SUSTAINLEVEL 0x030e`
+- [L129](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L129) `#define CONN_TRN_NONE 0x0000`
+- [L130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L130) `#define CONN_TRN_CONCAVE 0x0001`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L172) `#define F_INSTRUMENT_DRUMS 0x80000000`
+- [L184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L184) `#define F_RGN_OPTION_SELFNONEXCLUSIVE 0x0001`
+- [L212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L212) `#define WAVELINK_CHANNEL_LEFT 0x0001l`
+- [L213](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L213) `#define WAVELINK_CHANNEL_RIGHT 0x0002l`
+- [L215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L215) `#define F_WAVELINK_PHASE_MASTER 0x0001`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L224) `#define POOL_CUE_NULL 0xffffffffl`
+- [L239](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L239) `#define F_WSMP_NO_TRUNCATION 0x0001l`
+- [L240](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L240) `#define F_WSMP_NO_COMPRESSION 0x0002l`
+- [L257](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L257) `#define WLOOP_TYPE_FORWARD 0`
+- [L266](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L266) `#endif`
+
+## Lexical fallback (review macro or parser coverage)
+- [L137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L137) `} DLSID, FAR *LPDLSID;`
+- [L142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L142) `}DLSVERSION, FAR *LPDLSVERSION;`
+- [L151](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L151) `}CONNECTION, FAR *LPCONNECTION;`
+- [L159](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L159) `} CONNECTIONLIST, FAR *LPCONNECTIONLIST;`
+- [L170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L170) `}RGNRANGE, FAR * LPRGNRANGE;`
+- [L177](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L177) `}MIDILOCALE, FAR *LPMIDILOCALE;`
+- [L193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L193) `}RGNHEADER, FAR *LPRGNHEADER;`
+- [L198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L198) `}INSTHEADER, FAR *LPINSTHEADER;`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L202) `}DLSHEADER, FAR *LPDLSHEADER;`
+- [L222](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L222) `}WAVELINK, FAR *LPWAVELINK;`
+- [L228](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L228) `}POOLCUE, FAR *LPPOOLCUE;`
+- [L233](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L233) `} POOLTABLE, FAR *LPPOOLTABLE;`
+- [L250](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L250) `} WSMPL, FAR *LPWSMPL;`
+- [L264](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L264) `} WLOOP, FAR *LPWLOOP;`
+
+## Parser issue locations
+- [L137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L137) ERROR
+- [L142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L142) ERROR
+- [L151](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L151) ERROR
+- [L159](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L159) ERROR
+- [L170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L170) ERROR
+- [L177](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L177) ERROR
+- [L193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L193) ERROR
+- [L198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L198) ERROR
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L202) ERROR
+- [L222](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L222) ERROR
+- [L228](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L228) ERROR
+- [L233](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L233) ERROR
+- [L250](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L250) ERROR
+- [L264](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h#L264) ERROR

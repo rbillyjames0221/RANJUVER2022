@@ -1,0 +1,1026 @@
+# RanSource/Tik/DXInclude/dxtrans.h — part 4
+
+[Back to file index](dxtrans.h.md)
+
+- [L481](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L481) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L483](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L483) `DWORD *_pdwStubPhase);`
+- [L487](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L487) `IDXBaseObject * This,`
+- [L488](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L488) `ULONG *pcbSize);`
+- [L492](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L492) `IRpcStubBuffer *This,`
+- [L493](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L493) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L495](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L495) `DWORD *_pdwStubPhase);`
+- [L507](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L507) `{ DXB_X = 0,`
+- [L508](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L508) `DXB_Y = 1,`
+- [L509](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L509) `DXB_Z = 2,`
+- [L510](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L510) `DXB_T = 3`
+- [L515](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L515) `{ DXBT_DISCRETE = 0,`
+- [L638](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L638) `HRESULT ( STDMETHODCALLTYPE *QueryInterface )(`
+- [L639](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L639) `IDXTransformFactory * This,`
+- [L641](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L641) `void **ppvObject);`
+- [L643](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L643) `ULONG ( STDMETHODCALLTYPE *AddRef )(`
+- [L644](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L644) `IDXTransformFactory * This);`
+- [L646](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L646) `ULONG ( STDMETHODCALLTYPE *Release )(`
+- [L647](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L647) `IDXTransformFactory * This);`
+- [L649](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L649) `HRESULT ( STDMETHODCALLTYPE *QueryService )(`
+- [L650](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L650) `IDXTransformFactory * This,`
+- [L653](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L653) `void **ppvObject);`
+- [L655](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L655) `HRESULT ( STDMETHODCALLTYPE *SetService )(`
+- [L656](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L656) `IDXTransformFactory * This,`
+- [L658](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L658) `IUnknown *pUnkService,`
+- [L661](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L661) `HRESULT ( STDMETHODCALLTYPE *CreateTransform )(`
+- [L662](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L662) `IDXTransformFactory * This,`
+- [L663](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L663) `IUnknown **punkInputs,`
+- [L665](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L665) `IUnknown **punkOutputs,`
+- [L667](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L667) `IPropertyBag *pInitProps,`
+- [L668](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L668) `IErrorLog *pErrLog,`
+- [L671](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L671) `void **ppTransform);`
+- [L673](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L673) `HRESULT ( STDMETHODCALLTYPE *InitializeTransform )(`
+- [L674](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L674) `IDXTransformFactory * This,`
+- [L675](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L675) `IDXTransform *pTransform,`
+- [L676](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L676) `IUnknown **punkInputs,`
+- [L678](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L678) `IUnknown **punkOutputs,`
+- [L680](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L680) `IPropertyBag *pInitProps,`
+- [L681](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L681) `IErrorLog *pErrLog);`
+- [L688](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L688) `CONST_VTBL struct IDXTransformFactoryVtbl *lpVtbl;`
+- [L727](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L727) `IDXTransformFactory * This,`
+- [L729](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L729) `IUnknown *pUnkService,`
+- [L734](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L734) `IRpcStubBuffer *This,`
+- [L735](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L735) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L737](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L737) `DWORD *_pdwStubPhase);`
+- [L741](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L741) `IDXTransformFactory * This,`
+- [L742](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L742) `IUnknown **punkInputs,`
+- [L744](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L744) `IUnknown **punkOutputs,`
+- [L746](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L746) `IPropertyBag *pInitProps,`
+- [L747](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L747) `IErrorLog *pErrLog,`
+- [L750](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L750) `void **ppTransform);`
+- [L754](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L754) `IRpcStubBuffer *This,`
+- [L755](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L755) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L757](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L757) `DWORD *_pdwStubPhase);`
+- [L761](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L761) `IDXTransformFactory * This,`
+- [L762](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L762) `IDXTransform *pTransform,`
+- [L763](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L763) `IUnknown **punkInputs,`
+- [L765](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L765) `IUnknown **punkOutputs,`
+- [L767](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L767) `IPropertyBag *pInitProps,`
+- [L768](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L768) `IErrorLog *pErrLog);`
+- [L772](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L772) `IRpcStubBuffer *This,`
+- [L773](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L773) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L775](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L775) `DWORD *_pdwStubPhase);`
+- [L789](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L789) `DXTMF_OPTION_MASK = 0xffff,`
+- [L877](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L877) `HRESULT ( STDMETHODCALLTYPE *QueryInterface )(`
+- [L878](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L878) `IDXTransform * This,`
+- [L880](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L880) `void **ppvObject);`
+- [L882](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L882) `ULONG ( STDMETHODCALLTYPE *AddRef )(`
+- [L883](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L883) `IDXTransform * This);`
+- [L885](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L885) `ULONG ( STDMETHODCALLTYPE *Release )(`
+- [L886](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L886) `IDXTransform * This);`
+- [L888](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L888) `HRESULT ( STDMETHODCALLTYPE *GetGenerationId )(`
+- [L889](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L889) `IDXTransform * This,`
+- [L890](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L890) `ULONG *pID);`
+- [L892](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L892) `HRESULT ( STDMETHODCALLTYPE *IncrementGenerationId )(`
+- [L893](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L893) `IDXTransform * This,`
+- [L896](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L896) `HRESULT ( STDMETHODCALLTYPE *GetObjectSize )(`
+- [L897](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L897) `IDXTransform * This,`
+- [L898](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L898) `ULONG *pcbSize);`
+- [L900](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L900) `HRESULT ( STDMETHODCALLTYPE *Setup )(`
+- [L901](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L901) `IDXTransform * This,`
+- [L902](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L902) `IUnknown *const *punkInputs,`
+- [L904](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L904) `IUnknown *const *punkOutputs,`
+- [L908](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L908) `HRESULT ( STDMETHODCALLTYPE *Execute )(`
+- [L909](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L909) `IDXTransform * This,`
+- [L910](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L910) `const GUID *pRequestID,`
+- [L911](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L911) `const DXBNDS *pClipBnds,`
+- [L912](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L912) `const DXVEC *pPlacement);`
+- [L914](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L914) `HRESULT ( STDMETHODCALLTYPE *MapBoundsIn2Out )(`
+- [L915](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L915) `IDXTransform * This,`
+- [L916](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L916) `const DXBNDS *pInBounds,`
+- [L919](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L919) `DXBNDS *pOutBounds);`
+- [L921](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L921) `HRESULT ( STDMETHODCALLTYPE *MapBoundsOut2In )(`
+- [L922](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L922) `IDXTransform * This,`
+- [L924](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L924) `const DXBNDS *pOutBounds,`
+- [L926](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L926) `DXBNDS *pInBounds);`
+- [L928](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L928) `HRESULT ( STDMETHODCALLTYPE *SetMiscFlags )(`
+- [L929](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L929) `IDXTransform * This,`
+- [L932](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L932) `HRESULT ( STDMETHODCALLTYPE *GetMiscFlags )(`
+- [L933](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L933) `IDXTransform * This,`
+- [L934](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L934) `DWORD *pdwMiscFlags);`
+- [L936](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L936) `HRESULT ( STDMETHODCALLTYPE *GetInOutInfo )(`
+- [L937](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L937) `IDXTransform * This,`
+- [L940](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L940) `DWORD *pdwFlags,`
+- [L941](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L941) `GUID *pIDs,`
+- [L942](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L942) `ULONG *pcIDs,`
+- [L943](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L943) `IUnknown **ppUnkCurrentObject);`
+- [L945](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L945) `HRESULT ( STDMETHODCALLTYPE *SetQuality )(`
+- [L946](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L946) `IDXTransform * This,`
+- [L949](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L949) `HRESULT ( STDMETHODCALLTYPE *GetQuality )(`
+- [L950](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L950) `IDXTransform * This,`
+- [L951](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L951) `float *fQuality);`
+- [L958](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L958) `CONST_VTBL struct IDXTransformVtbl *lpVtbl;`
+- [L1021](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1021) `IDXTransform * This,`
+- [L1022](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1022) `IUnknown *const *punkInputs,`
+- [L1024](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1024) `IUnknown *const *punkOutputs,`
+- [L1030](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1030) `IRpcStubBuffer *This,`
+- [L1031](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1031) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L1033](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1033) `DWORD *_pdwStubPhase);`
+- [L1037](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1037) `IDXTransform * This,`
+- [L1038](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1038) `const GUID *pRequestID,`
+- [L1039](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1039) `const DXBNDS *pClipBnds,`
+- [L1040](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1040) `const DXVEC *pPlacement);`
+- [L1044](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1044) `IRpcStubBuffer *This,`
+- [L1045](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1045) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L1047](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1047) `DWORD *_pdwStubPhase);`
+- [L1051](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1051) `IDXTransform * This,`
+- [L1052](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1052) `const DXBNDS *pInBounds,`
+- [L1055](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1055) `DXBNDS *pOutBounds);`
+- [L1059](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1059) `IRpcStubBuffer *This,`
+- [L1060](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1060) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L1062](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1062) `DWORD *_pdwStubPhase);`
+- [L1066](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1066) `IDXTransform * This,`
+- [L1068](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1068) `const DXBNDS *pOutBounds,`
+- [L1070](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1070) `DXBNDS *pInBounds);`
+- [L1074](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1074) `IRpcStubBuffer *This,`
+- [L1075](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1075) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L1077](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1077) `DWORD *_pdwStubPhase);`
+- [L1081](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1081) `IDXTransform * This,`
+- [L1086](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1086) `IRpcStubBuffer *This,`
+- [L1087](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1087) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L1089](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1089) `DWORD *_pdwStubPhase);`
+- [L1093](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1093) `IDXTransform * This,`
+- [L1094](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1094) `DWORD *pdwMiscFlags);`
+- [L1098](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1098) `IRpcStubBuffer *This,`
+- [L1099](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1099) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L1101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1101) `DWORD *_pdwStubPhase);`
+- [L1105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1105) `IDXTransform * This,`
+- [L1108](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1108) `DWORD *pdwFlags,`
+- [L1109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1109) `GUID *pIDs,`
+- [L1110](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1110) `ULONG *pcIDs,`
+- [L1111](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1111) `IUnknown **ppUnkCurrentObject);`
+- [L1115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1115) `IRpcStubBuffer *This,`
+- [L1116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1116) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L1118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1118) `DWORD *_pdwStubPhase);`
+- [L1122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1122) `IDXTransform * This,`
+- [L1127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1127) `IRpcStubBuffer *This,`
+- [L1128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1128) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L1130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1130) `DWORD *_pdwStubPhase);`
+- [L1134](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1134) `IDXTransform * This,`
+- [L1135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1135) `float *fQuality);`
+- [L1139](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1139) `IRpcStubBuffer *This,`
+- [L1140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1140) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L1142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1142) `DWORD *_pdwStubPhase);`
+- [L1177](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1177) `HRESULT ( STDMETHODCALLTYPE *QueryInterface )(`
+- [L1178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1178) `IDXSurfacePick * This,`
+- [L1180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1180) `void **ppvObject);`
+- [L1182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1182) `ULONG ( STDMETHODCALLTYPE *AddRef )(`
+- [L1183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1183) `IDXSurfacePick * This);`
+- [L1185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1185) `ULONG ( STDMETHODCALLTYPE *Release )(`
+- [L1186](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1186) `IDXSurfacePick * This);`
+- [L1188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1188) `HRESULT ( STDMETHODCALLTYPE *PointPick )(`
+- [L1189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1189) `IDXSurfacePick * This,`
+- [L1190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1190) `const DXVEC *pPoint,`
+- [L1191](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1191) `ULONG *pulInputSurfaceIndex,`
+- [L1192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1192) `DXVEC *pInputPoint);`
+- [L1199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1199) `CONST_VTBL struct IDXSurfacePickVtbl *lpVtbl;`
+- [L1228](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1228) `IDXSurfacePick * This,`
+- [L1229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1229) `const DXVEC *pPoint,`
+- [L1230](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1230) `ULONG *pulInputSurfaceIndex,`
+- [L1231](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1231) `DXVEC *pInputPoint);`
+- [L1235](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1235) `IRpcStubBuffer *This,`
+- [L1236](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1236) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L1238](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1238) `DWORD *_pdwStubPhase);`
+- [L1271](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1271) `HRESULT ( STDMETHODCALLTYPE *QueryInterface )(`
+- [L1272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1272) `IDXTBindHost * This,`
+- [L1274](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1274) `void **ppvObject);`
+- [L1276](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1276) `ULONG ( STDMETHODCALLTYPE *AddRef )(`
+- [L1277](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1277) `IDXTBindHost * This);`
+- [L1279](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1279) `ULONG ( STDMETHODCALLTYPE *Release )(`
+- [L1280](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1280) `IDXTBindHost * This);`
+- [L1282](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1282) `HRESULT ( STDMETHODCALLTYPE *SetBindHost )(`
+- [L1283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1283) `IDXTBindHost * This,`
+- [L1284](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1284) `IBindHost *pBindHost);`
+- [L1291](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1291) `CONST_VTBL struct IDXTBindHostVtbl *lpVtbl;`
+- [L1320](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1320) `IDXTBindHost * This,`
+- [L1321](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1321) `IBindHost *pBindHost);`
+- [L1325](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1325) `IRpcStubBuffer *This,`
+- [L1326](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1326) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L1328](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1328) `DWORD *_pdwStubPhase);`
+- [L1339](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1339) `void *pTaskData,`
+- [L1340](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1340) `BOOL *pbContinueProcessing);`
+- [L1342](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1342) `typedef DXTASKPROC *PFNDXTASKPROC;`
+- [L1347](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1347) `typedef DXAPCPROC *PFNDXAPCPROC;`
+- [L1356](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1356) `const GUID* pRequestID;`
+- [L1365](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1365) `const GUID *pRequestID;`
+- [L1428](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1428) `HRESULT ( STDMETHODCALLTYPE *QueryInterface )(`
+- [L1429](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1429) `IDXTaskManager * This,`
+- [L1431](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1431) `void **ppvObject);`
+- [L1433](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1433) `ULONG ( STDMETHODCALLTYPE *AddRef )(`
+- [L1434](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1434) `IDXTaskManager * This);`
+- [L1436](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1436) `ULONG ( STDMETHODCALLTYPE *Release )(`
+- [L1437](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1437) `IDXTaskManager * This);`
+- [L1439](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1439) `HRESULT ( STDMETHODCALLTYPE *QueryNumProcessors )(`
+- [L1440](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1440) `IDXTaskManager * This,`
+- [L1441](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1441) `ULONG *pulNumProc);`
+- [L1443](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1443) `HRESULT ( STDMETHODCALLTYPE *SetThreadPoolSize )(`
+- [L1444](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1444) `IDXTaskManager * This,`
+- [L1447](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1447) `HRESULT ( STDMETHODCALLTYPE *GetThreadPoolSize )(`
+- [L1448](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1448) `IDXTaskManager * This,`
+- [L1449](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1449) `ULONG *pulNumThreads);`
+- [L1451](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1451) `HRESULT ( STDMETHODCALLTYPE *SetConcurrencyLimit )(`
+- [L1452](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1452) `IDXTaskManager * This,`
+- [L1455](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1455) `HRESULT ( STDMETHODCALLTYPE *GetConcurrencyLimit )(`
+- [L1456](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1456) `IDXTaskManager * This,`
+- [L1457](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1457) `ULONG *pulNumThreads);`
+- [L1459](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1459) `HRESULT ( STDMETHODCALLTYPE *ScheduleTasks )(`
+- [L1460](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1460) `IDXTaskManager * This,`
+- [L1467](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1467) `HRESULT ( STDMETHODCALLTYPE *TerminateTasks )(`
+- [L1468](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1468) `IDXTaskManager * This,`
+- [L1473](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1473) `HRESULT ( STDMETHODCALLTYPE *TerminateRequest )(`
+- [L1474](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1474) `IDXTaskManager * This,`
+- [L1483](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1483) `CONST_VTBL struct IDXTaskManagerVtbl *lpVtbl;`
+- [L1533](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1533) `IDXTaskManager * This,`
+- [L1534](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1534) `ULONG *pulNumProc);`
+- [L1538](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1538) `IRpcStubBuffer *This,`
+- [L1539](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1539) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L1541](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1541) `DWORD *_pdwStubPhase);`
+- [L1545](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1545) `IDXTaskManager * This,`
+- [L1550](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1550) `IRpcStubBuffer *This,`
+- [L1551](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1551) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L1553](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1553) `DWORD *_pdwStubPhase);`
+- [L1557](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1557) `IDXTaskManager * This,`
+- [L1558](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1558) `ULONG *pulNumThreads);`
+- [L1562](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1562) `IRpcStubBuffer *This,`
+- [L1563](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1563) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L1565](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1565) `DWORD *_pdwStubPhase);`
+- [L1569](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1569) `IDXTaskManager * This,`
+- [L1574](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1574) `IRpcStubBuffer *This,`
+- [L1575](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1575) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L1577](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1577) `DWORD *_pdwStubPhase);`
+- [L1581](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1581) `IDXTaskManager * This,`
+- [L1582](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1582) `ULONG *pulNumThreads);`
+- [L1586](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1586) `IRpcStubBuffer *This,`
+- [L1587](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1587) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L1589](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1589) `DWORD *_pdwStubPhase);`
+- [L1593](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1593) `IDXTaskManager * This,`
+- [L1602](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1602) `IRpcStubBuffer *This,`
+- [L1603](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1603) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L1605](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1605) `DWORD *_pdwStubPhase);`
+- [L1609](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1609) `IDXTaskManager * This,`
+- [L1616](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1616) `IRpcStubBuffer *This,`
+- [L1617](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1617) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L1619](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1619) `DWORD *_pdwStubPhase);`
+- [L1623](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1623) `IDXTaskManager * This,`
+- [L1629](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1629) `IRpcStubBuffer *This,`
+- [L1630](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1630) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L1632](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1632) `DWORD *_pdwStubPhase);`
+- [L1730](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1730) `{ DXRUNTYPE_CLEAR = 0,`
+- [L1731](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1731) `DXRUNTYPE_OPAQUE = 1,`
+- [L1732](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1732) `DXRUNTYPE_TRANS = 2,`
+- [L1733](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1733) `DXRUNTYPE_UNKNOWN = 3`
+- [L1846](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1846) `HRESULT ( STDMETHODCALLTYPE *QueryInterface )(`
+- [L1847](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1847) `IDXSurfaceFactory * This,`
+- [L1849](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1849) `void **ppvObject);`
+- [L1851](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1851) `ULONG ( STDMETHODCALLTYPE *AddRef )(`
+- [L1852](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1852) `IDXSurfaceFactory * This);`
+- [L1854](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1854) `ULONG ( STDMETHODCALLTYPE *Release )(`
+- [L1855](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1855) `IDXSurfaceFactory * This);`
+- [L1857](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1857) `HRESULT ( STDMETHODCALLTYPE *CreateSurface )(`
+- [L1858](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1858) `IDXSurfaceFactory * This,`
+- [L1859](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1859) `IUnknown *pDirectDraw,`
+- [L1860](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1860) `const DDSURFACEDESC *pDDSurfaceDesc,`
+- [L1861](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1861) `const GUID *pFormatID,`
+- [L1862](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1862) `const DXBNDS *pBounds,`
+- [L1864](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1864) `IUnknown *punkOuter,`
+- [L1866](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1866) `void **ppDXSurface);`
+- [L1868](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1868) `HRESULT ( STDMETHODCALLTYPE *CreateFromDDSurface )(`
+- [L1869](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1869) `IDXSurfaceFactory * This,`
+- [L1870](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1870) `IUnknown *pDDrawSurface,`
+- [L1871](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1871) `const GUID *pFormatID,`
+- [L1873](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1873) `IUnknown *punkOuter,`
+- [L1875](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1875) `void **ppDXSurface);`
+- [L1877](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1877) `HRESULT ( STDMETHODCALLTYPE *LoadImage )(`
+- [L1878](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1878) `IDXSurfaceFactory * This,`
+- [L1880](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1880) `IUnknown *pDirectDraw,`
+- [L1881](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1881) `const DDSURFACEDESC *pDDSurfaceDesc,`
+- [L1882](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1882) `const GUID *pFormatID,`
+- [L1884](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1884) `void **ppDXSurface);`
+- [L1886](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1886) `HRESULT ( STDMETHODCALLTYPE *LoadImageFromStream )(`
+- [L1887](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1887) `IDXSurfaceFactory * This,`
+- [L1888](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1888) `IStream *pStream,`
+- [L1889](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1889) `IUnknown *pDirectDraw,`
+- [L1890](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1890) `const DDSURFACEDESC *pDDSurfaceDesc,`
+- [L1891](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1891) `const GUID *pFormatID,`
+- [L1893](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1893) `void **ppDXSurface);`
+- [L1895](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1895) `HRESULT ( STDMETHODCALLTYPE *CopySurfaceToNewFormat )(`
+- [L1896](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1896) `IDXSurfaceFactory * This,`
+- [L1897](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1897) `IDXSurface *pSrc,`
+- [L1898](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1898) `IUnknown *pDirectDraw,`
+- [L1899](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1899) `const DDSURFACEDESC *pDDSurfaceDesc,`
+- [L1900](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1900) `const GUID *pDestFormatID,`
+- [L1901](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1901) `IDXSurface **ppNewSurface);`
+- [L1903](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1903) `HRESULT ( STDMETHODCALLTYPE *CreateD3DRMTexture )(`
+- [L1904](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1904) `IDXSurfaceFactory * This,`
+- [L1905](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1905) `IDXSurface *pSrc,`
+- [L1906](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1906) `IUnknown *pDirectDraw,`
+- [L1907](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1907) `IUnknown *pD3DRM3,`
+- [L1909](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1909) `void **ppTexture3);`
+- [L1911](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1911) `HRESULT ( STDMETHODCALLTYPE *BitBlt )(`
+- [L1912](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1912) `IDXSurfaceFactory * This,`
+- [L1913](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1913) `IDXSurface *pDest,`
+- [L1914](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1914) `const DXVEC *pPlacement,`
+- [L1915](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1915) `IDXSurface *pSrc,`
+- [L1916](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1916) `const DXBNDS *pClipBounds,`
+- [L1924](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1924) `CONST_VTBL struct IDXSurfaceFactoryVtbl *lpVtbl;`
+- [L1971](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1971) `IDXSurfaceFactory * This,`
+- [L1972](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1972) `IUnknown *pDirectDraw,`
+- [L1973](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1973) `const DDSURFACEDESC *pDDSurfaceDesc,`
+- [L1974](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1974) `const GUID *pFormatID,`
+- [L1975](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1975) `const DXBNDS *pBounds,`
+- [L1977](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1977) `IUnknown *punkOuter,`
+- [L1979](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1979) `void **ppDXSurface);`
+- [L1983](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1983) `IRpcStubBuffer *This,`
+- [L1984](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1984) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L1986](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1986) `DWORD *_pdwStubPhase);`
+- [L1990](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1990) `IDXSurfaceFactory * This,`
+- [L1991](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1991) `IUnknown *pDDrawSurface,`
+- [L1992](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1992) `const GUID *pFormatID,`
+- [L1994](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1994) `IUnknown *punkOuter,`
+- [L1996](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L1996) `void **ppDXSurface);`
+- [L2000](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2000) `IRpcStubBuffer *This,`
+- [L2001](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2001) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2003](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2003) `DWORD *_pdwStubPhase);`
+- [L2007](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2007) `IDXSurfaceFactory * This,`
+- [L2009](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2009) `IUnknown *pDirectDraw,`
+- [L2010](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2010) `const DDSURFACEDESC *pDDSurfaceDesc,`
+- [L2011](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2011) `const GUID *pFormatID,`
+- [L2013](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2013) `void **ppDXSurface);`
+- [L2017](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2017) `IRpcStubBuffer *This,`
+- [L2018](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2018) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2020](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2020) `DWORD *_pdwStubPhase);`
+- [L2024](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2024) `IDXSurfaceFactory * This,`
+- [L2025](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2025) `IStream *pStream,`
+- [L2026](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2026) `IUnknown *pDirectDraw,`
+- [L2027](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2027) `const DDSURFACEDESC *pDDSurfaceDesc,`
+- [L2028](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2028) `const GUID *pFormatID,`
+- [L2030](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2030) `void **ppDXSurface);`
+- [L2034](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2034) `IRpcStubBuffer *This,`
+- [L2035](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2035) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2037](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2037) `DWORD *_pdwStubPhase);`
+- [L2041](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2041) `IDXSurfaceFactory * This,`
+- [L2042](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2042) `IDXSurface *pSrc,`
+- [L2043](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2043) `IUnknown *pDirectDraw,`
+- [L2044](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2044) `const DDSURFACEDESC *pDDSurfaceDesc,`
+- [L2045](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2045) `const GUID *pDestFormatID,`
+- [L2046](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2046) `IDXSurface **ppNewSurface);`
+- [L2050](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2050) `IRpcStubBuffer *This,`
+- [L2051](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2051) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2053](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2053) `DWORD *_pdwStubPhase);`
+- [L2057](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2057) `IDXSurfaceFactory * This,`
+- [L2058](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2058) `IDXSurface *pSrc,`
+- [L2059](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2059) `IUnknown *pDirectDraw,`
+- [L2060](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2060) `IUnknown *pD3DRM3,`
+- [L2062](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2062) `void **ppTexture3);`
+- [L2066](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2066) `IRpcStubBuffer *This,`
+- [L2067](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2067) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2069](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2069) `DWORD *_pdwStubPhase);`
+- [L2073](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2073) `IDXSurfaceFactory * This,`
+- [L2074](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2074) `IDXSurface *pDest,`
+- [L2075](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2075) `const DXVEC *pPlacement,`
+- [L2076](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2076) `IDXSurface *pSrc,`
+- [L2077](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2077) `const DXBNDS *pClipBounds,`
+- [L2082](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2082) `IRpcStubBuffer *This,`
+- [L2083](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2083) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2085](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2085) `DWORD *_pdwStubPhase);`
+- [L2097](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2097) `{ DXSURFMOD_COMP_OVER = 0,`
+- [L2098](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2098) `DXSURFMOD_COMP_ALPHA_MASK = 1,`
+- [L2099](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2099) `DXSURFMOD_COMP_MAX_VALID = 1`
+- [L2173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2173) `HRESULT ( STDMETHODCALLTYPE *QueryInterface )(`
+- [L2174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2174) `IDXSurfaceModifier * This,`
+- [L2176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2176) `void **ppvObject);`
+- [L2178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2178) `ULONG ( STDMETHODCALLTYPE *AddRef )(`
+- [L2179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2179) `IDXSurfaceModifier * This);`
+- [L2181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2181) `ULONG ( STDMETHODCALLTYPE *Release )(`
+- [L2182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2182) `IDXSurfaceModifier * This);`
+- [L2184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2184) `HRESULT ( STDMETHODCALLTYPE *SetFillColor )(`
+- [L2185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2185) `IDXSurfaceModifier * This,`
+- [L2188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2188) `HRESULT ( STDMETHODCALLTYPE *GetFillColor )(`
+- [L2189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2189) `IDXSurfaceModifier * This,`
+- [L2190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2190) `DXSAMPLE *pColor);`
+- [L2192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2192) `HRESULT ( STDMETHODCALLTYPE *SetBounds )(`
+- [L2193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2193) `IDXSurfaceModifier * This,`
+- [L2194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2194) `const DXBNDS *pBounds);`
+- [L2196](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2196) `HRESULT ( STDMETHODCALLTYPE *SetBackground )(`
+- [L2197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2197) `IDXSurfaceModifier * This,`
+- [L2198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2198) `IDXSurface *pSurface);`
+- [L2200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2200) `HRESULT ( STDMETHODCALLTYPE *GetBackground )(`
+- [L2201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2201) `IDXSurfaceModifier * This,`
+- [L2202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2202) `IDXSurface **ppSurface);`
+- [L2204](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2204) `HRESULT ( STDMETHODCALLTYPE *SetCompositeOperation )(`
+- [L2205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2205) `IDXSurfaceModifier * This,`
+- [L2208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2208) `HRESULT ( STDMETHODCALLTYPE *GetCompositeOperation )(`
+- [L2209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2209) `IDXSurfaceModifier * This,`
+- [L2210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2210) `DXSURFMODCOMPOP *pCompOp);`
+- [L2212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2212) `HRESULT ( STDMETHODCALLTYPE *SetForeground )(`
+- [L2213](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2213) `IDXSurfaceModifier * This,`
+- [L2214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2214) `IDXSurface *pSurface,`
+- [L2216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2216) `const POINT *pOrigin);`
+- [L2218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2218) `HRESULT ( STDMETHODCALLTYPE *GetForeground )(`
+- [L2219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2219) `IDXSurfaceModifier * This,`
+- [L2220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2220) `IDXSurface **ppSurface,`
+- [L2221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2221) `BOOL *pbTile,`
+- [L2222](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2222) `POINT *pOrigin);`
+- [L2224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2224) `HRESULT ( STDMETHODCALLTYPE *SetOpacity )(`
+- [L2225](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2225) `IDXSurfaceModifier * This,`
+- [L2228](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2228) `HRESULT ( STDMETHODCALLTYPE *GetOpacity )(`
+- [L2229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2229) `IDXSurfaceModifier * This,`
+- [L2230](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2230) `float *pOpacity);`
+- [L2232](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2232) `HRESULT ( STDMETHODCALLTYPE *SetLookup )(`
+- [L2233](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2233) `IDXSurfaceModifier * This,`
+- [L2234](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2234) `IDXLookupTable *pLookupTable);`
+- [L2236](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2236) `HRESULT ( STDMETHODCALLTYPE *GetLookup )(`
+- [L2237](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2237) `IDXSurfaceModifier * This,`
+- [L2238](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2238) `IDXLookupTable **ppLookupTable);`
+- [L2245](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2245) `CONST_VTBL struct IDXSurfaceModifierVtbl *lpVtbl;`
+- [L2310](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2310) `IDXSurfaceModifier * This,`
+- [L2315](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2315) `IRpcStubBuffer *This,`
+- [L2316](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2316) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2318](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2318) `DWORD *_pdwStubPhase);`
+- [L2322](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2322) `IDXSurfaceModifier * This,`
+- [L2323](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2323) `DXSAMPLE *pColor);`
+- [L2327](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2327) `IRpcStubBuffer *This,`
+- [L2328](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2328) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2330](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2330) `DWORD *_pdwStubPhase);`
+- [L2334](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2334) `IDXSurfaceModifier * This,`
+- [L2335](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2335) `const DXBNDS *pBounds);`
+- [L2339](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2339) `IRpcStubBuffer *This,`
+- [L2340](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2340) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2342](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2342) `DWORD *_pdwStubPhase);`
+- [L2346](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2346) `IDXSurfaceModifier * This,`
+- [L2347](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2347) `IDXSurface *pSurface);`
+- [L2351](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2351) `IRpcStubBuffer *This,`
+- [L2352](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2352) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2354](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2354) `DWORD *_pdwStubPhase);`
+- [L2358](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2358) `IDXSurfaceModifier * This,`
+- [L2359](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2359) `IDXSurface **ppSurface);`
+- [L2363](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2363) `IRpcStubBuffer *This,`
+- [L2364](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2364) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2366](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2366) `DWORD *_pdwStubPhase);`
+- [L2370](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2370) `IDXSurfaceModifier * This,`
+- [L2375](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2375) `IRpcStubBuffer *This,`
+- [L2376](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2376) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2378](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2378) `DWORD *_pdwStubPhase);`
+- [L2382](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2382) `IDXSurfaceModifier * This,`
+- [L2383](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2383) `DXSURFMODCOMPOP *pCompOp);`
+- [L2387](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2387) `IRpcStubBuffer *This,`
+- [L2388](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2388) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2390](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2390) `DWORD *_pdwStubPhase);`
+- [L2394](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2394) `IDXSurfaceModifier * This,`
+- [L2395](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2395) `IDXSurface *pSurface,`
+- [L2397](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2397) `const POINT *pOrigin);`
+- [L2401](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2401) `IRpcStubBuffer *This,`
+- [L2402](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2402) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2404](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2404) `DWORD *_pdwStubPhase);`
+- [L2408](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2408) `IDXSurfaceModifier * This,`
+- [L2409](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2409) `IDXSurface **ppSurface,`
+- [L2410](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2410) `BOOL *pbTile,`
+- [L2411](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2411) `POINT *pOrigin);`
+- [L2415](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2415) `IRpcStubBuffer *This,`
+- [L2416](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2416) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2418](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2418) `DWORD *_pdwStubPhase);`
+- [L2422](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2422) `IDXSurfaceModifier * This,`
+- [L2427](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2427) `IRpcStubBuffer *This,`
+- [L2428](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2428) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2430](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2430) `DWORD *_pdwStubPhase);`
+- [L2434](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2434) `IDXSurfaceModifier * This,`
+- [L2435](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2435) `float *pOpacity);`
+- [L2439](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2439) `IRpcStubBuffer *This,`
+- [L2440](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2440) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2442](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2442) `DWORD *_pdwStubPhase);`
+- [L2446](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2446) `IDXSurfaceModifier * This,`
+- [L2447](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2447) `IDXLookupTable *pLookupTable);`
+- [L2451](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2451) `IRpcStubBuffer *This,`
+- [L2452](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2452) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2454](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2454) `DWORD *_pdwStubPhase);`
+- [L2458](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2458) `IDXSurfaceModifier * This,`
+- [L2459](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2459) `IDXLookupTable **ppLookupTable);`
+- [L2463](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2463) `IRpcStubBuffer *This,`
+- [L2464](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2464) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2466](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2466) `DWORD *_pdwStubPhase);`
+- [L2478](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2478) `{ DXPF_FLAGSMASK = 0xffff0000,`
+- [L2479](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2479) `DXPF_NONPREMULT = 0x10000,`
+- [L2480](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2480) `DXPF_TRANSPARENCY = 0x20000,`
+- [L2481](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2481) `DXPF_TRANSLUCENCY = 0x40000,`
+- [L2482](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2482) `DXPF_2BITERROR = 0x200000,`
+- [L2483](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2483) `DXPF_3BITERROR = 0x300000,`
+- [L2484](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2484) `DXPF_4BITERROR = 0x400000,`
+- [L2485](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2485) `DXPF_5BITERROR = 0x500000,`
+- [L2486](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2486) `DXPF_ERRORMASK = 0x700000,`
+- [L2487](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2487) `DXPF_NONSTANDARD = 0,`
+- [L2492](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2492) `DXPF_RGB32 = 5,`
+- [L2493](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2493) `DXPF_RGB24 = 6,`
+- [L2507](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2507) `{ DXLOCKF_READ = 0,`
+- [L2593](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2593) `HRESULT ( STDMETHODCALLTYPE *QueryInterface )(`
+- [L2594](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2594) `IDXSurface * This,`
+- [L2596](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2596) `void **ppvObject);`
+- [L2598](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2598) `ULONG ( STDMETHODCALLTYPE *AddRef )(`
+- [L2599](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2599) `IDXSurface * This);`
+- [L2601](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2601) `ULONG ( STDMETHODCALLTYPE *Release )(`
+- [L2602](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2602) `IDXSurface * This);`
+- [L2604](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2604) `HRESULT ( STDMETHODCALLTYPE *GetGenerationId )(`
+- [L2605](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2605) `IDXSurface * This,`
+- [L2606](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2606) `ULONG *pID);`
+- [L2608](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2608) `HRESULT ( STDMETHODCALLTYPE *IncrementGenerationId )(`
+- [L2609](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2609) `IDXSurface * This,`
+- [L2612](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2612) `HRESULT ( STDMETHODCALLTYPE *GetObjectSize )(`
+- [L2613](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2613) `IDXSurface * This,`
+- [L2614](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2614) `ULONG *pcbSize);`
+- [L2616](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2616) `HRESULT ( STDMETHODCALLTYPE *GetPixelFormat )(`
+- [L2617](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2617) `IDXSurface * This,`
+- [L2618](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2618) `GUID *pFormatID,`
+- [L2619](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2619) `DXSAMPLEFORMATENUM *pSampleFormatEnum);`
+- [L2621](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2621) `HRESULT ( STDMETHODCALLTYPE *GetBounds )(`
+- [L2622](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2622) `IDXSurface * This,`
+- [L2623](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2623) `DXBNDS *pBounds);`
+- [L2625](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2625) `HRESULT ( STDMETHODCALLTYPE *GetStatusFlags )(`
+- [L2626](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2626) `IDXSurface * This,`
+- [L2627](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2627) `DWORD *pdwStatusFlags);`
+- [L2629](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2629) `HRESULT ( STDMETHODCALLTYPE *SetStatusFlags )(`
+- [L2630](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2630) `IDXSurface * This,`
+- [L2633](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2633) `HRESULT ( STDMETHODCALLTYPE *LockSurface )(`
+- [L2634](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2634) `IDXSurface * This,`
+- [L2635](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2635) `const DXBNDS *pBounds,`
+- [L2639](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2639) `void **ppPointer,`
+- [L2640](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2640) `ULONG *pulGenerationId);`
+- [L2642](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2642) `HRESULT ( STDMETHODCALLTYPE *GetDirectDrawSurface )(`
+- [L2643](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2643) `IDXSurface * This,`
+- [L2645](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2645) `void **ppSurface);`
+- [L2647](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2647) `HRESULT ( STDMETHODCALLTYPE *GetColorKey )(`
+- [L2648](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2648) `IDXSurface * This,`
+- [L2649](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2649) `DXSAMPLE *pColorKey);`
+- [L2651](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2651) `HRESULT ( STDMETHODCALLTYPE *SetColorKey )(`
+- [L2652](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2652) `IDXSurface * This,`
+- [L2655](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2655) `HRESULT ( STDMETHODCALLTYPE *LockSurfaceDC )(`
+- [L2656](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2656) `IDXSurface * This,`
+- [L2657](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2657) `const DXBNDS *pBounds,`
+- [L2660](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2660) `IDXDCLock **ppDCLock);`
+- [L2662](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2662) `HRESULT ( STDMETHODCALLTYPE *SetAppData )(`
+- [L2663](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2663) `IDXSurface * This,`
+- [L2666](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2666) `HRESULT ( STDMETHODCALLTYPE *GetAppData )(`
+- [L2667](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2667) `IDXSurface * This,`
+- [L2668](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2668) `DWORD_PTR *pdwAppData);`
+- [L2675](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2675) `CONST_VTBL struct IDXSurfaceVtbl *lpVtbl;`
+- [L2744](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2744) `IDXSurface * This,`
+- [L2745](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2745) `GUID *pFormatID,`
+- [L2746](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2746) `DXSAMPLEFORMATENUM *pSampleFormatEnum);`
+- [L2750](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2750) `IRpcStubBuffer *This,`
+- [L2751](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2751) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2753](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2753) `DWORD *_pdwStubPhase);`
+- [L2757](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2757) `IDXSurface * This,`
+- [L2758](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2758) `DXBNDS *pBounds);`
+- [L2762](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2762) `IRpcStubBuffer *This,`
+- [L2763](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2763) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2765](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2765) `DWORD *_pdwStubPhase);`
+- [L2769](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2769) `IDXSurface * This,`
+- [L2770](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2770) `DWORD *pdwStatusFlags);`
+- [L2774](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2774) `IRpcStubBuffer *This,`
+- [L2775](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2775) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2777](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2777) `DWORD *_pdwStubPhase);`
+- [L2781](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2781) `IDXSurface * This,`
+- [L2786](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2786) `IRpcStubBuffer *This,`
+- [L2787](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2787) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2789](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2789) `DWORD *_pdwStubPhase);`
+- [L2793](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2793) `IDXSurface * This,`
+- [L2794](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2794) `const DXBNDS *pBounds,`
+- [L2798](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2798) `void **ppPointer,`
+- [L2799](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2799) `ULONG *pulGenerationId);`
+- [L2803](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2803) `IRpcStubBuffer *This,`
+- [L2804](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2804) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2806](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2806) `DWORD *_pdwStubPhase);`
+- [L2810](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2810) `IDXSurface * This,`
+- [L2812](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2812) `void **ppSurface);`
+- [L2816](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2816) `IRpcStubBuffer *This,`
+- [L2817](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2817) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2819](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2819) `DWORD *_pdwStubPhase);`
+- [L2823](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2823) `IDXSurface * This,`
+- [L2824](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2824) `DXSAMPLE *pColorKey);`
+- [L2828](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2828) `IRpcStubBuffer *This,`
+- [L2829](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2829) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2831](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2831) `DWORD *_pdwStubPhase);`
+- [L2835](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2835) `IDXSurface * This,`
+- [L2840](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2840) `IRpcStubBuffer *This,`
+- [L2841](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2841) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2843](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2843) `DWORD *_pdwStubPhase);`
+- [L2847](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2847) `IDXSurface * This,`
+- [L2848](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2848) `const DXBNDS *pBounds,`
+- [L2851](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2851) `IDXDCLock **ppDCLock);`
+- [L2855](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2855) `IRpcStubBuffer *This,`
+- [L2856](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2856) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2858](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2858) `DWORD *_pdwStubPhase);`
+- [L2862](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2862) `IDXSurface * This,`
+- [L2867](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2867) `IRpcStubBuffer *This,`
+- [L2868](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2868) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2870](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2870) `DWORD *_pdwStubPhase);`
+- [L2874](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2874) `IDXSurface * This,`
+- [L2875](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2875) `DWORD_PTR *pdwAppData);`
+- [L2879](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2879) `IRpcStubBuffer *This,`
+- [L2880](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2880) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2882](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2882) `DWORD *_pdwStubPhase);`
+- [L2919](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2919) `HRESULT ( STDMETHODCALLTYPE *QueryInterface )(`
+- [L2920](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2920) `IDXSurfaceInit * This,`
+- [L2922](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2922) `void **ppvObject);`
+- [L2924](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2924) `ULONG ( STDMETHODCALLTYPE *AddRef )(`
+- [L2925](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2925) `IDXSurfaceInit * This);`
+- [L2927](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2927) `ULONG ( STDMETHODCALLTYPE *Release )(`
+- [L2928](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2928) `IDXSurfaceInit * This);`
+- [L2930](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2930) `HRESULT ( STDMETHODCALLTYPE *InitSurface )(`
+- [L2931](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2931) `IDXSurfaceInit * This,`
+- [L2932](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2932) `IUnknown *pDirectDraw,`
+- [L2933](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2933) `const DDSURFACEDESC *pDDSurfaceDesc,`
+- [L2934](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2934) `const GUID *pFormatID,`
+- [L2935](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2935) `const DXBNDS *pBounds,`
+- [L2943](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2943) `CONST_VTBL struct IDXSurfaceInitVtbl *lpVtbl;`
+- [L2972](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2972) `IDXSurfaceInit * This,`
+- [L2973](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2973) `IUnknown *pDirectDraw,`
+- [L2974](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2974) `const DDSURFACEDESC *pDDSurfaceDesc,`
+- [L2975](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2975) `const GUID *pFormatID,`
+- [L2976](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2976) `const DXBNDS *pBounds,`
+- [L2981](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2981) `IRpcStubBuffer *This,`
+- [L2982](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2982) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L2984](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L2984) `DWORD *_pdwStubPhase);`
+- [L3022](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3022) `HRESULT ( STDMETHODCALLTYPE *QueryInterface )(`
+- [L3023](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3023) `IDXARGBSurfaceInit * This,`
+- [L3025](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3025) `void **ppvObject);`
+- [L3027](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3027) `ULONG ( STDMETHODCALLTYPE *AddRef )(`
+- [L3028](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3028) `IDXARGBSurfaceInit * This);`
+- [L3030](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3030) `ULONG ( STDMETHODCALLTYPE *Release )(`
+- [L3031](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3031) `IDXARGBSurfaceInit * This);`
+- [L3033](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3033) `HRESULT ( STDMETHODCALLTYPE *InitSurface )(`
+- [L3034](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3034) `IDXARGBSurfaceInit * This,`
+- [L3035](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3035) `IUnknown *pDirectDraw,`
+- [L3036](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3036) `const DDSURFACEDESC *pDDSurfaceDesc,`
+- [L3037](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3037) `const GUID *pFormatID,`
+- [L3038](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3038) `const DXBNDS *pBounds,`
+- [L3041](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3041) `HRESULT ( STDMETHODCALLTYPE *InitFromDDSurface )(`
+- [L3042](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3042) `IDXARGBSurfaceInit * This,`
+- [L3043](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3043) `IUnknown *pDDrawSurface,`
+- [L3044](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3044) `const GUID *pFormatID,`
+- [L3047](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3047) `HRESULT ( STDMETHODCALLTYPE *InitFromRawSurface )(`
+- [L3048](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3048) `IDXARGBSurfaceInit * This,`
+- [L3049](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3049) `IDXRawSurface *pRawSurface);`
+- [L3056](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3056) `CONST_VTBL struct IDXARGBSurfaceInitVtbl *lpVtbl;`
+- [L3092](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3092) `IDXARGBSurfaceInit * This,`
+- [L3093](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3093) `IUnknown *pDDrawSurface,`
+- [L3094](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3094) `const GUID *pFormatID,`
+- [L3099](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3099) `IRpcStubBuffer *This,`
+- [L3100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3100) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L3102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3102) `DWORD *_pdwStubPhase);`
+- [L3106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3106) `IDXARGBSurfaceInit * This,`
+- [L3107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3107) `IDXRawSurface *pRawSurface);`
+- [L3111](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3111) `IRpcStubBuffer *This,`
+- [L3112](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3112) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L3114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3114) `DWORD *_pdwStubPhase);`
+- [L3126](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3126) `BYTE *pCurrentData;`
+- [L3127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3127) `BYTE *pFirstByte;`
+- [L3134](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3134) `DXBASESAMPLE *pSamples;`
+- [L3208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3208) `HRESULT ( STDMETHODCALLTYPE *QueryInterface )(`
+- [L3209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3209) `IDXARGBReadPtr * This,`
+- [L3211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3211) `void **ppvObject);`
+- [L3213](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3213) `ULONG ( STDMETHODCALLTYPE *AddRef )(`
+- [L3214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3214) `IDXARGBReadPtr * This);`
+- [L3216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3216) `ULONG ( STDMETHODCALLTYPE *Release )(`
+- [L3217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3217) `IDXARGBReadPtr * This);`
+- [L3219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3219) `HRESULT ( STDMETHODCALLTYPE *GetSurface )(`
+- [L3220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3220) `IDXARGBReadPtr * This,`
+- [L3222](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3222) `void **ppSurface);`
+- [L3224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3224) `DXSAMPLEFORMATENUM ( STDMETHODCALLTYPE *GetNativeType )(`
+- [L3225](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3225) `IDXARGBReadPtr * This,`
+- [L3226](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3226) `DXNATIVETYPEINFO *pInfo);`
+- [L3228](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3228) `void ( STDMETHODCALLTYPE *Move )(`
+- [L3229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3229) `IDXARGBReadPtr * This,`
+- [L3232](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3232) `void ( STDMETHODCALLTYPE *MoveToRow )(`
+- [L3233](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3233) `IDXARGBReadPtr * This,`
+- [L3236](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3236) `void ( STDMETHODCALLTYPE *MoveToXY )(`
+- [L3237](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3237) `IDXARGBReadPtr * This,`
+- [L3241](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3241) `ULONG ( STDMETHODCALLTYPE *MoveAndGetRunInfo )(`
+- [L3242](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3242) `IDXARGBReadPtr * This,`
+- [L3244](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3244) `const DXRUNINFO **ppInfo);`
+- [L3246](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3246) `DXSAMPLE *( STDMETHODCALLTYPE *Unpack )(`
+- [L3247](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3247) `IDXARGBReadPtr * This,`
+- [L3248](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3248) `DXSAMPLE *pSamples,`
+- [L3252](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3252) `DXPMSAMPLE *( STDMETHODCALLTYPE *UnpackPremult )(`
+- [L3253](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3253) `IDXARGBReadPtr * This,`
+- [L3254](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3254) `DXPMSAMPLE *pSamples,`
+- [L3258](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3258) `void ( STDMETHODCALLTYPE *UnpackRect )(`
+- [L3259](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3259) `IDXARGBReadPtr * This,`
+- [L3260](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3260) `const DXPACKEDRECTDESC *pRectDesc);`
+- [L3267](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3267) `CONST_VTBL struct IDXARGBReadPtrVtbl *lpVtbl;`
+- [L3320](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3320) `IDXARGBReadPtr * This,`
+- [L3322](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3322) `void **ppSurface);`
+- [L3326](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3326) `IRpcStubBuffer *This,`
+- [L3327](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3327) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L3329](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3329) `DWORD *_pdwStubPhase);`
+- [L3333](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3333) `IDXARGBReadPtr * This,`
+- [L3334](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3334) `DXNATIVETYPEINFO *pInfo);`
+- [L3338](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3338) `IRpcStubBuffer *This,`
+- [L3339](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3339) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L3341](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3341) `DWORD *_pdwStubPhase);`
+- [L3345](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3345) `IDXARGBReadPtr * This,`
+- [L3350](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3350) `IRpcStubBuffer *This,`
+- [L3351](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3351) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L3353](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3353) `DWORD *_pdwStubPhase);`
+- [L3357](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3357) `IDXARGBReadPtr * This,`
+- [L3362](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3362) `IRpcStubBuffer *This,`
+- [L3363](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3363) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L3365](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3365) `DWORD *_pdwStubPhase);`
+- [L3369](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3369) `IDXARGBReadPtr * This,`
+- [L3375](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3375) `IRpcStubBuffer *This,`
+- [L3376](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3376) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L3378](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3378) `DWORD *_pdwStubPhase);`
+- [L3382](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3382) `IDXARGBReadPtr * This,`
+- [L3384](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3384) `const DXRUNINFO **ppInfo);`
+- [L3388](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3388) `IRpcStubBuffer *This,`
+- [L3389](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3389) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L3391](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3391) `DWORD *_pdwStubPhase);`
+- [L3394](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3394) `DXSAMPLE *STDMETHODCALLTYPE IDXARGBReadPtr_Unpack_Proxy(`
+- [L3395](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3395) `IDXARGBReadPtr * This,`
+- [L3396](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3396) `DXSAMPLE *pSamples,`
+- [L3402](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3402) `IRpcStubBuffer *This,`
+- [L3403](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3403) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L3405](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3405) `DWORD *_pdwStubPhase);`
+- [L3408](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3408) `DXPMSAMPLE *STDMETHODCALLTYPE IDXARGBReadPtr_UnpackPremult_Proxy(`
+- [L3409](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3409) `IDXARGBReadPtr * This,`
+- [L3410](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3410) `DXPMSAMPLE *pSamples,`
+- [L3416](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3416) `IRpcStubBuffer *This,`
+- [L3417](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3417) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L3419](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3419) `DWORD *_pdwStubPhase);`
+- [L3423](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3423) `IDXARGBReadPtr * This,`
+- [L3424](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3424) `const DXPACKEDRECTDESC *pRectDesc);`
+- [L3428](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3428) `IRpcStubBuffer *This,`
+- [L3429](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3429) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L3431](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3431) `DWORD *_pdwStubPhase);`
+- [L3504](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3504) `HRESULT ( STDMETHODCALLTYPE *QueryInterface )(`
+- [L3505](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3505) `IDXARGBReadWritePtr * This,`
+- [L3507](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3507) `void **ppvObject);`
+- [L3509](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3509) `ULONG ( STDMETHODCALLTYPE *AddRef )(`
+- [L3510](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3510) `IDXARGBReadWritePtr * This);`
+- [L3512](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3512) `ULONG ( STDMETHODCALLTYPE *Release )(`
+- [L3513](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3513) `IDXARGBReadWritePtr * This);`
+- [L3515](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3515) `HRESULT ( STDMETHODCALLTYPE *GetSurface )(`
+- [L3516](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3516) `IDXARGBReadWritePtr * This,`
+- [L3518](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3518) `void **ppSurface);`
+- [L3520](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3520) `DXSAMPLEFORMATENUM ( STDMETHODCALLTYPE *GetNativeType )(`
+- [L3521](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3521) `IDXARGBReadWritePtr * This,`
+- [L3522](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3522) `DXNATIVETYPEINFO *pInfo);`
+- [L3524](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3524) `void ( STDMETHODCALLTYPE *Move )(`
+- [L3525](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3525) `IDXARGBReadWritePtr * This,`
+- [L3528](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3528) `void ( STDMETHODCALLTYPE *MoveToRow )(`
+- [L3529](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3529) `IDXARGBReadWritePtr * This,`
+- [L3532](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3532) `void ( STDMETHODCALLTYPE *MoveToXY )(`
+- [L3533](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3533) `IDXARGBReadWritePtr * This,`
+- [L3537](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3537) `ULONG ( STDMETHODCALLTYPE *MoveAndGetRunInfo )(`
+- [L3538](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3538) `IDXARGBReadWritePtr * This,`
+- [L3540](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3540) `const DXRUNINFO **ppInfo);`
+- [L3542](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3542) `DXSAMPLE *( STDMETHODCALLTYPE *Unpack )(`
+- [L3543](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3543) `IDXARGBReadWritePtr * This,`
+- [L3544](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3544) `DXSAMPLE *pSamples,`
+- [L3548](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3548) `DXPMSAMPLE *( STDMETHODCALLTYPE *UnpackPremult )(`
+- [L3549](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3549) `IDXARGBReadWritePtr * This,`
+- [L3550](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3550) `DXPMSAMPLE *pSamples,`
+- [L3554](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3554) `void ( STDMETHODCALLTYPE *UnpackRect )(`
+- [L3555](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3555) `IDXARGBReadWritePtr * This,`
+- [L3556](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3556) `const DXPACKEDRECTDESC *pRectDesc);`
+- [L3558](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3558) `void ( STDMETHODCALLTYPE *PackAndMove )(`
+- [L3559](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3559) `IDXARGBReadWritePtr * This,`
+- [L3560](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3560) `const DXSAMPLE *pSamples,`
+- [L3563](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3563) `void ( STDMETHODCALLTYPE *PackPremultAndMove )(`
+- [L3564](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3564) `IDXARGBReadWritePtr * This,`
+- [L3565](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3565) `const DXPMSAMPLE *pSamples,`
+- [L3568](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3568) `void ( STDMETHODCALLTYPE *PackRect )(`
+- [L3569](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3569) `IDXARGBReadWritePtr * This,`
+- [L3570](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3570) `const DXPACKEDRECTDESC *pRectDesc);`
+- [L3572](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3572) `void ( STDMETHODCALLTYPE *CopyAndMoveBoth )(`
+- [L3573](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3573) `IDXARGBReadWritePtr * This,`
+- [L3574](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3574) `DXBASESAMPLE *pScratchBuffer,`
+- [L3575](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3575) `IDXARGBReadPtr *pSrc,`
+- [L3579](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3579) `void ( STDMETHODCALLTYPE *CopyRect )(`
+- [L3580](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3580) `IDXARGBReadWritePtr * This,`
+- [L3581](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3581) `DXBASESAMPLE *pScratchBuffer,`
+- [L3582](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3582) `const RECT *pDestRect,`
+- [L3583](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3583) `IDXARGBReadPtr *pSrc,`
+- [L3584](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3584) `const POINT *pSrcOrigin,`
+- [L3587](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3587) `void ( STDMETHODCALLTYPE *FillAndMove )(`
+- [L3588](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3588) `IDXARGBReadWritePtr * This,`
+- [L3589](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3589) `DXBASESAMPLE *pScratchBuffer,`
+- [L3594](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3594) `void ( STDMETHODCALLTYPE *FillRect )(`
+- [L3595](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3595) `IDXARGBReadWritePtr * This,`
+- [L3596](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3596) `const RECT *pRect,`
+- [L3600](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3600) `void ( STDMETHODCALLTYPE *OverSample )(`
+- [L3601](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3601) `IDXARGBReadWritePtr * This,`
+- [L3602](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3602) `const DXOVERSAMPLEDESC *pOverDesc);`
+- [L3604](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3604) `void ( STDMETHODCALLTYPE *OverArrayAndMove )(`
+- [L3605](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3605) `IDXARGBReadWritePtr * This,`
+- [L3606](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3606) `DXBASESAMPLE *pScratchBuffer,`
+- [L3607](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3607) `const DXPMSAMPLE *pSrc,`
+- [L3615](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3615) `CONST_VTBL struct IDXARGBReadWritePtrVtbl *lpVtbl;`
+- [L3696](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3696) `IDXARGBReadWritePtr * This,`
+- [L3697](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3697) `const DXSAMPLE *pSamples,`
+- [L3702](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3702) `IRpcStubBuffer *This,`
+- [L3703](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3703) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L3705](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3705) `DWORD *_pdwStubPhase);`
+- [L3709](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3709) `IDXARGBReadWritePtr * This,`
+- [L3710](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3710) `const DXPMSAMPLE *pSamples,`
+- [L3715](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3715) `IRpcStubBuffer *This,`
+- [L3716](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3716) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L3718](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3718) `DWORD *_pdwStubPhase);`
+- [L3722](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3722) `IDXARGBReadWritePtr * This,`
+- [L3723](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3723) `const DXPACKEDRECTDESC *pRectDesc);`
+- [L3727](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3727) `IRpcStubBuffer *This,`
+- [L3728](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3728) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L3730](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3730) `DWORD *_pdwStubPhase);`
+- [L3734](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3734) `IDXARGBReadWritePtr * This,`
+- [L3735](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3735) `DXBASESAMPLE *pScratchBuffer,`
+- [L3736](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3736) `IDXARGBReadPtr *pSrc,`
+- [L3742](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3742) `IRpcStubBuffer *This,`
+- [L3743](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3743) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L3745](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3745) `DWORD *_pdwStubPhase);`
+- [L3749](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3749) `IDXARGBReadWritePtr * This,`
+- [L3750](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3750) `DXBASESAMPLE *pScratchBuffer,`
+- [L3751](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3751) `const RECT *pDestRect,`
+- [L3752](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3752) `IDXARGBReadPtr *pSrc,`
+- [L3753](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3753) `const POINT *pSrcOrigin,`
+- [L3758](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3758) `IRpcStubBuffer *This,`
+- [L3759](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3759) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L3761](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3761) `DWORD *_pdwStubPhase);`
+- [L3765](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3765) `IDXARGBReadWritePtr * This,`
+- [L3766](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3766) `DXBASESAMPLE *pScratchBuffer,`
+- [L3773](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3773) `IRpcStubBuffer *This,`
+- [L3774](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3774) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L3776](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3776) `DWORD *_pdwStubPhase);`
+- [L3780](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3780) `IDXARGBReadWritePtr * This,`
+- [L3781](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3781) `const RECT *pRect,`
+- [L3787](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3787) `IRpcStubBuffer *This,`
+- [L3788](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3788) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L3790](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3790) `DWORD *_pdwStubPhase);`
+- [L3794](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3794) `IDXARGBReadWritePtr * This,`
+- [L3795](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3795) `const DXOVERSAMPLEDESC *pOverDesc);`
+- [L3799](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3799) `IRpcStubBuffer *This,`
+- [L3800](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3800) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L3802](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3802) `DWORD *_pdwStubPhase);`
+- [L3806](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3806) `IDXARGBReadWritePtr * This,`
+- [L3807](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3807) `DXBASESAMPLE *pScratchBuffer,`
+- [L3808](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3808) `const DXPMSAMPLE *pSrc,`
+- [L3813](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3813) `IRpcStubBuffer *This,`
+- [L3814](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3814) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L3816](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3816) `DWORD *_pdwStubPhase);`
+- [L3848](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3848) `HRESULT ( STDMETHODCALLTYPE *QueryInterface )(`
+- [L3849](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3849) `IDXDCLock * This,`
+- [L3851](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3851) `void **ppvObject);`
+- [L3853](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3853) `ULONG ( STDMETHODCALLTYPE *AddRef )(`
+- [L3854](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3854) `IDXDCLock * This);`
+- [L3856](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3856) `ULONG ( STDMETHODCALLTYPE *Release )(`
+- [L3857](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3857) `IDXDCLock * This);`
+- [L3859](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3859) `HDC ( STDMETHODCALLTYPE *GetDC )(`
+- [L3860](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3860) `IDXDCLock * This);`
+- [L3867](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3867) `CONST_VTBL struct IDXDCLockVtbl *lpVtbl;`
+- [L3896](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3896) `IDXDCLock * This);`
+- [L3900](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3900) `IRpcStubBuffer *This,`
+- [L3901](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3901) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L3903](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3903) `DWORD *_pdwStubPhase);`
+- [L3937](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3937) `HRESULT ( STDMETHODCALLTYPE *QueryInterface )(`
+- [L3938](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3938) `IDXTScaleOutput * This,`
+- [L3940](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3940) `void **ppvObject);`
+- [L3942](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3942) `ULONG ( STDMETHODCALLTYPE *AddRef )(`
+- [L3943](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3943) `IDXTScaleOutput * This);`
+- [L3945](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3945) `ULONG ( STDMETHODCALLTYPE *Release )(`
+- [L3946](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3946) `IDXTScaleOutput * This);`
+- [L3948](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3948) `HRESULT ( STDMETHODCALLTYPE *SetOutputSize )(`
+- [L3949](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3949) `IDXTScaleOutput * This,`
+- [L3958](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3958) `CONST_VTBL struct IDXTScaleOutputVtbl *lpVtbl;`
+- [L3987](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3987) `IDXTScaleOutput * This,`
+- [L3993](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3993) `IRpcStubBuffer *This,`
+- [L3994](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3994) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L3996](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L3996) `DWORD *_pdwStubPhase);`
+- [L4034](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4034) `HRESULT ( STDMETHODCALLTYPE *QueryInterface )(`
+- [L4035](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4035) `IDXGradient * This,`
+- [L4037](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4037) `void **ppvObject);`
+- [L4039](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4039) `ULONG ( STDMETHODCALLTYPE *AddRef )(`
+- [L4040](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4040) `IDXGradient * This);`
+- [L4042](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4042) `ULONG ( STDMETHODCALLTYPE *Release )(`
+- [L4043](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4043) `IDXGradient * This);`
+- [L4045](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4045) `HRESULT ( STDMETHODCALLTYPE *SetOutputSize )(`
+- [L4046](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4046) `IDXGradient * This,`
+- [L4050](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4050) `HRESULT ( STDMETHODCALLTYPE *SetGradient )(`
+- [L4051](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4051) `IDXGradient * This,`
+- [L4056](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4056) `HRESULT ( STDMETHODCALLTYPE *GetOutputSize )(`
+- [L4057](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4057) `IDXGradient * This,`
+- [L4058](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4058) `SIZE *pOutSize);`
+- [L4065](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4065) `CONST_VTBL struct IDXGradientVtbl *lpVtbl;`
+- [L4101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4101) `IDXGradient * This,`
+- [L4108](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4108) `IRpcStubBuffer *This,`
+- [L4109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4109) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L4111](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4111) `DWORD *_pdwStubPhase);`
+- [L4115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4115) `IDXGradient * This,`
+- [L4116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4116) `SIZE *pOutSize);`
+- [L4120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4120) `IRpcStubBuffer *This,`
+- [L4121](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4121) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L4123](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4123) `DWORD *_pdwStubPhase);`
+- [L4164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4164) `HRESULT ( STDMETHODCALLTYPE *QueryInterface )(`
+- [L4165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4165) `IDXTScale * This,`
+- [L4167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4167) `void **ppvObject);`
+- [L4169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4169) `ULONG ( STDMETHODCALLTYPE *AddRef )(`
+- [L4170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4170) `IDXTScale * This);`
+- [L4172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4172) `ULONG ( STDMETHODCALLTYPE *Release )(`
+- [L4173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4173) `IDXTScale * This);`
+- [L4175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4175) `HRESULT ( STDMETHODCALLTYPE *SetScales )(`
+- [L4176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4176) `IDXTScale * This,`
+- [L4179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4179) `HRESULT ( STDMETHODCALLTYPE *GetScales )(`
+- [L4180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4180) `IDXTScale * This,`
+- [L4183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4183) `HRESULT ( STDMETHODCALLTYPE *ScaleFitToSize )(`
+- [L4184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4184) `IDXTScale * This,`
+- [L4185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4185) `DXBNDS *pClipBounds,`
+- [L4194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4194) `CONST_VTBL struct IDXTScaleVtbl *lpVtbl;`
+- [L4229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4229) `IDXTScale * This,`
+- [L4234](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4234) `IRpcStubBuffer *This,`
+- [L4235](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4235) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L4237](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4237) `DWORD *_pdwStubPhase);`
+- [L4241](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4241) `IDXTScale * This,`
+- [L4246](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4246) `IRpcStubBuffer *This,`
+- [L4247](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4247) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L4249](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4249) `DWORD *_pdwStubPhase);`
+- [L4253](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4253) `IDXTScale * This,`
+- [L4254](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4254) `DXBNDS *pClipBounds,`
+- [L4260](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4260) `IRpcStubBuffer *This,`
+- [L4261](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4261) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L4263](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4263) `DWORD *_pdwStubPhase);`
+- [L4275](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4275) `{ DISPID_DXECAPABILITIES = 10000,`
+- [L4334](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4334) `HRESULT ( STDMETHODCALLTYPE *QueryInterface )(`
+- [L4335](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4335) `IDXEffect * This,`
+- [L4337](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4337) `void **ppvObject);`
+- [L4339](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4339) `ULONG ( STDMETHODCALLTYPE *AddRef )(`
+- [L4340](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4340) `IDXEffect * This);`
+- [L4342](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4342) `ULONG ( STDMETHODCALLTYPE *Release )(`
+- [L4343](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4343) `IDXEffect * This);`
+- [L4345](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4345) `HRESULT ( STDMETHODCALLTYPE *GetTypeInfoCount )(`
+- [L4346](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4346) `IDXEffect * This,`
+- [L4347](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4347) `UINT *pctinfo);`
+- [L4349](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4349) `HRESULT ( STDMETHODCALLTYPE *GetTypeInfo )(`
+- [L4350](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4350) `IDXEffect * This,`
+- [L4353](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4353) `ITypeInfo **ppTInfo);`
+- [L4355](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4355) `HRESULT ( STDMETHODCALLTYPE *GetIDsOfNames )(`
+- [L4356](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4356) `IDXEffect * This,`
+- [L4358](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4358) `LPOLESTR *rgszNames,`
+- [L4361](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4361) `DISPID *rgDispId);`
+- [L4363](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4363) `HRESULT ( STDMETHODCALLTYPE *Invoke )(`
+- [L4364](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4364) `IDXEffect * This,`
+- [L4369](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4369) `DISPPARAMS *pDispParams,`
+- [L4370](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4370) `VARIANT *pVarResult,`
+- [L4371](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4371) `EXCEPINFO *pExcepInfo,`
+- [L4372](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4372) `UINT *puArgErr);`
+- [L4374](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4374) `HRESULT ( STDMETHODCALLTYPE *get_Capabilities )(`
+- [L4375](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4375) `IDXEffect * This,`
+- [L4376](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4376) `long *pVal);`
+- [L4378](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4378) `HRESULT ( STDMETHODCALLTYPE *get_Progress )(`
+- [L4379](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4379) `IDXEffect * This,`
+- [L4380](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4380) `float *pVal);`
+- [L4382](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4382) `HRESULT ( STDMETHODCALLTYPE *put_Progress )(`
+- [L4383](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4383) `IDXEffect * This,`
+- [L4386](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4386) `HRESULT ( STDMETHODCALLTYPE *get_StepResolution )(`
+- [L4387](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4387) `IDXEffect * This,`
+- [L4388](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4388) `float *pVal);`
+- [L4390](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4390) `HRESULT ( STDMETHODCALLTYPE *get_Duration )(`
+- [L4391](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4391) `IDXEffect * This,`
+- [L4392](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4392) `float *pVal);`
+- [L4394](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4394) `HRESULT ( STDMETHODCALLTYPE *put_Duration )(`
+- [L4395](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4395) `IDXEffect * This,`
+- [L4403](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4403) `CONST_VTBL struct IDXEffectVtbl *lpVtbl;`
+- [L4460](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4460) `IDXEffect * This,`
+- [L4461](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4461) `long *pVal);`
+- [L4465](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4465) `IRpcStubBuffer *This,`
+- [L4466](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4466) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L4468](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4468) `DWORD *_pdwStubPhase);`
+- [L4472](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4472) `IDXEffect * This,`
+- [L4473](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4473) `float *pVal);`
+- [L4477](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4477) `IRpcStubBuffer *This,`
+- [L4478](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4478) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L4480](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4480) `DWORD *_pdwStubPhase);`
+- [L4484](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4484) `IDXEffect * This,`
+- [L4489](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4489) `IRpcStubBuffer *This,`
+- [L4490](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4490) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L4492](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4492) `DWORD *_pdwStubPhase);`
+- [L4496](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4496) `IDXEffect * This,`
+- [L4497](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4497) `float *pVal);`
+- [L4501](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4501) `IRpcStubBuffer *This,`
+- [L4502](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4502) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L4504](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4504) `DWORD *_pdwStubPhase);`
+- [L4508](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4508) `IDXEffect * This,`
+- [L4509](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4509) `float *pVal);`
+- [L4513](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4513) `IRpcStubBuffer *This,`
+- [L4514](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4514) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L4516](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4516) `DWORD *_pdwStubPhase);`
+- [L4520](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4520) `IDXEffect * This,`
+- [L4525](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4525) `IRpcStubBuffer *This,`
+- [L4526](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4526) `IRpcChannelBuffer *_pRpcChannelBuffer,`
+- [L4528](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4528) `DWORD *_pdwStubPhase);`
+- [L4575](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4575) `HRESULT ( STDMETHODCALLTYPE *QueryInterface )(`
+- [L4576](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4576) `IDXLookupTable * This,`
+- [L4578](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4578) `void **ppvObject);`
+- [L4580](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4580) `ULONG ( STDMETHODCALLTYPE *AddRef )(`
+- [L4581](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4581) `IDXLookupTable * This);`
+- [L4583](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dxtrans.h#L4583) `ULONG ( STDMETHODCALLTYPE *Release )(`

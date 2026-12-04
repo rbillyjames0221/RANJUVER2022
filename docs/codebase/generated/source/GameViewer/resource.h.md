@@ -1,0 +1,208 @@
+# RanSource/GameViewer/resource.h
+
+Source: [RanSource/GameViewer/resource.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h)
+
+- Encoding: `utf-8-sig`; lines: 106
+- Parsed function definitions: 0; syntax errors: 0
+- Project membership: [RanSource/GameViewer/EditorSkinPiece.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/EditorSkinPiece.vcxproj), [RanSource/GameViewer/GameViewer.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/GameViewer.vcxproj)
+- Purpose evidence: implementation signatures, declarations, control flow, exact static expressions and calls below; the [directory inventory](../../../DIRECTORY_INDEX.md) supplies subsystem context.
+
+Generated static syntax evidence. Expressions retain casts, operators and numeric literals, with string/sensitive values redacted. A call/name link is a candidate, not an executed or compiler-resolved edge. Preprocessor alternatives may be inactive.
+
+## Types, fields, declarations, enumerators and macros
+- [L5–6](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L5-L6) **preproc_def** `#define IDD_ABOUTBOX 100`
+- [L6–7](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L6-L7) **preproc_def** `#define IDP_OLE_INIT_FAILED 100`
+- [L7–8](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L7-L8) **preproc_def** `#define IDR_MAINFRAME 128`
+- [L8–9](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L8-L9) **preproc_def** `#define IDR_GameViewerTYPE 130`
+- [L9–10](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L9-L10) **preproc_def** `#define IDD_DLG_MAIN 310`
+- [L10–11](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L10-L11) **preproc_def** `#define IDD_PAGE_CHF 311`
+- [L11–12](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L11-L12) **preproc_def** `#define IDD_PAGE_EGP 312`
+- [L12–13](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L12-L13) **preproc_def** `#define IDD_PAGE_ABF 313`
+- [L13–14](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L13-L14) **preproc_def** `#define IDD_PAGE_ABL 314`
+- [L14–15](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L14-L15) **preproc_def** `#define IDD_PAGE_PIE 315`
+- [L15–16](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L15-L16) **preproc_def** `#define IDD_PAGE_VCF 316`
+- [L16–17](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L16-L17) **preproc_def** `#define IDC_STATIC_TOOL 1000`
+- [L17–18](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L17-L18) **preproc_def** `#define IDC_BUTTON_CHF_LOAD 1000`
+- [L18–19](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L18-L19) **preproc_def** `#define IDC_EDIT_FILENAME 1001`
+- [L19–20](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L19-L20) **preproc_def** `#define IDC_BUTTON_CHF_LOAD_M 1002`
+- [L20–21](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L20-L21) **preproc_def** `#define IDC_EDIT_FILENAME2 1002`
+- [L21–22](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L21-L22) **preproc_def** `#define IDC_EDIT_MASKPIECE 1002`
+- [L22–23](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L22-L23) **preproc_def** `#define IDC_BUTTON_CHF_LOAD_W 1003`
+- [L23–24](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L23-L24) **preproc_def** `#define IDC_BUTTON_CHF_RELOAD 1004`
+- [L24–25](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L24-L25) **preproc_def** `#define IDC_BUTTON_PIECE_CPS 1005`
+- [L25–26](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L25-L26) **preproc_def** `#define IDC_BUTTON_PIECE_RESET 1006`
+- [L26–27](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L26-L27) **preproc_def** `#define IDC_LIST_EFFECTS 1006`
+- [L27–28](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L27-L28) **preproc_def** `#define IDC_BUTTON_PIECE_CPS2 1007`
+- [L28–29](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L28-L29) **preproc_def** `#define IDC_BUTTON_PIECE_EFFSKIN 1007`
+- [L29–30](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L29-L30) **preproc_def** `#define IDC_BUTTON_EGP_LOAD 1007`
+- [L30–31](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L30-L31) **preproc_def** `#define IDC_BUTTON_EGP_RELOAD 1008`
+- [L31–32](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L31-L32) **preproc_def** `#define IDC_BUTTON_ABF 1008`
+- [L32–33](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L32-L33) **preproc_def** `#define IDC_BUTTON_PIECE_EFFSKIN3 1008`
+- [L33–34](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L33-L34) **preproc_def** `#define IDC_BUTTON_PIECE_EFFSKIN_ABF 1008`
+- [L34–35](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L34-L35) **preproc_def** `#define IDC_BUTTON_EGP_PLAY 1009`
+- [L35–36](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L35-L36) **preproc_def** `#define IDC_BUTTON_PIECE_EFFSKIN_ABL 1009`
+- [L36–37](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L36-L37) **preproc_def** `#define IDC_BUTTON_PIECE_VCF 1009`
+- [L37–38](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L37-L38) **preproc_def** `#define IDC_CHECK_FLAG_PLAY 1010`
+- [L38–39](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L38-L39) **preproc_def** `#define IDC_CHECK_FLAG_DONE 1011`
+- [L39–40](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L39-L40) **preproc_def** `#define IDC_CHECK_FLAG_END 1012`
+- [L40–41](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L40-L41) **preproc_def** `#define IDC_CHECK_FLAG_RENDPASS 1013`
+- [L41–42](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L41-L42) **preproc_def** `#define IDC_CHECK_FLAG_NONE 1014`
+- [L42–43](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L42-L43) **preproc_def** `#define IDC_CHECK_FLAG_TARGETPOS 1015`
+- [L43–44](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L43-L44) **preproc_def** `#define IDC_LIST_ANIM 1016`
+- [L44–45](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L44-L45) **preproc_def** `#define IDC_CHECK_FLAG_TARGETID 1016`
+- [L45–46](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L45-L46) **preproc_def** `#define IDC_LIST_PIECE 1017`
+- [L46–47](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L46-L47) **preproc_def** `#define IDC_CHECK_FLAG_MOVE 1017`
+- [L47–48](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L47-L48) **preproc_def** `#define IDC_CHECK_FLAG_AVERAGE 1018`
+- [L48–49](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L48-L49) **preproc_def** `#define IDC_CHECK_FLAG_SLOWFAST 1019`
+- [L49–50](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L49-L50) **preproc_def** `#define IDC_CHECK_FLAG_FASTSLOW 1020`
+- [L50–51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L50-L51) **preproc_def** `#define IDC_CHECK12 1021`
+- [L51–52](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L51-L52) **preproc_def** `#define IDC_CHECK_FLAG_ACCELERATE 1021`
+- [L52–53](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L52-L53) **preproc_def** `#define IDC_CHECK_FLAG_TARGETLINE 1022`
+- [L53–54](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L53-L54) **preproc_def** `#define IDC_CHECK_FLAG_NEVERDIE 1023`
+- [L54–55](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L54-L55) **preproc_def** `#define IDC_BUTTON_ANIM_PLAY 1024`
+- [L55–56](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L55-L56) **preproc_def** `#define IDC_CHECK_FLAG_EVENT 1024`
+- [L56–57](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L56-L57) **preproc_def** `#define IDC_CHECK_FLAG_AUTOAABBBOX 1025`
+- [L57–58](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L57-L58) **preproc_def** `#define IDC_BUTTON_EGP_LOAD2 1026`
+- [L58–59](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L58-L59) **preproc_def** `#define IDC_BUTTON_EGP_SAVE 1026`
+- [L59–60](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L59-L60) **preproc_def** `#define IDC_BUTTON_ABF_LOAD 1026`
+- [L60–61](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L60-L61) **preproc_def** `#define IDC_BUTTON_PIECE_EFFSKIN_CHF 1027`
+- [L61–62](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L61-L62) **preproc_def** `#define IDC_BUTTON_PIE_LOAD 1027`
+- [L62–63](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L62-L63) **preproc_def** `#define IDC_BUTTON_PIE_SAVE 1028`
+- [L63–64](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L63-L64) **preproc_def** `#define IDC_BUTTON_VCF_LOAD 1030`
+- [L64–65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L64-L65) **preproc_def** `#define IDC_BUTTON_PIECE_EFFSKIN_NEW_VCF 1031`
+- [L65–66](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L65-L66) **preproc_def** `#define ID_VIEW_EDITORTOOLBAR 32771`
+- [L66–67](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L66-L67) **preproc_def** `#define ID_RENDER_RENDERPLANE 32772`
+- [L67–68](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L67-L68) **preproc_def** `#define ID_RENDER_RENDERAABB 32773`
+- [L68–69](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L68-L69) **preproc_def** `#define ID_RENDER_RENDERSKELETON 32774`
+- [L69–70](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L69-L70) **preproc_def** `#define ID_RENDER_PLANE 32775`
+- [L70–71](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L70-L71) **preproc_def** `#define ID_RENDER_AABB 32776`
+- [L71–72](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L71-L72) **preproc_def** `#define ID_RENDER_SKELETON 32777`
+- [L72–73](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L72-L73) **preproc_def** `#define ID_RENDER_RESETCAMERA 32778`
+- [L73–74](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L73-L74) **preproc_def** `#define ID_RENDER_RENDERDEBUG 32779`
+- [L74–75](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L74-L75) **preproc_def** `#define ID_RENDER_DEBUG 32780`
+- [L75–76](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L75-L76) **preproc_def** `#define ID_ITEMLEVEL_DISABLE 32781`
+- [L76–77](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L76-L77) **preproc_def** `#define ID_ITEMLEVEL_LEVEL1 32782`
+- [L77–78](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L77-L78) **preproc_def** `#define ID_ITEMLEVEL_LEVEL2 32783`
+- [L78–79](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L78-L79) **preproc_def** `#define ID_ITEMLEVEL_OFF 32784`
+- [L79–80](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L79-L80) **preproc_def** `#define ID_ITEMLEVEL_01 32785`
+- [L80–81](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L80-L81) **preproc_def** `#define ID_ITEMLEVEL_02 32786`
+- [L81–82](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L81-L82) **preproc_def** `#define ID_ITEMLEVEL_03 32787`
+- [L82–83](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L82-L83) **preproc_def** `#define ID_ITEMLEVEL_04 32788`
+- [L83–84](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L83-L84) **preproc_def** `#define ID_ITEMLEVEL_05 32789`
+- [L84–85](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L84-L85) **preproc_def** `#define ID_ITEMLEVEL_06 32790`
+- [L85–86](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L85-L86) **preproc_def** `#define ID_ITEMLEVEL_07 32791`
+- [L86–87](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L86-L87) **preproc_def** `#define ID_ITEMLEVEL_08 32792`
+- [L87–88](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L87-L88) **preproc_def** `#define ID_ITEMLEVEL_09 32793`
+- [L88–89](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L88-L89) **preproc_def** `#define ID_ITEMLEVEL_10 32794`
+- [L89–90](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L89-L90) **preproc_def** `#define ID_ITEMLEVEL_11 32795`
+- [L90–91](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L90-L91) **preproc_def** `#define ID_SETTING_ATTACKPOS 32796`
+- [L91–92](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L91-L92) **preproc_def** `#define ID_SETTING_LOOPPLAY 32797`
+- [L92–93](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L92-L93) **preproc_def** `#define ID_Menu 32798`
+- [L93–94](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L93-L94) **preproc_def** `#define ID_Menu32799 32799`
+- [L94–95](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L94-L95) **preproc_def** `#define ID_RENDER_VCFFRONT 32800`
+- [L95–96](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L95-L96) **preproc_def** `#define ID_RENDER_VCFBACK 32801`
+- [L101–102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L101-L102) **preproc_def** `#define _APS_NEXT_RESOURCE_VALUE 310`
+- [L102–103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L102-L103) **preproc_def** `#define _APS_NEXT_COMMAND_VALUE 32802`
+- [L103–104](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L103-L104) **preproc_def** `#define _APS_NEXT_CONTROL_VALUE 1028`
+- [L104–105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L104-L105) **preproc_def** `#define _APS_NEXT_SYMED_VALUE 310`
+
+## Conditional compilation and directives
+- [L5](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L5) `#define IDD_ABOUTBOX 100`
+- [L6](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L6) `#define IDP_OLE_INIT_FAILED 100`
+- [L7](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L7) `#define IDR_MAINFRAME 128`
+- [L8](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L8) `#define IDR_GameViewerTYPE 130`
+- [L9](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L9) `#define IDD_DLG_MAIN 310`
+- [L10](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L10) `#define IDD_PAGE_CHF 311`
+- [L11](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L11) `#define IDD_PAGE_EGP 312`
+- [L12](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L12) `#define IDD_PAGE_ABF 313`
+- [L13](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L13) `#define IDD_PAGE_ABL 314`
+- [L14](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L14) `#define IDD_PAGE_PIE 315`
+- [L15](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L15) `#define IDD_PAGE_VCF 316`
+- [L16](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L16) `#define IDC_STATIC_TOOL 1000`
+- [L17](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L17) `#define IDC_BUTTON_CHF_LOAD 1000`
+- [L18](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L18) `#define IDC_EDIT_FILENAME 1001`
+- [L19](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L19) `#define IDC_BUTTON_CHF_LOAD_M 1002`
+- [L20](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L20) `#define IDC_EDIT_FILENAME2 1002`
+- [L21](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L21) `#define IDC_EDIT_MASKPIECE 1002`
+- [L22](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L22) `#define IDC_BUTTON_CHF_LOAD_W 1003`
+- [L23](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L23) `#define IDC_BUTTON_CHF_RELOAD 1004`
+- [L24](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L24) `#define IDC_BUTTON_PIECE_CPS 1005`
+- [L25](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L25) `#define IDC_BUTTON_PIECE_RESET 1006`
+- [L26](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L26) `#define IDC_LIST_EFFECTS 1006`
+- [L27](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L27) `#define IDC_BUTTON_PIECE_CPS2 1007`
+- [L28](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L28) `#define IDC_BUTTON_PIECE_EFFSKIN 1007`
+- [L29](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L29) `#define IDC_BUTTON_EGP_LOAD 1007`
+- [L30](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L30) `#define IDC_BUTTON_EGP_RELOAD 1008`
+- [L31](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L31) `#define IDC_BUTTON_ABF 1008`
+- [L32](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L32) `#define IDC_BUTTON_PIECE_EFFSKIN3 1008`
+- [L33](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L33) `#define IDC_BUTTON_PIECE_EFFSKIN_ABF 1008`
+- [L34](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L34) `#define IDC_BUTTON_EGP_PLAY 1009`
+- [L35](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L35) `#define IDC_BUTTON_PIECE_EFFSKIN_ABL 1009`
+- [L36](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L36) `#define IDC_BUTTON_PIECE_VCF 1009`
+- [L37](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L37) `#define IDC_CHECK_FLAG_PLAY 1010`
+- [L38](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L38) `#define IDC_CHECK_FLAG_DONE 1011`
+- [L39](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L39) `#define IDC_CHECK_FLAG_END 1012`
+- [L40](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L40) `#define IDC_CHECK_FLAG_RENDPASS 1013`
+- [L41](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L41) `#define IDC_CHECK_FLAG_NONE 1014`
+- [L42](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L42) `#define IDC_CHECK_FLAG_TARGETPOS 1015`
+- [L43](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L43) `#define IDC_LIST_ANIM 1016`
+- [L44](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L44) `#define IDC_CHECK_FLAG_TARGETID 1016`
+- [L45](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L45) `#define IDC_LIST_PIECE 1017`
+- [L46](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L46) `#define IDC_CHECK_FLAG_MOVE 1017`
+- [L47](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L47) `#define IDC_CHECK_FLAG_AVERAGE 1018`
+- [L48](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L48) `#define IDC_CHECK_FLAG_SLOWFAST 1019`
+- [L49](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L49) `#define IDC_CHECK_FLAG_FASTSLOW 1020`
+- [L50](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L50) `#define IDC_CHECK12 1021`
+- [L51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L51) `#define IDC_CHECK_FLAG_ACCELERATE 1021`
+- [L52](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L52) `#define IDC_CHECK_FLAG_TARGETLINE 1022`
+- [L53](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L53) `#define IDC_CHECK_FLAG_NEVERDIE 1023`
+- [L54](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L54) `#define IDC_BUTTON_ANIM_PLAY 1024`
+- [L55](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L55) `#define IDC_CHECK_FLAG_EVENT 1024`
+- [L56](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L56) `#define IDC_CHECK_FLAG_AUTOAABBBOX 1025`
+- [L57](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L57) `#define IDC_BUTTON_EGP_LOAD2 1026`
+- [L58](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L58) `#define IDC_BUTTON_EGP_SAVE 1026`
+- [L59](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L59) `#define IDC_BUTTON_ABF_LOAD 1026`
+- [L60](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L60) `#define IDC_BUTTON_PIECE_EFFSKIN_CHF 1027`
+- [L61](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L61) `#define IDC_BUTTON_PIE_LOAD 1027`
+- [L62](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L62) `#define IDC_BUTTON_PIE_SAVE 1028`
+- [L63](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L63) `#define IDC_BUTTON_VCF_LOAD 1030`
+- [L64](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L64) `#define IDC_BUTTON_PIECE_EFFSKIN_NEW_VCF 1031`
+- [L65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L65) `#define ID_VIEW_EDITORTOOLBAR 32771`
+- [L66](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L66) `#define ID_RENDER_RENDERPLANE 32772`
+- [L67](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L67) `#define ID_RENDER_RENDERAABB 32773`
+- [L68](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L68) `#define ID_RENDER_RENDERSKELETON 32774`
+- [L69](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L69) `#define ID_RENDER_PLANE 32775`
+- [L70](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L70) `#define ID_RENDER_AABB 32776`
+- [L71](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L71) `#define ID_RENDER_SKELETON 32777`
+- [L72](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L72) `#define ID_RENDER_RESETCAMERA 32778`
+- [L73](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L73) `#define ID_RENDER_RENDERDEBUG 32779`
+- [L74](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L74) `#define ID_RENDER_DEBUG 32780`
+- [L75](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L75) `#define ID_ITEMLEVEL_DISABLE 32781`
+- [L76](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L76) `#define ID_ITEMLEVEL_LEVEL1 32782`
+- [L77](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L77) `#define ID_ITEMLEVEL_LEVEL2 32783`
+- [L78](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L78) `#define ID_ITEMLEVEL_OFF 32784`
+- [L79](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L79) `#define ID_ITEMLEVEL_01 32785`
+- [L80](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L80) `#define ID_ITEMLEVEL_02 32786`
+- [L81](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L81) `#define ID_ITEMLEVEL_03 32787`
+- [L82](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L82) `#define ID_ITEMLEVEL_04 32788`
+- [L83](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L83) `#define ID_ITEMLEVEL_05 32789`
+- [L84](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L84) `#define ID_ITEMLEVEL_06 32790`
+- [L85](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L85) `#define ID_ITEMLEVEL_07 32791`
+- [L86](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L86) `#define ID_ITEMLEVEL_08 32792`
+- [L87](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L87) `#define ID_ITEMLEVEL_09 32793`
+- [L88](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L88) `#define ID_ITEMLEVEL_10 32794`
+- [L89](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L89) `#define ID_ITEMLEVEL_11 32795`
+- [L90](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L90) `#define ID_SETTING_ATTACKPOS 32796`
+- [L91](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L91) `#define ID_SETTING_LOOPPLAY 32797`
+- [L92](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L92) `#define ID_Menu 32798`
+- [L93](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L93) `#define ID_Menu32799 32799`
+- [L94](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L94) `#define ID_RENDER_VCFFRONT 32800`
+- [L95](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L95) `#define ID_RENDER_VCFBACK 32801`
+- [L99](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L99) `#ifdef APSTUDIO_INVOKED`
+- [L100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L100) `#ifndef APSTUDIO_READONLY_SYMBOLS`
+- [L101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L101) `#define _APS_NEXT_RESOURCE_VALUE 310`
+- [L102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L102) `#define _APS_NEXT_COMMAND_VALUE 32802`
+- [L103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L103) `#define _APS_NEXT_CONTROL_VALUE 1028`
+- [L104](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L104) `#define _APS_NEXT_SYMED_VALUE 310`
+- [L105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L105) `#endif`
+- [L106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/resource.h#L106) `#endif`

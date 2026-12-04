@@ -1,0 +1,956 @@
+# RanSource/Tik/DXInclude/dinput.h — part 5
+
+[Back to file index](dinput.h.md)
+
+- [L1774](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1774) `#define IDirectInputDevice7_GetProperty(p,a,b) (p)->GetProperty(a,b)`
+- [L1775](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1775) `#define IDirectInputDevice7_SetProperty(p,a,b) (p)->SetProperty(a,b)`
+- [L1776](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1776) `#define IDirectInputDevice7_Acquire(p) (p)->Acquire()`
+- [L1777](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1777) `#define IDirectInputDevice7_Unacquire(p) (p)->Unacquire()`
+- [L1778](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1778) `#define IDirectInputDevice7_GetDeviceState(p,a,b) (p)->GetDeviceState(a,b)`
+- [L1779](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1779) `#define IDirectInputDevice7_GetDeviceData(p,a,b,c,d) (p)->GetDeviceData(a,b,c,d)`
+- [L1780](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1780) `#define IDirectInputDevice7_SetDataFormat(p,a) (p)->SetDataFormat(a)`
+- [L1781](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1781) `#define IDirectInputDevice7_SetEventNotification(p,a) (p)->SetEventNotification(a)`
+- [L1782](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1782) `#define IDirectInputDevice7_SetCooperativeLevel(p,a,b) (p)->SetCooperativeLevel(a,b)`
+- [L1783](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1783) `#define IDirectInputDevice7_GetObjectInfo(p,a,b,c) (p)->GetObjectInfo(a,b,c)`
+- [L1784](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1784) `#define IDirectInputDevice7_GetDeviceInfo(p,a) (p)->GetDeviceInfo(a)`
+- [L1785](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1785) `#define IDirectInputDevice7_RunControlPanel(p,a,b) (p)->RunControlPanel(a,b)`
+- [L1786](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1786) `#define IDirectInputDevice7_Initialize(p,a,b,c) (p)->Initialize(a,b,c)`
+- [L1787](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1787) `#define IDirectInputDevice7_CreateEffect(p,a,b,c,d) (p)->CreateEffect(a,b,c,d)`
+- [L1788](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1788) `#define IDirectInputDevice7_EnumEffects(p,a,b,c) (p)->EnumEffects(a,b,c)`
+- [L1789](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1789) `#define IDirectInputDevice7_GetEffectInfo(p,a,b) (p)->GetEffectInfo(a,b)`
+- [L1790](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1790) `#define IDirectInputDevice7_GetForceFeedbackState(p,a) (p)->GetForceFeedbackState(a)`
+- [L1791](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1791) `#define IDirectInputDevice7_SendForceFeedbackCommand(p,a) (p)->SendForceFeedbackCommand(a)`
+- [L1792](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1792) `#define IDirectInputDevice7_EnumCreatedEffectObjects(p,a,b,c) (p)->EnumCreatedEffectObjects(a,b,c)`
+- [L1793](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1793) `#define IDirectInputDevice7_Escape(p,a) (p)->Escape(a)`
+- [L1794](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1794) `#define IDirectInputDevice7_Poll(p) (p)->Poll()`
+- [L1795](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1795) `#define IDirectInputDevice7_SendDeviceData(p,a,b,c,d) (p)->SendDeviceData(a,b,c,d)`
+- [L1796](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1796) `#define IDirectInputDevice7_EnumEffectsInFile(p,a,b,c,d) (p)->EnumEffectsInFile(a,b,c,d)`
+- [L1797](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1797) `#define IDirectInputDevice7_WriteEffectToFile(p,a,b,c,d) (p)->WriteEffectToFile(a,b,c,d)`
+- [L1798](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1798) `#endif`
+- [L1800](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1800) `#endif`
+- [L1802](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1802) `#endif`
+- [L1804](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1804) `#if(DIRECTINPUT_VERSION >= 0x0800)`
+- [L1806](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1806) `#ifndef DIJ_RINGZERO`
+- [L1808](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1808) `#undef INTERFACE`
+- [L1809](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1809) `#define INTERFACE IDirectInputDevice8W`
+- [L1852](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1852) `#undef INTERFACE`
+- [L1853](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1853) `#define INTERFACE IDirectInputDevice8A`
+- [L1896](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1896) `#ifdef UNICODE`
+- [L1897](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1897) `#define IID_IDirectInputDevice8 IID_IDirectInputDevice8W`
+- [L1898](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1898) `#define IDirectInputDevice8 IDirectInputDevice8W`
+- [L1899](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1899) `#define IDirectInputDevice8Vtbl IDirectInputDevice8WVtbl`
+- [L1900](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1900) `#else`
+- [L1901](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1901) `#define IID_IDirectInputDevice8 IID_IDirectInputDevice8A`
+- [L1902](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1902) `#define IDirectInputDevice8 IDirectInputDevice8A`
+- [L1903](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1903) `#define IDirectInputDevice8Vtbl IDirectInputDevice8AVtbl`
+- [L1904](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1904) `#endif`
+- [L1907](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1907) `#if !defined(__cplusplus) \|\| defined(CINTERFACE)`
+- [L1908](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1908) `#define IDirectInputDevice8_QueryInterface(p,a,b) (p)->lpVtbl->QueryInterface(p,a,b)`
+- [L1909](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1909) `#define IDirectInputDevice8_AddRef(p) (p)->lpVtbl->AddRef(p)`
+- [L1910](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1910) `#define IDirectInputDevice8_Release(p) (p)->lpVtbl->Release(p)`
+- [L1911](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1911) `#define IDirectInputDevice8_GetCapabilities(p,a) (p)->lpVtbl->GetCapabilities(p,a)`
+- [L1912](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1912) `#define IDirectInputDevice8_EnumObjects(p,a,b,c) (p)->lpVtbl->EnumObjects(p,a,b,c)`
+- [L1913](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1913) `#define IDirectInputDevice8_GetProperty(p,a,b) (p)->lpVtbl->GetProperty(p,a,b)`
+- [L1914](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1914) `#define IDirectInputDevice8_SetProperty(p,a,b) (p)->lpVtbl->SetProperty(p,a,b)`
+- [L1915](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1915) `#define IDirectInputDevice8_Acquire(p) (p)->lpVtbl->Acquire(p)`
+- [L1916](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1916) `#define IDirectInputDevice8_Unacquire(p) (p)->lpVtbl->Unacquire(p)`
+- [L1917](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1917) `#define IDirectInputDevice8_GetDeviceState(p,a,b) (p)->lpVtbl->GetDeviceState(p,a,b)`
+- [L1918](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1918) `#define IDirectInputDevice8_GetDeviceData(p,a,b,c,d) (p)->lpVtbl->GetDeviceData(p,a,b,c,d)`
+- [L1919](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1919) `#define IDirectInputDevice8_SetDataFormat(p,a) (p)->lpVtbl->SetDataFormat(p,a)`
+- [L1920](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1920) `#define IDirectInputDevice8_SetEventNotification(p,a) (p)->lpVtbl->SetEventNotification(p,a)`
+- [L1921](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1921) `#define IDirectInputDevice8_SetCooperativeLevel(p,a,b) (p)->lpVtbl->SetCooperativeLevel(p,a,b)`
+- [L1922](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1922) `#define IDirectInputDevice8_GetObjectInfo(p,a,b,c) (p)->lpVtbl->GetObjectInfo(p,a,b,c)`
+- [L1923](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1923) `#define IDirectInputDevice8_GetDeviceInfo(p,a) (p)->lpVtbl->GetDeviceInfo(p,a)`
+- [L1924](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1924) `#define IDirectInputDevice8_RunControlPanel(p,a,b) (p)->lpVtbl->RunControlPanel(p,a,b)`
+- [L1925](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1925) `#define IDirectInputDevice8_Initialize(p,a,b,c) (p)->lpVtbl->Initialize(p,a,b,c)`
+- [L1926](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1926) `#define IDirectInputDevice8_CreateEffect(p,a,b,c,d) (p)->lpVtbl->CreateEffect(p,a,b,c,d)`
+- [L1927](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1927) `#define IDirectInputDevice8_EnumEffects(p,a,b,c) (p)->lpVtbl->EnumEffects(p,a,b,c)`
+- [L1928](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1928) `#define IDirectInputDevice8_GetEffectInfo(p,a,b) (p)->lpVtbl->GetEffectInfo(p,a,b)`
+- [L1929](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1929) `#define IDirectInputDevice8_GetForceFeedbackState(p,a) (p)->lpVtbl->GetForceFeedbackState(p,a)`
+- [L1930](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1930) `#define IDirectInputDevice8_SendForceFeedbackCommand(p,a) (p)->lpVtbl->SendForceFeedbackCommand(p,a)`
+- [L1931](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1931) `#define IDirectInputDevice8_EnumCreatedEffectObjects(p,a,b,c) (p)->lpVtbl->EnumCreatedEffectObjects(p,a,b,c)`
+- [L1932](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1932) `#define IDirectInputDevice8_Escape(p,a) (p)->lpVtbl->Escape(p,a)`
+- [L1933](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1933) `#define IDirectInputDevice8_Poll(p) (p)->lpVtbl->Poll(p)`
+- [L1934](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1934) `#define IDirectInputDevice8_SendDeviceData(p,a,b,c,d) (p)->lpVtbl->SendDeviceData(p,a,b,c,d)`
+- [L1935](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1935) `#define IDirectInputDevice8_EnumEffectsInFile(p,a,b,c,d) (p)->lpVtbl->EnumEffectsInFile(p,a,b,c,d)`
+- [L1936](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1936) `#define IDirectInputDevice8_WriteEffectToFile(p,a,b,c,d) (p)->lpVtbl->WriteEffectToFile(p,a,b,c,d)`
+- [L1937](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1937) `#define IDirectInputDevice8_BuildActionMap(p,a,b,c) (p)->lpVtbl->BuildActionMap(p,a,b,c)`
+- [L1938](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1938) `#define IDirectInputDevice8_SetActionMap(p,a,b,c) (p)->lpVtbl->SetActionMap(p,a,b,c)`
+- [L1939](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1939) `#define IDirectInputDevice8_GetImageInfo(p,a) (p)->lpVtbl->GetImageInfo(p,a)`
+- [L1940](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1940) `#else`
+- [L1941](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1941) `#define IDirectInputDevice8_QueryInterface(p,a,b) (p)->QueryInterface(a,b)`
+- [L1942](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1942) `#define IDirectInputDevice8_AddRef(p) (p)->AddRef()`
+- [L1943](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1943) `#define IDirectInputDevice8_Release(p) (p)->Release()`
+- [L1944](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1944) `#define IDirectInputDevice8_GetCapabilities(p,a) (p)->GetCapabilities(a)`
+- [L1945](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1945) `#define IDirectInputDevice8_EnumObjects(p,a,b,c) (p)->EnumObjects(a,b,c)`
+- [L1946](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1946) `#define IDirectInputDevice8_GetProperty(p,a,b) (p)->GetProperty(a,b)`
+- [L1947](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1947) `#define IDirectInputDevice8_SetProperty(p,a,b) (p)->SetProperty(a,b)`
+- [L1948](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1948) `#define IDirectInputDevice8_Acquire(p) (p)->Acquire()`
+- [L1949](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1949) `#define IDirectInputDevice8_Unacquire(p) (p)->Unacquire()`
+- [L1950](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1950) `#define IDirectInputDevice8_GetDeviceState(p,a,b) (p)->GetDeviceState(a,b)`
+- [L1951](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1951) `#define IDirectInputDevice8_GetDeviceData(p,a,b,c,d) (p)->GetDeviceData(a,b,c,d)`
+- [L1952](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1952) `#define IDirectInputDevice8_SetDataFormat(p,a) (p)->SetDataFormat(a)`
+- [L1953](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1953) `#define IDirectInputDevice8_SetEventNotification(p,a) (p)->SetEventNotification(a)`
+- [L1954](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1954) `#define IDirectInputDevice8_SetCooperativeLevel(p,a,b) (p)->SetCooperativeLevel(a,b)`
+- [L1955](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1955) `#define IDirectInputDevice8_GetObjectInfo(p,a,b,c) (p)->GetObjectInfo(a,b,c)`
+- [L1956](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1956) `#define IDirectInputDevice8_GetDeviceInfo(p,a) (p)->GetDeviceInfo(a)`
+- [L1957](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1957) `#define IDirectInputDevice8_RunControlPanel(p,a,b) (p)->RunControlPanel(a,b)`
+- [L1958](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1958) `#define IDirectInputDevice8_Initialize(p,a,b,c) (p)->Initialize(a,b,c)`
+- [L1959](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1959) `#define IDirectInputDevice8_CreateEffect(p,a,b,c,d) (p)->CreateEffect(a,b,c,d)`
+- [L1960](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1960) `#define IDirectInputDevice8_EnumEffects(p,a,b,c) (p)->EnumEffects(a,b,c)`
+- [L1961](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1961) `#define IDirectInputDevice8_GetEffectInfo(p,a,b) (p)->GetEffectInfo(a,b)`
+- [L1962](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1962) `#define IDirectInputDevice8_GetForceFeedbackState(p,a) (p)->GetForceFeedbackState(a)`
+- [L1963](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1963) `#define IDirectInputDevice8_SendForceFeedbackCommand(p,a) (p)->SendForceFeedbackCommand(a)`
+- [L1964](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1964) `#define IDirectInputDevice8_EnumCreatedEffectObjects(p,a,b,c) (p)->EnumCreatedEffectObjects(a,b,c)`
+- [L1965](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1965) `#define IDirectInputDevice8_Escape(p,a) (p)->Escape(a)`
+- [L1966](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1966) `#define IDirectInputDevice8_Poll(p) (p)->Poll()`
+- [L1967](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1967) `#define IDirectInputDevice8_SendDeviceData(p,a,b,c,d) (p)->SendDeviceData(a,b,c,d)`
+- [L1968](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1968) `#define IDirectInputDevice8_EnumEffectsInFile(p,a,b,c,d) (p)->EnumEffectsInFile(a,b,c,d)`
+- [L1969](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1969) `#define IDirectInputDevice8_WriteEffectToFile(p,a,b,c,d) (p)->WriteEffectToFile(a,b,c,d)`
+- [L1970](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1970) `#define IDirectInputDevice8_BuildActionMap(p,a,b,c) (p)->BuildActionMap(a,b,c)`
+- [L1971](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1971) `#define IDirectInputDevice8_SetActionMap(p,a,b,c) (p)->SetActionMap(a,b,c)`
+- [L1972](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1972) `#define IDirectInputDevice8_GetImageInfo(p,a) (p)->GetImageInfo(a)`
+- [L1973](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1973) `#endif`
+- [L1975](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1975) `#endif`
+- [L1977](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1977) `#endif`
+- [L1985](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1985) `#ifndef DIJ_RINGZERO`
+- [L1994](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L1994) `#if DIRECTINPUT_VERSION >= 0x0700`
+- [L2001](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2001) `#endif`
+- [L2004](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2004) `#define DIMOFS_X FIELD_OFFSET(DIMOUSESTATE, lX)`
+- [L2005](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2005) `#define DIMOFS_Y FIELD_OFFSET(DIMOUSESTATE, lY)`
+- [L2006](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2006) `#define DIMOFS_Z FIELD_OFFSET(DIMOUSESTATE, lZ)`
+- [L2007](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2007) `#define DIMOFS_BUTTON0 (FIELD_OFFSET(DIMOUSESTATE, rgbButtons) + 0)`
+- [L2008](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2008) `#define DIMOFS_BUTTON1 (FIELD_OFFSET(DIMOUSESTATE, rgbButtons) + 1)`
+- [L2009](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2009) `#define DIMOFS_BUTTON2 (FIELD_OFFSET(DIMOUSESTATE, rgbButtons) + 2)`
+- [L2010](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2010) `#define DIMOFS_BUTTON3 (FIELD_OFFSET(DIMOUSESTATE, rgbButtons) + 3)`
+- [L2011](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2011) `#if (DIRECTINPUT_VERSION >= 0x0700)`
+- [L2012](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2012) `#define DIMOFS_BUTTON4 (FIELD_OFFSET(DIMOUSESTATE2, rgbButtons) + 4)`
+- [L2013](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2013) `#define DIMOFS_BUTTON5 (FIELD_OFFSET(DIMOUSESTATE2, rgbButtons) + 5)`
+- [L2014](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2014) `#define DIMOFS_BUTTON6 (FIELD_OFFSET(DIMOUSESTATE2, rgbButtons) + 6)`
+- [L2015](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2015) `#define DIMOFS_BUTTON7 (FIELD_OFFSET(DIMOUSESTATE2, rgbButtons) + 7)`
+- [L2016](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2016) `#endif`
+- [L2017](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2017) `#endif`
+- [L2025](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2025) `#ifndef DIJ_RINGZERO`
+- [L2032](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2032) `#define DIK_ESCAPE 0x01`
+- [L2033](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2033) `#define DIK_1 0x02`
+- [L2034](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2034) `#define DIK_2 0x03`
+- [L2035](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2035) `#define DIK_3 0x04`
+- [L2036](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2036) `#define DIK_4 0x05`
+- [L2037](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2037) `#define DIK_5 0x06`
+- [L2038](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2038) `#define DIK_6 0x07`
+- [L2039](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2039) `#define DIK_7 0x08`
+- [L2040](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2040) `#define DIK_8 0x09`
+- [L2041](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2041) `#define DIK_9 0x0A`
+- [L2042](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2042) `#define DIK_0 0x0B`
+- [L2043](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2043) `#define DIK_MINUS 0x0C`
+- [L2044](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2044) `#define DIK_EQUALS 0x0D`
+- [L2045](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2045) `#define DIK_BACK 0x0E`
+- [L2046](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2046) `#define DIK_TAB 0x0F`
+- [L2047](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2047) `#define DIK_Q 0x10`
+- [L2048](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2048) `#define DIK_W 0x11`
+- [L2049](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2049) `#define DIK_E 0x12`
+- [L2050](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2050) `#define DIK_R 0x13`
+- [L2051](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2051) `#define DIK_T 0x14`
+- [L2052](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2052) `#define DIK_Y 0x15`
+- [L2053](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2053) `#define DIK_U 0x16`
+- [L2054](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2054) `#define DIK_I 0x17`
+- [L2055](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2055) `#define DIK_O 0x18`
+- [L2056](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2056) `#define DIK_P 0x19`
+- [L2057](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2057) `#define DIK_LBRACKET 0x1A`
+- [L2058](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2058) `#define DIK_RBRACKET 0x1B`
+- [L2059](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2059) `#define DIK_RETURN 0x1C`
+- [L2060](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2060) `#define DIK_LCONTROL 0x1D`
+- [L2061](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2061) `#define DIK_A 0x1E`
+- [L2062](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2062) `#define DIK_S 0x1F`
+- [L2063](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2063) `#define DIK_D 0x20`
+- [L2064](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2064) `#define DIK_F 0x21`
+- [L2065](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2065) `#define DIK_G 0x22`
+- [L2066](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2066) `#define DIK_H 0x23`
+- [L2067](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2067) `#define DIK_J 0x24`
+- [L2068](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2068) `#define DIK_K 0x25`
+- [L2069](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2069) `#define DIK_L 0x26`
+- [L2070](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2070) `#define DIK_SEMICOLON 0x27`
+- [L2071](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2071) `#define DIK_APOSTROPHE 0x28`
+- [L2072](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2072) `#define DIK_GRAVE 0x29`
+- [L2073](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2073) `#define DIK_LSHIFT 0x2A`
+- [L2074](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2074) `#define DIK_BACKSLASH 0x2B`
+- [L2075](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2075) `#define DIK_Z 0x2C`
+- [L2076](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2076) `#define DIK_X 0x2D`
+- [L2077](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2077) `#define DIK_C 0x2E`
+- [L2078](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2078) `#define DIK_V 0x2F`
+- [L2079](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2079) `#define DIK_B 0x30`
+- [L2080](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2080) `#define DIK_N 0x31`
+- [L2081](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2081) `#define DIK_M 0x32`
+- [L2082](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2082) `#define DIK_COMMA 0x33`
+- [L2083](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2083) `#define DIK_PERIOD 0x34`
+- [L2084](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2084) `#define DIK_SLASH 0x35`
+- [L2085](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2085) `#define DIK_RSHIFT 0x36`
+- [L2086](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2086) `#define DIK_MULTIPLY 0x37`
+- [L2087](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2087) `#define DIK_LMENU 0x38`
+- [L2088](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2088) `#define DIK_SPACE 0x39`
+- [L2089](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2089) `#define DIK_CAPITAL 0x3A`
+- [L2090](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2090) `#define DIK_F1 0x3B`
+- [L2091](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2091) `#define DIK_F2 0x3C`
+- [L2092](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2092) `#define DIK_F3 0x3D`
+- [L2093](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2093) `#define DIK_F4 0x3E`
+- [L2094](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2094) `#define DIK_F5 0x3F`
+- [L2095](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2095) `#define DIK_F6 0x40`
+- [L2096](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2096) `#define DIK_F7 0x41`
+- [L2097](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2097) `#define DIK_F8 0x42`
+- [L2098](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2098) `#define DIK_F9 0x43`
+- [L2099](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2099) `#define DIK_F10 0x44`
+- [L2100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2100) `#define DIK_NUMLOCK 0x45`
+- [L2101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2101) `#define DIK_SCROLL 0x46`
+- [L2102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2102) `#define DIK_NUMPAD7 0x47`
+- [L2103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2103) `#define DIK_NUMPAD8 0x48`
+- [L2104](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2104) `#define DIK_NUMPAD9 0x49`
+- [L2105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2105) `#define DIK_SUBTRACT 0x4A`
+- [L2106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2106) `#define DIK_NUMPAD4 0x4B`
+- [L2107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2107) `#define DIK_NUMPAD5 0x4C`
+- [L2108](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2108) `#define DIK_NUMPAD6 0x4D`
+- [L2109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2109) `#define DIK_ADD 0x4E`
+- [L2110](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2110) `#define DIK_NUMPAD1 0x4F`
+- [L2111](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2111) `#define DIK_NUMPAD2 0x50`
+- [L2112](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2112) `#define DIK_NUMPAD3 0x51`
+- [L2113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2113) `#define DIK_NUMPAD0 0x52`
+- [L2114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2114) `#define DIK_DECIMAL 0x53`
+- [L2115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2115) `#define DIK_OEM_102 0x56`
+- [L2116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2116) `#define DIK_F11 0x57`
+- [L2117](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2117) `#define DIK_F12 0x58`
+- [L2118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2118) `#define DIK_F13 0x64`
+- [L2119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2119) `#define DIK_F14 0x65`
+- [L2120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2120) `#define DIK_F15 0x66`
+- [L2121](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2121) `#define DIK_KANA 0x70`
+- [L2122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2122) `#define DIK_ABNT_C1 0x73`
+- [L2123](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2123) `#define DIK_CONVERT 0x79`
+- [L2124](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2124) `#define DIK_NOCONVERT 0x7B`
+- [L2125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2125) `#define DIK_YEN 0x7D`
+- [L2126](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2126) `#define DIK_ABNT_C2 0x7E`
+- [L2127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2127) `#define DIK_NUMPADEQUALS 0x8D`
+- [L2128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2128) `#define DIK_PREVTRACK 0x90`
+- [L2129](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2129) `#define DIK_AT 0x91`
+- [L2130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2130) `#define DIK_COLON 0x92`
+- [L2131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2131) `#define DIK_UNDERLINE 0x93`
+- [L2132](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2132) `#define DIK_KANJI 0x94`
+- [L2133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2133) `#define DIK_STOP 0x95`
+- [L2134](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2134) `#define DIK_AX 0x96`
+- [L2135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2135) `#define DIK_UNLABELED 0x97`
+- [L2136](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2136) `#define DIK_NEXTTRACK 0x99`
+- [L2137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2137) `#define DIK_NUMPADENTER 0x9C`
+- [L2138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2138) `#define DIK_RCONTROL 0x9D`
+- [L2139](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2139) `#define DIK_MUTE 0xA0`
+- [L2140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2140) `#define DIK_CALCULATOR 0xA1`
+- [L2141](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2141) `#define DIK_PLAYPAUSE 0xA2`
+- [L2142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2142) `#define DIK_MEDIASTOP 0xA4`
+- [L2143](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2143) `#define DIK_VOLUMEDOWN 0xAE`
+- [L2144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2144) `#define DIK_VOLUMEUP 0xB0`
+- [L2145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2145) `#define DIK_WEBHOME 0xB2`
+- [L2146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2146) `#define DIK_NUMPADCOMMA 0xB3`
+- [L2147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2147) `#define DIK_DIVIDE 0xB5`
+- [L2148](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2148) `#define DIK_SYSRQ 0xB7`
+- [L2149](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2149) `#define DIK_RMENU 0xB8`
+- [L2150](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2150) `#define DIK_PAUSE 0xC5`
+- [L2151](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2151) `#define DIK_HOME 0xC7`
+- [L2152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2152) `#define DIK_UP 0xC8`
+- [L2153](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2153) `#define DIK_PRIOR 0xC9`
+- [L2154](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2154) `#define DIK_LEFT 0xCB`
+- [L2155](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2155) `#define DIK_RIGHT 0xCD`
+- [L2156](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2156) `#define DIK_END 0xCF`
+- [L2157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2157) `#define DIK_DOWN 0xD0`
+- [L2158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2158) `#define DIK_NEXT 0xD1`
+- [L2159](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2159) `#define DIK_INSERT 0xD2`
+- [L2160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2160) `#define DIK_DELETE 0xD3`
+- [L2161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2161) `#define DIK_LWIN 0xDB`
+- [L2162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2162) `#define DIK_RWIN 0xDC`
+- [L2163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2163) `#define DIK_APPS 0xDD`
+- [L2164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2164) `#define DIK_POWER 0xDE`
+- [L2165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2165) `#define DIK_SLEEP 0xDF`
+- [L2166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2166) `#define DIK_WAKE 0xE3`
+- [L2167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2167) `#define DIK_WEBSEARCH 0xE5`
+- [L2168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2168) `#define DIK_WEBFAVORITES 0xE6`
+- [L2169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2169) `#define DIK_WEBREFRESH 0xE7`
+- [L2170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2170) `#define DIK_WEBSTOP 0xE8`
+- [L2171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2171) `#define DIK_WEBFORWARD 0xE9`
+- [L2172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2172) `#define DIK_WEBBACK 0xEA`
+- [L2173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2173) `#define DIK_MYCOMPUTER 0xEB`
+- [L2174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2174) `#define DIK_MAIL 0xEC`
+- [L2175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2175) `#define DIK_MEDIASELECT 0xED`
+- [L2180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2180) `#define DIK_BACKSPACE DIK_BACK`
+- [L2181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2181) `#define DIK_NUMPADSTAR DIK_MULTIPLY`
+- [L2182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2182) `#define DIK_LALT DIK_LMENU`
+- [L2183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2183) `#define DIK_CAPSLOCK DIK_CAPITAL`
+- [L2184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2184) `#define DIK_NUMPADMINUS DIK_SUBTRACT`
+- [L2185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2185) `#define DIK_NUMPADPLUS DIK_ADD`
+- [L2186](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2186) `#define DIK_NUMPADPERIOD DIK_DECIMAL`
+- [L2187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2187) `#define DIK_NUMPADSLASH DIK_DIVIDE`
+- [L2188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2188) `#define DIK_RALT DIK_RMENU`
+- [L2189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2189) `#define DIK_UPARROW DIK_UP`
+- [L2190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2190) `#define DIK_PGUP DIK_PRIOR`
+- [L2191](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2191) `#define DIK_LEFTARROW DIK_LEFT`
+- [L2192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2192) `#define DIK_RIGHTARROW DIK_RIGHT`
+- [L2193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2193) `#define DIK_DOWNARROW DIK_DOWN`
+- [L2194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2194) `#define DIK_PGDN DIK_NEXT`
+- [L2199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2199) `#define DIK_CIRCUMFLEX DIK_PREVTRACK`
+- [L2201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2201) `#endif`
+- [L2209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2209) `#ifndef DIJ_RINGZERO`
+- [L2256](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2256) `#define DIJOFS_X FIELD_OFFSET(DIJOYSTATE, lX)`
+- [L2257](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2257) `#define DIJOFS_Y FIELD_OFFSET(DIJOYSTATE, lY)`
+- [L2258](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2258) `#define DIJOFS_Z FIELD_OFFSET(DIJOYSTATE, lZ)`
+- [L2259](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2259) `#define DIJOFS_RX FIELD_OFFSET(DIJOYSTATE, lRx)`
+- [L2260](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2260) `#define DIJOFS_RY FIELD_OFFSET(DIJOYSTATE, lRy)`
+- [L2261](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2261) `#define DIJOFS_RZ FIELD_OFFSET(DIJOYSTATE, lRz)`
+- [L2262](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2262) `#define DIJOFS_SLIDER(n) (FIELD_OFFSET(DIJOYSTATE, rglSlider) + \`
+- [L2264](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2264) `#define DIJOFS_POV(n) (FIELD_OFFSET(DIJOYSTATE, rgdwPOV) + \`
+- [L2266](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2266) `#define DIJOFS_BUTTON(n) (FIELD_OFFSET(DIJOYSTATE, rgbButtons) + (n))`
+- [L2267](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2267) `#define DIJOFS_BUTTON0 DIJOFS_BUTTON(0)`
+- [L2268](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2268) `#define DIJOFS_BUTTON1 DIJOFS_BUTTON(1)`
+- [L2269](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2269) `#define DIJOFS_BUTTON2 DIJOFS_BUTTON(2)`
+- [L2270](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2270) `#define DIJOFS_BUTTON3 DIJOFS_BUTTON(3)`
+- [L2271](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2271) `#define DIJOFS_BUTTON4 DIJOFS_BUTTON(4)`
+- [L2272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2272) `#define DIJOFS_BUTTON5 DIJOFS_BUTTON(5)`
+- [L2273](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2273) `#define DIJOFS_BUTTON6 DIJOFS_BUTTON(6)`
+- [L2274](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2274) `#define DIJOFS_BUTTON7 DIJOFS_BUTTON(7)`
+- [L2275](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2275) `#define DIJOFS_BUTTON8 DIJOFS_BUTTON(8)`
+- [L2276](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2276) `#define DIJOFS_BUTTON9 DIJOFS_BUTTON(9)`
+- [L2277](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2277) `#define DIJOFS_BUTTON10 DIJOFS_BUTTON(10)`
+- [L2278](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2278) `#define DIJOFS_BUTTON11 DIJOFS_BUTTON(11)`
+- [L2279](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2279) `#define DIJOFS_BUTTON12 DIJOFS_BUTTON(12)`
+- [L2280](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2280) `#define DIJOFS_BUTTON13 DIJOFS_BUTTON(13)`
+- [L2281](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2281) `#define DIJOFS_BUTTON14 DIJOFS_BUTTON(14)`
+- [L2282](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2282) `#define DIJOFS_BUTTON15 DIJOFS_BUTTON(15)`
+- [L2283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2283) `#define DIJOFS_BUTTON16 DIJOFS_BUTTON(16)`
+- [L2284](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2284) `#define DIJOFS_BUTTON17 DIJOFS_BUTTON(17)`
+- [L2285](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2285) `#define DIJOFS_BUTTON18 DIJOFS_BUTTON(18)`
+- [L2286](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2286) `#define DIJOFS_BUTTON19 DIJOFS_BUTTON(19)`
+- [L2287](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2287) `#define DIJOFS_BUTTON20 DIJOFS_BUTTON(20)`
+- [L2288](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2288) `#define DIJOFS_BUTTON21 DIJOFS_BUTTON(21)`
+- [L2289](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2289) `#define DIJOFS_BUTTON22 DIJOFS_BUTTON(22)`
+- [L2290](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2290) `#define DIJOFS_BUTTON23 DIJOFS_BUTTON(23)`
+- [L2291](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2291) `#define DIJOFS_BUTTON24 DIJOFS_BUTTON(24)`
+- [L2292](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2292) `#define DIJOFS_BUTTON25 DIJOFS_BUTTON(25)`
+- [L2293](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2293) `#define DIJOFS_BUTTON26 DIJOFS_BUTTON(26)`
+- [L2294](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2294) `#define DIJOFS_BUTTON27 DIJOFS_BUTTON(27)`
+- [L2295](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2295) `#define DIJOFS_BUTTON28 DIJOFS_BUTTON(28)`
+- [L2296](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2296) `#define DIJOFS_BUTTON29 DIJOFS_BUTTON(29)`
+- [L2297](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2297) `#define DIJOFS_BUTTON30 DIJOFS_BUTTON(30)`
+- [L2298](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2298) `#define DIJOFS_BUTTON31 DIJOFS_BUTTON(31)`
+- [L2301](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2301) `#endif`
+- [L2309](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2309) `#ifndef DIJ_RINGZERO`
+- [L2311](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2311) `#define DIENUM_STOP 0`
+- [L2312](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2312) `#define DIENUM_CONTINUE 1`
+- [L2316](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2316) `#ifdef UNICODE`
+- [L2317](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2317) `#define LPDIENUMDEVICESCALLBACK LPDIENUMDEVICESCALLBACKW`
+- [L2318](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2318) `#else`
+- [L2319](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2319) `#define LPDIENUMDEVICESCALLBACK LPDIENUMDEVICESCALLBACKA`
+- [L2320](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2320) `#endif`
+- [L2323](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2323) `#define DIEDFL_ALLDEVICES 0x00000000`
+- [L2324](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2324) `#define DIEDFL_ATTACHEDONLY 0x00000001`
+- [L2325](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2325) `#if(DIRECTINPUT_VERSION >= 0x0500)`
+- [L2326](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2326) `#define DIEDFL_FORCEFEEDBACK 0x00000100`
+- [L2327](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2327) `#endif`
+- [L2328](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2328) `#if(DIRECTINPUT_VERSION >= 0x050a)`
+- [L2329](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2329) `#define DIEDFL_INCLUDEALIASES 0x00010000`
+- [L2330](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2330) `#define DIEDFL_INCLUDEPHANTOMS 0x00020000`
+- [L2331](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2331) `#endif`
+- [L2332](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2332) `#if(DIRECTINPUT_VERSION >= 0x0800)`
+- [L2333](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2333) `#define DIEDFL_INCLUDEHIDDEN 0x00040000`
+- [L2334](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2334) `#endif`
+- [L2337](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2337) `#if(DIRECTINPUT_VERSION >= 0x0800)`
+- [L2340](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2340) `#ifdef UNICODE`
+- [L2341](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2341) `#define LPDIENUMDEVICESBYSEMANTICSCB LPDIENUMDEVICESBYSEMANTICSCBW`
+- [L2342](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2342) `#else`
+- [L2343](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2343) `#define LPDIENUMDEVICESBYSEMANTICSCB LPDIENUMDEVICESBYSEMANTICSCBA`
+- [L2344](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2344) `#endif`
+- [L2345](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2345) `#endif`
+- [L2347](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2347) `#if(DIRECTINPUT_VERSION >= 0x0800)`
+- [L2348](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2348) `#define DIEDBS_MAPPEDPRI1 0x00000001`
+- [L2349](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2349) `#define DIEDBS_MAPPEDPRI2 0x00000002`
+- [L2350](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2350) `#define DIEDBS_RECENTDEVICE 0x00000010`
+- [L2351](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2351) `#define DIEDBS_NEWDEVICE 0x00000020`
+- [L2352](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2352) `#endif`
+- [L2354](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2354) `#if(DIRECTINPUT_VERSION >= 0x0800)`
+- [L2355](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2355) `#define DIEDBSFL_ATTACHEDONLY 0x00000000`
+- [L2356](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2356) `#define DIEDBSFL_THISUSER 0x00000010`
+- [L2357](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2357) `#define DIEDBSFL_FORCEFEEDBACK DIEDFL_FORCEFEEDBACK`
+- [L2358](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2358) `#define DIEDBSFL_AVAILABLEDEVICES 0x00001000`
+- [L2359](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2359) `#define DIEDBSFL_MULTIMICEKEYBOARDS 0x00002000`
+- [L2360](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2360) `#define DIEDBSFL_NONGAMINGDEVICES 0x00004000`
+- [L2361](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2361) `#define DIEDBSFL_VALID 0x00007110`
+- [L2362](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2362) `#endif`
+- [L2364](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2364) `#undef INTERFACE`
+- [L2365](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2365) `#define INTERFACE IDirectInputW`
+- [L2384](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2384) `#undef INTERFACE`
+- [L2385](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2385) `#define INTERFACE IDirectInputA`
+- [L2404](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2404) `#ifdef UNICODE`
+- [L2405](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2405) `#define IID_IDirectInput IID_IDirectInputW`
+- [L2406](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2406) `#define IDirectInput IDirectInputW`
+- [L2407](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2407) `#define IDirectInputVtbl IDirectInputWVtbl`
+- [L2408](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2408) `#else`
+- [L2409](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2409) `#define IID_IDirectInput IID_IDirectInputA`
+- [L2410](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2410) `#define IDirectInput IDirectInputA`
+- [L2411](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2411) `#define IDirectInputVtbl IDirectInputAVtbl`
+- [L2412](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2412) `#endif`
+- [L2415](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2415) `#if !defined(__cplusplus) \|\| defined(CINTERFACE)`
+- [L2416](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2416) `#define IDirectInput_QueryInterface(p,a,b) (p)->lpVtbl->QueryInterface(p,a,b)`
+- [L2417](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2417) `#define IDirectInput_AddRef(p) (p)->lpVtbl->AddRef(p)`
+- [L2418](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2418) `#define IDirectInput_Release(p) (p)->lpVtbl->Release(p)`
+- [L2419](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2419) `#define IDirectInput_CreateDevice(p,a,b,c) (p)->lpVtbl->CreateDevice(p,a,b,c)`
+- [L2420](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2420) `#define IDirectInput_EnumDevices(p,a,b,c,d) (p)->lpVtbl->EnumDevices(p,a,b,c,d)`
+- [L2421](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2421) `#define IDirectInput_GetDeviceStatus(p,a) (p)->lpVtbl->GetDeviceStatus(p,a)`
+- [L2422](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2422) `#define IDirectInput_RunControlPanel(p,a,b) (p)->lpVtbl->RunControlPanel(p,a,b)`
+- [L2423](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2423) `#define IDirectInput_Initialize(p,a,b) (p)->lpVtbl->Initialize(p,a,b)`
+- [L2424](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2424) `#else`
+- [L2425](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2425) `#define IDirectInput_QueryInterface(p,a,b) (p)->QueryInterface(a,b)`
+- [L2426](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2426) `#define IDirectInput_AddRef(p) (p)->AddRef()`
+- [L2427](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2427) `#define IDirectInput_Release(p) (p)->Release()`
+- [L2428](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2428) `#define IDirectInput_CreateDevice(p,a,b,c) (p)->CreateDevice(a,b,c)`
+- [L2429](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2429) `#define IDirectInput_EnumDevices(p,a,b,c,d) (p)->EnumDevices(a,b,c,d)`
+- [L2430](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2430) `#define IDirectInput_GetDeviceStatus(p,a) (p)->GetDeviceStatus(a)`
+- [L2431](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2431) `#define IDirectInput_RunControlPanel(p,a,b) (p)->RunControlPanel(a,b)`
+- [L2432](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2432) `#define IDirectInput_Initialize(p,a,b) (p)->Initialize(a,b)`
+- [L2433](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2433) `#endif`
+- [L2435](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2435) `#undef INTERFACE`
+- [L2436](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2436) `#define INTERFACE IDirectInput2W`
+- [L2458](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2458) `#undef INTERFACE`
+- [L2459](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2459) `#define INTERFACE IDirectInput2A`
+- [L2481](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2481) `#ifdef UNICODE`
+- [L2482](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2482) `#define IID_IDirectInput2 IID_IDirectInput2W`
+- [L2483](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2483) `#define IDirectInput2 IDirectInput2W`
+- [L2484](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2484) `#define IDirectInput2Vtbl IDirectInput2WVtbl`
+- [L2485](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2485) `#else`
+- [L2486](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2486) `#define IID_IDirectInput2 IID_IDirectInput2A`
+- [L2487](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2487) `#define IDirectInput2 IDirectInput2A`
+- [L2488](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2488) `#define IDirectInput2Vtbl IDirectInput2AVtbl`
+- [L2489](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2489) `#endif`
+- [L2492](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2492) `#if !defined(__cplusplus) \|\| defined(CINTERFACE)`
+- [L2493](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2493) `#define IDirectInput2_QueryInterface(p,a,b) (p)->lpVtbl->QueryInterface(p,a,b)`
+- [L2494](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2494) `#define IDirectInput2_AddRef(p) (p)->lpVtbl->AddRef(p)`
+- [L2495](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2495) `#define IDirectInput2_Release(p) (p)->lpVtbl->Release(p)`
+- [L2496](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2496) `#define IDirectInput2_CreateDevice(p,a,b,c) (p)->lpVtbl->CreateDevice(p,a,b,c)`
+- [L2497](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2497) `#define IDirectInput2_EnumDevices(p,a,b,c,d) (p)->lpVtbl->EnumDevices(p,a,b,c,d)`
+- [L2498](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2498) `#define IDirectInput2_GetDeviceStatus(p,a) (p)->lpVtbl->GetDeviceStatus(p,a)`
+- [L2499](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2499) `#define IDirectInput2_RunControlPanel(p,a,b) (p)->lpVtbl->RunControlPanel(p,a,b)`
+- [L2500](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2500) `#define IDirectInput2_Initialize(p,a,b) (p)->lpVtbl->Initialize(p,a,b)`
+- [L2501](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2501) `#define IDirectInput2_FindDevice(p,a,b,c) (p)->lpVtbl->FindDevice(p,a,b,c)`
+- [L2502](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2502) `#else`
+- [L2503](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2503) `#define IDirectInput2_QueryInterface(p,a,b) (p)->QueryInterface(a,b)`
+- [L2504](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2504) `#define IDirectInput2_AddRef(p) (p)->AddRef()`
+- [L2505](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2505) `#define IDirectInput2_Release(p) (p)->Release()`
+- [L2506](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2506) `#define IDirectInput2_CreateDevice(p,a,b,c) (p)->CreateDevice(a,b,c)`
+- [L2507](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2507) `#define IDirectInput2_EnumDevices(p,a,b,c,d) (p)->EnumDevices(a,b,c,d)`
+- [L2508](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2508) `#define IDirectInput2_GetDeviceStatus(p,a) (p)->GetDeviceStatus(a)`
+- [L2509](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2509) `#define IDirectInput2_RunControlPanel(p,a,b) (p)->RunControlPanel(a,b)`
+- [L2510](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2510) `#define IDirectInput2_Initialize(p,a,b) (p)->Initialize(a,b)`
+- [L2511](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2511) `#define IDirectInput2_FindDevice(p,a,b,c) (p)->FindDevice(a,b,c)`
+- [L2512](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2512) `#endif`
+- [L2515](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2515) `#undef INTERFACE`
+- [L2516](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2516) `#define INTERFACE IDirectInput7W`
+- [L2539](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2539) `#undef INTERFACE`
+- [L2540](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2540) `#define INTERFACE IDirectInput7A`
+- [L2563](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2563) `#ifdef UNICODE`
+- [L2564](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2564) `#define IID_IDirectInput7 IID_IDirectInput7W`
+- [L2565](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2565) `#define IDirectInput7 IDirectInput7W`
+- [L2566](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2566) `#define IDirectInput7Vtbl IDirectInput7WVtbl`
+- [L2567](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2567) `#else`
+- [L2568](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2568) `#define IID_IDirectInput7 IID_IDirectInput7A`
+- [L2569](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2569) `#define IDirectInput7 IDirectInput7A`
+- [L2570](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2570) `#define IDirectInput7Vtbl IDirectInput7AVtbl`
+- [L2571](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2571) `#endif`
+- [L2574](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2574) `#if !defined(__cplusplus) \|\| defined(CINTERFACE)`
+- [L2575](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2575) `#define IDirectInput7_QueryInterface(p,a,b) (p)->lpVtbl->QueryInterface(p,a,b)`
+- [L2576](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2576) `#define IDirectInput7_AddRef(p) (p)->lpVtbl->AddRef(p)`
+- [L2577](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2577) `#define IDirectInput7_Release(p) (p)->lpVtbl->Release(p)`
+- [L2578](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2578) `#define IDirectInput7_CreateDevice(p,a,b,c) (p)->lpVtbl->CreateDevice(p,a,b,c)`
+- [L2579](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2579) `#define IDirectInput7_EnumDevices(p,a,b,c,d) (p)->lpVtbl->EnumDevices(p,a,b,c,d)`
+- [L2580](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2580) `#define IDirectInput7_GetDeviceStatus(p,a) (p)->lpVtbl->GetDeviceStatus(p,a)`
+- [L2581](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2581) `#define IDirectInput7_RunControlPanel(p,a,b) (p)->lpVtbl->RunControlPanel(p,a,b)`
+- [L2582](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2582) `#define IDirectInput7_Initialize(p,a,b) (p)->lpVtbl->Initialize(p,a,b)`
+- [L2583](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2583) `#define IDirectInput7_FindDevice(p,a,b,c) (p)->lpVtbl->FindDevice(p,a,b,c)`
+- [L2584](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2584) `#define IDirectInput7_CreateDeviceEx(p,a,b,c,d) (p)->lpVtbl->CreateDeviceEx(p,a,b,c,d)`
+- [L2585](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2585) `#else`
+- [L2586](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2586) `#define IDirectInput7_QueryInterface(p,a,b) (p)->QueryInterface(a,b)`
+- [L2587](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2587) `#define IDirectInput7_AddRef(p) (p)->AddRef()`
+- [L2588](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2588) `#define IDirectInput7_Release(p) (p)->Release()`
+- [L2589](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2589) `#define IDirectInput7_CreateDevice(p,a,b,c) (p)->CreateDevice(a,b,c)`
+- [L2590](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2590) `#define IDirectInput7_EnumDevices(p,a,b,c,d) (p)->EnumDevices(a,b,c,d)`
+- [L2591](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2591) `#define IDirectInput7_GetDeviceStatus(p,a) (p)->GetDeviceStatus(a)`
+- [L2592](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2592) `#define IDirectInput7_RunControlPanel(p,a,b) (p)->RunControlPanel(a,b)`
+- [L2593](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2593) `#define IDirectInput7_Initialize(p,a,b) (p)->Initialize(a,b)`
+- [L2594](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2594) `#define IDirectInput7_FindDevice(p,a,b,c) (p)->FindDevice(a,b,c)`
+- [L2595](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2595) `#define IDirectInput7_CreateDeviceEx(p,a,b,c,d) (p)->CreateDeviceEx(a,b,c,d)`
+- [L2596](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2596) `#endif`
+- [L2598](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2598) `#if(DIRECTINPUT_VERSION >= 0x0800)`
+- [L2599](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2599) `#undef INTERFACE`
+- [L2600](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2600) `#define INTERFACE IDirectInput8W`
+- [L2622](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2622) `#undef INTERFACE`
+- [L2623](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2623) `#define INTERFACE IDirectInput8A`
+- [L2645](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2645) `#ifdef UNICODE`
+- [L2646](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2646) `#define IID_IDirectInput8 IID_IDirectInput8W`
+- [L2647](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2647) `#define IDirectInput8 IDirectInput8W`
+- [L2648](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2648) `#define IDirectInput8Vtbl IDirectInput8WVtbl`
+- [L2649](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2649) `#else`
+- [L2650](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2650) `#define IID_IDirectInput8 IID_IDirectInput8A`
+- [L2651](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2651) `#define IDirectInput8 IDirectInput8A`
+- [L2652](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2652) `#define IDirectInput8Vtbl IDirectInput8AVtbl`
+- [L2653](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2653) `#endif`
+- [L2656](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2656) `#if !defined(__cplusplus) \|\| defined(CINTERFACE)`
+- [L2657](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2657) `#define IDirectInput8_QueryInterface(p,a,b) (p)->lpVtbl->QueryInterface(p,a,b)`
+- [L2658](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2658) `#define IDirectInput8_AddRef(p) (p)->lpVtbl->AddRef(p)`
+- [L2659](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2659) `#define IDirectInput8_Release(p) (p)->lpVtbl->Release(p)`
+- [L2660](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2660) `#define IDirectInput8_CreateDevice(p,a,b,c) (p)->lpVtbl->CreateDevice(p,a,b,c)`
+- [L2661](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2661) `#define IDirectInput8_EnumDevices(p,a,b,c,d) (p)->lpVtbl->EnumDevices(p,a,b,c,d)`
+- [L2662](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2662) `#define IDirectInput8_GetDeviceStatus(p,a) (p)->lpVtbl->GetDeviceStatus(p,a)`
+- [L2663](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2663) `#define IDirectInput8_RunControlPanel(p,a,b) (p)->lpVtbl->RunControlPanel(p,a,b)`
+- [L2664](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2664) `#define IDirectInput8_Initialize(p,a,b) (p)->lpVtbl->Initialize(p,a,b)`
+- [L2665](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2665) `#define IDirectInput8_FindDevice(p,a,b,c) (p)->lpVtbl->FindDevice(p,a,b,c)`
+- [L2666](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2666) `#define IDirectInput8_EnumDevicesBySemantics(p,a,b,c,d,e) (p)->lpVtbl->EnumDevicesBySemantics(p,a,b,c,d,e)`
+- [L2667](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2667) `#define IDirectInput8_ConfigureDevices(p,a,b,c,d) (p)->lpVtbl->ConfigureDevices(p,a,b,c,d)`
+- [L2668](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2668) `#else`
+- [L2669](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2669) `#define IDirectInput8_QueryInterface(p,a,b) (p)->QueryInterface(a,b)`
+- [L2670](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2670) `#define IDirectInput8_AddRef(p) (p)->AddRef()`
+- [L2671](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2671) `#define IDirectInput8_Release(p) (p)->Release()`
+- [L2672](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2672) `#define IDirectInput8_CreateDevice(p,a,b,c) (p)->CreateDevice(a,b,c)`
+- [L2673](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2673) `#define IDirectInput8_EnumDevices(p,a,b,c,d) (p)->EnumDevices(a,b,c,d)`
+- [L2674](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2674) `#define IDirectInput8_GetDeviceStatus(p,a) (p)->GetDeviceStatus(a)`
+- [L2675](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2675) `#define IDirectInput8_RunControlPanel(p,a,b) (p)->RunControlPanel(a,b)`
+- [L2676](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2676) `#define IDirectInput8_Initialize(p,a,b) (p)->Initialize(a,b)`
+- [L2677](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2677) `#define IDirectInput8_FindDevice(p,a,b,c) (p)->FindDevice(a,b,c)`
+- [L2678](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2678) `#define IDirectInput8_EnumDevicesBySemantics(p,a,b,c,d,e) (p)->EnumDevicesBySemantics(a,b,c,d,e)`
+- [L2679](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2679) `#define IDirectInput8_ConfigureDevices(p,a,b,c,d) (p)->ConfigureDevices(a,b,c,d)`
+- [L2680](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2680) `#endif`
+- [L2681](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2681) `#endif`
+- [L2683](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2683) `#if DIRECTINPUT_VERSION > 0x0700`
+- [L2687](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2687) `#else`
+- [L2690](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2690) `#ifdef UNICODE`
+- [L2691](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2691) `#define DirectInputCreate DirectInputCreateW`
+- [L2692](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2692) `#else`
+- [L2693](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2693) `#define DirectInputCreate DirectInputCreateA`
+- [L2694](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2694) `#endif`
+- [L2698](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2698) `#endif`
+- [L2700](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2700) `#endif`
+- [L2712](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2712) `#define DI_OK S_OK`
+- [L2717](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2717) `#define DI_NOTATTACHED S_FALSE`
+- [L2722](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2722) `#define DI_BUFFEROVERFLOW S_FALSE`
+- [L2727](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2727) `#define DI_PROPNOEFFECT S_FALSE`
+- [L2732](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2732) `#define DI_NOEFFECT S_FALSE`
+- [L2739](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2739) `#define DI_POLLEDDEVICE ((HRESULT)0x00000002L)`
+- [L2747](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2747) `#define DI_DOWNLOADSKIPPED ((HRESULT)0x00000003L)`
+- [L2754](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2754) `#define DI_EFFECTRESTARTED ((HRESULT)0x00000004L)`
+- [L2761](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2761) `#define DI_TRUNCATED ((HRESULT)0x00000008L)`
+- [L2767](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2767) `#define DI_SETTINGSNOTSAVED ((HRESULT)0x0000000BL)`
+- [L2772](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2772) `#define DI_TRUNCATEDANDRESTARTED ((HRESULT)0x0000000CL)`
+- [L2777](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2777) `#define DI_WRITEPROTECT ((HRESULT)0x00000013L)`
+- [L2782](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2782) `#define DIERR_OLDDIRECTINPUTVERSION \`
+- [L2789](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2789) `#define DIERR_BETADIRECTINPUTVERSION \`
+- [L2796](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2796) `#define DIERR_BADDRIVERVER \`
+- [L2802](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2802) `#define DIERR_DEVICENOTREG REGDB_E_CLASSNOTREG`
+- [L2807](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2807) `#define DIERR_NOTFOUND \`
+- [L2813](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2813) `#define DIERR_OBJECTNOTFOUND \`
+- [L2821](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2821) `#define DIERR_INVALIDPARAM E_INVALIDARG`
+- [L2826](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2826) `#define DIERR_NOINTERFACE E_NOINTERFACE`
+- [L2831](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2831) `#define DIERR_GENERIC E_FAIL`
+- [L2837](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2837) `#define DIERR_OUTOFMEMORY E_OUTOFMEMORY`
+- [L2842](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2842) `#define DIERR_UNSUPPORTED E_NOTIMPL`
+- [L2847](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2847) `#define DIERR_NOTINITIALIZED \`
+- [L2853](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2853) `#define DIERR_ALREADYINITIALIZED \`
+- [L2859](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2859) `#define DIERR_NOAGGREGATION CLASS_E_NOAGGREGATION`
+- [L2865](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2865) `#define DIERR_OTHERAPPHASPRIO E_ACCESSDENIED`
+- [L2870](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2870) `#define DIERR_INPUTLOST \`
+- [L2876](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2876) `#define DIERR_ACQUIRED \`
+- [L2882](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2882) `#define DIERR_NOTACQUIRED \`
+- [L2888](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2888) `#define DIERR_READONLY E_ACCESSDENIED`
+- [L2893](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2893) `#define DIERR_HANDLEEXISTS E_ACCESSDENIED`
+- [L2898](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2898) `#ifndef E_PENDING`
+- [L2899](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2899) `#define E_PENDING 0x8000000AL`
+- [L2900](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2900) `#endif`
+- [L2907](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2907) `#define DIERR_INSUFFICIENTPRIVS 0x80040200L`
+- [L2912](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2912) `#define DIERR_DEVICEFULL 0x80040201L`
+- [L2917](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2917) `#define DIERR_MOREDATA 0x80040202L`
+- [L2922](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2922) `#define DIERR_NOTDOWNLOADED 0x80040203L`
+- [L2928](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2928) `#define DIERR_HASEFFECTS 0x80040204L`
+- [L2934](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2934) `#define DIERR_NOTEXCLUSIVEACQUIRED 0x80040205L`
+- [L2941](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2941) `#define DIERR_INCOMPLETEEFFECT 0x80040206L`
+- [L2947](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2947) `#define DIERR_NOTBUFFERED 0x80040207L`
+- [L2954](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2954) `#define DIERR_EFFECTPLAYING 0x80040208L`
+- [L2960](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2960) `#define DIERR_UNPLUGGED 0x80040209L`
+- [L2969](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2969) `#define DIERR_REPORTFULL 0x8004020AL`
+- [L2976](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2976) `#define DIERR_MAPFILEFAIL 0x8004020BL`
+- [L2985](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2985) `#define DIKEYBOARD_ESCAPE 0x81000401`
+- [L2986](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2986) `#define DIKEYBOARD_1 0x81000402`
+- [L2987](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2987) `#define DIKEYBOARD_2 0x81000403`
+- [L2988](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2988) `#define DIKEYBOARD_3 0x81000404`
+- [L2989](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2989) `#define DIKEYBOARD_4 0x81000405`
+- [L2990](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2990) `#define DIKEYBOARD_5 0x81000406`
+- [L2991](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2991) `#define DIKEYBOARD_6 0x81000407`
+- [L2992](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2992) `#define DIKEYBOARD_7 0x81000408`
+- [L2993](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2993) `#define DIKEYBOARD_8 0x81000409`
+- [L2994](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2994) `#define DIKEYBOARD_9 0x8100040A`
+- [L2995](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2995) `#define DIKEYBOARD_0 0x8100040B`
+- [L2996](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2996) `#define DIKEYBOARD_MINUS 0x8100040C`
+- [L2997](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2997) `#define DIKEYBOARD_EQUALS 0x8100040D`
+- [L2998](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2998) `#define DIKEYBOARD_BACK 0x8100040E`
+- [L2999](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L2999) `#define DIKEYBOARD_TAB 0x8100040F`
+- [L3000](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3000) `#define DIKEYBOARD_Q 0x81000410`
+- [L3001](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3001) `#define DIKEYBOARD_W 0x81000411`
+- [L3002](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3002) `#define DIKEYBOARD_E 0x81000412`
+- [L3003](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3003) `#define DIKEYBOARD_R 0x81000413`
+- [L3004](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3004) `#define DIKEYBOARD_T 0x81000414`
+- [L3005](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3005) `#define DIKEYBOARD_Y 0x81000415`
+- [L3006](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3006) `#define DIKEYBOARD_U 0x81000416`
+- [L3007](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3007) `#define DIKEYBOARD_I 0x81000417`
+- [L3008](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3008) `#define DIKEYBOARD_O 0x81000418`
+- [L3009](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3009) `#define DIKEYBOARD_P 0x81000419`
+- [L3010](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3010) `#define DIKEYBOARD_LBRACKET 0x8100041A`
+- [L3011](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3011) `#define DIKEYBOARD_RBRACKET 0x8100041B`
+- [L3012](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3012) `#define DIKEYBOARD_RETURN 0x8100041C`
+- [L3013](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3013) `#define DIKEYBOARD_LCONTROL 0x8100041D`
+- [L3014](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3014) `#define DIKEYBOARD_A 0x8100041E`
+- [L3015](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3015) `#define DIKEYBOARD_S 0x8100041F`
+- [L3016](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3016) `#define DIKEYBOARD_D 0x81000420`
+- [L3017](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3017) `#define DIKEYBOARD_F 0x81000421`
+- [L3018](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3018) `#define DIKEYBOARD_G 0x81000422`
+- [L3019](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3019) `#define DIKEYBOARD_H 0x81000423`
+- [L3020](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3020) `#define DIKEYBOARD_J 0x81000424`
+- [L3021](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3021) `#define DIKEYBOARD_K 0x81000425`
+- [L3022](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3022) `#define DIKEYBOARD_L 0x81000426`
+- [L3023](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3023) `#define DIKEYBOARD_SEMICOLON 0x81000427`
+- [L3024](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3024) `#define DIKEYBOARD_APOSTROPHE 0x81000428`
+- [L3025](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3025) `#define DIKEYBOARD_GRAVE 0x81000429`
+- [L3026](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3026) `#define DIKEYBOARD_LSHIFT 0x8100042A`
+- [L3027](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3027) `#define DIKEYBOARD_BACKSLASH 0x8100042B`
+- [L3028](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3028) `#define DIKEYBOARD_Z 0x8100042C`
+- [L3029](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3029) `#define DIKEYBOARD_X 0x8100042D`
+- [L3030](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3030) `#define DIKEYBOARD_C 0x8100042E`
+- [L3031](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3031) `#define DIKEYBOARD_V 0x8100042F`
+- [L3032](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3032) `#define DIKEYBOARD_B 0x81000430`
+- [L3033](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3033) `#define DIKEYBOARD_N 0x81000431`
+- [L3034](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3034) `#define DIKEYBOARD_M 0x81000432`
+- [L3035](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3035) `#define DIKEYBOARD_COMMA 0x81000433`
+- [L3036](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3036) `#define DIKEYBOARD_PERIOD 0x81000434`
+- [L3037](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3037) `#define DIKEYBOARD_SLASH 0x81000435`
+- [L3038](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3038) `#define DIKEYBOARD_RSHIFT 0x81000436`
+- [L3039](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3039) `#define DIKEYBOARD_MULTIPLY 0x81000437`
+- [L3040](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3040) `#define DIKEYBOARD_LMENU 0x81000438`
+- [L3041](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3041) `#define DIKEYBOARD_SPACE 0x81000439`
+- [L3042](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3042) `#define DIKEYBOARD_CAPITAL 0x8100043A`
+- [L3043](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3043) `#define DIKEYBOARD_F1 0x8100043B`
+- [L3044](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3044) `#define DIKEYBOARD_F2 0x8100043C`
+- [L3045](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3045) `#define DIKEYBOARD_F3 0x8100043D`
+- [L3046](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3046) `#define DIKEYBOARD_F4 0x8100043E`
+- [L3047](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3047) `#define DIKEYBOARD_F5 0x8100043F`
+- [L3048](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3048) `#define DIKEYBOARD_F6 0x81000440`
+- [L3049](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3049) `#define DIKEYBOARD_F7 0x81000441`
+- [L3050](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3050) `#define DIKEYBOARD_F8 0x81000442`
+- [L3051](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3051) `#define DIKEYBOARD_F9 0x81000443`
+- [L3052](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3052) `#define DIKEYBOARD_F10 0x81000444`
+- [L3053](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3053) `#define DIKEYBOARD_NUMLOCK 0x81000445`
+- [L3054](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3054) `#define DIKEYBOARD_SCROLL 0x81000446`
+- [L3055](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3055) `#define DIKEYBOARD_NUMPAD7 0x81000447`
+- [L3056](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3056) `#define DIKEYBOARD_NUMPAD8 0x81000448`
+- [L3057](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3057) `#define DIKEYBOARD_NUMPAD9 0x81000449`
+- [L3058](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3058) `#define DIKEYBOARD_SUBTRACT 0x8100044A`
+- [L3059](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3059) `#define DIKEYBOARD_NUMPAD4 0x8100044B`
+- [L3060](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3060) `#define DIKEYBOARD_NUMPAD5 0x8100044C`
+- [L3061](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3061) `#define DIKEYBOARD_NUMPAD6 0x8100044D`
+- [L3062](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3062) `#define DIKEYBOARD_ADD 0x8100044E`
+- [L3063](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3063) `#define DIKEYBOARD_NUMPAD1 0x8100044F`
+- [L3064](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3064) `#define DIKEYBOARD_NUMPAD2 0x81000450`
+- [L3065](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3065) `#define DIKEYBOARD_NUMPAD3 0x81000451`
+- [L3066](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3066) `#define DIKEYBOARD_NUMPAD0 0x81000452`
+- [L3067](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3067) `#define DIKEYBOARD_DECIMAL 0x81000453`
+- [L3068](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3068) `#define DIKEYBOARD_OEM_102 0x81000456`
+- [L3069](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3069) `#define DIKEYBOARD_F11 0x81000457`
+- [L3070](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3070) `#define DIKEYBOARD_F12 0x81000458`
+- [L3071](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3071) `#define DIKEYBOARD_F13 0x81000464`
+- [L3072](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3072) `#define DIKEYBOARD_F14 0x81000465`
+- [L3073](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3073) `#define DIKEYBOARD_F15 0x81000466`
+- [L3074](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3074) `#define DIKEYBOARD_KANA 0x81000470`
+- [L3075](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3075) `#define DIKEYBOARD_ABNT_C1 0x81000473`
+- [L3076](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3076) `#define DIKEYBOARD_CONVERT 0x81000479`
+- [L3077](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3077) `#define DIKEYBOARD_NOCONVERT 0x8100047B`
+- [L3078](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3078) `#define DIKEYBOARD_YEN 0x8100047D`
+- [L3079](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3079) `#define DIKEYBOARD_ABNT_C2 0x8100047E`
+- [L3080](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3080) `#define DIKEYBOARD_NUMPADEQUALS 0x8100048D`
+- [L3081](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3081) `#define DIKEYBOARD_PREVTRACK 0x81000490`
+- [L3082](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3082) `#define DIKEYBOARD_AT 0x81000491`
+- [L3083](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3083) `#define DIKEYBOARD_COLON 0x81000492`
+- [L3084](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3084) `#define DIKEYBOARD_UNDERLINE 0x81000493`
+- [L3085](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3085) `#define DIKEYBOARD_KANJI 0x81000494`
+- [L3086](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3086) `#define DIKEYBOARD_STOP 0x81000495`
+- [L3087](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3087) `#define DIKEYBOARD_AX 0x81000496`
+- [L3088](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3088) `#define DIKEYBOARD_UNLABELED 0x81000497`
+- [L3089](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3089) `#define DIKEYBOARD_NEXTTRACK 0x81000499`
+- [L3090](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3090) `#define DIKEYBOARD_NUMPADENTER 0x8100049C`
+- [L3091](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3091) `#define DIKEYBOARD_RCONTROL 0x8100049D`
+- [L3092](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3092) `#define DIKEYBOARD_MUTE 0x810004A0`
+- [L3093](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3093) `#define DIKEYBOARD_CALCULATOR 0x810004A1`
+- [L3094](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3094) `#define DIKEYBOARD_PLAYPAUSE 0x810004A2`
+- [L3095](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3095) `#define DIKEYBOARD_MEDIASTOP 0x810004A4`
+- [L3096](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3096) `#define DIKEYBOARD_VOLUMEDOWN 0x810004AE`
+- [L3097](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3097) `#define DIKEYBOARD_VOLUMEUP 0x810004B0`
+- [L3098](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3098) `#define DIKEYBOARD_WEBHOME 0x810004B2`
+- [L3099](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3099) `#define DIKEYBOARD_NUMPADCOMMA 0x810004B3`
+- [L3100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3100) `#define DIKEYBOARD_DIVIDE 0x810004B5`
+- [L3101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3101) `#define DIKEYBOARD_SYSRQ 0x810004B7`
+- [L3102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3102) `#define DIKEYBOARD_RMENU 0x810004B8`
+- [L3103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3103) `#define DIKEYBOARD_PAUSE 0x810004C5`
+- [L3104](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3104) `#define DIKEYBOARD_HOME 0x810004C7`
+- [L3105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3105) `#define DIKEYBOARD_UP 0x810004C8`
+- [L3106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3106) `#define DIKEYBOARD_PRIOR 0x810004C9`
+- [L3107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3107) `#define DIKEYBOARD_LEFT 0x810004CB`
+- [L3108](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3108) `#define DIKEYBOARD_RIGHT 0x810004CD`
+- [L3109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3109) `#define DIKEYBOARD_END 0x810004CF`
+- [L3110](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3110) `#define DIKEYBOARD_DOWN 0x810004D0`
+- [L3111](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3111) `#define DIKEYBOARD_NEXT 0x810004D1`
+- [L3112](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3112) `#define DIKEYBOARD_INSERT 0x810004D2`
+- [L3113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3113) `#define DIKEYBOARD_DELETE 0x810004D3`
+- [L3114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3114) `#define DIKEYBOARD_LWIN 0x810004DB`
+- [L3115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3115) `#define DIKEYBOARD_RWIN 0x810004DC`
+- [L3116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3116) `#define DIKEYBOARD_APPS 0x810004DD`
+- [L3117](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3117) `#define DIKEYBOARD_POWER 0x810004DE`
+- [L3118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3118) `#define DIKEYBOARD_SLEEP 0x810004DF`
+- [L3119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3119) `#define DIKEYBOARD_WAKE 0x810004E3`
+- [L3120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3120) `#define DIKEYBOARD_WEBSEARCH 0x810004E5`
+- [L3121](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3121) `#define DIKEYBOARD_WEBFAVORITES 0x810004E6`
+- [L3122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3122) `#define DIKEYBOARD_WEBREFRESH 0x810004E7`
+- [L3123](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3123) `#define DIKEYBOARD_WEBSTOP 0x810004E8`
+- [L3124](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3124) `#define DIKEYBOARD_WEBFORWARD 0x810004E9`
+- [L3125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3125) `#define DIKEYBOARD_WEBBACK 0x810004EA`
+- [L3126](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3126) `#define DIKEYBOARD_MYCOMPUTER 0x810004EB`
+- [L3127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3127) `#define DIKEYBOARD_MAIL 0x810004EC`
+- [L3128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3128) `#define DIKEYBOARD_MEDIASELECT 0x810004ED`
+- [L3134](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3134) `#define DIMOUSE_XAXISAB (0x82000200 \|DIMOFS_X )`
+- [L3135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3135) `#define DIMOUSE_YAXISAB (0x82000200 \|DIMOFS_Y )`
+- [L3136](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3136) `#define DIMOUSE_XAXIS (0x82000300 \|DIMOFS_X )`
+- [L3137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3137) `#define DIMOUSE_YAXIS (0x82000300 \|DIMOFS_Y )`
+- [L3138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3138) `#define DIMOUSE_WHEEL (0x82000300 \|DIMOFS_Z )`
+- [L3139](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3139) `#define DIMOUSE_BUTTON0 (0x82000400 \|DIMOFS_BUTTON0)`
+- [L3140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3140) `#define DIMOUSE_BUTTON1 (0x82000400 \|DIMOFS_BUTTON1)`
+- [L3141](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3141) `#define DIMOUSE_BUTTON2 (0x82000400 \|DIMOFS_BUTTON2)`
+- [L3142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3142) `#define DIMOUSE_BUTTON3 (0x82000400 \|DIMOFS_BUTTON3)`
+- [L3143](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3143) `#define DIMOUSE_BUTTON4 (0x82000400 \|DIMOFS_BUTTON4)`
+- [L3144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3144) `#define DIMOUSE_BUTTON5 (0x82000400 \|DIMOFS_BUTTON5)`
+- [L3145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3145) `#define DIMOUSE_BUTTON6 (0x82000400 \|DIMOFS_BUTTON6)`
+- [L3146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3146) `#define DIMOUSE_BUTTON7 (0x82000400 \|DIMOFS_BUTTON7)`
+- [L3152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3152) `#define DIVOICE_CHANNEL1 0x83000401`
+- [L3153](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3153) `#define DIVOICE_CHANNEL2 0x83000402`
+- [L3154](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3154) `#define DIVOICE_CHANNEL3 0x83000403`
+- [L3155](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3155) `#define DIVOICE_CHANNEL4 0x83000404`
+- [L3156](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3156) `#define DIVOICE_CHANNEL5 0x83000405`
+- [L3157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3157) `#define DIVOICE_CHANNEL6 0x83000406`
+- [L3158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3158) `#define DIVOICE_CHANNEL7 0x83000407`
+- [L3159](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3159) `#define DIVOICE_CHANNEL8 0x83000408`
+- [L3160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3160) `#define DIVOICE_TEAM 0x83000409`
+- [L3161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3161) `#define DIVOICE_ALL 0x8300040A`
+- [L3162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3162) `#define DIVOICE_RECORDMUTE 0x8300040B`
+- [L3163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3163) `#define DIVOICE_PLAYBACKMUTE 0x8300040C`
+- [L3164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3164) `#define DIVOICE_TRANSMIT 0x8300040D`
+- [L3166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3166) `#define DIVOICE_VOICECOMMAND 0x83000410`
+- [L3171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3171) `#define DIVIRTUAL_DRIVING_RACE 0x01000000`
+- [L3172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3172) `#define DIAXIS_DRIVINGR_STEER 0x01008A01`
+- [L3173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3173) `#define DIAXIS_DRIVINGR_ACCELERATE 0x01039202`
+- [L3174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3174) `#define DIAXIS_DRIVINGR_BRAKE 0x01041203`
+- [L3175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3175) `#define DIBUTTON_DRIVINGR_SHIFTUP 0x01000C01`
+- [L3176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3176) `#define DIBUTTON_DRIVINGR_SHIFTDOWN 0x01000C02`
+- [L3177](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3177) `#define DIBUTTON_DRIVINGR_VIEW 0x01001C03`
+- [L3178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3178) `#define DIBUTTON_DRIVINGR_MENU 0x010004FD`
+- [L3181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3181) `#define DIAXIS_DRIVINGR_ACCEL_AND_BRAKE 0x01014A04`
+- [L3182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3182) `#define DIHATSWITCH_DRIVINGR_GLANCE 0x01004601`
+- [L3183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3183) `#define DIBUTTON_DRIVINGR_BRAKE 0x01004C04`
+- [L3184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3184) `#define DIBUTTON_DRIVINGR_DASHBOARD 0x01004405`
+- [L3185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3185) `#define DIBUTTON_DRIVINGR_AIDS 0x01004406`
+- [L3186](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3186) `#define DIBUTTON_DRIVINGR_MAP 0x01004407`
+- [L3187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3187) `#define DIBUTTON_DRIVINGR_BOOST 0x01004408`
+- [L3188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3188) `#define DIBUTTON_DRIVINGR_PIT 0x01004409`
+- [L3189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3189) `#define DIBUTTON_DRIVINGR_ACCELERATE_LINK 0x0103D4E0`
+- [L3190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3190) `#define DIBUTTON_DRIVINGR_STEER_LEFT_LINK 0x0100CCE4`
+- [L3191](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3191) `#define DIBUTTON_DRIVINGR_STEER_RIGHT_LINK 0x0100CCEC`
+- [L3192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3192) `#define DIBUTTON_DRIVINGR_GLANCE_LEFT_LINK 0x0107C4E4`
+- [L3193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3193) `#define DIBUTTON_DRIVINGR_GLANCE_RIGHT_LINK 0x0107C4EC`
+- [L3194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3194) `#define DIBUTTON_DRIVINGR_DEVICE 0x010044FE`
+- [L3195](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3195) `#define DIBUTTON_DRIVINGR_PAUSE 0x010044FC`
+- [L3199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3199) `#define DIVIRTUAL_DRIVING_COMBAT 0x02000000`
+- [L3200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3200) `#define DIAXIS_DRIVINGC_STEER 0x02008A01`
+- [L3201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3201) `#define DIAXIS_DRIVINGC_ACCELERATE 0x02039202`
+- [L3202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3202) `#define DIAXIS_DRIVINGC_BRAKE 0x02041203`
+- [L3203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3203) `#define DIBUTTON_DRIVINGC_FIRE 0x02000C01`
+- [L3204](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3204) `#define DIBUTTON_DRIVINGC_WEAPONS 0x02000C02`
+- [L3205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3205) `#define DIBUTTON_DRIVINGC_TARGET 0x02000C03`
+- [L3206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3206) `#define DIBUTTON_DRIVINGC_MENU 0x020004FD`
+- [L3209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3209) `#define DIAXIS_DRIVINGC_ACCEL_AND_BRAKE 0x02014A04`
+- [L3210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3210) `#define DIHATSWITCH_DRIVINGC_GLANCE 0x02004601`
+- [L3211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3211) `#define DIBUTTON_DRIVINGC_SHIFTUP 0x02004C04`
+- [L3212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3212) `#define DIBUTTON_DRIVINGC_SHIFTDOWN 0x02004C05`
+- [L3213](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3213) `#define DIBUTTON_DRIVINGC_DASHBOARD 0x02004406`
+- [L3214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3214) `#define DIBUTTON_DRIVINGC_AIDS 0x02004407`
+- [L3215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3215) `#define DIBUTTON_DRIVINGC_BRAKE 0x02004C08`
+- [L3216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3216) `#define DIBUTTON_DRIVINGC_FIRESECONDARY 0x02004C09`
+- [L3217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3217) `#define DIBUTTON_DRIVINGC_ACCELERATE_LINK 0x0203D4E0`
+- [L3218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3218) `#define DIBUTTON_DRIVINGC_STEER_LEFT_LINK 0x0200CCE4`
+- [L3219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3219) `#define DIBUTTON_DRIVINGC_STEER_RIGHT_LINK 0x0200CCEC`
+- [L3220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3220) `#define DIBUTTON_DRIVINGC_GLANCE_LEFT_LINK 0x0207C4E4`
+- [L3221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3221) `#define DIBUTTON_DRIVINGC_GLANCE_RIGHT_LINK 0x0207C4EC`
+- [L3222](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3222) `#define DIBUTTON_DRIVINGC_DEVICE 0x020044FE`
+- [L3223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3223) `#define DIBUTTON_DRIVINGC_PAUSE 0x020044FC`
+- [L3227](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3227) `#define DIVIRTUAL_DRIVING_TANK 0x03000000`
+- [L3228](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3228) `#define DIAXIS_DRIVINGT_STEER 0x03008A01`
+- [L3229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3229) `#define DIAXIS_DRIVINGT_BARREL 0x03010202`
+- [L3230](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3230) `#define DIAXIS_DRIVINGT_ACCELERATE 0x03039203`
+- [L3231](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3231) `#define DIAXIS_DRIVINGT_ROTATE 0x03020204`
+- [L3232](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3232) `#define DIBUTTON_DRIVINGT_FIRE 0x03000C01`
+- [L3233](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3233) `#define DIBUTTON_DRIVINGT_WEAPONS 0x03000C02`
+- [L3234](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3234) `#define DIBUTTON_DRIVINGT_TARGET 0x03000C03`
+- [L3235](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3235) `#define DIBUTTON_DRIVINGT_MENU 0x030004FD`
+- [L3238](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3238) `#define DIHATSWITCH_DRIVINGT_GLANCE 0x03004601`
+- [L3239](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3239) `#define DIAXIS_DRIVINGT_BRAKE 0x03045205`
+- [L3240](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3240) `#define DIAXIS_DRIVINGT_ACCEL_AND_BRAKE 0x03014A06`
+- [L3241](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3241) `#define DIBUTTON_DRIVINGT_VIEW 0x03005C04`
+- [L3242](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3242) `#define DIBUTTON_DRIVINGT_DASHBOARD 0x03005C05`
+- [L3243](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3243) `#define DIBUTTON_DRIVINGT_BRAKE 0x03004C06`
+- [L3244](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3244) `#define DIBUTTON_DRIVINGT_FIRESECONDARY 0x03004C07`
+- [L3245](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3245) `#define DIBUTTON_DRIVINGT_ACCELERATE_LINK 0x0303D4E0`
+- [L3246](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3246) `#define DIBUTTON_DRIVINGT_STEER_LEFT_LINK 0x0300CCE4`
+- [L3247](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3247) `#define DIBUTTON_DRIVINGT_STEER_RIGHT_LINK 0x0300CCEC`
+- [L3248](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3248) `#define DIBUTTON_DRIVINGT_BARREL_UP_LINK 0x030144E0`
+- [L3249](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3249) `#define DIBUTTON_DRIVINGT_BARREL_DOWN_LINK 0x030144E8`
+- [L3250](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3250) `#define DIBUTTON_DRIVINGT_ROTATE_LEFT_LINK 0x030244E4`
+- [L3251](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3251) `#define DIBUTTON_DRIVINGT_ROTATE_RIGHT_LINK 0x030244EC`
+- [L3252](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3252) `#define DIBUTTON_DRIVINGT_GLANCE_LEFT_LINK 0x0307C4E4`
+- [L3253](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3253) `#define DIBUTTON_DRIVINGT_GLANCE_RIGHT_LINK 0x0307C4EC`
+- [L3254](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3254) `#define DIBUTTON_DRIVINGT_DEVICE 0x030044FE`
+- [L3255](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3255) `#define DIBUTTON_DRIVINGT_PAUSE 0x030044FC`
+- [L3259](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3259) `#define DIVIRTUAL_FLYING_CIVILIAN 0x04000000`
+- [L3260](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3260) `#define DIAXIS_FLYINGC_BANK 0x04008A01`
+- [L3261](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3261) `#define DIAXIS_FLYINGC_PITCH 0x04010A02`
+- [L3262](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3262) `#define DIAXIS_FLYINGC_THROTTLE 0x04039203`
+- [L3263](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3263) `#define DIBUTTON_FLYINGC_VIEW 0x04002401`
+- [L3264](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3264) `#define DIBUTTON_FLYINGC_DISPLAY 0x04002402`
+- [L3265](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3265) `#define DIBUTTON_FLYINGC_GEAR 0x04002C03`
+- [L3266](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3266) `#define DIBUTTON_FLYINGC_MENU 0x040004FD`
+- [L3269](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3269) `#define DIHATSWITCH_FLYINGC_GLANCE 0x04004601`
+- [L3270](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3270) `#define DIAXIS_FLYINGC_BRAKE 0x04046A04`
+- [L3271](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3271) `#define DIAXIS_FLYINGC_RUDDER 0x04025205`
+- [L3272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3272) `#define DIAXIS_FLYINGC_FLAPS 0x04055A06`
+- [L3273](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3273) `#define DIBUTTON_FLYINGC_FLAPSUP 0x04006404`
+- [L3274](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3274) `#define DIBUTTON_FLYINGC_FLAPSDOWN 0x04006405`
+- [L3275](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3275) `#define DIBUTTON_FLYINGC_BRAKE_LINK 0x04046CE0`
+- [L3276](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3276) `#define DIBUTTON_FLYINGC_FASTER_LINK 0x0403D4E0`
+- [L3277](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3277) `#define DIBUTTON_FLYINGC_SLOWER_LINK 0x0403D4E8`
+- [L3278](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3278) `#define DIBUTTON_FLYINGC_GLANCE_LEFT_LINK 0x0407C4E4`
+- [L3279](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3279) `#define DIBUTTON_FLYINGC_GLANCE_RIGHT_LINK 0x0407C4EC`
+- [L3280](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3280) `#define DIBUTTON_FLYINGC_GLANCE_UP_LINK 0x0407C4E0`
+- [L3281](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3281) `#define DIBUTTON_FLYINGC_GLANCE_DOWN_LINK 0x0407C4E8`
+- [L3282](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3282) `#define DIBUTTON_FLYINGC_DEVICE 0x040044FE`
+- [L3283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3283) `#define DIBUTTON_FLYINGC_PAUSE 0x040044FC`
+- [L3287](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3287) `#define DIVIRTUAL_FLYING_MILITARY 0x05000000`
+- [L3288](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3288) `#define DIAXIS_FLYINGM_BANK 0x05008A01`
+- [L3289](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3289) `#define DIAXIS_FLYINGM_PITCH 0x05010A02`
+- [L3290](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3290) `#define DIAXIS_FLYINGM_THROTTLE 0x05039203`
+- [L3291](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3291) `#define DIBUTTON_FLYINGM_FIRE 0x05000C01`
+- [L3292](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3292) `#define DIBUTTON_FLYINGM_WEAPONS 0x05000C02`
+- [L3293](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3293) `#define DIBUTTON_FLYINGM_TARGET 0x05000C03`
+- [L3294](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3294) `#define DIBUTTON_FLYINGM_MENU 0x050004FD`
+- [L3297](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3297) `#define DIHATSWITCH_FLYINGM_GLANCE 0x05004601`
+- [L3298](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3298) `#define DIBUTTON_FLYINGM_COUNTER 0x05005C04`
+- [L3299](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3299) `#define DIAXIS_FLYINGM_RUDDER 0x05024A04`
+- [L3300](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3300) `#define DIAXIS_FLYINGM_BRAKE 0x05046205`
+- [L3301](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3301) `#define DIBUTTON_FLYINGM_VIEW 0x05006405`
+- [L3302](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3302) `#define DIBUTTON_FLYINGM_DISPLAY 0x05006406`
+- [L3303](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3303) `#define DIAXIS_FLYINGM_FLAPS 0x05055206`
+- [L3304](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3304) `#define DIBUTTON_FLYINGM_FLAPSUP 0x05005407`
+- [L3305](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3305) `#define DIBUTTON_FLYINGM_FLAPSDOWN 0x05005408`
+- [L3306](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3306) `#define DIBUTTON_FLYINGM_FIRESECONDARY 0x05004C09`
+- [L3307](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3307) `#define DIBUTTON_FLYINGM_GEAR 0x0500640A`
+- [L3308](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3308) `#define DIBUTTON_FLYINGM_BRAKE_LINK 0x050464E0`
+- [L3309](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3309) `#define DIBUTTON_FLYINGM_FASTER_LINK 0x0503D4E0`
+- [L3310](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3310) `#define DIBUTTON_FLYINGM_SLOWER_LINK 0x0503D4E8`
+- [L3311](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3311) `#define DIBUTTON_FLYINGM_GLANCE_LEFT_LINK 0x0507C4E4`
+- [L3312](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3312) `#define DIBUTTON_FLYINGM_GLANCE_RIGHT_LINK 0x0507C4EC`
+- [L3313](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3313) `#define DIBUTTON_FLYINGM_GLANCE_UP_LINK 0x0507C4E0`
+- [L3314](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3314) `#define DIBUTTON_FLYINGM_GLANCE_DOWN_LINK 0x0507C4E8`
+- [L3315](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3315) `#define DIBUTTON_FLYINGM_DEVICE 0x050044FE`
+- [L3316](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3316) `#define DIBUTTON_FLYINGM_PAUSE 0x050044FC`
+- [L3320](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3320) `#define DIVIRTUAL_FLYING_HELICOPTER 0x06000000`
+- [L3321](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3321) `#define DIAXIS_FLYINGH_BANK 0x06008A01`
+- [L3322](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3322) `#define DIAXIS_FLYINGH_PITCH 0x06010A02`
+- [L3323](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3323) `#define DIAXIS_FLYINGH_COLLECTIVE 0x06018A03`
+- [L3324](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3324) `#define DIBUTTON_FLYINGH_FIRE 0x06001401`
+- [L3325](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3325) `#define DIBUTTON_FLYINGH_WEAPONS 0x06001402`
+- [L3326](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3326) `#define DIBUTTON_FLYINGH_TARGET 0x06001403`
+- [L3327](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3327) `#define DIBUTTON_FLYINGH_MENU 0x060004FD`
+- [L3330](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3330) `#define DIHATSWITCH_FLYINGH_GLANCE 0x06004601`
+- [L3331](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3331) `#define DIAXIS_FLYINGH_TORQUE 0x06025A04`
+- [L3332](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3332) `#define DIAXIS_FLYINGH_THROTTLE 0x0603DA05`
+- [L3333](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3333) `#define DIBUTTON_FLYINGH_COUNTER 0x06005404`
+- [L3334](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3334) `#define DIBUTTON_FLYINGH_VIEW 0x06006405`
+- [L3335](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3335) `#define DIBUTTON_FLYINGH_GEAR 0x06006406`
+- [L3336](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3336) `#define DIBUTTON_FLYINGH_FIRESECONDARY 0x06004C07`
+- [L3337](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3337) `#define DIBUTTON_FLYINGH_FASTER_LINK 0x0603DCE0`
+- [L3338](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3338) `#define DIBUTTON_FLYINGH_SLOWER_LINK 0x0603DCE8`
+- [L3339](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3339) `#define DIBUTTON_FLYINGH_GLANCE_LEFT_LINK 0x0607C4E4`
+- [L3340](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3340) `#define DIBUTTON_FLYINGH_GLANCE_RIGHT_LINK 0x0607C4EC`
+- [L3341](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3341) `#define DIBUTTON_FLYINGH_GLANCE_UP_LINK 0x0607C4E0`
+- [L3342](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3342) `#define DIBUTTON_FLYINGH_GLANCE_DOWN_LINK 0x0607C4E8`
+- [L3343](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3343) `#define DIBUTTON_FLYINGH_DEVICE 0x060044FE`
+- [L3344](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3344) `#define DIBUTTON_FLYINGH_PAUSE 0x060044FC`
+- [L3348](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3348) `#define DIVIRTUAL_SPACESIM 0x07000000`
+- [L3349](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3349) `#define DIAXIS_SPACESIM_LATERAL 0x07008201`
+- [L3350](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3350) `#define DIAXIS_SPACESIM_MOVE 0x07010202`
+- [L3351](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3351) `#define DIAXIS_SPACESIM_THROTTLE 0x07038203`
+- [L3352](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3352) `#define DIBUTTON_SPACESIM_FIRE 0x07000401`
+- [L3353](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3353) `#define DIBUTTON_SPACESIM_WEAPONS 0x07000402`
+- [L3354](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3354) `#define DIBUTTON_SPACESIM_TARGET 0x07000403`
+- [L3355](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3355) `#define DIBUTTON_SPACESIM_MENU 0x070004FD`
+- [L3358](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3358) `#define DIHATSWITCH_SPACESIM_GLANCE 0x07004601`
+- [L3359](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3359) `#define DIAXIS_SPACESIM_CLIMB 0x0701C204`
+- [L3360](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3360) `#define DIAXIS_SPACESIM_ROTATE 0x07024205`
+- [L3361](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3361) `#define DIBUTTON_SPACESIM_VIEW 0x07004404`
+- [L3362](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3362) `#define DIBUTTON_SPACESIM_DISPLAY 0x07004405`
+- [L3363](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3363) `#define DIBUTTON_SPACESIM_RAISE 0x07004406`
+- [L3364](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3364) `#define DIBUTTON_SPACESIM_LOWER 0x07004407`
+- [L3365](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3365) `#define DIBUTTON_SPACESIM_GEAR 0x07004408`
+- [L3366](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3366) `#define DIBUTTON_SPACESIM_FIRESECONDARY 0x07004409`
+- [L3367](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3367) `#define DIBUTTON_SPACESIM_LEFT_LINK 0x0700C4E4`
+- [L3368](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3368) `#define DIBUTTON_SPACESIM_RIGHT_LINK 0x0700C4EC`
+- [L3369](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3369) `#define DIBUTTON_SPACESIM_FORWARD_LINK 0x070144E0`
+- [L3370](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3370) `#define DIBUTTON_SPACESIM_BACKWARD_LINK 0x070144E8`
+- [L3371](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3371) `#define DIBUTTON_SPACESIM_FASTER_LINK 0x0703C4E0`
+- [L3372](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3372) `#define DIBUTTON_SPACESIM_SLOWER_LINK 0x0703C4E8`
+- [L3373](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3373) `#define DIBUTTON_SPACESIM_TURN_LEFT_LINK 0x070244E4`
+- [L3374](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3374) `#define DIBUTTON_SPACESIM_TURN_RIGHT_LINK 0x070244EC`
+- [L3375](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3375) `#define DIBUTTON_SPACESIM_GLANCE_LEFT_LINK 0x0707C4E4`
+- [L3376](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3376) `#define DIBUTTON_SPACESIM_GLANCE_RIGHT_LINK 0x0707C4EC`
+- [L3377](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3377) `#define DIBUTTON_SPACESIM_GLANCE_UP_LINK 0x0707C4E0`
+- [L3378](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3378) `#define DIBUTTON_SPACESIM_GLANCE_DOWN_LINK 0x0707C4E8`
+- [L3379](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3379) `#define DIBUTTON_SPACESIM_DEVICE 0x070044FE`
+- [L3380](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3380) `#define DIBUTTON_SPACESIM_PAUSE 0x070044FC`
+- [L3384](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3384) `#define DIVIRTUAL_FIGHTING_HAND2HAND 0x08000000`
+- [L3385](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3385) `#define DIAXIS_FIGHTINGH_LATERAL 0x08008201`
+- [L3386](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3386) `#define DIAXIS_FIGHTINGH_MOVE 0x08010202`
+- [L3387](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3387) `#define DIBUTTON_FIGHTINGH_PUNCH 0x08000401`
+- [L3388](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3388) `#define DIBUTTON_FIGHTINGH_KICK 0x08000402`
+- [L3389](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3389) `#define DIBUTTON_FIGHTINGH_BLOCK 0x08000403`
+- [L3390](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3390) `#define DIBUTTON_FIGHTINGH_CROUCH 0x08000404`
+- [L3391](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3391) `#define DIBUTTON_FIGHTINGH_JUMP 0x08000405`
+- [L3392](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3392) `#define DIBUTTON_FIGHTINGH_SPECIAL1 0x08000406`
+- [L3393](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3393) `#define DIBUTTON_FIGHTINGH_SPECIAL2 0x08000407`
+- [L3394](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3394) `#define DIBUTTON_FIGHTINGH_MENU 0x080004FD`
+- [L3397](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3397) `#define DIBUTTON_FIGHTINGH_SELECT 0x08004408`
+- [L3398](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3398) `#define DIHATSWITCH_FIGHTINGH_SLIDE 0x08004601`
+- [L3399](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3399) `#define DIBUTTON_FIGHTINGH_DISPLAY 0x08004409`
+- [L3400](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3400) `#define DIAXIS_FIGHTINGH_ROTATE 0x08024203`
+- [L3401](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3401) `#define DIBUTTON_FIGHTINGH_DODGE 0x0800440A`
+- [L3402](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3402) `#define DIBUTTON_FIGHTINGH_LEFT_LINK 0x0800C4E4`
+- [L3403](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3403) `#define DIBUTTON_FIGHTINGH_RIGHT_LINK 0x0800C4EC`
+- [L3404](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3404) `#define DIBUTTON_FIGHTINGH_FORWARD_LINK 0x080144E0`
+- [L3405](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3405) `#define DIBUTTON_FIGHTINGH_BACKWARD_LINK 0x080144E8`
+- [L3406](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3406) `#define DIBUTTON_FIGHTINGH_DEVICE 0x080044FE`
+- [L3407](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3407) `#define DIBUTTON_FIGHTINGH_PAUSE 0x080044FC`
+- [L3411](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3411) `#define DIVIRTUAL_FIGHTING_FPS 0x09000000`
+- [L3412](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3412) `#define DIAXIS_FPS_ROTATE 0x09008201`
+- [L3413](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3413) `#define DIAXIS_FPS_MOVE 0x09010202`
+- [L3414](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3414) `#define DIBUTTON_FPS_FIRE 0x09000401`
+- [L3415](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3415) `#define DIBUTTON_FPS_WEAPONS 0x09000402`
+- [L3416](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3416) `#define DIBUTTON_FPS_APPLY 0x09000403`
+- [L3417](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3417) `#define DIBUTTON_FPS_SELECT 0x09000404`
+- [L3418](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dinput.h#L3418) `#define DIBUTTON_FPS_CROUCH 0x09000405`

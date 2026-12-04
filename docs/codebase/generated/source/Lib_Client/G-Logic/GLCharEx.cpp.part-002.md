@@ -1,0 +1,912 @@
+# RanSource/Lib_Client/G-Logic/GLCharEx.cpp — part 2
+
+[Back to file index](GLCharEx.cpp.md)
+
+- [L890](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L890) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( m_dwClientID, (LPVOID) nmg )`
+- [L890](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L890) **cast_expression** `(LPVOID) nmg`
+- [L892](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L892) **call_expression** `m_pGLGaeaServer->NEW_FIELDCROW()`
+- [L892](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L892) **init_declarator** `pFIELDCROW = m_pGLGaeaServer->NEW_FIELDCROW()`
+- [L895](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L895) **call_expression** `m_arrayFIELDLIST.ADDTAIL ( pFIELDCROW )`
+- [L895](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L895) **init_declarator** `* pNODE = m_arrayFIELDLIST.ADDTAIL ( pFIELDCROW )`
+- [L898](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L898) **assignment_expression** `pFIELDCROW->emCROW = CROW_PET`
+- [L899](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L899) **assignment_expression** `pFIELDCROW->dwID = pPet->m_dwGUID`
+- [L900](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L900) **assignment_expression** `pFIELDCROW->dwFRAME = m_dwViewFrame`
+- [L901](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L901) **assignment_expression** `pFIELDCROW->pNODE = pNODE`
+- [L904](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L904) **call_expression** `SETFIELDPET(pFIELDCROW)`
+- [L909](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L909) **init_declarator** `*pCharCur = pLandNode->m_PCList.m_pHead`
+- [L910](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L910) **assignment_expression** `pCharCur = pCharCur->pNext`
+- [L910](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L910) **for_statement** `for ( ; pCharCur; pCharCur = pCharCur->pNext )`
+- [L912](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L912) **init_declarator** `pGLChar = pCharCur->Data`
+- [L913](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L913) **continue_statement** `continue;`
+- [L913](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L913) **if_statement** `if ( !pGLChar )`
+- [L913](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L913) **unary_expression** `!pGLChar`
+- [L914](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L914) **binary_expression** `pGLChar->m_dwClientID == m_dwClientID`
+- [L914](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L914) **continue_statement** `continue;`
+- [L914](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L914) **if_statement** `if ( pGLChar->m_dwClientID == m_dwClientID )`
+- [L916](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L916) **binary_expression** `pGLChar->m_dwGaeaID != m_dwGaeaID`
+- [L916](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L916) **call_expression** `GASSERT ( pGLChar->m_dwGaeaID != m_dwGaeaID )`
+- [L919](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L919) **call_expression** `pGLChar->ReqNetMsg_Drop ()`
+- [L919](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L919) **init_declarator** `* pNetMsgDrop = pGLChar->ReqNetMsg_Drop ()`
+- [L920](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L920) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( m_dwClientID, (LPVOID) pNetMsgDrop )`
+- [L920](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L920) **cast_expression** `(LPVOID) pNetMsgDrop`
+- [L922](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L922) **call_expression** `pGLChar->m_sPMarket.IsOpen()`
+- [L922](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L922) **if_statement** `if ( pGLChar->m_sPMarket.IsOpen() )`
+- [L925](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L925) **assignment_expression** `NetMsgPMarket.dwGaeaID = pGLChar->m_dwGaeaID`
+- [L926](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L926) **binary_expression** `CHAT_MSG_SIZE+1`
+- [L926](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L926) **call_expression** `StringCchCopy ( NetMsgPMarket.szPMarketTitle, CHAT_MSG_SIZE+1, pGLChar->m_sPMarket.GetTitle().c_str() )`
+- [L926](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L926) **call_expression** `pGLChar->m_sPMarket.GetTitle()`
+- [L926](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L926) **call_expression** `pGLChar->m_sPMarket.GetTitle().c_str()`
+- [L927](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L927) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( m_dwClientID, &NetMsgPMarket )`
+- [L930](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L930) **call_expression** `m_pGLGaeaServer->NEW_FIELDCROW()`
+- [L930](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L930) **init_declarator** `pFIELDCROW = m_pGLGaeaServer->NEW_FIELDCROW()`
+- [L933](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L933) **call_expression** `m_arrayPC_FIELDLIST.ADDTAIL ( pFIELDCROW )`
+- [L933](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L933) **init_declarator** `* pNODE = m_arrayPC_FIELDLIST.ADDTAIL ( pFIELDCROW )`
+- [L936](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L936) **assignment_expression** `pFIELDCROW->emCROW = CROW_PC`
+- [L937](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L937) **assignment_expression** `pFIELDCROW->dwID = pGLChar->m_dwGaeaID`
+- [L938](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L938) **assignment_expression** `pFIELDCROW->dwFRAME = m_dwViewFrame`
+- [L939](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L939) **assignment_expression** `pFIELDCROW->pNODE = pNODE`
+- [L942](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L942) **call_expression** `SETFIELDPC ( pFIELDCROW )`
+- [L947](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L947) **init_declarator** `*pCrowCur = pLandNode->m_CROWList.m_pHead`
+- [L948](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L948) **assignment_expression** `pCrowCur = pCrowCur->pNext`
+- [L948](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L948) **for_statement** `for ( ; pCrowCur; pCrowCur = pCrowCur->pNext )`
+- [L950](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L950) **init_declarator** `pGLCrow = pCrowCur->Data`
+- [L952](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L952) **call_expression** `pGLCrow->ReqNetMsg_Drop ()`
+- [L952](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L952) **init_declarator** `* nmg = pGLCrow->ReqNetMsg_Drop ()`
+- [L953](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L953) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( m_dwClientID, (LPVOID) nmg )`
+- [L953](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L953) **cast_expression** `(LPVOID) nmg`
+- [L955](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L955) **call_expression** `m_pGLGaeaServer->NEW_FIELDCROW()`
+- [L955](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L955) **init_declarator** `pFIELDCROW = m_pGLGaeaServer->NEW_FIELDCROW()`
+- [L958](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L958) **call_expression** `m_arrayFIELDLIST.ADDTAIL ( pFIELDCROW )`
+- [L958](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L958) **init_declarator** `* pNODE = m_arrayFIELDLIST.ADDTAIL ( pFIELDCROW )`
+- [L961](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L961) **assignment_expression** `pFIELDCROW->emCROW = CROW_MOB`
+- [L962](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L962) **assignment_expression** `pFIELDCROW->dwID = pGLCrow->m_dwGlobID`
+- [L963](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L963) **assignment_expression** `pFIELDCROW->dwFRAME = m_dwViewFrame`
+- [L964](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L964) **assignment_expression** `pFIELDCROW->pNODE = pNODE`
+- [L967](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L967) **call_expression** `SETFIELDCROW(pFIELDCROW)`
+- [L972](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L972) **init_declarator** `*pMaterialCur = pLandNode->m_MaterialList.m_pHead`
+- [L973](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L973) **assignment_expression** `pMaterialCur = pMaterialCur->pNext`
+- [L973](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L973) **for_statement** `for ( ; pMaterialCur; pMaterialCur = pMaterialCur->pNext )`
+- [L975](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L975) **init_declarator** `pGLMaterial = pMaterialCur->Data`
+- [L977](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L977) **call_expression** `pGLMaterial->ReqNetMsg_Drop ()`
+- [L977](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L977) **init_declarator** `* nmg = pGLMaterial->ReqNetMsg_Drop ()`
+- [L978](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L978) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( m_dwClientID, (LPVOID) nmg )`
+- [L978](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L978) **cast_expression** `(LPVOID) nmg`
+- [L980](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L980) **call_expression** `m_pGLGaeaServer->NEW_FIELDCROW()`
+- [L980](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L980) **init_declarator** `pFIELDCROW = m_pGLGaeaServer->NEW_FIELDCROW()`
+- [L983](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L983) **call_expression** `m_arrayFIELDLIST.ADDTAIL ( pFIELDCROW )`
+- [L983](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L983) **init_declarator** `* pNODE = m_arrayFIELDLIST.ADDTAIL ( pFIELDCROW )`
+- [L986](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L986) **assignment_expression** `pFIELDCROW->emCROW = CROW_MATERIAL`
+- [L987](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L987) **assignment_expression** `pFIELDCROW->dwID = pGLMaterial->m_dwGlobID`
+- [L988](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L988) **assignment_expression** `pFIELDCROW->dwFRAME = m_dwViewFrame`
+- [L989](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L989) **assignment_expression** `pFIELDCROW->pNODE = pNODE`
+- [L992](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L992) **call_expression** `SETFIELDMATERIAL(pFIELDCROW)`
+- [L998](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L998) **init_declarator** `* pCurItem = pLandNode->m_ItemList.m_pHead`
+- [L999](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L999) **assignment_expression** `pCurItem = pCurItem->pNext`
+- [L999](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L999) **for_statement** `for ( ; pCurItem; pCurItem = pCurItem->pNext )`
+- [L1001](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1001) **init_declarator** `pItemDrop = pCurItem->Data`
+- [L1004](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1004) **call_expression** `sNetMsg.Data.Assign ( pItemDrop->sDrop )`
+- [L1005](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1005) **assignment_expression** `sNetMsg.Data.fAge = pItemDrop->fAge`
+- [L1007](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1007) **binary_expression** `(LPVOID) &sNetMsg`
+- [L1007](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1007) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( m_dwClientID, (LPVOID) &sNetMsg )`
+- [L1009](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1009) **call_expression** `m_pGLGaeaServer->NEW_FIELDCROW()`
+- [L1009](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1009) **init_declarator** `pFIELDCROW = m_pGLGaeaServer->NEW_FIELDCROW()`
+- [L1012](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1012) **call_expression** `m_arrayFIELDLIST.ADDTAIL ( pFIELDCROW )`
+- [L1012](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1012) **init_declarator** `* pNODE = m_arrayFIELDLIST.ADDTAIL ( pFIELDCROW )`
+- [L1015](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1015) **assignment_expression** `pFIELDCROW->emCROW = CROW_ITEM`
+- [L1016](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1016) **assignment_expression** `pFIELDCROW->dwID = pItemDrop->dwGlobID`
+- [L1017](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1017) **assignment_expression** `pFIELDCROW->dwFRAME = m_dwViewFrame`
+- [L1018](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1018) **assignment_expression** `pFIELDCROW->pNODE = pNODE`
+- [L1021](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1021) **call_expression** `SETFIELDITEM(pFIELDCROW)`
+- [L1026](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1026) **init_declarator** `* pCurMoney = pLandNode->m_MoneyList.m_pHead`
+- [L1027](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1027) **assignment_expression** `pCurMoney = pCurMoney->pNext`
+- [L1027](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1027) **for_statement** `for ( ; pCurMoney; pCurMoney = pCurMoney->pNext )`
+- [L1029](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1029) **init_declarator** `pMoneyDrop = pCurMoney->Data`
+- [L1032](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1032) **assignment_expression** `sNetMsg.fAge = pMoneyDrop->fAge`
+- [L1033](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1033) **assignment_expression** `sNetMsg.dwGlobID = pMoneyDrop->sDrop.dwGlobID`
+- [L1034](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1034) **assignment_expression** `sNetMsg.vPos = pMoneyDrop->sDrop.vPos`
+- [L1035](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1035) **assignment_expression** `sNetMsg.lnAmount = pMoneyDrop->sDrop.lnAmount`
+- [L1036](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1036) **binary_expression** `(LPVOID) &sNetMsg`
+- [L1036](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1036) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( m_dwClientID, (LPVOID) &sNetMsg )`
+- [L1038](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1038) **call_expression** `m_pGLGaeaServer->NEW_FIELDCROW()`
+- [L1038](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1038) **init_declarator** `pFIELDCROW = m_pGLGaeaServer->NEW_FIELDCROW()`
+- [L1041](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1041) **call_expression** `m_arrayFIELDLIST.ADDTAIL ( pFIELDCROW )`
+- [L1041](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1041) **init_declarator** `* pNODE = m_arrayFIELDLIST.ADDTAIL ( pFIELDCROW )`
+- [L1044](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1044) **assignment_expression** `pFIELDCROW->emCROW = CROW_MONEY`
+- [L1045](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1045) **assignment_expression** `pFIELDCROW->dwID = pMoneyDrop->dwGlobID`
+- [L1046](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1046) **assignment_expression** `pFIELDCROW->dwFRAME = m_dwViewFrame`
+- [L1047](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1047) **assignment_expression** `pFIELDCROW->pNODE = pNODE`
+- [L1050](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1050) **call_expression** `SETFIELDMONEY(pFIELDCROW)`
+- [L1054](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1054) **call_expression** `SetSTATE(EM_GETVA_AFTER)`
+- [L1055](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1055) **assignment_expression** `m_fMoveDelay = 0.0f`
+- [L1059](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1059) **call_expression** `m_pLandMan->RegistChar ( this )`
+- [L1063](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1063) **call_expression** `MsgSendPeriod ()`
+- [L1069](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1069) **call_expression** `GLPeriod::GetInstance()`
+- [L1069](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1069) **call_expression** `GLPeriod::GetInstance().GetMapWeather( m_pLandMan->GetMapID().wMainID, m_pLandMan->GetMapID().wSubID )`
+- [L1069](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1069) **call_expression** `m_pLandMan->GetMapID()`
+- [L1069](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1069) **init_declarator** `dwWeather = GLPeriod::GetInstance().GetMapWeather( m_pLandMan->GetMapID().wMainID, m_pLandMan->GetMapID().wSubID )`
+- [L1070](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1070) **assignment_expression** `NetMsg.dwWeather = m_pLandMan->IsWeatherActive() ? dwWeather : NULL`
+- [L1070](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1070) **call_expression** `m_pLandMan->IsWeatherActive()`
+- [L1070](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1070) **conditional_expression** `m_pLandMan->IsWeatherActive() ? dwWeather : NULL`
+- [L1071](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1071) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( m_dwClientID, &NetMsg )`
+- [L1074](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1074) **call_expression** `MsgSendQuestTime ()`
+- [L1077](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1077) **call_expression** `RESET_TIMELMT_ITEM ()`
+- [L1078](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1078) **call_expression** `RESET_CHECK_ITEM ()`
+- [L1081](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1081) **call_expression** `INIT_DATA( FALSE, FALSE )`
+- [L1085](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1085) **assignment_expression** `NetMsgBrightEvnet.bBRIGHTEVENT = m_pGLGaeaServer->IsBRIGHTEVENT()`
+- [L1085](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1085) **call_expression** `m_pGLGaeaServer->IsBRIGHTEVENT()`
+- [L1086](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1086) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( m_dwClientID, &NetMsgBrightEvnet )`
+- [L1089](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1089) **call_expression** `m_pGLGaeaServer->IsClubBattleStarted()`
+- [L1089](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1089) **if_statement** `if ( m_pGLGaeaServer->IsClubBattleStarted() )`
+- [L1092](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1092) **assignment_expression** `NetMsgClubBattle.bClubBattle = true`
+- [L1093](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1093) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( m_dwClientID, &NetMsgClubBattle )`
+- [L1096](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1096) **assignment_expression** `NetMsgReq.dwGaeaID = m_dwGaeaID`
+- [L1097](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1097) **call_expression** `m_pGLGaeaServer->SENDTOAGENT ( m_dwClientID, &NetMsgReq )`
+- [L1100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1100) **call_expression** `m_pGLGaeaServer->IsClubDMStarted()`
+- [L1100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1100) **if_statement** `if ( m_pGLGaeaServer->IsClubDMStarted() )`
+- [L1103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1103) **assignment_expression** `NetMsgClubDM.bClubDeathMatch = true`
+- [L1104](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1104) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( m_dwClientID, &NetMsgClubDM )`
+- [L1107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1107) **assignment_expression** `NetMsgReq.dwGaeaID = m_dwGaeaID`
+- [L1108](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1108) **call_expression** `m_pGLGaeaServer->SENDTOAGENT ( m_dwClientID, &NetMsgReq )`
+- [L1113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1113) **assignment_expression** `NetMsgLandInfo.nidMAP = m_pLandMan->GetMapID()`
+- [L1113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1113) **call_expression** `m_pLandMan->GetMapID()`
+- [L1114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1114) **assignment_expression** `NetMsgLandInfo.bClubBattle = m_pLandMan->m_bGuidBattleMap`
+- [L1115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1115) **assignment_expression** `NetMsgLandInfo.bClubBattleHall = m_pLandMan->m_bGuidBattleMapHall`
+- [L1116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1116) **assignment_expression** `NetMsgLandInfo.bClubDeathMatch = m_pLandMan->m_bClubDeathMatchMap`
+- [L1117](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1117) **assignment_expression** `NetMsgLandInfo.bClubDeathMatchHall = m_pLandMan->m_bClubDeathMatchMapHall`
+- [L1118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1118) **assignment_expression** `NetMsgLandInfo.bPK = m_pLandMan->IsPKZone()`
+- [L1118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1118) **call_expression** `m_pLandMan->IsPKZone()`
+- [L1119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1119) **assignment_expression** `NetMsgLandInfo.fCommission = m_pLandMan->m_fCommissionRate`
+- [L1120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1120) **assignment_expression** `NetMsgLandInfo.dwGuidClub = m_pLandMan->m_dwGuidClubID`
+- [L1123](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1123) **assignment_expression** `NetMsgLandInfo.bPVPTyranny = m_pLandMan->m_bPVPTyrannyMap`
+- [L1126](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1126) **assignment_expression** `NetMsgLandInfo.bPVPSchoolWars = m_pLandMan->m_bPVPSchoolWarsMap`
+- [L1129](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1129) **assignment_expression** `NetMsgLandInfo.bPVPCaptureTheFlag = m_pLandMan->m_bPVPCaptureTheFlagMap`
+- [L1131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1131) **call_expression** `m_pGLGaeaServer->GetClubMan()`
+- [L1131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1131) **init_declarator** `&sClubMan = m_pGLGaeaServer->GetClubMan()`
+- [L1132](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1132) **call_expression** `sClubMan.GetClub(m_pLandMan->m_dwGuidClubID)`
+- [L1132](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1132) **init_declarator** `* pCLUB = sClubMan.GetClub(m_pLandMan->m_dwGuidClubID)`
+- [L1133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1133) **if_statement** `if ( pCLUB )`
+- [L1135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1135) **assignment_expression** `NetMsgLandInfo.dwGuidClubMarkVer = pCLUB->m_dwMarkVER`
+- [L1136](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1136) **call_expression** `StringCchCopy ( NetMsgLandInfo.szGuidClubName, CHAR_SZNAME, pCLUB->m_szName )`
+- [L1138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1138) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( m_dwClientID, &NetMsgLandInfo )`
+- [L1142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1142) **assignment_expression** `NetMsgServerInfo.bSCHOOL_FREEPK = GLSchoolFreePK::GetInstance().IsON()`
+- [L1142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1142) **call_expression** `GLSchoolFreePK::GetInstance()`
+- [L1142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1142) **call_expression** `GLSchoolFreePK::GetInstance().IsON()`
+- [L1143](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1143) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( m_dwClientID, &NetMsgServerInfo )`
+- [L1147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1147) **assignment_expression** `NetMsgEvent.sEVENTFACT = m_sEVENTFACT = m_pGLGaeaServer->m_sEVENTFACT`
+- [L1147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1147) **assignment_expression** `m_sEVENTFACT = m_pGLGaeaServer->m_sEVENTFACT`
+- [L1148](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1148) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT( m_dwClientID, &NetMsgEvent )`
+- [L1152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1152) **assignment_expression** `NetMsgBrd.dwGaeaID = m_dwGaeaID`
+- [L1153](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1153) **call_expression** `m_sQITEMFACT.IsACTIVE()`
+- [L1153](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1153) **if_statement** `if ( m_sQITEMFACT.IsACTIVE() )`
+- [L1155](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1155) **call_expression** `m_sQITEMFACT.RESET()`
+- [L1158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1158) **call_expression** `SendMsgViewAround ( (NET_MSG_GENERIC*) &NetMsgBrd )`
+- [L1158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1158) **cast_expression** `(NET_MSG_GENERIC*) &NetMsgBrd`
+- [L1162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1162) **call_expression** `GETCLIENTID ()`
+- [L1162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1162) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( GETCLIENTID (), &NetMsgBrd )`
+- [L1166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1166) **call_expression** `CTime::GetCurrentTime()`
+- [L1166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1166) **init_declarator** `cServerTime = CTime::GetCurrentTime()`
+- [L1167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1167) **assignment_expression** `NetMsgTime.t64Time = cServerTime.GetTime()`
+- [L1167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1167) **call_expression** `cServerTime.GetTime()`
+- [L1168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1168) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( m_dwClientID, &NetMsgTime )`
+- [L1171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1171) **assignment_expression** `NetMsgPKComboBrd.dwGaeaID = m_dwGaeaID`
+- [L1172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1172) **call_expression** `m_sPKCOMBOCOUNT.IsACTIVE()`
+- [L1172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1172) **if_statement** `if ( m_sPKCOMBOCOUNT.IsACTIVE() )`
+- [L1174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1174) **call_expression** `m_sPKCOMBOCOUNT.RESET()`
+- [L1175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1175) **call_expression** `SendMsgViewAround ( (NET_MSG_GENERIC*) &NetMsgPKComboBrd )`
+- [L1175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1175) **cast_expression** `(NET_MSG_GENERIC*) &NetMsgPKComboBrd`
+- [L1178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1178) **call_expression** `GETCLIENTID ()`
+- [L1178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1178) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( GETCLIENTID (), &NetMsgPKComboBrd )`
+- [L1184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1184) **assignment_expression** `netmsg_systembuff.dwGaeaID = m_dwGaeaID`
+- [L1186](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1186) **binary_expression** `i<SYSTEM_BUFF_SIZE`
+- [L1186](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1186) **for_statement** `for( int i=0; i<SYSTEM_BUFF_SIZE; ++i )`
+- [L1186](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1186) **init_declarator** `i=0`
+- [L1186](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1186) **update_expression** `++i`
+- [L1188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1188) **call_expression** `m_sSYSTEM_BUFF[i].RESET()`
+- [L1189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1189) **call_expression** `netmsg_systembuff.sSYSTEM_BUFF[i].Assign( m_sSYSTEM_BUFF[i], i )`
+- [L1192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1192) **call_expression** `SendMsgViewAround ( (NET_MSG_GENERIC*) &netmsg_systembuff )`
+- [L1192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1192) **cast_expression** `(NET_MSG_GENERIC*) &netmsg_systembuff`
+- [L1193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1193) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( m_dwClientID, &netmsg_systembuff )`
+- [L1197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1197) **call_expression** `GLPVPTyrannyField::GetInstance()`
+- [L1197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1197) **call_expression** `GLPVPTyrannyField::GetInstance().RequestInfoPC( m_dwCharID, m_pLandMan->m_bPVPTyrannyMap, (BOOL)m_pLandMan->IsDisableSystemBuffs() )`
+- [L1197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1197) **call_expression** `m_pLandMan->IsDisableSystemBuffs()`
+- [L1197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1197) **cast_expression** `(BOOL)m_pLandMan->IsDisableSystemBuffs()`
+- [L1200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1200) **call_expression** `GLPVPSchoolWarsField::GetInstance()`
+- [L1200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1200) **call_expression** `GLPVPSchoolWarsField::GetInstance().RequestInfoPC( m_dwCharID )`
+- [L1203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1203) **call_expression** `GLPVPCaptureTheFlagField::GetInstance()`
+- [L1203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1203) **call_expression** `GLPVPCaptureTheFlagField::GetInstance().RequestInfoPC( m_dwCharID, (BOOL)m_pLandMan->m_bPVPCaptureTheFlagMap )`
+- [L1203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1203) **cast_expression** `(BOOL)m_pLandMan->m_bPVPCaptureTheFlagMap`
+- [L1206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1206) **call_expression** `CheckChangeMap()`
+- [L1208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1208) **return_statement** `return S_OK;`
+
+
+### GLChar::MsgFieldMoveReset — [L1211–1225](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1211-L1225)
+
+`HRESULT GLChar::MsgFieldMoveReset ()`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L1214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1214) **binary_expression** `m_dwGuild!=CLUB_NULL`
+- [L1214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1214) **if_statement** `if ( m_dwGuild!=CLUB_NULL )`
+- [L1216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1216) **call_expression** `m_pGLGaeaServer->GetClubMan()`
+- [L1216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1216) **call_expression** `m_pGLGaeaServer->GetClubMan().GetClub(m_dwGuild)`
+- [L1216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1216) **init_declarator** `*pCLUB = m_pGLGaeaServer->GetClubMan().GetClub(m_dwGuild)`
+- [L1217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1217) **binary_expression** `pCLUB && pCLUB->m_dwMasterID==m_dwCharID`
+- [L1217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1217) **binary_expression** `pCLUB->m_dwMasterID==m_dwCharID`
+- [L1217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1217) **if_statement** `if ( pCLUB && pCLUB->m_dwMasterID==m_dwCharID )`
+- [L1220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1220) **call_expression** `GETCLIENTID ()`
+- [L1220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1220) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( GETCLIENTID (), &NetMsgClubStorageReset )`
+- [L1224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1224) **return_statement** `return S_OK;`
+
+
+### GLChar::SendMsgViewAround — [L1227–1268](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1227-L1268)
+
+`HRESULT GLChar::SendMsgViewAround ( NET_MSG_GENERIC* nmg )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L1231](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1231) **init_declarator** `* pNode = m_arrayPC_FIELDLIST.m_pHead`
+- [L1232](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1232) **while_statement** `while ( pNode )`
+- [L1234](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1234) **call_expression** `m_pGLGaeaServer->GetChar ( pNode->Data->dwID )`
+- [L1234](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1234) **init_declarator** `* pPChar = m_pGLGaeaServer->GetChar ( pNode->Data->dwID )`
+- [L1237](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1237) **if_statement** `if ( pPChar )`
+- [L1239](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1239) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( pPChar->m_dwClientID, nmg )`
+- [L1242](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1242) **binary_expression** `nmg->nType == NET_MSG_CHAT_FB`
+- [L1242](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1242) **if_statement** `if( nmg->nType == NET_MSG_CHAT_FB )`
+- [L1244](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1244) **binary_expression** `defined(_RELEASED) \|\| defined(TW_PARAM)`
+- [L1244](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1244) **binary_expression** `defined(_RELEASED) \|\| defined(TW_PARAM) \|\| defined(TH_PARAM)`
+- [L1244](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1244) **binary_expression** `defined(_RELEASED) \|\| defined(TW_PARAM) \|\| defined(TH_PARAM) \|\| defined(HK_PARAM)`
+- [L1245](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1245) **if_statement** `if( pPChar->m_bTracingUser )`
+- [L1248](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1248) **cast_expression** `(NET_CHAT*) nmg`
+- [L1248](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1248) **init_declarator** `* pNetMsg = (NET_CHAT*) nmg`
+- [L1249](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1249) **assignment_expression** `TracingMsg.nUserNum = pPChar->GetUserID()`
+- [L1249](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1249) **call_expression** `pPChar->GetUserID()`
+- [L1250](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1250) **binary_expression** `USR_ID_LENGTH+1`
+- [L1250](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1250) **call_expression** `StringCchCopy( TracingMsg.szAccount, USR_ID_LENGTH+1, pPChar->m_szUID )`
+- [L1253–1254](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1253-L1254) **call_expression** `strTemp.Format( "<string>", m_szUID, m_szName, pPChar->m_szUID, pPChar->m_szName, pNetMsg->szChatMsg )`
+- [L1256](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1256) **call_expression** `StringCchCopy( TracingMsg.szLogMsg, TRACING_LOG_SIZE, strTemp.GetString() )`
+- [L1256](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1256) **call_expression** `strTemp.GetString()`
+- [L1258](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1258) **call_expression** `m_pGLGaeaServer->SENDTOAGENT( pPChar->m_dwClientID, &TracingMsg )`
+- [L1264](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1264) **assignment_expression** `pNode = pNode->pNext`
+- [L1267](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1267) **return_statement** `return S_OK;`
+
+
+### GLChar::IsInViewAround — [L1270–1273](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1270-L1273)
+
+`BOOL GLChar::IsInViewAround ( DWORD dwGAEAID )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L1272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1272) **binary_expression** `m_arrayFieldPC[dwGAEAID]!=NULL`
+- [L1272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1272) **return_statement** `return m_arrayFieldPC[dwGAEAID]!=NULL;`
+
+
+### GLChar::ResetViewAround — [L1275–1325](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1275-L1325)
+
+`HRESULT GLChar::ResetViewAround ()`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L1277](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1277) **call_expression** `ReSetSTATE(EM_GETVA_AFTER)`
+- [L1278](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1278) **call_expression** `SetSTATE(EM_ACT_WAITING)`
+- [L1280](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1280) **assignment_expression** `m_dwViewFrame = 0`
+- [L1284](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1284) **init_declarator** `* pNode = m_arrayPC_FIELDLIST.m_pHead`
+- [L1285](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1285) **while_statement** `while ( pNode )`
+- [L1287](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1287) **init_declarator** `* pFIELD = pNode->Data`
+- [L1290](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1290) **call_expression** `RESETFIELDPC ( pFIELD->dwID )`
+- [L1293](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1293) **call_expression** `m_pGLGaeaServer->RELEASE_FIELDCROW ( pFIELD )`
+- [L1295](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1295) **assignment_expression** `pNode = pNode->pNext`
+- [L1298](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1298) **call_expression** `m_arrayPC_FIELDLIST.DELALL ()`
+- [L1300](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1300) **assignment_expression** `pNode = m_arrayFIELDLIST.m_pHead`
+- [L1301](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1301) **while_statement** `while ( pNode )`
+- [L1303](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1303) **init_declarator** `* pFIELD = pNode->Data`
+- [L1306](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1306) **switch_statement** `switch ( pFIELD->emCROW )`
+- [L1308](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1308) **break_statement** `break;`
+- [L1308](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1308) **call_expression** `RESETFIELDCROW(pFIELD->dwID)`
+- [L1308](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1308) **case_statement** `case CROW_MOB`
+- [L1309](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1309) **break_statement** `break;`
+- [L1309](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1309) **call_expression** `RESETFIELDITEM(pFIELD->dwID)`
+- [L1309](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1309) **case_statement** `case CROW_ITEM`
+- [L1310](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1310) **break_statement** `break;`
+- [L1310](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1310) **call_expression** `RESETFIELDMONEY(pFIELD->dwID)`
+- [L1310](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1310) **case_statement** `case CROW_MONEY`
+- [L1311](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1311) **break_statement** `break;`
+- [L1311](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1311) **call_expression** `RESETFIELDPET(pFIELD->dwID)`
+- [L1311](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1311) **case_statement** `case CROW_PET`
+- [L1312](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1312) **break_statement** `break;`
+- [L1312](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1312) **call_expression** `RESETFIELDSUMMON(pFIELD->dwID)`
+- [L1312](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1312) **case_statement** `case CROW_SUMMON`
+- [L1313](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1313) **break_statement** `break;`
+- [L1313](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1313) **call_expression** `RESETFIELDMATERIAL(pFIELD->dwID)`
+- [L1313](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1313) **case_statement** `case CROW_MATERIAL`
+- [L1317](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1317) **call_expression** `m_pGLGaeaServer->RELEASE_FIELDCROW ( pFIELD )`
+- [L1319](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1319) **assignment_expression** `pNode = pNode->pNext`
+- [L1322](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1322) **call_expression** `m_arrayFIELDLIST.DELALL ()`
+- [L1324](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1324) **return_statement** `return S_OK;`
+
+
+### GLChar::UpdateViewAround — [L1327–1762](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1327-L1762)
+
+`HRESULT GLChar::UpdateViewAround ()`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L1331](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1331) **binary_expression** `!IsSTATE(EM_GETVA_AFTER) && !(m_pGLGaeaServer->IsReserveServerStop ())`
+- [L1331](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1331) **call_expression** `IsSTATE(EM_GETVA_AFTER)`
+- [L1331](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1331) **call_expression** `m_pGLGaeaServer->IsReserveServerStop ()`
+- [L1331](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1331) **if_statement** `if ( !IsSTATE(EM_GETVA_AFTER) && !(m_pGLGaeaServer->IsReserveServerStop ()) )`
+- [L1331](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1331) **return_statement** `return S_FALSE;`
+- [L1331](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1331) **unary_expression** `!(m_pGLGaeaServer->IsReserveServerStop ())`
+- [L1331](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1331) **unary_expression** `!IsSTATE(EM_GETVA_AFTER)`
+- [L1335](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1335) **update_expression** `++m_dwViewFrame`
+- [L1336](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1336) **assignment_expression** `m_dwViewFrame = 0`
+- [L1336](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1336) **binary_expression** `m_dwViewFrame == UINT_MAX`
+- [L1336](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1336) **if_statement** `if ( m_dwViewFrame == UINT_MAX )`
+- [L1342](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1342) **assignment_expression** `nX = int ( m_vPos.x )`
+- [L1342](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1342) **call_expression** `int ( m_vPos.x )`
+- [L1343](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1343) **assignment_expression** `nZ = int ( m_vPos.z )`
+- [L1343](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1343) **call_expression** `int ( m_vPos.z )`
+- [L1344](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1344) **init_declarator** `* pQuadHead = NULL`
+- [L1345](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1345) **binary_expression** `nX+MAX_VIEWRANGE`
+- [L1345](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1345) **binary_expression** `nX-MAX_VIEWRANGE`
+- [L1345](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1345) **binary_expression** `nZ+MAX_VIEWRANGE`
+- [L1345](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1345) **binary_expression** `nZ-MAX_VIEWRANGE`
+- [L1345](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1345) **init_declarator** `bRect(nX+MAX_VIEWRANGE,nZ+MAX_VIEWRANGE,nX-MAX_VIEWRANGE,nZ-MAX_VIEWRANGE)`
+- [L1346](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1346) **call_expression** `m_pLandMan->GetLandTree()`
+- [L1346](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1346) **call_expression** `m_pLandMan->GetLandTree()->FindNodes ( bRect, m_pLandMan->GetLandTree()->GetRootNode(), &pQuadHead )`
+- [L1346](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1346) **call_expression** `m_pLandMan->GetLandTree()->GetRootNode()`
+- [L1350](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1350) **init_declarator** `* pQuadNode = pQuadHead`
+- [L1351](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1351) **assignment_expression** `pQuadNode = pQuadNode->pFindNext`
+- [L1351](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1351) **for_statement** `for ( ; pQuadNode; pQuadNode = pQuadNode->pFindNext )`
+- [L1353](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1353) **binary_expression** `m_pLandMan->GetLandTree()->GetCellNum()>pQuadNode->dwCID`
+- [L1353](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1353) **binary_expression** `m_pLandMan->GetLandTree()->GetCellNum()>pQuadNode->dwCID&&"<string>"`
+- [L1353](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1353) **call_expression** `GASSERT(m_pLandMan->GetLandTree()->GetCellNum()>pQuadNode->dwCID&&"<string>")`
+- [L1353](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1353) **call_expression** `m_pLandMan->GetLandTree()`
+- [L1353](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1353) **call_expression** `m_pLandMan->GetLandTree()->GetCellNum()`
+- [L1356](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1356) **call_expression** `m_pGLGaeaServer->IsReserveServerStop ()`
+- [L1356](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1356) **if_statement** `if ( m_pGLGaeaServer->IsReserveServerStop () )`
+- [L1357](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1357) **continue_statement** `continue;`
+- [L1359](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1359) **call_expression** `PROFILE_BEGIN("<string>")`
+- [L1360](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1360) **init_declarator** `* pSummonNode = pQuadNode->pData->m_SummonList.m_pHead`
+- [L1361](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1361) **assignment_expression** `pSummonNode = pSummonNode->pNext`
+- [L1361](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1361) **for_statement** `for ( ; pSummonNode; pSummonNode = pSummonNode->pNext )`
+- [L1363](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1363) **init_declarator** `pSummon = pSummonNode->Data`
+- [L1364](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1364) **assignment_expression** `nX = int(pSummon->m_vPos.x)`
+- [L1364](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1364) **assignment_expression** `nZ = int(pSummon->m_vPos.z)`
+- [L1364](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1364) **call_expression** `int(pSummon->m_vPos.x)`
+- [L1364](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1364) **call_expression** `int(pSummon->m_vPos.z)`
+- [L1366](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1366) **binary_expression** `pSummon->m_dwGUID>=m_pGLGaeaServer->GetMaxClient()`
+- [L1366](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1366) **call_expression** `m_pGLGaeaServer->GetMaxClient()`
+- [L1366](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1366) **continue_statement** `continue;`
+- [L1366](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1366) **if_statement** `if ( pSummon->m_dwGUID>=m_pGLGaeaServer->GetMaxClient() )`
+- [L1369](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1369) **binary_expression** `!isMySummon( pSummon->m_dwGUID ) && bRect.IsWithIn ( nX, nZ )`
+- [L1369](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1369) **call_expression** `bRect.IsWithIn ( nX, nZ )`
+- [L1369](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1369) **call_expression** `isMySummon( pSummon->m_dwGUID )`
+- [L1369](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1369) **if_statement** `if ( !isMySummon( pSummon->m_dwGUID ) && bRect.IsWithIn ( nX, nZ ) )`
+- [L1369](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1369) **unary_expression** `!isMySummon( pSummon->m_dwGUID )`
+- [L1372](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1372) **if_statement** `if ( m_arrayFieldSummon[pSummon->m_dwGUID] )`
+- [L1374](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1374) **assignment_expression** `m_arrayFieldSummon[pSummon->m_dwGUID]->dwFRAME = m_dwViewFrame`
+- [L1380](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1380) **assignment_expression** `nmg.Data = pSummon->ReqNetMsg_Drop ()`
+- [L1380](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1380) **call_expression** `pSummon->ReqNetMsg_Drop ()`
+- [L1381](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1381) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( m_dwClientID, ( NET_MSG_GENERIC* )&nmg )`
+- [L1381](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1381) **cast_expression** `( NET_MSG_GENERIC* )&nmg`
+- [L1383](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1383) **call_expression** `m_pGLGaeaServer->NEW_FIELDCROW()`
+- [L1383](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1383) **init_declarator** `pFIELDCROW = m_pGLGaeaServer->NEW_FIELDCROW()`
+- [L1386](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1386) **call_expression** `m_arrayFIELDLIST.ADDTAIL ( pFIELDCROW )`
+- [L1386](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1386) **init_declarator** `* pNODE = m_arrayFIELDLIST.ADDTAIL ( pFIELDCROW )`
+- [L1389](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1389) **assignment_expression** `pFIELDCROW->emCROW = CROW_SUMMON`
+- [L1390](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1390) **assignment_expression** `pFIELDCROW->dwID = pSummon->m_dwGUID`
+- [L1391](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1391) **assignment_expression** `pFIELDCROW->dwFRAME = m_dwViewFrame`
+- [L1392](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1392) **assignment_expression** `pFIELDCROW->pNODE = pNODE`
+- [L1395](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1395) **call_expression** `SETFIELDSUMMON ( pFIELDCROW )`
+- [L1399](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1399) **call_expression** `PROFILE_END("<string>")`
+- [L1401](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1401) **call_expression** `PROFILE_BEGIN("<string>")`
+- [L1402](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1402) **init_declarator** `* pPetNode = pQuadNode->pData->m_PETList.m_pHead`
+- [L1403](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1403) **assignment_expression** `pPetNode = pPetNode->pNext`
+- [L1403](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1403) **for_statement** `for ( ; pPetNode; pPetNode = pPetNode->pNext )`
+- [L1405](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1405) **init_declarator** `pPet = pPetNode->Data`
+- [L1406](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1406) **assignment_expression** `nX = int(pPet->m_vPos.x)`
+- [L1406](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1406) **assignment_expression** `nZ = int(pPet->m_vPos.z)`
+- [L1406](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1406) **call_expression** `int(pPet->m_vPos.x)`
+- [L1406](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1406) **call_expression** `int(pPet->m_vPos.z)`
+- [L1408](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1408) **binary_expression** `pPet->m_dwGUID>=m_pGLGaeaServer->GetMaxClient()`
+- [L1408](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1408) **call_expression** `m_pGLGaeaServer->GetMaxClient()`
+- [L1408](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1408) **continue_statement** `continue;`
+- [L1408](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1408) **if_statement** `if ( pPet->m_dwGUID>=m_pGLGaeaServer->GetMaxClient() )`
+- [L1411](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1411) **binary_expression** `pPet->m_dwGUID != m_dwPetGUID`
+- [L1411](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1411) **binary_expression** `pPet->m_dwGUID != m_dwPetGUID && bRect.IsWithIn ( nX, nZ )`
+- [L1411](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1411) **call_expression** `bRect.IsWithIn ( nX, nZ )`
+- [L1411](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1411) **if_statement** `if ( pPet->m_dwGUID != m_dwPetGUID && bRect.IsWithIn ( nX, nZ ) )`
+- [L1414](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1414) **if_statement** `if ( m_arrayFieldPET[pPet->m_dwGUID] )`
+- [L1416](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1416) **assignment_expression** `m_arrayFieldPET[pPet->m_dwGUID]->dwFRAME = m_dwViewFrame`
+- [L1421](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1421) **call_expression** `pPet->ReqNetMsg_Drop ()`
+- [L1421](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1421) **init_declarator** `* pNetMsgDrop = pPet->ReqNetMsg_Drop ()`
+- [L1422](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1422) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( m_dwClientID, (LPVOID)pNetMsgDrop )`
+- [L1422](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1422) **cast_expression** `(LPVOID)pNetMsgDrop`
+- [L1424](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1424) **call_expression** `m_pGLGaeaServer->NEW_FIELDCROW()`
+- [L1424](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1424) **init_declarator** `pFIELDCROW = m_pGLGaeaServer->NEW_FIELDCROW()`
+- [L1427](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1427) **call_expression** `m_arrayFIELDLIST.ADDTAIL ( pFIELDCROW )`
+- [L1427](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1427) **init_declarator** `* pNODE = m_arrayFIELDLIST.ADDTAIL ( pFIELDCROW )`
+- [L1430](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1430) **assignment_expression** `pFIELDCROW->emCROW = CROW_PET`
+- [L1431](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1431) **assignment_expression** `pFIELDCROW->dwID = pPet->m_dwGUID`
+- [L1432](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1432) **assignment_expression** `pFIELDCROW->dwFRAME = m_dwViewFrame`
+- [L1433](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1433) **assignment_expression** `pFIELDCROW->pNODE = pNODE`
+- [L1436](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1436) **call_expression** `SETFIELDPET ( pFIELDCROW )`
+- [L1440](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1440) **call_expression** `PROFILE_END("<string>")`
+- [L1442](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1442) **call_expression** `PROFILE_BEGIN("<string>")`
+- [L1445](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1445) **init_declarator** `*pCharNode = pQuadNode->pData->m_PCList.m_pHead`
+- [L1446](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1446) **assignment_expression** `pCharNode = pCharNode->pNext`
+- [L1446](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1446) **for_statement** `for ( ; pCharNode; pCharNode = pCharNode->pNext )`
+- [L1448](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1448) **init_declarator** `*pPChar = pCharNode->Data`
+- [L1449](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1449) **continue_statement** `continue;`
+- [L1449](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1449) **if_statement** `if( !pPChar )`
+- [L1449](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1449) **unary_expression** `!pPChar`
+- [L1451](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1451) **assignment_expression** `nX = int(pPChar->m_vPos.x)`
+- [L1451](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1451) **assignment_expression** `nZ = int(pPChar->m_vPos.z)`
+- [L1451](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1451) **call_expression** `int(pPChar->m_vPos.x)`
+- [L1451](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1451) **call_expression** `int(pPChar->m_vPos.z)`
+- [L1453](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1453) **binary_expression** `pPChar->m_dwClientID != m_dwClientID`
+- [L1453](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1453) **binary_expression** `pPChar->m_dwClientID != m_dwClientID && bRect.IsWithIn(nX,nZ)`
+- [L1453](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1453) **call_expression** `bRect.IsWithIn(nX,nZ)`
+- [L1453](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1453) **if_statement** `if ( pPChar->m_dwClientID != m_dwClientID && bRect.IsWithIn(nX,nZ) )`
+- [L1455](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1455) **init_declarator** `dwID = pPChar->m_dwGaeaID`
+- [L1456](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1456) **binary_expression** `dwID>=m_pGLGaeaServer->GetMaxClient()`
+- [L1456](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1456) **call_expression** `m_pGLGaeaServer->GetMaxClient()`
+- [L1456](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1456) **continue_statement** `continue;`
+- [L1456](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1456) **if_statement** `if ( dwID>=m_pGLGaeaServer->GetMaxClient() )`
+- [L1458](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1458) **if_statement** `if ( m_arrayFieldPC[dwID] )`
+- [L1460](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1460) **assignment_expression** `m_arrayFieldPC[dwID]->dwFRAME = m_dwViewFrame`
+- [L1464](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1464) **call_expression** `pPChar->ReqNetMsg_Drop ()`
+- [L1464](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1464) **init_declarator** `* pNetMsgDrop = pPChar->ReqNetMsg_Drop ()`
+- [L1465](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1465) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( m_dwClientID, pNetMsgDrop )`
+- [L1467](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1467) **call_expression** `pPChar->m_sPMarket.IsOpen()`
+- [L1467](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1467) **if_statement** `if ( pPChar->m_sPMarket.IsOpen() )`
+- [L1470](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1470) **assignment_expression** `NetMsgPMarket.dwGaeaID = pPChar->m_dwGaeaID`
+- [L1471](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1471) **binary_expression** `CHAT_MSG_SIZE+1`
+- [L1471](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1471) **call_expression** `StringCchCopy ( NetMsgPMarket.szPMarketTitle, CHAT_MSG_SIZE+1, pPChar->m_sPMarket.GetTitle().c_str() )`
+- [L1471](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1471) **call_expression** `pPChar->m_sPMarket.GetTitle()`
+- [L1471](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1471) **call_expression** `pPChar->m_sPMarket.GetTitle().c_str()`
+- [L1472](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1472) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( m_dwClientID, &NetMsgPMarket )`
+- [L1475](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1475) **call_expression** `m_pGLGaeaServer->NEW_FIELDCROW()`
+- [L1475](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1475) **init_declarator** `pFIELDCROW = m_pGLGaeaServer->NEW_FIELDCROW()`
+- [L1478](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1478) **call_expression** `m_arrayPC_FIELDLIST.ADDTAIL ( pFIELDCROW )`
+- [L1478](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1478) **init_declarator** `* pNODE = m_arrayPC_FIELDLIST.ADDTAIL ( pFIELDCROW )`
+- [L1481](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1481) **assignment_expression** `pFIELDCROW->emCROW = CROW_PC`
+- [L1482](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1482) **assignment_expression** `pFIELDCROW->dwID = dwID`
+- [L1483](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1483) **assignment_expression** `pFIELDCROW->dwFRAME = m_dwViewFrame`
+- [L1484](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1484) **assignment_expression** `pFIELDCROW->pNODE = pNODE`
+- [L1487](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1487) **call_expression** `SETFIELDPC ( pFIELDCROW )`
+- [L1491](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1491) **call_expression** `PROFILE_END("<string>")`
+- [L1493](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1493) **call_expression** `PROFILE_BEGIN("<string>")`
+- [L1496](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1496) **call_expression** `m_pGLGaeaServer->IsReserveServerStop ()`
+- [L1496](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1496) **if_statement** `if ( m_pGLGaeaServer->IsReserveServerStop () )`
+- [L1497](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1497) **continue_statement** `continue;`
+- [L1499](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1499) **init_declarator** `*pCrowNode = pQuadNode->pData->m_CROWList.m_pHead`
+- [L1500](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1500) **assignment_expression** `pCrowNode = pCrowNode->pNext`
+- [L1500](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1500) **for_statement** `for ( ; pCrowNode; pCrowNode = pCrowNode->pNext )`
+- [L1502](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1502) **init_declarator** `pGLCrow = pCrowNode->Data`
+- [L1503](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1503) **assignment_expression** `nX = int(pGLCrow->GetPosition().x)`
+- [L1503](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1503) **assignment_expression** `nZ = int(pGLCrow->GetPosition().z)`
+- [L1503](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1503) **call_expression** `int(pGLCrow->GetPosition().x)`
+- [L1503](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1503) **call_expression** `int(pGLCrow->GetPosition().z)`
+- [L1503](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1503) **call_expression** `pGLCrow->GetPosition()`
+- [L1505](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1505) **call_expression** `bRect.IsWithIn(nX,nZ)`
+- [L1505](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1505) **if_statement** `if ( bRect.IsWithIn(nX,nZ) )`
+- [L1507](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1507) **init_declarator** `dwID = pGLCrow->m_dwGlobID`
+- [L1508](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1508) **binary_expression** `dwID>=MAXCROW`
+- [L1508](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1508) **continue_statement** `continue;`
+- [L1508](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1508) **if_statement** `if ( dwID>=MAXCROW )`
+- [L1510](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1510) **if_statement** `if ( m_arrayFieldCROW[dwID] )`
+- [L1512](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1512) **assignment_expression** `m_arrayFieldCROW[dwID]->dwFRAME = m_dwViewFrame`
+- [L1516](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1516) **call_expression** `pGLCrow->ReqNetMsg_Drop ()`
+- [L1516](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1516) **init_declarator** `* nmg = pGLCrow->ReqNetMsg_Drop ()`
+- [L1517](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1517) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( m_dwClientID, nmg )`
+- [L1519](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1519) **call_expression** `m_pGLGaeaServer->NEW_FIELDCROW()`
+- [L1519](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1519) **init_declarator** `pFIELDCROW = m_pGLGaeaServer->NEW_FIELDCROW()`
+- [L1522](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1522) **call_expression** `m_arrayFIELDLIST.ADDTAIL ( pFIELDCROW )`
+- [L1522](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1522) **init_declarator** `* pNODE = m_arrayFIELDLIST.ADDTAIL ( pFIELDCROW )`
+- [L1525](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1525) **assignment_expression** `pFIELDCROW->emCROW = CROW_MOB`
+- [L1526](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1526) **assignment_expression** `pFIELDCROW->dwID = dwID`
+- [L1527](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1527) **assignment_expression** `pFIELDCROW->dwFRAME = m_dwViewFrame`
+- [L1528](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1528) **assignment_expression** `pFIELDCROW->pNODE = pNODE`
+- [L1531](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1531) **call_expression** `SETFIELDCROW(pFIELDCROW)`
+- [L1535](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1535) **call_expression** `PROFILE_END("<string>")`
+- [L1538](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1538) **call_expression** `PROFILE_BEGIN("<string>")`
+- [L1541](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1541) **call_expression** `m_pGLGaeaServer->IsReserveServerStop ()`
+- [L1541](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1541) **if_statement** `if ( m_pGLGaeaServer->IsReserveServerStop () )`
+- [L1542](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1542) **continue_statement** `continue;`
+- [L1544](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1544) **init_declarator** `*pMaterialNode = pQuadNode->pData->m_MaterialList.m_pHead`
+- [L1545](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1545) **assignment_expression** `pMaterialNode = pMaterialNode->pNext`
+- [L1545](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1545) **for_statement** `for ( ; pMaterialNode; pMaterialNode = pMaterialNode->pNext )`
+- [L1547](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1547) **init_declarator** `pGLMaterial = pMaterialNode->Data`
+- [L1548](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1548) **assignment_expression** `nX = int(pGLMaterial->GetPosition().x)`
+- [L1548](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1548) **assignment_expression** `nZ = int(pGLMaterial->GetPosition().z)`
+- [L1548](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1548) **call_expression** `int(pGLMaterial->GetPosition().x)`
+- [L1548](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1548) **call_expression** `int(pGLMaterial->GetPosition().z)`
+- [L1548](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1548) **call_expression** `pGLMaterial->GetPosition()`
+- [L1550](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1550) **call_expression** `bRect.IsWithIn(nX,nZ)`
+- [L1550](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1550) **if_statement** `if ( bRect.IsWithIn(nX,nZ) )`
+- [L1552](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1552) **init_declarator** `dwID = pGLMaterial->m_dwGlobID`
+- [L1553](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1553) **binary_expression** `dwID>=MAXCROW`
+- [L1553](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1553) **continue_statement** `continue;`
+- [L1553](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1553) **if_statement** `if ( dwID>=MAXCROW )`
+- [L1555](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1555) **if_statement** `if ( m_arrayFieldMATERIAL[dwID] )`
+- [L1557](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1557) **assignment_expression** `m_arrayFieldMATERIAL[dwID]->dwFRAME = m_dwViewFrame`
+- [L1561](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1561) **call_expression** `pGLMaterial->ReqNetMsg_Drop ()`
+- [L1561](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1561) **init_declarator** `* nmg = pGLMaterial->ReqNetMsg_Drop ()`
+- [L1562](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1562) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( m_dwClientID, nmg )`
+- [L1564](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1564) **call_expression** `m_pGLGaeaServer->NEW_FIELDCROW()`
+- [L1564](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1564) **init_declarator** `pFIELDCROW = m_pGLGaeaServer->NEW_FIELDCROW()`
+- [L1567](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1567) **call_expression** `m_arrayFIELDLIST.ADDTAIL ( pFIELDCROW )`
+- [L1567](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1567) **init_declarator** `* pNODE = m_arrayFIELDLIST.ADDTAIL ( pFIELDCROW )`
+- [L1569](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1569) **assignment_expression** `pFIELDCROW->emCROW = CROW_MATERIAL`
+- [L1570](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1570) **assignment_expression** `pFIELDCROW->dwID = dwID`
+- [L1571](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1571) **assignment_expression** `pFIELDCROW->dwFRAME = m_dwViewFrame`
+- [L1572](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1572) **assignment_expression** `pFIELDCROW->pNODE = pNODE`
+- [L1575](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1575) **call_expression** `SETFIELDMATERIAL(pFIELDCROW)`
+- [L1579](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1579) **call_expression** `PROFILE_END("<string>")`
+- [L1584](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1584) **call_expression** `m_pGLGaeaServer->IsReserveServerStop ()`
+- [L1584](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1584) **if_statement** `if ( m_pGLGaeaServer->IsReserveServerStop () )`
+- [L1585](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1585) **continue_statement** `continue;`
+- [L1587](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1587) **call_expression** `PROFILE_BEGIN("<string>")`
+- [L1588](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1588) **init_declarator** `*pItemNode = pQuadNode->pData->m_ItemList.m_pHead`
+- [L1589](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1589) **assignment_expression** `pItemNode = pItemNode->pNext`
+- [L1589](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1589) **for_statement** `for ( ; pItemNode; pItemNode = pItemNode->pNext )`
+- [L1591](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1591) **init_declarator** `pItemDrop = pItemNode->Data`
+- [L1592](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1592) **assignment_expression** `nX = int(pItemDrop->vPos.x)`
+- [L1592](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1592) **assignment_expression** `nZ = int(pItemDrop->vPos.z)`
+- [L1592](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1592) **call_expression** `int(pItemDrop->vPos.x)`
+- [L1592](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1592) **call_expression** `int(pItemDrop->vPos.z)`
+- [L1594](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1594) **call_expression** `bRect.IsWithIn(nX,nZ)`
+- [L1594](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1594) **if_statement** `if ( bRect.IsWithIn(nX,nZ) )`
+- [L1596](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1596) **init_declarator** `dwID = pItemDrop->dwGlobID`
+- [L1597](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1597) **binary_expression** `dwID>=MAXITEM`
+- [L1597](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1597) **continue_statement** `continue;`
+- [L1597](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1597) **if_statement** `if ( dwID>=MAXITEM )`
+- [L1599](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1599) **if_statement** `if ( m_arrayFieldITEM[dwID] )`
+- [L1601](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1601) **assignment_expression** `m_arrayFieldITEM[dwID]->dwFRAME = m_dwViewFrame`
+- [L1606](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1606) **call_expression** `sNetMsg.Data.Assign ( pItemDrop->sDrop )`
+- [L1607](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1607) **assignment_expression** `sNetMsg.Data.fAge = pItemDrop->fAge`
+- [L1609](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1609) **binary_expression** `(LPVOID) &sNetMsg`
+- [L1609](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1609) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( m_dwClientID, (LPVOID) &sNetMsg )`
+- [L1611](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1611) **call_expression** `m_pGLGaeaServer->NEW_FIELDCROW()`
+- [L1611](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1611) **init_declarator** `pFIELDCROW = m_pGLGaeaServer->NEW_FIELDCROW()`
+- [L1614](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1614) **call_expression** `m_arrayFIELDLIST.ADDTAIL ( pFIELDCROW )`
+- [L1614](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1614) **init_declarator** `* pNODE = m_arrayFIELDLIST.ADDTAIL ( pFIELDCROW )`
+- [L1617](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1617) **assignment_expression** `pFIELDCROW->emCROW = CROW_ITEM`
+- [L1618](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1618) **assignment_expression** `pFIELDCROW->dwID = dwID`
+- [L1619](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1619) **assignment_expression** `pFIELDCROW->dwFRAME = m_dwViewFrame`
+- [L1620](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1620) **assignment_expression** `pFIELDCROW->pNODE = pNODE`
+- [L1624](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1624) **call_expression** `SETFIELDITEM(pFIELDCROW)`
+- [L1628](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1628) **call_expression** `PROFILE_END("<string>")`
+- [L1632](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1632) **call_expression** `m_pGLGaeaServer->IsReserveServerStop ()`
+- [L1632](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1632) **if_statement** `if ( m_pGLGaeaServer->IsReserveServerStop () )`
+- [L1633](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1633) **continue_statement** `continue;`
+- [L1635](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1635) **call_expression** `PROFILE_BEGIN("<string>")`
+- [L1636](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1636) **init_declarator** `*pMoneyNode = pQuadNode->pData->m_MoneyList.m_pHead`
+- [L1637](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1637) **assignment_expression** `pMoneyNode = pMoneyNode->pNext`
+- [L1637](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1637) **for_statement** `for ( ; pMoneyNode; pMoneyNode = pMoneyNode->pNext )`
+- [L1639](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1639) **init_declarator** `pMoneyDrop = pMoneyNode->Data`
+- [L1640](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1640) **assignment_expression** `nX = int(pMoneyDrop->vPos.x)`
+- [L1640](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1640) **assignment_expression** `nZ = int(pMoneyDrop->vPos.z)`
+- [L1640](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1640) **call_expression** `int(pMoneyDrop->vPos.x)`
+- [L1640](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1640) **call_expression** `int(pMoneyDrop->vPos.z)`
+- [L1642](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1642) **call_expression** `bRect.IsWithIn(nX,nZ)`
+- [L1642](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1642) **if_statement** `if ( bRect.IsWithIn(nX,nZ) )`
+- [L1644](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1644) **init_declarator** `dwID = pMoneyDrop->dwGlobID`
+- [L1645](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1645) **binary_expression** `dwID>=MAXMONEY`
+- [L1645](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1645) **continue_statement** `continue;`
+- [L1645](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1645) **if_statement** `if ( dwID>=MAXMONEY )`
+- [L1647](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1647) **if_statement** `if ( m_arrayFieldMONEY[dwID] )`
+- [L1649](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1649) **assignment_expression** `m_arrayFieldMONEY[dwID]->dwFRAME = m_dwViewFrame`
+- [L1654](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1654) **assignment_expression** `sNetMsg.fAge = pMoneyDrop->fAge`
+- [L1655](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1655) **assignment_expression** `sNetMsg.dwGlobID = pMoneyDrop->sDrop.dwGlobID`
+- [L1656](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1656) **assignment_expression** `sNetMsg.vPos = pMoneyDrop->sDrop.vPos`
+- [L1657](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1657) **assignment_expression** `sNetMsg.lnAmount = pMoneyDrop->sDrop.lnAmount`
+- [L1658](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1658) **binary_expression** `(LPVOID) &sNetMsg`
+- [L1658](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1658) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( m_dwClientID, (LPVOID) &sNetMsg )`
+- [L1660](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1660) **call_expression** `m_pGLGaeaServer->NEW_FIELDCROW()`
+- [L1660](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1660) **init_declarator** `pFIELDCROW = m_pGLGaeaServer->NEW_FIELDCROW()`
+- [L1663](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1663) **call_expression** `m_arrayFIELDLIST.ADDTAIL ( pFIELDCROW )`
+- [L1663](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1663) **init_declarator** `* pNODE = m_arrayFIELDLIST.ADDTAIL ( pFIELDCROW )`
+- [L1666](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1666) **assignment_expression** `pFIELDCROW->emCROW = CROW_MONEY`
+- [L1667](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1667) **assignment_expression** `pFIELDCROW->dwID = dwID`
+- [L1668](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1668) **assignment_expression** `pFIELDCROW->dwFRAME = m_dwViewFrame`
+- [L1669](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1669) **assignment_expression** `pFIELDCROW->pNODE = pNODE`
+- [L1672](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1672) **call_expression** `SETFIELDMONEY(pFIELDCROW)`
+- [L1676](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1676) **call_expression** `PROFILE_END("<string>")`
+- [L1682](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1682) **call_expression** `NetMsgOut.RESET_CROW()`
+- [L1686](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1686) **call_expression** `PROFILE_BEGIN("<string>")`
+- [L1687](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1687) **init_declarator** `* pNode = m_arrayPC_FIELDLIST.m_pHead`
+- [L1688](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1688) **while_statement** `while ( pNode )`
+- [L1690](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1690) **init_declarator** `* pNodeDEL = pNode`
+- [L1691](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1691) **assignment_expression** `pNode = pNode->pNext`
+- [L1693](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1693) **init_declarator** `* pFIELD = pNodeDEL->Data`
+- [L1694](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1694) **binary_expression** `pFIELD->dwFRAME == m_dwViewFrame`
+- [L1694](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1694) **continue_statement** `continue;`
+- [L1694](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1694) **if_statement** `if ( pFIELD->dwFRAME == m_dwViewFrame )`
+- [L1697](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1697) **call_expression** `NetMsgOut.ADD_CROW(STARID(pFIELD->emCROW,pFIELD->dwID))`
+- [L1697](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1697) **call_expression** `STARID(pFIELD->emCROW,pFIELD->dwID)`
+- [L1697](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1697) **init_declarator** `bOK = NetMsgOut.ADD_CROW(STARID(pFIELD->emCROW,pFIELD->dwID))`
+- [L1698](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1698) **if_statement** `if ( !bOK )`
+- [L1698](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1698) **unary_expression** `!bOK`
+- [L1701](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1701) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( m_dwClientID, &NetMsgOut )`
+- [L1704](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1704) **call_expression** `NetMsgOut.RESET_CROW()`
+- [L1705](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1705) **call_expression** `NetMsgOut.ADD_CROW(STARID(pFIELD->emCROW,pFIELD->dwID))`
+- [L1705](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1705) **call_expression** `STARID(pFIELD->emCROW,pFIELD->dwID)`
+- [L1709](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1709) **call_expression** `RESETFIELDPC ( pFIELD->dwID )`
+- [L1712](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1712) **call_expression** `m_arrayPC_FIELDLIST.DELNODE ( pNodeDEL )`
+- [L1713](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1713) **call_expression** `m_pGLGaeaServer->RELEASE_FIELDCROW ( pFIELD )`
+- [L1715](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1715) **call_expression** `PROFILE_END("<string>")`
+- [L1717](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1717) **call_expression** `PROFILE_BEGIN("<string>")`
+- [L1718](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1718) **assignment_expression** `pNode = m_arrayFIELDLIST.m_pHead`
+- [L1719](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1719) **while_statement** `while ( pNode )`
+- [L1721](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1721) **init_declarator** `* pNodeDEL = pNode`
+- [L1722](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1722) **assignment_expression** `pNode = pNode->pNext`
+- [L1724](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1724) **init_declarator** `* pFIELD = pNodeDEL->Data`
+- [L1725](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1725) **binary_expression** `pFIELD->dwFRAME == m_dwViewFrame`
+- [L1725](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1725) **continue_statement** `continue;`
+- [L1725](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1725) **if_statement** `if ( pFIELD->dwFRAME == m_dwViewFrame )`
+- [L1728](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1728) **call_expression** `NetMsgOut.ADD_CROW(STARID(pFIELD->emCROW,pFIELD->dwID))`
+- [L1728](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1728) **call_expression** `STARID(pFIELD->emCROW,pFIELD->dwID)`
+- [L1728](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1728) **init_declarator** `bOK = NetMsgOut.ADD_CROW(STARID(pFIELD->emCROW,pFIELD->dwID))`
+- [L1729](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1729) **if_statement** `if ( !bOK )`
+- [L1729](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1729) **unary_expression** `!bOK`
+- [L1732](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1732) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( m_dwClientID, &NetMsgOut )`
+- [L1735](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1735) **call_expression** `NetMsgOut.RESET_CROW()`
+- [L1736](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1736) **call_expression** `NetMsgOut.ADD_CROW(STARID(pFIELD->emCROW,pFIELD->dwID))`
+- [L1736](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1736) **call_expression** `STARID(pFIELD->emCROW,pFIELD->dwID)`
+- [L1740](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1740) **switch_statement** `switch ( pFIELD->emCROW )`
+- [L1742](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1742) **break_statement** `break;`
+- [L1742](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1742) **call_expression** `RESETFIELDCROW(pFIELD->dwID)`
+- [L1742](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1742) **case_statement** `case CROW_MOB`
+- [L1743](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1743) **break_statement** `break;`
+- [L1743](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1743) **call_expression** `RESETFIELDITEM(pFIELD->dwID)`
+- [L1743](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1743) **case_statement** `case CROW_ITEM`
+- [L1744](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1744) **break_statement** `break;`
+- [L1744](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1744) **call_expression** `RESETFIELDMONEY(pFIELD->dwID)`
+- [L1744](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1744) **case_statement** `case CROW_MONEY`
+- [L1745](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1745) **break_statement** `break;`
+- [L1745](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1745) **call_expression** `RESETFIELDPET(pFIELD->dwID)`
+- [L1745](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1745) **case_statement** `case CROW_PET`
+- [L1746](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1746) **break_statement** `break;`
+- [L1746](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1746) **call_expression** `RESETFIELDSUMMON(pFIELD->dwID)`
+- [L1746](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1746) **case_statement** `case CROW_SUMMON`
+- [L1747](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1747) **break_statement** `break;`
+- [L1747](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1747) **call_expression** `RESETFIELDMATERIAL(pFIELD->dwID)`
+- [L1747](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1747) **case_statement** `case CROW_MATERIAL`
+- [L1751](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1751) **call_expression** `m_arrayFIELDLIST.DELNODE ( pNodeDEL )`
+- [L1752](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1752) **call_expression** `m_pGLGaeaServer->RELEASE_FIELDCROW ( pFIELD )`
+- [L1754](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1754) **call_expression** `PROFILE_END("<string>")`
+- [L1756](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1756) **binary_expression** `NetMsgOut.GETAMOUNT() > 0`
+- [L1756](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1756) **call_expression** `NetMsgOut.GETAMOUNT()`
+- [L1756](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1756) **if_statement** `if ( NetMsgOut.GETAMOUNT() > 0 )`
+- [L1758](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1758) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( m_dwClientID, &NetMsgOut )`
+- [L1761](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1761) **return_statement** `return S_OK;`
+
+
+### GLChar::ReceiveDamage — [L1764–1810](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1764-L1810)
+
+`DWORD GLChar::ReceiveDamage ( const EMCROW emACrow, const DWORD dwAID, const DWORD dwDamage, const BOOL bShock )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L1766](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1766) **call_expression** `IsValidBody()`
+- [L1766](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1766) **if_statement** `if ( !IsValidBody() )`
+- [L1766](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1766) **return_statement** `return m_sHP.wNow;`
+- [L1766](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1766) **unary_expression** `!IsValidBody()`
+- [L1767](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1767) **binary_expression** `m_sHP.wNow == 0`
+- [L1767](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1767) **if_statement** `if ( m_sHP.wNow == 0 )`
+- [L1767](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1767) **return_statement** `return m_sHP.wNow;`
+- [L1770](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1770) **call_expression** `GLCHARLOGIC::RECEIVE_DAMAGE ( (WORD) dwDamage )`
+- [L1770](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1770) **cast_expression** `(WORD) dwDamage`
+- [L1770](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1770) **init_declarator** `wDxHP = GLCHARLOGIC::RECEIVE_DAMAGE ( (WORD) dwDamage )`
+- [L1773](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1773) **assignment_expression** `m_sAssault.emCrow = emACrow`
+- [L1774](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1774) **assignment_expression** `m_sAssault.dwID = dwAID`
+- [L1777](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1777) **binary_expression** `wDxHP > 0`
+- [L1777](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1777) **if_statement** `if ( wDxHP > 0 )`
+- [L1779](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1779) **binary_expression** `emACrow == CROW_PC`
+- [L1779](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1779) **if_statement** `if ( emACrow == CROW_PC )`
+- [L1781](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1781) **call_expression** `m_pGLGaeaServer->GetChar ( dwAID )`
+- [L1781](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1781) **init_declarator** `pChar = m_pGLGaeaServer->GetChar ( dwAID )`
+- [L1782](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1782) **call_expression** `AddDamageLog ( m_cDamageLog, dwAID, pChar->m_dwUserID, wDxHP )`
+- [L1785](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1785) **binary_expression** `m_dwPartyID!=PARTY_NULL`
+- [L1785](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1785) **if_statement** `if ( m_dwPartyID!=PARTY_NULL )`
+- [L1788](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1788) **assignment_expression** `NetMsg.dwGaeaID = m_dwGaeaID`
+- [L1789](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1789) **assignment_expression** `NetMsg.sHP = m_sHP`
+- [L1790](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1790) **assignment_expression** `NetMsg.sMP = m_sMP`
+- [L1791](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1791) **call_expression** `m_pGLGaeaServer->SENDTOPARTYCLIENT ( m_dwPartyID, (NET_MSG_GENERIC*) &NetMsg )`
+- [L1791](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1791) **cast_expression** `(NET_MSG_GENERIC*) &NetMsg`
+- [L1795](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1795) **call_expression** `IsACTION(GLAT_GATHERING)`
+- [L1795](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1795) **if_statement** `if ( IsACTION(GLAT_GATHERING) )`
+- [L1798](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1798) **assignment_expression** `NetMsgBrd.emCrow = CROW_PC`
+- [L1799](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1799) **assignment_expression** `NetMsgBrd.dwID = m_dwGaeaID`
+- [L1800](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1800) **assignment_expression** `NetMsgBrd.emAction = GLAT_IDLE`
+- [L1803](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1803) **call_expression** `SendMsgViewAround ( (NET_MSG_GENERIC*) &NetMsgBrd )`
+- [L1803](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1803) **cast_expression** `(NET_MSG_GENERIC*) &NetMsgBrd`
+- [L1805](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1805) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( m_dwClientID, (NET_MSG_GENERIC*) &NetMsgBrd )`
+- [L1805](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1805) **cast_expression** `(NET_MSG_GENERIC*) &NetMsgBrd`
+- [L1806](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1806) **call_expression** `TurnAction ( GLAT_IDLE )`
+- [L1809](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1809) **return_statement** `return m_sHP.wNow;`
+
+
+### GLChar::ReceivePushPull — [L1814–1888](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1814-L1888)
+
+`void GLChar::ReceivePushPull ( const D3DXVECTOR3 &vMovePos, float fSpeed, bool bSkillMove, bool bReverseDir, bool bSkillDash, WORD wActionAnim )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L1816](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1816) **call_expression** `IsValidBody()`
+- [L1816](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1816) **if_statement** `if ( !IsValidBody() )`
+- [L1816](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1816) **return_statement** `return;`
+- [L1816](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1816) **unary_expression** `!IsValidBody()`
+- [L1819](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1819) **if_statement** `if ( m_bClubWarVerify )`
+- [L1819](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1819) **return_statement** `return;`
+- [L1823–1827](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1823-L1827) **call_expression** `m_actorMove.GotoLocation ( D3DXVECTOR3(vMovePos.x,vMovePos.y+5,vMovePos.z), D3DXVECTOR3(vMovePos.x,vMovePos.y-5,vMovePos.z) )`
+- [L1823–1827](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1823-L1827) **init_declarator** `bSucceed = m_actorMove.GotoLocation ( D3DXVECTOR3(vMovePos.x,vMovePos.y+5,vMovePos.z), D3DXVECTOR3(vMovePos.x,vMovePos.y-5,vMovePos.z) )`
+- [L1825](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1825) **binary_expression** `vMovePos.y+5`
+- [L1825](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1825) **call_expression** `D3DXVECTOR3(vMovePos.x,vMovePos.y+5,vMovePos.z)`
+- [L1826](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1826) **binary_expression** `vMovePos.y-5`
+- [L1826](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1826) **call_expression** `D3DXVECTOR3(vMovePos.x,vMovePos.y-5,vMovePos.z)`
+- [L1829](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1829) **if_statement** `if ( bSucceed )`
+- [L1833](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1833) **assignment_expression** `m_TargetID.vPos = vMovePos`
+- [L1835](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1835) **if_statement** `if ( bSkillDash )`
+- [L1838](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1838) **call_expression** `TurnAction( GLAT_SKILLDASH )`
+- [L1840](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1840) **if_statement** `if ( bSkillMove )`
+- [L1843](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1843) **call_expression** `TurnAction ( GLAT_SKILLMOVE )`
+- [L1845](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1845) **call_expression** `TurnAction ( GLAT_PUSHPULL )`
+- [L1849](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1849) **binary_expression** `bSkillMove && vMovePos.x != FLT_MAX`
+- [L1849](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1849) **binary_expression** `bSkillMove && vMovePos.x != FLT_MAX && vMovePos.y != FLT_MAX`
+- [L1849](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1849) **binary_expression** `bSkillMove && vMovePos.x != FLT_MAX && vMovePos.y != FLT_MAX && vMovePos.z != FLT_MAX`
+- [L1849](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1849) **binary_expression** `vMovePos.x != FLT_MAX`
+- [L1849](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1849) **binary_expression** `vMovePos.y != FLT_MAX`
+- [L1849](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1849) **binary_expression** `vMovePos.z != FLT_MAX`
+- [L1849](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1849) **if_statement** `if ( bSkillMove && vMovePos.x != FLT_MAX && vMovePos.y != FLT_MAX && vMovePos.z != FLT_MAX )`
+- [L1851](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1851) **binary_expression** `m_vPos - vMovePos`
+- [L1851](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1851) **init_declarator** `vNewDirection = m_vPos - vMovePos`
+- [L1852](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1852) **assignment_expression** `vNewDirection = vMovePos - m_vPos`
+- [L1852](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1852) **binary_expression** `vMovePos - m_vPos`
+- [L1852](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1852) **if_statement** `if ( bReverseDir )`
+- [L1853](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1853) **call_expression** `DxIsMinVector(vNewDirection,0.2f)`
+- [L1853](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1853) **if_statement** `if ( !DxIsMinVector(vNewDirection,0.2f) )`
+- [L1853](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1853) **unary_expression** `!DxIsMinVector(vNewDirection,0.2f)`
+- [L1855](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1855) **call_expression** `D3DXVec3Normalize ( &vNewDirection, &vNewDirection )`
+- [L1856](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1856) **assignment_expression** `m_vDir = vNewDirection`
+- [L1862](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1862) **call_expression** `m_actorMove.SetMaxSpeed ( fSpeed )`
+- [L1867](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1867) **assignment_expression** `NetMsgBRD.emCrow = GETCROW()`
+- [L1867](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1867) **call_expression** `GETCROW()`
+- [L1868](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1868) **assignment_expression** `NetMsgBRD.dwID = m_dwGaeaID`
+- [L1869](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1869) **assignment_expression** `NetMsgBRD.vMovePos = vMovePos`
+- [L1872](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1872) **assignment_expression** `NetMsgBRD.fSpeed = fSpeed`
+- [L1873](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1873) **assignment_expression** `NetMsgBRD.bSkillMove = bSkillMove`
+- [L1874](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1874) **assignment_expression** `NetMsgBRD.bReverseDir = bReverseDir`
+- [L1877](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1877) **assignment_expression** `NetMsgBRD.bSkillDash = bSkillDash`
+- [L1878](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1878) **assignment_expression** `NetMsgBRD.wActionAnim = wActionAnim`
+- [L1882](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1882) **call_expression** `m_pGLGaeaServer->SENDTOCLIENT ( m_dwClientID, &NetMsgBRD )`
+- [L1886](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1886) **call_expression** `SendMsgViewAround ( (NET_MSG_GENERIC*) &NetMsgBRD )`
+- [L1886](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1886) **cast_expression** `(NET_MSG_GENERIC*) &NetMsgBRD`
+
+
+### GLChar::CalculateReceveExp — [L1891–1940](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1891-L1940)
+
+`int GLChar::CalculateReceveExp ( int nGenExp )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L1893](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1893) **cast_expression** `(float)nGenExp`
+- [L1893](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1893) **init_declarator** `fGenExp = (float)nGenExp`
+- [L1894](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1894) **init_declarator** `nCalculateExp = 0`
+- [L1897](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1897) **binary_expression** `m_dwVietnamGainType == GAINTYPE_HALF`
+- [L1897](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1897) **if_statement** `if( m_dwVietnamGainType == GAINTYPE_HALF )`
+- [L1899](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1899) **assignment_expression** `fGenExp /= 2.0f`
+- [L1901](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1901) **binary_expression** `m_dwVietnamGainType == GAINTYPE_EMPTY`
+- [L1901](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1901) **if_statement** `if( m_dwVietnamGainType == GAINTYPE_EMPTY )`
+- [L1903](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1903) **assignment_expression** `fGenExp = 0.0f`
+- [L1906](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1906) **assignment_expression** `nCalculateExp = (int)fGenExp`
+- [L1906](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1906) **cast_expression** `(int)fGenExp`
+- [L1908](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1908) **binary_expression** `m_dwVietnamGainType == GAINTYPE_EMPTY`
+- [L1908](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1908) **binary_expression** `m_dwVietnamGainType == GAINTYPE_EMPTY \|\| m_dwVietnamGainType == GAINTYPE_HALF`
+- [L1908](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1908) **binary_expression** `m_dwVietnamGainType == GAINTYPE_HALF`
+- [L1908](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1908) **if_statement** `if( m_dwVietnamGainType == GAINTYPE_EMPTY \|\| m_dwVietnamGainType == GAINTYPE_HALF )`
+- [L1910](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1910) **assignment_expression** `m_lVNGainSysExp += (nGenExp - nCalculateExp)`
+- [L1910](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1910) **binary_expression** `nGenExp - nCalculateExp`
+- [L1915](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1915) **binary_expression** `m_ChinaGainType == GAINTYPE_HALF`
+- [L1915](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1915) **if_statement** `if( m_ChinaGainType == GAINTYPE_HALF )`
+- [L1917](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1917) **assignment_expression** `fGenExp /= 2.0f`
+- [L1919](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1919) **binary_expression** `m_ChinaGainType == GAINTYPE_EMPTY`
+- [L1919](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1919) **if_statement** `if( m_ChinaGainType == GAINTYPE_EMPTY )`
+- [L1921](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1921) **assignment_expression** `fGenExp = 0`
+- [L1924](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1924) **assignment_expression** `nCalculateExp = (int)fGenExp`
+- [L1924](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1924) **cast_expression** `(int)fGenExp`
+- [L1928](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1928) **binary_expression** `m_bEventStart && m_bEventApply`
+- [L1928](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1928) **if_statement** `if( m_bEventStart && m_bEventApply )`
+- [L1930](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1930) **init_declarator** `sEventState = m_pGLGaeaServer->m_sEventState`
+- [L1931](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1931) **if_statement** `if( sEventState.bEventStart )`
+- [L1933](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1933) **assignment_expression** `fGenExp *= sEventState.fExpGainRate`
+- [L1936](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1936) **assignment_expression** `nCalculateExp = (int)fGenExp`
+- [L1936](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1936) **cast_expression** `(int)fGenExp`
+- [L1939](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1939) **return_statement** `return nCalculateExp;`
+
+
+### GLChar::ReceiveExp — [L1945–1975](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1945-L1975)
+
+`void GLChar::ReceiveExp ( int nGenExp, const bool bupdate_msg )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L1947](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1947) **call_expression** `IsValidBody()`
+- [L1947](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1947) **if_statement** `if ( !IsValidBody() )`
+- [L1947](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1947) **return_statement** `return;`
+- [L1947](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1947) **unary_expression** `!IsValidBody()`
+- [L1955](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1955) **assignment_expression** `nGenExp = CalculateReceveExp( nGenExp )`
+- [L1955](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1955) **call_expression** `CalculateReceveExp( nGenExp )`
+- [L1957](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1957) **assignment_expression** `m_sExperience.lnNow += DWORD( nGenExp*m_fEXP_RATE )`
+- [L1957](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1957) **binary_expression** `nGenExp*m_fEXP_RATE`
+- [L1957](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1957) **call_expression** `DWORD( nGenExp*m_fEXP_RATE )`
+- [L1960](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1960) **binary_expression** `defined(_RELEASED) \|\| defined(TW_PARAM)`
+- [L1960](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1960) **binary_expression** `defined(_RELEASED) \|\| defined(TW_PARAM) \|\| defined(TH_PARAM)`
+- [L1960](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1960) **binary_expression** `defined(_RELEASED) \|\| defined(TW_PARAM) \|\| defined(TH_PARAM) \|\| defined(HK_PARAM)`
+- [L1961](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1961) **binary_expression** `nGenExp != 0`
+- [L1961](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1961) **binary_expression** `nGenExp != 0 && m_bTracingUser`
+- [L1961](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1961) **if_statement** `if( nGenExp != 0 && m_bTracingUser )`
+- [L1964](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1964) **assignment_expression** `TracingMsg.nUserNum = GetUserID()`
+- [L1964](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1964) **call_expression** `GetUserID()`
+- [L1965](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1965) **binary_expression** `USR_ID_LENGTH+1`
+- [L1965](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1965) **call_expression** `StringCchCopy( TracingMsg.szAccount, USR_ID_LENGTH+1, m_szUID )`
+- [L1968](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1968) **call_expression** `strTemp.Format( "<string>", m_szUID, m_szName, nGenExp )`
+- [L1970](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1970) **call_expression** `StringCchCopy( TracingMsg.szLogMsg, TRACING_LOG_SIZE, strTemp.GetString() )`
+- [L1970](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1970) **call_expression** `strTemp.GetString()`
+- [L1972](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1972) **call_expression** `m_pGLGaeaServer->SENDTOAGENT( m_dwClientID, &TracingMsg )`
+
+
+### GLChar::ReceivePartyExp — [L1980–1985](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1980-L1985)
+
+`void GLChar::ReceivePartyExp ( const int nGenExp )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L1982](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1982) **call_expression** `IsValidBody()`
+- [L1982](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1982) **if_statement** `if ( !IsValidBody() )`
+- [L1982](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1982) **return_statement** `return;`
+- [L1982](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1982) **unary_expression** `!IsValidBody()`
+- [L1984](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1984) **call_expression** `ReceiveExp ( nGenExp, true )`
+
+
+### GLChar::ReceiveKillExp — [L1990–2106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1990-L2106)
+
+`void GLChar::ReceiveKillExp( const STARGETID &cTargetID, bool bConftSchool/* =false */, bool bSummonReceive/* =false */ )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L1992](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1992) **call_expression** `IsValidBody()`
+- [L1992](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1992) **if_statement** `if ( !IsValidBody() )`
+- [L1992](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1992) **return_statement** `return;`
+- [L1992](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1992) **unary_expression** `!IsValidBody()`
+- [L1996](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1996) **binary_expression** `m_dwPartyID!=PARTY_NULL`
+- [L1996](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1996) **if_statement** `if ( m_dwPartyID!=PARTY_NULL )`
+- [L1998](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1998) **call_expression** `m_pGLGaeaServer->GetParty ( m_dwPartyID )`
+- [L1998](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1998) **init_declarator** `*pParty = m_pGLGaeaServer->GetParty ( m_dwPartyID )`
+- [L1999](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L1999) **if_statement** `if ( pParty )`
+- [L2003](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2003) **call_expression** `vecPARTY.reserve ( MAXPARTY )`
+- [L2007](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2007) **init_declarator** `wLEVEL_TOTAL(0)`
+- [L2009](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2009) **call_expression** `pParty->m_cMEMBER.begin ()`
+- [L2009](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2009) **init_declarator** `iter = pParty->m_cMEMBER.begin ()`
+- [L2010](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2010) **call_expression** `pParty->m_cMEMBER.end ()`
+- [L2010](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2010) **init_declarator** `iter_end = pParty->m_cMEMBER.end ()`
+- [L2011](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2011) **binary_expression** `iter!=iter_end`
+- [L2011](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2011) **for_statement** `for ( ; iter!=iter_end; ++iter )`
+- [L2011](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2011) **update_expression** `++iter`
+- [L2013](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2013) **init_declarator** `dwPARTY_MBR = (*iter).first`
+- [L2014](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2014) **call_expression** `m_pGLGaeaServer->GetChar ( dwPARTY_MBR )`
+- [L2014](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2014) **init_declarator** `pChar = m_pGLGaeaServer->GetChar ( dwPARTY_MBR )`
+- [L2015](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2015) **binary_expression** `!pChar \|\| pChar->m_pLandMan!=m_pLandMan`
+- [L2015](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2015) **binary_expression** `pChar->m_pLandMan!=m_pLandMan`
+- [L2015](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2015) **continue_statement** `continue;`
+- [L2015](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2015) **if_statement** `if ( !pChar \|\| pChar->m_pLandMan!=m_pLandMan )`
+- [L2015](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2015) **unary_expression** `!pChar`
+- [L2016](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2016) **call_expression** `pChar->IsValidBody()`
+- [L2016](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2016) **continue_statement** `continue;`
+- [L2016](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2016) **if_statement** `if ( !pChar->IsValidBody() )`
+- [L2016](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2016) **unary_expression** `!pChar->IsValidBody()`
+- [L2018](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2018) **binary_expression** `GetPosition() - pChar->GetPosition()`
+- [L2018](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2018) **call_expression** `GetPosition()`
+- [L2018](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2018) **call_expression** `pChar->GetPosition()`
+- [L2018](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2018) **init_declarator** `vDis = GetPosition() - pChar->GetPosition()`
+- [L2019](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2019) **call_expression** `D3DXVec3Length ( &vDis )`
+- [L2019](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2019) **init_declarator** `fDis = D3DXVec3Length ( &vDis )`
+- [L2020](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2020) **binary_expression** `fDis > GLCONST_CHAR::fPARTYEXPRANGE`
+- [L2020](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2020) **continue_statement** `continue;`
+- [L2020](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2020) **if_statement** `if ( fDis > GLCONST_CHAR::fPARTYEXPRANGE )`
+- [L2022](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2022) **assignment_expression** `wLEVEL_TOTAL += pChar->m_wLevel`
+- [L2023](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2023) **assignment_expression** `wLEVEL_LOWER = pChar->m_wLevel`
+- [L2023](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2023) **binary_expression** `wLEVEL_LOWER>pChar->m_wLevel`
+- [L2023](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2023) **if_statement** `if ( wLEVEL_LOWER>pChar->m_wLevel )`
+- [L2025](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharEx.cpp#L2025) **call_expression** `vecPARTY.push_back ( dwPARTY_MBR )`

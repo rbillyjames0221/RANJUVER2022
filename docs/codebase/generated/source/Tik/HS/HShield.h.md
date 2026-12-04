@@ -1,0 +1,674 @@
+# RanSource/Tik/HS/HShield.h
+
+Source: [RanSource/Tik/HS/HShield.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h)
+
+- Encoding: `cp949`; lines: 995
+- Parsed function definitions: 0; syntax errors: 82
+- Project membership: not explicitly resolved from project XML
+- Purpose evidence: implementation signatures, declarations, control flow, exact static expressions and calls below; the [directory inventory](../../../../DIRECTORY_INDEX.md) supplies subsystem context.
+
+Generated static syntax evidence. Expressions retain casts, operators and numeric literals, with string/sensitive values redacted. A call/name link is a candidate, not an executed or compiler-resolved edge. Preprocessor alternatives may be inactive.
+
+## Types, fields, declarations, enumerators and macros
+- [L21–22](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L21-L22) **preproc_def** `#define _HSHIELD_H_INC`
+- [L24–25](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L24-L25) **preproc_def** `#define STATE_DEV 0x00`
+- [L25–26](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L25-L26) **preproc_def** `#define STATE_ALPHA 0x01`
+- [L26–27](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L26-L27) **preproc_def** `#define STATE_BETA 0x02`
+- [L27–28](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L27-L28) **preproc_def** `#define STATE_RC_RTM 0x03`
+- [L41–42](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L41-L42) **preproc_def** `#define AHNHS_CHKOPT_SPEEDHACK 0x2`
+- [L42–43](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L42-L43) **preproc_def** `#define AHNHS_CHKOPT_READWRITEPROCESSMEMORY 0x4`
+- [L43–44](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L43-L44) **preproc_def** `#define AHNHS_CHKOPT_KDTRACER 0x8`
+- [L44–45](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L44-L45) **preproc_def** `#define AHNHS_CHKOPT_AUTOMOUSE 0x20`
+- [L45–46](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L45-L46) **preproc_def** `#define AHNHS_CHKOPT_MESSAGEHOOK 0x40`
+- [L46–47](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L46-L47) **preproc_def** `#define AHNHS_CHKOPT_PROCESSSCAN 0x80`
+- [L49–56](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L49-L56) **preproc_def** `#define AHNHS_CHKOPT_ALL ( AHNHS_CHKOPT_SPEEDHACK \ \| AHNHS_CHKOPT_READWRITEPROCESSMEMORY \ \| AHNHS_CHKOPT_KDTRACER \ \| AHNHS_CHKOPT_AUTOMOUSE \ \| AHNHS_CHKOPT_PROCESSSCAN \ \| AHNHS_USE_LOG_FILE \ \| AHNHS_DONOT_TERMINATE_PROCESS )`
+- [L57–58](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L57-L58) **preproc_def** `#define AHNHS_USE_LOG_FILE 0x100`
+- [L58–59](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L58-L59) **preproc_def** `#define AHNHS_DONOT_TERMINATE_PROCESS 0x2000`
+- [L59–60](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L59-L60) **preproc_def** `#define AHNHS_DISPLAY_HACKSHIELD_LOGO 0x4000`
+- [L61–62](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L61-L62) **preproc_def** `#define AHNHS_CHKOPT_PROTECTSCREEN 0x20000`
+- [L62–63](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L62-L63) **preproc_def** `#define AHNHS_CHKOPT_LOCAL_MEMORY_PROTECTION 0x80000`
+- [L63–64](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L63-L64) **preproc_def** `#define AHNHS_CHKOPT_ABNORMAL_FUNCTION_CALL 0x100000`
+- [L64–65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L64-L65) **preproc_def** `#define AHNHS_CHKOPT_ANTIFREESERVER 0x200000`
+- [L65–66](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L65-L66) **preproc_def** `#define AHNHS_ALLOW_SWITCH_WINDOW 0x400000`
+- [L66–67](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L66-L67) **preproc_def** `#define AHNHS_CHKOPT_STANDALONE 0x800000`
+- [L67–68](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L67-L68) **preproc_def** `#define AHNHS_CHKOPT_PROTECT_D3DX 0x1000000`
+- [L68–69](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L68-L69) **preproc_def** `#define AHNHS_CHKOPT_SELF_DESTRUCTION 0x2000000`
+- [L69–70](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L69-L70) **preproc_def** `#define AHNHS_DISPLAY_HACKSHIELD_TRAYICON 0x4000000`
+- [L70–71](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L70-L71) **preproc_def** `#define AHNHS_CHKOPT_DETECT_VIRTUAL_MACHINE 0x8000000`
+- [L71–72](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L71-L72) **preproc_def** `#define AHNHS_CHKOPT_UPDATED_FILE_CHECK 0x10000000`
+- [L72–73](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L72-L73) **preproc_def** `#define AHNHS_CHKOPT_SEND_MONITOR_ONCE 0x20000000`
+- [L73–74](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L73-L74) **preproc_def** `#define AHNHS_CHKOPT_SEND_MONITOR_DELAY 0x40000000`
+- [L74–75](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L74-L75) **preproc_def** `#define AHNHS_CHKOPT_ABNORMAL_FUNCTION_CALL_V2 0x80000000`
+- [L79–80](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L79-L80) **preproc_def** `#define AHNHS_SPEEDHACK_SENSING_RATIO_HIGHEST 0x1`
+- [L80–81](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L80-L81) **preproc_def** `#define AHNHS_SPEEDHACK_SENSING_RATIO_HIGH 0x2`
+- [L81–82](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L81-L82) **preproc_def** `#define AHNHS_SPEEDHACK_SENSING_RATIO_NORMAL 0x4`
+- [L82–83](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L82-L83) **preproc_def** `#define AHNHS_SPEEDHACK_SENSING_RATIO_LOW 0x8`
+- [L83–84](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L83-L84) **preproc_def** `#define AHNHS_SPEEDHACK_SENSING_RATIO_LOWEST 0x10`
+- [L88–89](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L88-L89) **preproc_def** `#define AHNHS_SPEEDHACK_EXOPT_ALLOW_SLOW 0x80000000`
+- [L91–92](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L91-L92) **preproc_def** `#define AHNHS_SELFDESTRUCTION_RATIO_FAST 0x100 //30초`
+- [L92–93](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L92-L93) **preproc_def** `#define AHNHS_SELFDESTRUCTION_RATIO_NORMAL 0x200 //1분`
+- [L93–94](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L93-L94) **preproc_def** `#define AHNHS_SELFDESTRUCTION_RATIO_SLOW 0x400 //3분`
+- [L94–95](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L94-L95) **preproc_def** `#define AHNHS_SELFDESTRUCTION_RATIO_VERYSLOW 0x800 //5분`
+- [L99–100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L99-L100) **preproc_def** `#define HS_ERR_OK 0x00000000 // 함수 호출 성공`
+- [L100–101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L100-L101) **preproc_def** `#define HS_ERR_UNKNOWN 0x00000001 // 알 수 없는 오류가 발생했습니다.`
+- [L101–102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L101-L102) **preproc_def** `#define HS_ERR_INVALID_PARAM 0x00000002 // 올바르지 않은 인자입니다.`
+- [L102–103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L102-L103) **preproc_def** `#define HS_ERR_NOT_INITIALIZED 0x00000003 // 핵쉴드 모듈이 초기화되지 않은 상태입니다.`
+- [L103–104](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L103-L104) **preproc_def** `#define HS_ERR_COMPATIBILITY_MODE_RUNNING 0x00000004 // 현재 프로세스가 호환성 모드로 실행되었습니다.`
+- [L104–105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L104-L105) **preproc_def** `#define HS_ERR_ALREADY_UNINITIALIZED 0x00000005 // Uninitialize가 수행된 이후에는 게임을 재실행한후 Initialize해야 합니다.`
+- [L105–106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L105-L106) **preproc_def** `#define HS_ERR_STRING_CONVERSION_FAILED 0x00000006 // Unicode 문자 변환이 실패하였습니다.`
+- [L106–107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L106-L107) **preproc_def** `#define HS_ERR_EXCEPTION_RAISED 0x00000007 // 예외(Exception)가 발생하였습니다.`
+- [L108–109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L108-L109) **preproc_def** `#define HS_ERR_INVALID_LICENSE 0x00000100 // 올바르지 않은 라이센스 키입니다.`
+- [L109–110](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L109-L110) **preproc_def** `#define HS_ERR_INVALID_FILES 0x00000101 // 잘못된 파일 설치되었습니다. 프로그램을 재설치하시기 바랍니다.`
+- [L110–111](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L110-L111) **preproc_def** `#define HS_ERR_INIT_DRV_FAILED 0x00000102`
+- [L111–112](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L111-L112) **preproc_def** `#define HS_ERR_ANOTHER_SERVICE_RUNNING 0x00000103 // 다른 게임이나 프로세스에서 핵쉴드를 이미 사용하고 있습니다.`
+- [L112–113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L112-L113) **preproc_def** `#define HS_ERR_ALREADY_INITIALIZED 0x00000104 // 이미 핵쉴드 모듈이 초기화되어 있습니다.`
+- [L113–114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L113-L114) **preproc_def** `#define HS_ERR_DEBUGGER_DETECT 0x00000105 // 컴퓨터에서 디버거 실행이 감지되었습니다. 디버거의 실행을 중지시킨 뒤에 다시 실행시켜주시기바랍니다.`
+- [L114–115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L114-L115) **preproc_def** `#define HS_ERR_EXECUTABLE_FILE_CRACKED 0x00000106 // 실행 파일의 코드가 크랙 되었습니다.`
+- [L115–116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L115-L116) **preproc_def** `#define HS_ERR_NEED_ADMIN_RIGHTS 0x00000107 // ADMIN 권한이 필요합니다.`
+- [L116–117](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L116-L117) **preproc_def** `#define HS_ERR_MODULE_INIT_FAILED 0x00000108 // 핵쉴드 모듈 초기화에 실패하였습니다.`
+- [L119–120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L119-L120) **preproc_def** `#define HS_ERR_START_ENGINE_FAILED 0x00000200 // 해킹 프로그램 감지 엔진을 시작할 수 없습니다.`
+- [L120–121](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L120-L121) **preproc_def** `#define HS_ERR_ALREADY_SERVICE_RUNNING 0x00000201 // 이미 핵쉴드 서비스가 실행 중입니다.`
+- [L121–122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L121-L122) **preproc_def** `#define HS_ERR_DRV_FILE_CREATE_FAILED 0x00000202 // 핵쉴드 드라이버 파일을 생성할 수 없습니다.`
+- [L122–123](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L122-L123) **preproc_def** `#define HS_ERR_REG_DRV_FILE_FAILED 0x00000203 // 핵쉴드 드라이버를 등록할 수 없습니다.`
+- [L123–124](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L123-L124) **preproc_def** `#define HS_ERR_START_DRV_FAILED 0x00000204 // 핵쉴드 드라이버를 시작할 수 없습니다.`
+- [L124–125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L124-L125) **preproc_def** `#define HS_ERR_START_THREAD_FAILED 0x00000205 // 핵쉴드 검사 스레드를 시작할 수 없습니다.`
+- [L125–126](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L125-L126) **preproc_def** `#define HS_ERR_ALREADY_GAME_STARTED 0x00000206 // 게임이 이미 실행 중입니다. 게임을 중복해서 실행할 수 없습니다.`
+- [L126–127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L126-L127) **preproc_def** `#define HS_ERR_VIRTUAL_MACHINE_DETECT 0x00000207 // 가상 OS 또는 에뮬레이터에서는 게임을 실행할 수 없습니다.`
+- [L128–129](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L128-L129) **preproc_def** `#define HS_ERR_SERVICE_NOT_RUNNING 0x00000301 // 핵쉴드 서비스가 실행되고 있지 않은 상태입니다.`
+- [L129–130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L129-L130) **preproc_def** `#define HS_ERR_SERVICE_STILL_RUNNING 0x00000302 // 핵쉴드 서비스가 아직 실행중인 상태입니다.`
+- [L130–131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L130-L131) **preproc_def** `#define HS_ERR_ALREADY_EXISTED 0x00000303 // 이미 존재하고 정보입니다.`
+- [L131–132](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L131-L132) **preproc_def** `#define HS_ERR_INVALID_DATA 0x00000304 // 비정상적인 데이터입니다.`
+- [L132–133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L132-L133) **preproc_def** `#define HS_ERR_NOT_SUPPORTED 0x00000305 // 지원하지 않습니다.`
+- [L134–135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L134-L135) **preproc_def** `#define HS_ERR_NEED_UPDATE 0x00000401 // 핵쉴드 모듈의 업데이트가 필요합니다.`
+- [L136–137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L136-L137) **preproc_def** `#define HS_ERR_API_IS_HOOKED 0x00000501 // 해당 API가 후킹되어 있는 상태입니다.`
+- [L138–139](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L138-L139) **preproc_def** `#define HS_ERR_GET_SDKVERSION_FAILED 0x00000601 // 버전값을 가져오는데 실패`
+- [L140–141](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L140-L141) **preproc_def** `#define HS_ERR_LMP_START 0x00000701 // LMP 기능을 시작할 수 없습니다.`
+- [L142–143](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L142-L143) **preproc_def** `#define HS_ERR_HSMS_WAIT_TIME_OUT 0x00000801`
+- [L143–144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L143-L144) **preproc_def** `#define HS_ERR_HSMS_WAIT_FAILED 0x00000802`
+- [L144–145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L144-L145) **preproc_def** `#define HS_ERR_HSMS_NOT_RUNNING 0x00000803 // 핵쉴드 모니터링 서비스가 실행되고 있지 않은 상태입니다.`
+- [L145–146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L145-L146) **preproc_def** `#define HS_ERR_DLL_BYPASS_DETECTED 0x00110814`
+- [L150–151](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L150-L151) **preproc_def** `#define HS_ERR_ANTICPCNT_MAKEACKMSG_INVALIDPARAM 0x00010000`
+- [L151–152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L151-L152) **preproc_def** `#define HS_ERR_ANTICPCNT_MAKEACKMSG_MAKESESSIONKEY_FAIL 0x00010001`
+- [L152–153](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L152-L153) **preproc_def** `#define HS_ERR_ANTICPCNT_MAKEACKMSG_INITCRYPT_FAIL 0x00010002`
+- [L153–154](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L153-L154) **preproc_def** `#define HS_ERR_ANTICPCNT_MAKEACKMSG_DECRYPTMESSAGE_FAIL 0x00010003`
+- [L154–155](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L154-L155) **preproc_def** `#define HS_ERR_ANTICPCNT_MAKEACKMSG_GETMEMHASH_FAIL 0x00010004`
+- [L155–156](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L155-L156) **preproc_def** `#define HS_ERR_ANTICPCNT_MAKEACKMSG_GETMODNAME_FAIL 0x00010005`
+- [L156–157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L156-L157) **preproc_def** `#define HS_ERR_ANTICPCNT_MAKEACKMSG_GETFILEHASH_FAIL 0x00010006`
+- [L157–158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L157-L158) **preproc_def** `#define HS_ERR_ANTICPCNT_MAKEACKMSG_GETHSHIELDHASH_FAIL 0x00010007`
+- [L158–159](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L158-L159) **preproc_def** `#define HS_ERR_ANTICPCNT_MAKEACKMSG_MAKEHSHIELDFLAG_FAIL 0x00010008`
+- [L159–160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L159-L160) **preproc_def** `#define HS_ERR_ANTICPCNT_MAKEACKMSG_MAKEACKSEQUENCENUM_FAIL 0x00010009`
+- [L160–161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L160-L161) **preproc_def** `#define HS_ERR_ANTICPCNT_MAKEACKMSG_ENCRYPTMESSAGE_FAIL 0x0001000A`
+- [L162–163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L162-L163) **preproc_def** `#define HS_ERR_ANTICPCNT_MAKEGUIDACKMSG_INVALIDPARAM 0x00010010`
+- [L163–164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L163-L164) **preproc_def** `#define HS_ERR_ANTICPCNT_MAKEGUIDACKMSG_MAKESESSIONKEY_FAIL 0x00010011`
+- [L164–165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L164-L165) **preproc_def** `#define HS_ERR_ANTICPCNT_MAKEGUIDACKMSG_INITCRYPT_FAIL 0x00010012`
+- [L165–166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L165-L166) **preproc_def** `#define HS_ERR_ANTICPCNT_MAKEGUIDACKMSG_DECRYPTMESSAGE_FAIL 0x00010013`
+- [L166–167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L166-L167) **preproc_def** `#define HS_ERR_ANTICPCNT_MAKEGUIDACKMSG_GETGUIDFROMFILE_FAIL 0x00010014`
+- [L167–168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L167-L168) **preproc_def** `#define HS_ERR_ANTICPCNT_MAKEGUIDACKMSG_MAKEACKSEQUENCENUM_FAIL 0x00010015`
+- [L168–169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L168-L169) **preproc_def** `#define HS_ERR_ANTICPCNT_MAKEGUIDACKMSG_ENCRYPTMESSAGE_FAIL 0x00010016`
+- [L170–171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L170-L171) **preproc_def** `#define HS_ERR_ANTICPCNT_SAVEFUNCADDRESS_INVALIDPARAM 0x00010020`
+- [L171–172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L171-L172) **preproc_def** `#define HS_ERR_ANTICPCNT_SAVEFUNCADDRESS_OPENFILEMAPPING_FAIL 0x00010021`
+- [L172–173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L172-L173) **preproc_def** `#define HS_ERR_ANTICPCNT_SAVEFUNCADDRESS_MAPVIEWOFFILE_FAIL 0x00010022`
+- [L173–174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L173-L174) **preproc_def** `#define HS_ERR_ANTICPCNT_SAVEFUNCADDRESS_INITCRYPT_FAIL 0x00010023`
+- [L174–175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L174-L175) **preproc_def** `#define HS_ERR_ANTICPCNT_SAVEFUNCADDRESS_DECRYPTMESSAGE_FAIL 0x00010024`
+- [L175–176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L175-L176) **preproc_def** `#define HS_ERR_ANTICPCNT_SAVEFUNCADDRESS_INVALIDMMF 0x00010025`
+- [L176–177](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L176-L177) **preproc_def** `#define HS_ERR_ANTICPCNT_SAVEFUNCADDRESS_OPENEVENT_FAIL 0x00010026`
+- [L177–178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L177-L178) **preproc_def** `#define HS_ERR_ANTICPCNT_SAVEFUNCADDRESS_GETMODFILENAME_FAIL 0x00010027`
+- [L178–179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L178-L179) **preproc_def** `#define HS_ERR_ANTICPCNT_SAVEFUNCADDRESS_GETINSTRUCTION_FAIL 0x00010028`
+- [L179–180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L179-L180) **preproc_def** `#define HS_ERR_ANTICPCNT_SAVEFUNCADDRESS_ENCRYPTMESSAGE_FAIL 0x00010029`
+- [L181–182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L181-L182) **preproc_def** `#define HS_ERR_ANTICPCNT_DEBUGGER_DETECTED 0x00010030`
+- [L187–188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L187-L188) **preproc_def** `#define HS_ERR_ANTICPXCNT_BASECODE 0xE4010000`
+- [L190–191](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L190-L191) **preproc_def** `#define HS_ERR_ANTICPXCNT_INVALID_PARAMETER (HS_ERR_ANTICPXCNT_BASECODE + 0x1)`
+- [L192–193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L192-L193) **preproc_def** `#define HS_ERR_ANTICPXCNT_INVALID_ADDRESS (HS_ERR_ANTICPXCNT_BASECODE + 0x2)`
+- [L194–195](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L194-L195) **preproc_def** `#define HS_ERR_ANTICPXCNT_NOT_ENOUGH_MEMORY (HS_ERR_ANTICPXCNT_BASECODE + 0x3)`
+- [L196–197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L196-L197) **preproc_def** `#define HS_ERR_ANTICPXCNT_CRC_TABLE_INIT_FAILED (HS_ERR_ANTICPXCNT_BASECODE + 0x4)`
+- [L198–199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L198-L199) **preproc_def** `#define HS_ERR_ANTICPXCNT_BAD_LENGTH (HS_ERR_ANTICPXCNT_BASECODE + 0x5)`
+- [L200–201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L200-L201) **preproc_def** `#define HS_ERR_ANTICPXCNT_INSUFFICIENT_BUFFER (HS_ERR_ANTICPXCNT_BASECODE + 0x6)`
+- [L202–203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L202-L203) **preproc_def** `#define HS_ERR_ANTICPXCNT_NOT_SUPPORTED (HS_ERR_ANTICPXCNT_BASECODE + 0x7)`
+- [L204–205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L204-L205) **preproc_def** `#define HS_ERR_ANTICPXCNT_FILE_NOT_FOUND (HS_ERR_ANTICPXCNT_BASECODE + 0x8)`
+- [L206–207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L206-L207) **preproc_def** `#define HS_ERR_ANTICPXCNT_INVALID_MESSAGE_SIZE (HS_ERR_ANTICPXCNT_BASECODE + 0x9)`
+- [L208–209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L208-L209) **preproc_def** `#define HS_ERR_ANTICPXCNT_BAD_FORMAT (HS_ERR_ANTICPXCNT_BASECODE + 0xA)`
+- [L210–211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L210-L211) **preproc_def** `#define HS_ERR_ANTICPXCNT_DEBUGGER_DETECTED (HS_ERR_ANTICPXCNT_BASECODE + 0xB)`
+- [L212–213](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L212-L213) **preproc_def** `#define HS_ERR_ANTICPXCNT_BAD_HSHIELD_MODULE (HS_ERR_ANTICPXCNT_BASECODE + 0xC)`
+- [L214–215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L214-L215) **preproc_def** `#define HS_ERR_ANTICPXCNT_BAD_CLIENT_FILE (HS_ERR_ANTICPXCNT_BASECODE + 0xD)`
+- [L216–217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L216-L217) **preproc_def** `#define HS_ERR_ANTICPXCNT_BAD_REQUEST (HS_ERR_ANTICPXCNT_BASECODE + 0xE)`
+- [L218–219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L218-L219) **preproc_def** `#define HS_ERR_ANTICPXCNT_HSHIELD_CORE_ENGINE_NOT_WORKING (HS_ERR_ANTICPXCNT_BASECODE + 0xF)`
+- [L220–221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L220-L221) **preproc_def** `#define HS_ERR_ANTICPXCNT_UNKNOWN (HS_ERR_ANTICPXCNT_BASECODE + 0xFF)`
+- [L225–226](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L225-L226) **preproc_def** `#define AHNHS_ACTAPC_STATUS_HACKSHIELD_RUNNING 0x010001 // 핵쉴드 상태 확인 기능을 사용하는 경우에 호출 되는 콜백입니다.`
+- [L228–229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L228-L229) **preproc_def** `#define AHNHS_ACTAPC_DETECT_UNSUPPORTED_PLATFORM 0x010103 // 지원하지 않는 플랫폼입니다.`
+- [L229–230](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L229-L230) **preproc_def** `#define AHNHS_ACTAPC_DETECT_AUTOMACRO 0x010104 // 오토메크로 행위가 감지되었습니다.`
+- [L231–232](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L231-L232) **preproc_def** `#define AHNHS_ACTAPC_DETECT_HOOKFUNCTION 0x010301 // 보호 API에 대한 후킹 행위가 감지되었습니다.`
+- [L232–233](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L232-L233) **preproc_def** `#define AHNHS_ACTAPC_DETECT_DRIVERFAILED 0x010302 // 해킹 차단 드라이버가 로드되지 않았습니다.`
+- [L233–234](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L233-L234) **preproc_def** `#define AHNHS_ACTAPC_DETECT_SPEEDHACK 0x010303 // 스피드핵류의 프로그램에 의해 시스템 시간이 변경되었습니다.`
+- [L234–235](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L234-L235) **preproc_def** `#define AHNHS_ACTAPC_DETECT_KDTRACE 0x010307 // 디버거 트래이싱이 발생했다.(커널 디버거 활성화, 이후 브레이크 포인터 처리)`
+- [L236–237](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L236-L237) **preproc_def** `#define AHNHS_ENGINE_DETECT_GAME_HACK 0x010501 // 게임 해킹툴의 실행이 발견되었습니다.`
+- [L237–238](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L237-L238) **preproc_def** `#define AHNHS_ENGINE_DETECT_WINDOWED_HACK 0x010503 // 창모드 해킹툴`
+- [L238–239](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L238-L239) **preproc_def** `#define AHNHS_ACTAPC_DETECT_MULTI_LOADING 0x010504 // 클라이언트 멀티 로딩 감지.`
+- [L240–241](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L240-L241) **preproc_def** `#define AHNHS_ACTAPC_DETECT_ABNORMAL_MEMORY_ACCESS 0x010601 // 코드 패치 시도가 감지되었습니다.`
+- [L242–243](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L242-L243) **preproc_def** `#define AHNHS_ACTAPC_DETECT_ENGINEFAILED 0x010702 // 엔진기능이 정상적이지 않습니다.`
+- [L243–244](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L243-L244) **preproc_def** `#define AHNHS_ACTAPC_DETECT_CODEMISMATCH 0x010703 // 코드가 일치하지 않습니다.`
+- [L244–245](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L244-L245) **preproc_def** `#define AHNHS_ACTAPC_DETECT_MEM_MODIFY_FROM_LMP 0x010705 // 보호 모듈에 대해서 메모리 변조가 감지되었습니다.`
+- [L245–246](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L245-L246) **preproc_def** `#define AHNHS_ACTAPC_DETECT_LMP_FAILED 0x010706 // 핵쉴드 로컬 메모리 보호 기능이 정상적이지 않습니다.`
+- [L246–247](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L246-L247) **preproc_def** `#define AHNHS_ACTAPC_DETECT_RMEM_MODIFY_FROM_LMP 0x010709 // rdata(.rsrc) section에 VirtualProtect를 통해 메모리에 write하려고 함.`
+- [L248–249](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L248-L249) **preproc_def** `#define AHNHS_ACTAPC_DETECT_ABNORMAL_FUNCTION_CALL 0x010801 // Game EXE내의 코드를 외부 모듈에서 임의로 호출하였습니다.`
+- [L250–251](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L250-L251) **preproc_def** `#define AHNHS_ACTAPC_DETECT_ANTIFREESERVER 0x010901 // Game이 올바른 서버로 접속을 하지 않았습니다.`
+- [L252–253](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L252-L253) **preproc_def** `#define AHNHS_ACTAPC_DETECT_ABNORMAL_HACKSHIELD_STATUS 0x010A01 // HackShield 보안 기능이 정상적으로 동작하지 않습니다.`
+- [L259–260](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L259-L260) **preproc_def** `#define __ANTICPX_TRANS_BUFFER__`
+- [L261–262](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L261-L262) **preproc_def** `#define ANTICPX_TRANS_BUFFER_MAX 400`
+- [L263–264](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L263-L264) **preproc_def** `#define DEFAULT_HSMS_TIME_OUT (5 * 1000) // 5초`
+- [L265–269](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L265-L269) **struct_specifier** `_AHNHS_TRANS_BUFFER`
+- [L267](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L267) **field_declaration** `unsigned char byBuffer[ANTICPX_TRANS_BUFFER_MAX/* 송수신 패킷의 최대 크기 */];`
+- [L268](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L268) **field_declaration** `unsigned short nLength;`
+- [L274–275](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L274-L275) **preproc_def** `#define __AHNHS_EXT_ERRORINFO__`
+- [L276–283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L276-L283) **struct_specifier** `AHNHS_EXT_ERRORINFOA`
+- [L279](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L279) **field_declaration** `CHAR szServer[MAX_PATH];`
+- [L280](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L280) **field_declaration** `CHAR szUserId[MAX_PATH];`
+- [L281](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L281) **field_declaration** `CHAR szGameVersion[MAX_PATH];`
+- [L285–292](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L285-L292) **struct_specifier** `AHNHS_EXT_ERRORINFOW`
+- [L288](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L288) **field_declaration** `WCHAR szServer[MAX_PATH];`
+- [L289](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L289) **field_declaration** `WCHAR szUserId[MAX_PATH];`
+- [L290](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L290) **field_declaration** `WCHAR szGameVersion[MAX_PATH];`
+- [L294–295](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L294-L295) **preproc_def** `#define AHNHS_EXT_ERRORINFO AHNHS_EXT_ERRORINFOW`
+- [L296–297](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L296-L297) **preproc_def** `#define AHNHS_EXT_ERRORINFO AHNHS_EXT_ERRORINFOA`
+- [L309–314](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L309-L314) **struct_specifier** `tagACTAPCPARAM_DETECT_HOOKFUNCTION`
+- [L311](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L311) **field_declaration** `char szFunctionName[128];`
+- [L312](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L312) **field_declaration** `char szModuleName[128];`
+- [L319–326](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L319-L326) **struct_specifier** `tagACTAPCPARAM_DETECT_AUTOMOUSE`
+- [L321](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L321) **field_declaration** `BYTE byDetectType;`
+- [L322](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L322) **field_declaration** `DWORD dwPID;`
+- [L323](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L323) **field_declaration** `CHAR szProcessName[16+1];`
+- [L324](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L324) **field_declaration** `CHAR szAPIName[128];`
+- [L333](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L333) **field_declaration** `BYTE byDetectType;`
+- [L334](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L334) **field_declaration** `CHAR szModuleName[128];`
+- [L338–339](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L338-L339) **preproc_def** `#define AHNHS_AUTOMACRO_APCTYPE_KEYBOARD 1`
+- [L339–340](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L339-L340) **preproc_def** `#define AHNHS_AUTOMACRO_APCTYPE_MOUSE 2`
+- [L344–350](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L344-L350) **struct_specifier** `tagAHNHS_ENGINE_DETECT_GAME_HACK_CALLBACK`
+- [L346](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L346) **field_declaration** `CHAR szMessageA[128+1];`
+- [L347](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L347) **field_declaration** `DWORD cbMessageLen;`
+- [L348](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L348) **field_declaration** `DWORD dwHackNo;`
+- [L353–354](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L353-L354) **preproc_def** `#define EAGLE_AFCEX_QUERYTYPE_THREADCOUNT 0x1`
+- [L354–355](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L354-L355) **preproc_def** `#define EAGLE_AFCEX_QUERYTYPE_FUNCTIONCOUNT 0x2`
+- [L357](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L357) **field_declaration** `DWORD dwType;`
+- [L358](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L358) **field_declaration** `DWORD dwIndex;`
+- [L359](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L359) **field_declaration** `int nCount;`
+- [L363–367](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L363-L367) **struct_specifier** `_AHNHS_PROCESS_INFO`
+- [L365](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L365) **field_declaration** `DWORD dwPID;`
+- [L366](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L366) **field_declaration** `DWORD dwReserved;`
+- [L373–374](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L373-L374) **preproc_def** `#define SIZEOF_REQMSG ANTICPX_TRANS_BUFFER_MAX`
+- [L374–375](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L374-L375) **preproc_def** `#define SIZEOF_ACKMSG ANTICPX_TRANS_BUFFER_MAX`
+- [L375–376](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L375-L376) **preproc_def** `#define SIZEOF_GUIDREQMSG ANTICPX_TRANS_BUFFER_MAX`
+- [L376–377](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L376-L377) **preproc_def** `#define SIZEOF_GUIDACKMSG ANTICPX_TRANS_BUFFER_MAX`
+- [L381–383](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L381-L383) **enum_specifier** `HS_RUNNING_STATUS`
+- [L382](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L382) **enumerator** `HS_RUNNING_STATUS_CHECK_MONITORING_THREAD = 1`
+- [L388–392](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L388-L392) **type_definition** `typedef int (__stdcall* PFN_AhnHS_Callback)( long lCode, long lParamSize, void* pParam );`
+- [L404–405](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L404-L405) **preproc_def** `#define AHNHS_NOT_NULL (1) // 포인터값을 리턴하는 경우, NOT NULL로 처리`
+- [L407–408](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L407-L408) **preproc_function_def** `#define _AhnHS_Initialize(arg1,arg2,arg3,arg4,arg5,arg6) HS_ERR_OK`
+- [L408–409](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L408-L409) **preproc_function_def** `#define _AhnHS_StartService() HS_ERR_OK`
+- [L409–410](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L409-L410) **preproc_function_def** `#define _AhnHS_StopService() HS_ERR_OK`
+- [L410–411](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L410-L411) **preproc_function_def** `#define _AhnHS_Uninitialize() HS_ERR_OK`
+- [L411–412](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L411-L412) **preproc_function_def** `#define _AhnHS_PauseService(arg1) HS_ERR_OK`
+- [L412–413](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L412-L413) **preproc_function_def** `#define _AhnHS_ResumeService() HS_ERR_OK`
+- [L413–414](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L413-L414) **preproc_function_def** `#define _AhnHS_CheckHackShieldRunningStatus() HS_ERR_OK`
+- [L414–415](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L414-L415) **preproc_function_def** `#define _AhnHS_SendHsLog(arg1,arg2,arg3) ;`
+- [L415–416](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L415-L416) **preproc_function_def** `#define _AhnHS_VerifyProtectedFunction() HS_ERR_OK`
+- [L416–419](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L416-L419) **preproc_def** `#define AHNHS_PROTECT_FUNCTION __try{\ HS_ERR_OK; \ }__finally{}`
+- [L419–422](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L419-L422) **preproc_function_def** `#define AHNHS_PROTECT_FUNCTIONEX(arg1) __try{\ arg1=HS_ERR_OK \ }__finally{}`
+- [L422–423](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L422-L423) **preproc_function_def** `#define _AhnHS_QueryPerformanceCounter(arg1,arg2) TRUE`
+- [L423–424](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L423-L424) **preproc_function_def** `#define _AhnHS_QueryPerformanceFrequency(arg1,arg2) TRUE`
+- [L424–425](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L424-L425) **preproc_function_def** `#define _AhnHS_GetTickCount(arg1) HS_ERR_OK`
+- [L427–428](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L427-L428) **preproc_function_def** `#define _AhnHS_StartMonitor(arg1,arg2) HS_ERR_OK`
+- [L428–429](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L428-L429) **preproc_function_def** `#define _AhnHS_SetUserId(arg1) ;`
+- [L429–430](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L429-L430) **preproc_function_def** `#define _AhnHS_UpdateMonitorInfo(arg1) ;`
+- [L430–431](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L430-L431) **preproc_function_def** `#define _AhnHS_SetUserCustomInfo(arg1) HS_ERR_OK`
+- [L431–432](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L431-L432) **preproc_function_def** `#define _AhnHS_SendUserCustomInfo(arg1) HS_ERR_OK`
+- [L434–435](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L434-L435) **preproc_function_def** `#define _AhnHS_IsModuleSecure(arg1) TRUE`
+- [L436–437](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L436-L437) **preproc_def** `#define _AhnHS_QueryProcessInformation (arg1, arg2, arg3) HS_ERR_OK`
+- [L439–440](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L439-L440) **preproc_function_def** `#define _AhnHS_MakeResponse(arg1,arg2,arg3) HS_ERR_OK`
+- [L442–443](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L442-L443) **preproc_function_def** `#define _AhnHS_CheckAPIHooked(arg1,arg2,arg3) HS_ERR_OK`
+- [L443–444](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L443-L444) **preproc_function_def** `#define _AhnHS_CheckFileCRC(arg1) HS_ERR_OK`
+- [L444–445](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L444-L445) **preproc_function_def** `#define _AhnHS_PreTranslateBufferedDIMessage(arg1) HS_ERR_OK`
+- [L445–446](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L445-L446) **preproc_function_def** `#define _AhnHS_PreTranslateBufferedDICounter(arg1) HS_ERR_OK`
+- [L446–447](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L446-L447) **preproc_function_def** `#define _AhnHS_PreTranslateImmediateDIMessage(arg1,arg2) HS_ERR_OK`
+- [L447–448](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L447-L448) **preproc_function_def** `#define _AhnHS_Direct3DCreate9(arg1) AHNHS_NOT_NULL`
+- [L448–449](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L448-L449) **preproc_function_def** `#define _AhnHS_Direct3DCreate8(arg1) AHNHS_NOT_NULL`
+- [L449–450](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L449-L450) **preproc_function_def** `#define _AhnHS_sendto(arg1,arg2,arg3,arg4,arg5,arg6) HS_ERR_OK`
+- [L450–451](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L450-L451) **preproc_function_def** `#define _AhnHS_GetSDKVersion(arg1) HS_ERR_OK`
+- [L453–454](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L453-L454) **preproc_function_def** `#define _AhnHS_ThreadStart() HS_ERR_OK`
+- [L454–455](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L454-L455) **preproc_function_def** `#define _AhnHS_ThreadStop() HS_ERR_OK`
+- [L455–456](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L455-L456) **preproc_function_def** `#define _AhnHS_ThreadStartEx() HS_ERR_OK`
+- [L456–457](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L456-L457) **preproc_function_def** `#define _AhnHS_ThreadStopEx() HS_ERR_OK`
+- [L457–458](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L457-L458) **preproc_function_def** `#define _AhnHS_CheckProtectedStatus(arg1); HS_ERR_OK`
+- [L458–459](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L458-L459) **preproc_function_def** `#define _AhnHS_SetProtectedFunction(arg1); HS_ERR_OK`
+- [L494–495](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L494-L495) **preproc_def** `#define _AhnHS_Initialize _AhnHS_InitializeW`
+- [L496–497](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L496-L497) **preproc_def** `#define _AhnHS_Initialize _AhnHS_InitializeA`
+- [L572–573](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L572-L573) **preproc_def** `#define _AhnHS_CheckAPIHooked _AhnHS_CheckAPIHookedW`
+- [L574–575](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L574-L575) **preproc_def** `#define _AhnHS_CheckAPIHooked _AhnHS_CheckAPIHookedA`
+- [L715–716](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L715-L716) **preproc_def** `#define _AhnHS_StartMonitor _AhnHS_StartMonitorW`
+- [L717–718](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L717-L718) **preproc_def** `#define _AhnHS_StartMonitor _AhnHS_StartMonitorA`
+- [L744–745](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L744-L745) **preproc_def** `#define _AhnHS_SetUserId _AhnHS_SetUserIdW`
+- [L746–747](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L746-L747) **preproc_def** `#define _AhnHS_SetUserId _AhnHS_SetUserIdA`
+- [L771–772](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L771-L772) **preproc_def** `#define _AhnHS_UpdateMonitorInfo _AhnHS_UpdateMonitorInfoW`
+- [L773–774](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L773-L774) **preproc_def** `#define _AhnHS_UpdateMonitorInfo _AhnHS_UpdateMonitorInfoA`
+- [L796–797](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L796-L797) **preproc_def** `#define _AhnHS_SetUserCustomInfo _AhnHS_SetUserCustomInfoW`
+- [L798–799](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L798-L799) **preproc_def** `#define _AhnHS_SetUserCustomInfo _AhnHS_SetUserCustomInfoA`
+- [L823–824](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L823-L824) **preproc_def** `#define _AhnHS_SendUserCustomInfo _AhnHS_SendUserCustomInfoW`
+- [L825–826](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L825-L826) **preproc_def** `#define _AhnHS_SendUserCustomInfo _AhnHS_SendUserCustomInfoA`
+- [L852–853](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L852-L853) **preproc_def** `#define _AhnHS_IsModuleSecure _AhnHS_IsModuleSecureW`
+- [L854–855](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L854-L855) **preproc_def** `#define _AhnHS_IsModuleSecure _AhnHS_IsModuleSecureA`
+- [L873–874](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L873-L874) **preproc_def** `#define _AhnHS_CheckFileCRC _AhnHS_CheckFileCRCW`
+- [L875–876](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L875-L876) **preproc_def** `#define _AhnHS_CheckFileCRC _AhnHS_CheckFileCRCA`
+- [L905–906](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L905-L906) **preproc_def** `#define _AhnHS_SendHsLog _AhnHS_SendHsLogW`
+- [L907–908](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L907-L908) **preproc_def** `#define _AhnHS_SendHsLog _AhnHS_SendHsLogA`
+- [L919–924](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L919-L924) **preproc_def** `#define AHNHS_PROTECT_FUNCTION \ __try{ \ _AhnHS_VerifyProtectedFunction(); \ }__finally{} \`
+- [L925–930](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L925-L930) **preproc_function_def** `#define AHNHS_PROTECT_FUNCTIONEX(nRet) \ __try{ \ nRet = _AhnHS_VerifyProtectedFunction(); \ }__finally{} \`
+
+## Conditional compilation and directives
+- [L20](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L20) `#ifndef _HSHIELD_H_INC`
+- [L21](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L21) `#define _HSHIELD_H_INC`
+- [L24](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L24) `#define STATE_DEV 0x00`
+- [L25](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L25) `#define STATE_ALPHA 0x01`
+- [L26](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L26) `#define STATE_BETA 0x02`
+- [L27](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L27) `#define STATE_RC_RTM 0x03`
+- [L41](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L41) `#define AHNHS_CHKOPT_SPEEDHACK 0x2`
+- [L42](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L42) `#define AHNHS_CHKOPT_READWRITEPROCESSMEMORY 0x4`
+- [L43](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L43) `#define AHNHS_CHKOPT_KDTRACER 0x8`
+- [L44](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L44) `#define AHNHS_CHKOPT_AUTOMOUSE 0x20`
+- [L45](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L45) `#define AHNHS_CHKOPT_MESSAGEHOOK 0x40`
+- [L46](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L46) `#define AHNHS_CHKOPT_PROCESSSCAN 0x80`
+- [L49](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L49) `#define AHNHS_CHKOPT_ALL ( AHNHS_CHKOPT_SPEEDHACK \`
+- [L57](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L57) `#define AHNHS_USE_LOG_FILE 0x100`
+- [L58](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L58) `#define AHNHS_DONOT_TERMINATE_PROCESS 0x2000`
+- [L59](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L59) `#define AHNHS_DISPLAY_HACKSHIELD_LOGO 0x4000`
+- [L61](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L61) `#define AHNHS_CHKOPT_PROTECTSCREEN 0x20000`
+- [L62](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L62) `#define AHNHS_CHKOPT_LOCAL_MEMORY_PROTECTION 0x80000`
+- [L63](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L63) `#define AHNHS_CHKOPT_ABNORMAL_FUNCTION_CALL 0x100000`
+- [L64](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L64) `#define AHNHS_CHKOPT_ANTIFREESERVER 0x200000`
+- [L65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L65) `#define AHNHS_ALLOW_SWITCH_WINDOW 0x400000`
+- [L66](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L66) `#define AHNHS_CHKOPT_STANDALONE 0x800000`
+- [L67](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L67) `#define AHNHS_CHKOPT_PROTECT_D3DX 0x1000000`
+- [L68](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L68) `#define AHNHS_CHKOPT_SELF_DESTRUCTION 0x2000000`
+- [L69](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L69) `#define AHNHS_DISPLAY_HACKSHIELD_TRAYICON 0x4000000`
+- [L70](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L70) `#define AHNHS_CHKOPT_DETECT_VIRTUAL_MACHINE 0x8000000`
+- [L71](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L71) `#define AHNHS_CHKOPT_UPDATED_FILE_CHECK 0x10000000`
+- [L72](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L72) `#define AHNHS_CHKOPT_SEND_MONITOR_ONCE 0x20000000`
+- [L73](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L73) `#define AHNHS_CHKOPT_SEND_MONITOR_DELAY 0x40000000`
+- [L74](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L74) `#define AHNHS_CHKOPT_ABNORMAL_FUNCTION_CALL_V2 0x80000000`
+- [L79](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L79) `#define AHNHS_SPEEDHACK_SENSING_RATIO_HIGHEST 0x1`
+- [L80](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L80) `#define AHNHS_SPEEDHACK_SENSING_RATIO_HIGH 0x2`
+- [L81](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L81) `#define AHNHS_SPEEDHACK_SENSING_RATIO_NORMAL 0x4`
+- [L82](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L82) `#define AHNHS_SPEEDHACK_SENSING_RATIO_LOW 0x8`
+- [L83](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L83) `#define AHNHS_SPEEDHACK_SENSING_RATIO_LOWEST 0x10`
+- [L88](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L88) `#define AHNHS_SPEEDHACK_EXOPT_ALLOW_SLOW 0x80000000`
+- [L91](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L91) `#define AHNHS_SELFDESTRUCTION_RATIO_FAST 0x100`
+- [L92](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L92) `#define AHNHS_SELFDESTRUCTION_RATIO_NORMAL 0x200`
+- [L93](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L93) `#define AHNHS_SELFDESTRUCTION_RATIO_SLOW 0x400`
+- [L94](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L94) `#define AHNHS_SELFDESTRUCTION_RATIO_VERYSLOW 0x800`
+- [L99](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L99) `#define HS_ERR_OK 0x00000000`
+- [L100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L100) `#define HS_ERR_UNKNOWN 0x00000001`
+- [L101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L101) `#define HS_ERR_INVALID_PARAM 0x00000002`
+- [L102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L102) `#define HS_ERR_NOT_INITIALIZED 0x00000003`
+- [L103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L103) `#define HS_ERR_COMPATIBILITY_MODE_RUNNING 0x00000004`
+- [L104](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L104) `#define HS_ERR_ALREADY_UNINITIALIZED 0x00000005`
+- [L105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L105) `#define HS_ERR_STRING_CONVERSION_FAILED 0x00000006`
+- [L106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L106) `#define HS_ERR_EXCEPTION_RAISED 0x00000007`
+- [L108](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L108) `#define HS_ERR_INVALID_LICENSE 0x00000100`
+- [L109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L109) `#define HS_ERR_INVALID_FILES 0x00000101`
+- [L110](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L110) `#define HS_ERR_INIT_DRV_FAILED 0x00000102`
+- [L111](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L111) `#define HS_ERR_ANOTHER_SERVICE_RUNNING 0x00000103`
+- [L112](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L112) `#define HS_ERR_ALREADY_INITIALIZED 0x00000104`
+- [L113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L113) `#define HS_ERR_DEBUGGER_DETECT 0x00000105`
+- [L114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L114) `#define HS_ERR_EXECUTABLE_FILE_CRACKED 0x00000106`
+- [L115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L115) `#define HS_ERR_NEED_ADMIN_RIGHTS 0x00000107`
+- [L116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L116) `#define HS_ERR_MODULE_INIT_FAILED 0x00000108`
+- [L119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L119) `#define HS_ERR_START_ENGINE_FAILED 0x00000200`
+- [L120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L120) `#define HS_ERR_ALREADY_SERVICE_RUNNING 0x00000201`
+- [L121](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L121) `#define HS_ERR_DRV_FILE_CREATE_FAILED 0x00000202`
+- [L122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L122) `#define HS_ERR_REG_DRV_FILE_FAILED 0x00000203`
+- [L123](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L123) `#define HS_ERR_START_DRV_FAILED 0x00000204`
+- [L124](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L124) `#define HS_ERR_START_THREAD_FAILED 0x00000205`
+- [L125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L125) `#define HS_ERR_ALREADY_GAME_STARTED 0x00000206`
+- [L126](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L126) `#define HS_ERR_VIRTUAL_MACHINE_DETECT 0x00000207`
+- [L128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L128) `#define HS_ERR_SERVICE_NOT_RUNNING 0x00000301`
+- [L129](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L129) `#define HS_ERR_SERVICE_STILL_RUNNING 0x00000302`
+- [L130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L130) `#define HS_ERR_ALREADY_EXISTED 0x00000303`
+- [L131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L131) `#define HS_ERR_INVALID_DATA 0x00000304`
+- [L132](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L132) `#define HS_ERR_NOT_SUPPORTED 0x00000305`
+- [L134](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L134) `#define HS_ERR_NEED_UPDATE 0x00000401`
+- [L136](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L136) `#define HS_ERR_API_IS_HOOKED 0x00000501`
+- [L138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L138) `#define HS_ERR_GET_SDKVERSION_FAILED 0x00000601`
+- [L140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L140) `#define HS_ERR_LMP_START 0x00000701`
+- [L142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L142) `#define HS_ERR_HSMS_WAIT_TIME_OUT 0x00000801`
+- [L143](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L143) `#define HS_ERR_HSMS_WAIT_FAILED 0x00000802`
+- [L144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L144) `#define HS_ERR_HSMS_NOT_RUNNING 0x00000803`
+- [L145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L145) `#define HS_ERR_DLL_BYPASS_DETECTED 0x00110814`
+- [L150](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L150) `#define HS_ERR_ANTICPCNT_MAKEACKMSG_INVALIDPARAM 0x00010000`
+- [L151](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L151) `#define HS_ERR_ANTICPCNT_MAKEACKMSG_MAKESESSIONKEY_FAIL 0x00010001`
+- [L152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L152) `#define HS_ERR_ANTICPCNT_MAKEACKMSG_INITCRYPT_FAIL 0x00010002`
+- [L153](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L153) `#define HS_ERR_ANTICPCNT_MAKEACKMSG_DECRYPTMESSAGE_FAIL 0x00010003`
+- [L154](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L154) `#define HS_ERR_ANTICPCNT_MAKEACKMSG_GETMEMHASH_FAIL 0x00010004`
+- [L155](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L155) `#define HS_ERR_ANTICPCNT_MAKEACKMSG_GETMODNAME_FAIL 0x00010005`
+- [L156](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L156) `#define HS_ERR_ANTICPCNT_MAKEACKMSG_GETFILEHASH_FAIL 0x00010006`
+- [L157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L157) `#define HS_ERR_ANTICPCNT_MAKEACKMSG_GETHSHIELDHASH_FAIL 0x00010007`
+- [L158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L158) `#define HS_ERR_ANTICPCNT_MAKEACKMSG_MAKEHSHIELDFLAG_FAIL 0x00010008`
+- [L159](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L159) `#define HS_ERR_ANTICPCNT_MAKEACKMSG_MAKEACKSEQUENCENUM_FAIL 0x00010009`
+- [L160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L160) `#define HS_ERR_ANTICPCNT_MAKEACKMSG_ENCRYPTMESSAGE_FAIL 0x0001000A`
+- [L162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L162) `#define HS_ERR_ANTICPCNT_MAKEGUIDACKMSG_INVALIDPARAM 0x00010010`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L163) `#define HS_ERR_ANTICPCNT_MAKEGUIDACKMSG_MAKESESSIONKEY_FAIL 0x00010011`
+- [L164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L164) `#define HS_ERR_ANTICPCNT_MAKEGUIDACKMSG_INITCRYPT_FAIL 0x00010012`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L165) `#define HS_ERR_ANTICPCNT_MAKEGUIDACKMSG_DECRYPTMESSAGE_FAIL 0x00010013`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L166) `#define HS_ERR_ANTICPCNT_MAKEGUIDACKMSG_GETGUIDFROMFILE_FAIL 0x00010014`
+- [L167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L167) `#define HS_ERR_ANTICPCNT_MAKEGUIDACKMSG_MAKEACKSEQUENCENUM_FAIL 0x00010015`
+- [L168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L168) `#define HS_ERR_ANTICPCNT_MAKEGUIDACKMSG_ENCRYPTMESSAGE_FAIL 0x00010016`
+- [L170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L170) `#define HS_ERR_ANTICPCNT_SAVEFUNCADDRESS_INVALIDPARAM 0x00010020`
+- [L171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L171) `#define HS_ERR_ANTICPCNT_SAVEFUNCADDRESS_OPENFILEMAPPING_FAIL 0x00010021`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L172) `#define HS_ERR_ANTICPCNT_SAVEFUNCADDRESS_MAPVIEWOFFILE_FAIL 0x00010022`
+- [L173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L173) `#define HS_ERR_ANTICPCNT_SAVEFUNCADDRESS_INITCRYPT_FAIL 0x00010023`
+- [L174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L174) `#define HS_ERR_ANTICPCNT_SAVEFUNCADDRESS_DECRYPTMESSAGE_FAIL 0x00010024`
+- [L175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L175) `#define HS_ERR_ANTICPCNT_SAVEFUNCADDRESS_INVALIDMMF 0x00010025`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L176) `#define HS_ERR_ANTICPCNT_SAVEFUNCADDRESS_OPENEVENT_FAIL 0x00010026`
+- [L177](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L177) `#define HS_ERR_ANTICPCNT_SAVEFUNCADDRESS_GETMODFILENAME_FAIL 0x00010027`
+- [L178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L178) `#define HS_ERR_ANTICPCNT_SAVEFUNCADDRESS_GETINSTRUCTION_FAIL 0x00010028`
+- [L179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L179) `#define HS_ERR_ANTICPCNT_SAVEFUNCADDRESS_ENCRYPTMESSAGE_FAIL 0x00010029`
+- [L181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L181) `#define HS_ERR_ANTICPCNT_DEBUGGER_DETECTED 0x00010030`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L187) `#define HS_ERR_ANTICPXCNT_BASECODE 0xE4010000`
+- [L190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L190) `#define HS_ERR_ANTICPXCNT_INVALID_PARAMETER (HS_ERR_ANTICPXCNT_BASECODE + 0x1)`
+- [L192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L192) `#define HS_ERR_ANTICPXCNT_INVALID_ADDRESS (HS_ERR_ANTICPXCNT_BASECODE + 0x2)`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L194) `#define HS_ERR_ANTICPXCNT_NOT_ENOUGH_MEMORY (HS_ERR_ANTICPXCNT_BASECODE + 0x3)`
+- [L196](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L196) `#define HS_ERR_ANTICPXCNT_CRC_TABLE_INIT_FAILED (HS_ERR_ANTICPXCNT_BASECODE + 0x4)`
+- [L198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L198) `#define HS_ERR_ANTICPXCNT_BAD_LENGTH (HS_ERR_ANTICPXCNT_BASECODE + 0x5)`
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L200) `#define HS_ERR_ANTICPXCNT_INSUFFICIENT_BUFFER (HS_ERR_ANTICPXCNT_BASECODE + 0x6)`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L202) `#define HS_ERR_ANTICPXCNT_NOT_SUPPORTED (HS_ERR_ANTICPXCNT_BASECODE + 0x7)`
+- [L204](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L204) `#define HS_ERR_ANTICPXCNT_FILE_NOT_FOUND (HS_ERR_ANTICPXCNT_BASECODE + 0x8)`
+- [L206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L206) `#define HS_ERR_ANTICPXCNT_INVALID_MESSAGE_SIZE (HS_ERR_ANTICPXCNT_BASECODE + 0x9)`
+- [L208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L208) `#define HS_ERR_ANTICPXCNT_BAD_FORMAT (HS_ERR_ANTICPXCNT_BASECODE + 0xA)`
+- [L210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L210) `#define HS_ERR_ANTICPXCNT_DEBUGGER_DETECTED (HS_ERR_ANTICPXCNT_BASECODE + 0xB)`
+- [L212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L212) `#define HS_ERR_ANTICPXCNT_BAD_HSHIELD_MODULE (HS_ERR_ANTICPXCNT_BASECODE + 0xC)`
+- [L214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L214) `#define HS_ERR_ANTICPXCNT_BAD_CLIENT_FILE (HS_ERR_ANTICPXCNT_BASECODE + 0xD)`
+- [L216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L216) `#define HS_ERR_ANTICPXCNT_BAD_REQUEST (HS_ERR_ANTICPXCNT_BASECODE + 0xE)`
+- [L218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L218) `#define HS_ERR_ANTICPXCNT_HSHIELD_CORE_ENGINE_NOT_WORKING (HS_ERR_ANTICPXCNT_BASECODE + 0xF)`
+- [L220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L220) `#define HS_ERR_ANTICPXCNT_UNKNOWN (HS_ERR_ANTICPXCNT_BASECODE + 0xFF)`
+- [L225](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L225) `#define AHNHS_ACTAPC_STATUS_HACKSHIELD_RUNNING 0x010001`
+- [L228](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L228) `#define AHNHS_ACTAPC_DETECT_UNSUPPORTED_PLATFORM 0x010103`
+- [L229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L229) `#define AHNHS_ACTAPC_DETECT_AUTOMACRO 0x010104`
+- [L231](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L231) `#define AHNHS_ACTAPC_DETECT_HOOKFUNCTION 0x010301`
+- [L232](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L232) `#define AHNHS_ACTAPC_DETECT_DRIVERFAILED 0x010302`
+- [L233](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L233) `#define AHNHS_ACTAPC_DETECT_SPEEDHACK 0x010303`
+- [L234](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L234) `#define AHNHS_ACTAPC_DETECT_KDTRACE 0x010307`
+- [L236](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L236) `#define AHNHS_ENGINE_DETECT_GAME_HACK 0x010501`
+- [L237](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L237) `#define AHNHS_ENGINE_DETECT_WINDOWED_HACK 0x010503`
+- [L238](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L238) `#define AHNHS_ACTAPC_DETECT_MULTI_LOADING 0x010504`
+- [L240](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L240) `#define AHNHS_ACTAPC_DETECT_ABNORMAL_MEMORY_ACCESS 0x010601`
+- [L242](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L242) `#define AHNHS_ACTAPC_DETECT_ENGINEFAILED 0x010702`
+- [L243](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L243) `#define AHNHS_ACTAPC_DETECT_CODEMISMATCH 0x010703`
+- [L244](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L244) `#define AHNHS_ACTAPC_DETECT_MEM_MODIFY_FROM_LMP 0x010705`
+- [L245](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L245) `#define AHNHS_ACTAPC_DETECT_LMP_FAILED 0x010706`
+- [L246](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L246) `#define AHNHS_ACTAPC_DETECT_RMEM_MODIFY_FROM_LMP 0x010709`
+- [L248](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L248) `#define AHNHS_ACTAPC_DETECT_ABNORMAL_FUNCTION_CALL 0x010801`
+- [L250](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L250) `#define AHNHS_ACTAPC_DETECT_ANTIFREESERVER 0x010901`
+- [L252](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L252) `#define AHNHS_ACTAPC_DETECT_ABNORMAL_HACKSHIELD_STATUS 0x010A01`
+- [L258](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L258) `#ifndef __ANTICPX_TRANS_BUFFER__`
+- [L259](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L259) `#define __ANTICPX_TRANS_BUFFER__`
+- [L261](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L261) `#define ANTICPX_TRANS_BUFFER_MAX 400`
+- [L263](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L263) `#define DEFAULT_HSMS_TIME_OUT (5 * 1000)`
+- [L271](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L271) `#endif`
+- [L273](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L273) `#ifndef __AHNHS_EXT_ERRORINFO__`
+- [L274](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L274) `#define __AHNHS_EXT_ERRORINFO__`
+- [L293](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L293) `#if defined(UNICODE) \| defined(_UNICODE)`
+- [L294](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L294) `#define AHNHS_EXT_ERRORINFO AHNHS_EXT_ERRORINFOW`
+- [L295](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L295) `#else`
+- [L296](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L296) `#define AHNHS_EXT_ERRORINFO AHNHS_EXT_ERRORINFOA`
+- [L297](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L297) `#endif`
+- [L299](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L299) `#endif __AHNHS_EXT_ERRORINFO__`
+- [L338](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L338) `#define AHNHS_AUTOMACRO_APCTYPE_KEYBOARD 1`
+- [L339](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L339) `#define AHNHS_AUTOMACRO_APCTYPE_MOUSE 2`
+- [L353](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L353) `#define EAGLE_AFCEX_QUERYTYPE_THREADCOUNT 0x1`
+- [L354](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L354) `#define EAGLE_AFCEX_QUERYTYPE_FUNCTIONCOUNT 0x2`
+- [L373](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L373) `#define SIZEOF_REQMSG ANTICPX_TRANS_BUFFER_MAX`
+- [L374](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L374) `#define SIZEOF_ACKMSG ANTICPX_TRANS_BUFFER_MAX`
+- [L375](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L375) `#define SIZEOF_GUIDREQMSG ANTICPX_TRANS_BUFFER_MAX`
+- [L376](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L376) `#define SIZEOF_GUIDACKMSG ANTICPX_TRANS_BUFFER_MAX`
+- [L396](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L396) `#if defined(__cplusplus)`
+- [L399](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L399) `#endif`
+- [L402](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L402) `#if defined(_NO_HACKSHIELD)`
+- [L404](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L404) `#define AHNHS_NOT_NULL (1)`
+- [L407](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L407) `#define _AhnHS_Initialize(arg1,arg2,arg3,arg4,arg5,arg6) HS_ERR_OK`
+- [L408](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L408) `#define _AhnHS_StartService() HS_ERR_OK`
+- [L409](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L409) `#define _AhnHS_StopService() HS_ERR_OK`
+- [L410](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L410) `#define _AhnHS_Uninitialize() HS_ERR_OK`
+- [L411](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L411) `#define _AhnHS_PauseService(arg1) HS_ERR_OK`
+- [L412](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L412) `#define _AhnHS_ResumeService() HS_ERR_OK`
+- [L413](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L413) `#define _AhnHS_CheckHackShieldRunningStatus() HS_ERR_OK`
+- [L414](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L414) `#define _AhnHS_SendHsLog(arg1,arg2,arg3) ;`
+- [L415](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L415) `#define _AhnHS_VerifyProtectedFunction() HS_ERR_OK`
+- [L416](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L416) `#define AHNHS_PROTECT_FUNCTION __try{\`
+- [L419](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L419) `#define AHNHS_PROTECT_FUNCTIONEX(arg1) __try{\`
+- [L422](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L422) `#define _AhnHS_QueryPerformanceCounter(arg1,arg2) TRUE`
+- [L423](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L423) `#define _AhnHS_QueryPerformanceFrequency(arg1,arg2) TRUE`
+- [L424](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L424) `#define _AhnHS_GetTickCount(arg1) HS_ERR_OK`
+- [L427](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L427) `#define _AhnHS_StartMonitor(arg1,arg2) HS_ERR_OK`
+- [L428](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L428) `#define _AhnHS_SetUserId(arg1) ;`
+- [L429](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L429) `#define _AhnHS_UpdateMonitorInfo(arg1) ;`
+- [L430](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L430) `#define _AhnHS_SetUserCustomInfo(arg1) HS_ERR_OK`
+- [L431](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L431) `#define _AhnHS_SendUserCustomInfo(arg1) HS_ERR_OK`
+- [L434](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L434) `#define _AhnHS_IsModuleSecure(arg1) TRUE`
+- [L436](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L436) `#define _AhnHS_QueryProcessInformation (arg1, arg2, arg3) HS_ERR_OK`
+- [L439](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L439) `#define _AhnHS_MakeResponse(arg1,arg2,arg3) HS_ERR_OK`
+- [L442](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L442) `#define _AhnHS_CheckAPIHooked(arg1,arg2,arg3) HS_ERR_OK`
+- [L443](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L443) `#define _AhnHS_CheckFileCRC(arg1) HS_ERR_OK`
+- [L444](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L444) `#define _AhnHS_PreTranslateBufferedDIMessage(arg1) HS_ERR_OK`
+- [L445](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L445) `#define _AhnHS_PreTranslateBufferedDICounter(arg1) HS_ERR_OK`
+- [L446](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L446) `#define _AhnHS_PreTranslateImmediateDIMessage(arg1,arg2) HS_ERR_OK`
+- [L447](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L447) `#define _AhnHS_Direct3DCreate9(arg1) AHNHS_NOT_NULL`
+- [L448](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L448) `#define _AhnHS_Direct3DCreate8(arg1) AHNHS_NOT_NULL`
+- [L449](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L449) `#define _AhnHS_sendto(arg1,arg2,arg3,arg4,arg5,arg6) HS_ERR_OK`
+- [L450](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L450) `#define _AhnHS_GetSDKVersion(arg1) HS_ERR_OK`
+- [L453](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L453) `#define _AhnHS_ThreadStart() HS_ERR_OK`
+- [L454](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L454) `#define _AhnHS_ThreadStop() HS_ERR_OK`
+- [L455](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L455) `#define _AhnHS_ThreadStartEx() HS_ERR_OK`
+- [L456](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L456) `#define _AhnHS_ThreadStopEx() HS_ERR_OK`
+- [L457](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L457) `#define _AhnHS_CheckProtectedStatus(arg1); HS_ERR_OK`
+- [L458](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L458) `#define _AhnHS_SetProtectedFunction(arg1); HS_ERR_OK`
+- [L459](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L459) `#else`
+- [L493](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L493) `#if defined(UNICODE) \| defined(_UNICODE)`
+- [L494](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L494) `#define _AhnHS_Initialize _AhnHS_InitializeW`
+- [L495](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L495) `#else`
+- [L496](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L496) `#define _AhnHS_Initialize _AhnHS_InitializeA`
+- [L497](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L497) `#endif`
+- [L571](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L571) `#if defined(UNICODE) \| defined(_UNICODE)`
+- [L572](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L572) `#define _AhnHS_CheckAPIHooked _AhnHS_CheckAPIHookedW`
+- [L573](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L573) `#else`
+- [L574](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L574) `#define _AhnHS_CheckAPIHooked _AhnHS_CheckAPIHookedA`
+- [L575](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L575) `#endif`
+- [L714](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L714) `#if defined(UNICODE) \| defined(_UNICODE)`
+- [L715](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L715) `#define _AhnHS_StartMonitor _AhnHS_StartMonitorW`
+- [L716](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L716) `#else`
+- [L717](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L717) `#define _AhnHS_StartMonitor _AhnHS_StartMonitorA`
+- [L718](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L718) `#endif`
+- [L743](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L743) `#if defined(UNICODE) \| defined(_UNICODE)`
+- [L744](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L744) `#define _AhnHS_SetUserId _AhnHS_SetUserIdW`
+- [L745](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L745) `#else`
+- [L746](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L746) `#define _AhnHS_SetUserId _AhnHS_SetUserIdA`
+- [L747](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L747) `#endif`
+- [L770](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L770) `#if defined(UNICODE) \| defined(_UNICODE)`
+- [L771](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L771) `#define _AhnHS_UpdateMonitorInfo _AhnHS_UpdateMonitorInfoW`
+- [L772](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L772) `#else`
+- [L773](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L773) `#define _AhnHS_UpdateMonitorInfo _AhnHS_UpdateMonitorInfoA`
+- [L774](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L774) `#endif`
+- [L795](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L795) `#if defined(UNICODE) \| defined(_UNICODE)`
+- [L796](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L796) `#define _AhnHS_SetUserCustomInfo _AhnHS_SetUserCustomInfoW`
+- [L797](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L797) `#else`
+- [L798](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L798) `#define _AhnHS_SetUserCustomInfo _AhnHS_SetUserCustomInfoA`
+- [L799](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L799) `#endif`
+- [L822](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L822) `#if defined(UNICODE) \| defined(_UNICODE)`
+- [L823](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L823) `#define _AhnHS_SendUserCustomInfo _AhnHS_SendUserCustomInfoW`
+- [L824](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L824) `#else`
+- [L825](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L825) `#define _AhnHS_SendUserCustomInfo _AhnHS_SendUserCustomInfoA`
+- [L826](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L826) `#endif`
+- [L851](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L851) `#if defined(UNICODE) \| defined(_UNICODE)`
+- [L852](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L852) `#define _AhnHS_IsModuleSecure _AhnHS_IsModuleSecureW`
+- [L853](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L853) `#else`
+- [L854](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L854) `#define _AhnHS_IsModuleSecure _AhnHS_IsModuleSecureA`
+- [L855](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L855) `#endif`
+- [L872](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L872) `#if defined(UNICODE) \| defined(_UNICODE)`
+- [L873](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L873) `#define _AhnHS_CheckFileCRC _AhnHS_CheckFileCRCW`
+- [L874](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L874) `#else`
+- [L875](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L875) `#define _AhnHS_CheckFileCRC _AhnHS_CheckFileCRCA`
+- [L876](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L876) `#endif`
+- [L904](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L904) `#if defined(UNICODE) \| defined(_UNICODE)`
+- [L905](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L905) `#define _AhnHS_SendHsLog _AhnHS_SendHsLogW`
+- [L906](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L906) `#else`
+- [L907](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L907) `#define _AhnHS_SendHsLog _AhnHS_SendHsLogA`
+- [L908](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L908) `#endif`
+- [L919](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L919) `#define AHNHS_PROTECT_FUNCTION \`
+- [L925](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L925) `#define AHNHS_PROTECT_FUNCTIONEX(nRet) \`
+- [L989](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L989) `#endif`
+- [L991](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L991) `#if defined(__cplusplus)`
+- [L993](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L993) `#endif`
+- [L995](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L995) `#endif _HSHIELD_H_INC`
+
+## Global, member initializer and inline expression evidence
+- [L293](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L293) **binary_expression** `defined(UNICODE) \| defined(_UNICODE)`
+- [L323](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L323) **binary_expression** `16+1`
+- [L346](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L346) **binary_expression** `128+1`
+- [L493](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L493) **binary_expression** `defined(UNICODE) \| defined(_UNICODE)`
+- [L571](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L571) **binary_expression** `defined(UNICODE) \| defined(_UNICODE)`
+- [L714](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L714) **binary_expression** `defined(UNICODE) \| defined(_UNICODE)`
+- [L743](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L743) **binary_expression** `defined(UNICODE) \| defined(_UNICODE)`
+- [L770](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L770) **binary_expression** `defined(UNICODE) \| defined(_UNICODE)`
+- [L795](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L795) **binary_expression** `defined(UNICODE) \| defined(_UNICODE)`
+- [L822](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L822) **binary_expression** `defined(UNICODE) \| defined(_UNICODE)`
+- [L851](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L851) **binary_expression** `defined(UNICODE) \| defined(_UNICODE)`
+- [L872](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L872) **binary_expression** `defined(UNICODE) \| defined(_UNICODE)`
+- [L904](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L904) **binary_expression** `defined(UNICODE) \| defined(_UNICODE)`
+
+## Lexical fallback (review macro or parser coverage)
+- [L269](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L269) `} AHNHS_TRANS_BUFFER, *PAHNHS_TRANS_BUFFER;`
+- [L283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L283) `} AHNHS_EXT_ERRORINFOA, *PAHNHS_EXT_ERRORINFOA;`
+- [L292](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L292) `} AHNHS_EXT_ERRORINFOW, *PAHNHS_EXT_ERRORINFOW;`
+- [L314](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L314) `} ACTAPCPARAM_DETECT_HOOKFUNCTION, *PACTAPCPARAM_DETECT_HOOKFUNCTION;`
+- [L326](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L326) `} ACTAPCPARAM_DETECT_AUTOMOUSE, *PACTAPCPARAM_DETECT_AUTOMOUSE;`
+- [L336](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L336) `} ACTAPCPARAM_DETECT_AUTOMACRO, *PACTAPCPARAM_DETECT_AUTOMACRO;`
+- [L350](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L350) `} AHNHS_ENGINE_DETECT_GAME_HACK_CALLBACK, *PAHNHS_ENGINE_DETECT_GAME_HACK_CALLBACK;`
+- [L360](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L360) `} AHNHS_AFCEX_QUERY_INFO, *PAHNHS_AFCEX_QUERY_INFO;`
+- [L367](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L367) `} AHNHS_PROCESS_INFO, *PAHNHS_PROCESS_INFO;`
+- [L382](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L382) `HS_RUNNING_STATUS_CHECK_MONITORING_THREAD = 1,`
+- [L388](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L388) `typedef int (__stdcall* PFN_AhnHS_Callback)(`
+- [L391](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L391) `void* pParam`
+- [L476](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L476) `const char* szFileNameA,`
+- [L479](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L479) `const char* szLicenseKeyA,`
+- [L486](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L486) `const wchar_t* szFileNameW,`
+- [L489](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L489) `const wchar_t* szLicenseKeyW,`
+- [L560](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L560) `const char* szModuleNameA,`
+- [L561](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L561) `const char* szFunctionNameA,`
+- [L562](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L562) `const char* szSpecificPathA`
+- [L567](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L567) `const wchar_t* szModuleNameW,`
+- [L568](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L568) `const wchar_t* szFunctionNameW,`
+- [L569](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L569) `const wchar_t* szSpecificPathW`
+- [L590](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L590) `unsigned char *pbyRequest,`
+- [L617](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L617) `_AhnHS_PreTranslateBufferedDICounter(DWORD dwCnt = 2);`
+- [L679](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L679) `IN char* buf,`
+- [L682](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L682) `IN const struct sockaddr* to,`
+- [L689](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L689) `OUT DWORD *dwVersion`
+- [L706](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L706) `IN const char* szFileNameA`
+- [L712](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L712) `IN const wchar_t* szFileNameW`
+- [L735](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L735) `IN const char* szUserIDA`
+- [L740](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L740) `IN const wchar_t* szUserIDW`
+- [L787](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L787) `IN const char* szUserCostomInfoA`
+- [L792](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L792) `IN const wchar_t* szUserCustomInfoW`
+- [L812](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L812) `IN const char* szUserCustomInfoA,`
+- [L813](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L813) `IN DWORD dwTimeout = DEFAULT_HSMS_TIME_OUT`
+- [L818](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L818) `IN const wchar_t* szUserCustomInfoW,`
+- [L819](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L819) `IN DWORD dwTimeout = DEFAULT_HSMS_TIME_OUT`
+- [L844](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L844) `IN const char* szModulePathA`
+- [L849](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L849) `IN const wchar_t* szModulePathW`
+- [L895](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L895) `IN const char* szUserID,`
+- [L896](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L896) `IN const char* szHShieldPath`
+- [L901](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L901) `IN const wchar_t* szUserIDW,`
+- [L902](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L902) `IN const wchar_t* szHShieldPathW`
+- [L927](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L927) `nRet = _AhnHS_VerifyProtectedFunction(); \`
+- [L932](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L932) `_AhnHS_QueryPerformanceCounter( LARGE_INTEGER *lpPerformanceCount, int *pErr);`
+- [L936](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L936) `_AhnHS_QueryPerformanceFrequency ( LARGE_INTEGER *lpFrequency, int *pErr);`
+- [L940](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L940) `_AhnHS_GetTickCount (int *pErr);`
+
+## Parser issue locations
+- [L20–996](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L20-L996) ERROR
+- [L473–492](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L473-L492) ERROR
+- [L482–485](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L482-L485) ERROR
+- [L504–506](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L504-L506) ERROR
+- [L514–516](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L514-L516) ERROR
+- [L526–530](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L526-L530) ERROR
+- [L540–544](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L540-L544) ERROR
+- [L552–554](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L552-L554) ERROR
+- [L557–570](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L557-L570) ERROR
+- [L563–566](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L563-L566) ERROR
+- [L587–593](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L587-L593) ERROR
+- [L602–606](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L602-L606) ERROR
+- [L605](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L605) ERROR
+- [L615–617](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L615-L617) ERROR
+- [L628–633](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L628-L633) ERROR
+- [L631](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L631) ERROR
+- [L632](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L632) ERROR
+- [L642–646](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L642-L646) ERROR
+- [L645](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L645) ERROR
+- [L656–660](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L656-L660) ERROR
+- [L659](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L659) ERROR
+- [L675–690](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L675-L690) ERROR
+- [L678](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L678) ERROR
+- [L679](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L679) ERROR
+- [L680](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L680) ERROR
+- [L681](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L681) ERROR
+- [L682](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L682) ERROR
+- [L683](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L683) ERROR
+- [L684–688](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L684-L688) ERROR
+- [L689](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L689) ERROR
+- [L702–713](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L702-L713) ERROR
+- [L706](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L706) ERROR
+- [L707–710](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L707-L710) ERROR
+- [L712](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L712) ERROR
+- [L732–736](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L732-L736) ERROR
+- [L735](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L735) ERROR
+- [L737–741](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L737-L741) ERROR
+- [L740](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L740) ERROR
+- [L759–763](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L759-L763) ERROR
+- [L764–768](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L764-L768) ERROR
+- [L784–788](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L784-L788) ERROR
+- [L787](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L787) ERROR
+- [L789–793](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L789-L793) ERROR
+- [L792](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L792) ERROR
+- [L809–820](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L809-L820) ERROR
+- [L812](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L812) ERROR
+- [L813](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L813) ERROR
+- [L814–817](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L814-L817) ERROR
+- [L818](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L818) ERROR
+- [L819](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L819) ERROR
+- [L841–845](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L841-L845) ERROR
+- [L844](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L844) ERROR
+- [L846–850](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L846-L850) ERROR
+- [L849](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L849) ERROR
+- [L865–867](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L865-L867) ERROR
+- [L869–871](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L869-L871) ERROR
+- [L892–903](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L892-L903) ERROR
+- [L894](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L894) ERROR
+- [L895](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L895) ERROR
+- [L896](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L896) ERROR
+- [L897–900](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L897-L900) ERROR
+- [L900](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L900) ERROR
+- [L901](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L901) ERROR
+- [L902](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L902) ERROR
+- [L910–912](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L910-L912) ERROR
+- [L915–917](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L915-L917) ERROR
+- [L930–932](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L930-L932) ERROR
+- [L934–936](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L934-L936) ERROR
+- [L938–940](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L938-L940) ERROR
+- [L944–946](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L944-L946) ERROR
+- [L948–950](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L948-L950) ERROR
+- [L952–954](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L952-L954) ERROR
+- [L956–958](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L956-L958) ERROR
+- [L960–962](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L960-L962) ERROR
+- [L962](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L962) ERROR
+- [L964–966](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L964-L966) ERROR
+- [L966](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L966) ERROR
+- [L981–987](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L981-L987) ERROR
+- [L984](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L984) ERROR
+- [L985](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L985) ERROR
+- [L986](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L986) ERROR
+- [L992](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/HS/HShield.h#L992) ERROR

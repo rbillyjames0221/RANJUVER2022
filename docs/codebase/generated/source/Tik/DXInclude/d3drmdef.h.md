@@ -1,0 +1,631 @@
+# RanSource/Tik/DXInclude/d3drmdef.h
+
+Source: [RanSource/Tik/DXInclude/d3drmdef.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h)
+
+- Encoding: `utf-8-sig`; lines: 695
+- Parsed function definitions: 6; syntax errors: 21
+- Project membership: not explicitly resolved from project XML
+- Purpose evidence: implementation signatures, declarations, control flow, exact static expressions and calls below; the [directory inventory](../../../../DIRECTORY_INDEX.md) supplies subsystem context.
+
+Generated static syntax evidence. Expressions retain casts, operators and numeric literals, with string/sensitive values redacted. A call/name link is a candidate, not an executed or compiler-resolved edge. Preprocessor alternatives may be inactive.
+
+## Includes
+- [L12](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L12) `stddef.h` — external/unresolved
+- [L14](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L14) `d3dtypes.h` — relative-exact: [RanSource/Tik/DXInclude/d3dtypes.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dtypes.h)
+
+## Types, fields, declarations, enumerators and macros
+- [L11–12](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L11-L12) **preproc_def** `#define __D3DRMDEFS_H__`
+- [L17–18](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L17-L18) **preproc_def** `#define D3DRMAPI __stdcall`
+- [L19–20](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L19-L20) **preproc_def** `#define D3DRMAPI`
+- [L27–28](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L27-L28) **preproc_def** `#define FALSE 0`
+- [L28–29](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L28-L29) **preproc_def** `#define TRUE 1`
+- [L31–33](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L31-L33) **struct_specifier** `_D3DRMVECTOR4D`
+- [L32](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L32) **field_declaration** `D3DVALUE x, y, z, w;`
+- [L35](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L35) **type_definition** `typedef D3DVALUE D3DRMMATRIX4D[4][4];`
+- [L37–40](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L37-L40) **struct_specifier** `_D3DRMQUATERNION`
+- [L38](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L38) **field_declaration** `D3DVALUE s;`
+- [L39](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L39) **field_declaration** `D3DVECTOR v;`
+- [L42–45](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L42-L45) **struct_specifier** `_D3DRMRAY`
+- [L43](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L43) **field_declaration** `D3DVECTOR dvDir;`
+- [L44](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L44) **field_declaration** `D3DVECTOR dvPos;`
+- [L47–49](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L47-L49) **struct_specifier** `_D3DRMBOX`
+- [L48](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L48) **field_declaration** `D3DVECTOR min, max;`
+- [L51–52](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L51-L52) **type_definition** `typedef void (*D3DRMWRAPCALLBACK) (LPD3DVECTOR, int* u, int* v, LPD3DVECTOR a, LPD3DVECTOR b, LPVOID);`
+- [L54–60](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L54-L60) **enum_specifier** `_D3DRMLIGHTTYPE`
+- [L55](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L55) **enumerator** `D3DRMLIGHT_AMBIENT`
+- [L56](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L56) **enumerator** `D3DRMLIGHT_POINT`
+- [L57](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L57) **enumerator** `D3DRMLIGHT_SPOT`
+- [L58](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L58) **enumerator** `D3DRMLIGHT_DIRECTIONAL`
+- [L59](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L59) **enumerator** `D3DRMLIGHT_PARALLELPOINT`
+- [L62–69](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L62-L69) **enum_specifier** `_D3DRMSHADEMODE`
+- [L63](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L63) **enumerator** `D3DRMSHADE_FLAT = 0`
+- [L64](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L64) **enumerator** `D3DRMSHADE_GOURAUD = 1`
+- [L65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L65) **enumerator** `D3DRMSHADE_PHONG = 2`
+- [L67](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L67) **enumerator** `D3DRMSHADE_MASK = 7`
+- [L68](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L68) **enumerator** `D3DRMSHADE_MAX = 8`
+- [L71–77](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L71-L77) **enum_specifier** `_D3DRMLIGHTMODE`
+- [L72](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L72) **enumerator** `D3DRMLIGHT_OFF = 0 * D3DRMSHADE_MAX`
+- [L73](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L73) **enumerator** `D3DRMLIGHT_ON = 1 * D3DRMSHADE_MAX`
+- [L75](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L75) **enumerator** `D3DRMLIGHT_MASK = 7 * D3DRMSHADE_MAX`
+- [L76](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L76) **enumerator** `D3DRMLIGHT_MAX = 8 * D3DRMSHADE_MAX`
+- [L79–86](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L79-L86) **enum_specifier** `_D3DRMFILLMODE`
+- [L80](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L80) **enumerator** `D3DRMFILL_POINTS = 0 * D3DRMLIGHT_MAX`
+- [L81](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L81) **enumerator** `D3DRMFILL_WIREFRAME = 1 * D3DRMLIGHT_MAX`
+- [L82](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L82) **enumerator** `D3DRMFILL_SOLID = 2 * D3DRMLIGHT_MAX`
+- [L84](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L84) **enumerator** `D3DRMFILL_MASK = 7 * D3DRMLIGHT_MAX`
+- [L85](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L85) **enumerator** `D3DRMFILL_MAX = 8 * D3DRMLIGHT_MAX`
+- [L88](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L88) **type_definition** `typedef DWORD D3DRMRENDERQUALITY, *LPD3DRMRENDERQUALITY;`
+- [L90–91](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L90-L91) **preproc_def** `#define D3DRMRENDER_WIREFRAME (D3DRMSHADE_FLAT+D3DRMLIGHT_OFF+D3DRMFILL_WIREFRAME)`
+- [L91–92](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L91-L92) **preproc_def** `#define D3DRMRENDER_UNLITFLAT (D3DRMSHADE_FLAT+D3DRMLIGHT_OFF+D3DRMFILL_SOLID)`
+- [L92–93](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L92-L93) **preproc_def** `#define D3DRMRENDER_FLAT (D3DRMSHADE_FLAT+D3DRMLIGHT_ON+D3DRMFILL_SOLID)`
+- [L93–94](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L93-L94) **preproc_def** `#define D3DRMRENDER_GOURAUD (D3DRMSHADE_GOURAUD+D3DRMLIGHT_ON+D3DRMFILL_SOLID)`
+- [L94–95](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L94-L95) **preproc_def** `#define D3DRMRENDER_PHONG (D3DRMSHADE_PHONG+D3DRMLIGHT_ON+D3DRMFILL_SOLID)`
+- [L96–97](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L96-L97) **preproc_def** `#define D3DRMRENDERMODE_BLENDEDTRANSPARENCY 1`
+- [L97–98](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L97-L98) **preproc_def** `#define D3DRMRENDERMODE_SORTEDTRANSPARENCY 2`
+- [L98–99](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L98-L99) **preproc_def** `#define D3DRMRENDERMODE_LIGHTINMODELSPACE 8`
+- [L99–100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L99-L100) **preproc_def** `#define D3DRMRENDERMODE_VIEWDEPENDENTSPECULAR 16`
+- [L100–101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L100-L101) **preproc_def** `#define D3DRMRENDERMODE_DISABLESORTEDALPHAZWRITE 32`
+- [L102–109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L102-L109) **enum_specifier** `_D3DRMTEXTUREQUALITY`
+- [L103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L103) **enumerator** `D3DRMTEXTURE_NEAREST`
+- [L104](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L104) **enumerator** `D3DRMTEXTURE_LINEAR`
+- [L105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L105) **enumerator** `D3DRMTEXTURE_MIPNEAREST`
+- [L106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L106) **enumerator** `D3DRMTEXTURE_MIPLINEAR`
+- [L107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L107) **enumerator** `D3DRMTEXTURE_LINEARMIPNEAREST`
+- [L108](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L108) **enumerator** `D3DRMTEXTURE_LINEARMIPLINEAR`
+- [L114–115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L114-L115) **preproc_def** `#define D3DRMTEXTURE_FORCERESIDENT 0x00000001 /* texture should be kept in video memory */`
+- [L115–116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L115-L116) **preproc_def** `#define D3DRMTEXTURE_STATIC 0x00000002 /* texture will not change */`
+- [L116–117](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L116-L117) **preproc_def** `#define D3DRMTEXTURE_DOWNSAMPLEPOINT 0x00000004 /* point filtering should be used when downsampling */`
+- [L117–118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L117-L118) **preproc_def** `#define D3DRMTEXTURE_DOWNSAMPLEBILINEAR 0x00000008 /* bilinear filtering should be used when downsampling */`
+- [L118–119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L118-L119) **preproc_def** `#define D3DRMTEXTURE_DOWNSAMPLEREDUCEDEPTH 0x00000010 /* reduce bit depth when downsampling */`
+- [L119–120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L119-L120) **preproc_def** `#define D3DRMTEXTURE_DOWNSAMPLENONE 0x00000020 /* texture should never be downsampled */`
+- [L120–121](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L120-L121) **preproc_def** `#define D3DRMTEXTURE_CHANGEDPIXELS 0x00000040 /* pixels have changed */`
+- [L121–122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L121-L122) **preproc_def** `#define D3DRMTEXTURE_CHANGEDPALETTE 0x00000080 /* palette has changed */`
+- [L122–123](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L122-L123) **preproc_def** `#define D3DRMTEXTURE_INVALIDATEONLY 0x00000100 /* dirty regions are invalid */`
+- [L127–128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L127-L128) **preproc_def** `#define D3DRMSHADOW_TRUEALPHA 0x00000001 /* shadow should render without artifacts when true alpha is on */`
+- [L129–133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L129-L133) **enum_specifier** `_D3DRMCOMBINETYPE`
+- [L130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L130) **enumerator** `D3DRMCOMBINE_REPLACE`
+- [L131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L131) **enumerator** `D3DRMCOMBINE_BEFORE`
+- [L132](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L132) **enumerator** `D3DRMCOMBINE_AFTER`
+- [L135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L135) **type_definition** `typedef D3DCOLORMODEL D3DRMCOLORMODEL, *LPD3DRMCOLORMODEL;`
+- [L137–141](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L137-L141) **enum_specifier** `_D3DRMPALETTEFLAGS`
+- [L138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L138) **enumerator** `D3DRMPALETTE_FREE`
+- [L139](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L139) **enumerator** `D3DRMPALETTE_READONLY`
+- [L140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L140) **enumerator** `D3DRMPALETTE_RESERVED`
+- [L143–148](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L143-L148) **struct_specifier** `_D3DRMPALETTEENTRY`
+- [L144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L144) **field_declaration** `unsigned char red;`
+- [L145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L145) **field_declaration** `unsigned char green;`
+- [L146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L146) **field_declaration** `unsigned char blue;`
+- [L147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L147) **field_declaration** `unsigned char flags;`
+- [L150–180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L150-L180) **struct_specifier** `_D3DRMIMAGE`
+- [L151](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L151) **field_declaration** `int width, height;`
+- [L152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L152) **field_declaration** `int aspectx, aspecty;`
+- [L153](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L153) **field_declaration** `int depth;`
+- [L154](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L154) **field_declaration** `int rgb;`
+- [L157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L157) **field_declaration** `int bytes_per_line;`
+- [L160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L160) **field_declaration** `void* buffer1;`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L161) **field_declaration** `void* buffer2;`
+- [L164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L164) **field_declaration** `unsigned long red_mask;`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L165) **field_declaration** `unsigned long green_mask;`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L166) **field_declaration** `unsigned long blue_mask;`
+- [L167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L167) **field_declaration** `unsigned long alpha_mask;`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L176) **field_declaration** `int palette_size;`
+- [L177](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L177) **field_declaration** `D3DRMPALETTEENTRY* palette;`
+- [L182–189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L182-L189) **enum_specifier** `_D3DRMWRAPTYPE`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L183) **enumerator** `D3DRMWRAP_FLAT`
+- [L184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L184) **enumerator** `D3DRMWRAP_CYLINDER`
+- [L185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L185) **enumerator** `D3DRMWRAP_SPHERE`
+- [L186](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L186) **enumerator** `D3DRMWRAP_CHROME`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L187) **enumerator** `D3DRMWRAP_SHEET`
+- [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L188) **enumerator** `D3DRMWRAP_BOX`
+- [L191–192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L191-L192) **preproc_def** `#define D3DRMWIREFRAME_CULL 1 /* cull backfaces */`
+- [L192–193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L192-L193) **preproc_def** `#define D3DRMWIREFRAME_HIDDENLINE 2 /* lines are obscured by closer objects */`
+- [L198–203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L198-L203) **enum_specifier** `_D3DRMPROJECTIONTYPE`
+- [L199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L199) **enumerator** `D3DRMPROJECT_PERSPECTIVE`
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L200) **enumerator** `D3DRMPROJECT_ORTHOGRAPHIC`
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L201) **enumerator** `D3DRMPROJECT_RIGHTHANDPERSPECTIVE`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L202) **enumerator** `D3DRMPROJECT_RIGHTHANDORTHOGRAPHIC`
+- [L205–206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L205-L206) **preproc_def** `#define D3DRMOPTIONS_LEFTHANDED 0x00000001L /* Default */`
+- [L206–207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L206-L207) **preproc_def** `#define D3DRMOPTIONS_RIGHTHANDED 0x00000002L`
+- [L208–212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L208-L212) **enum_specifier** `_D3DRMXOFFORMAT`
+- [L209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L209) **enumerator** `D3DRMXOF_BINARY`
+- [L210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L210) **enumerator** `D3DRMXOF_COMPRESSED`
+- [L211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L211) **enumerator** `D3DRMXOF_TEXT`
+- [L214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L214) **type_definition** `typedef DWORD D3DRMSAVEOPTIONS;`
+- [L215–216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L215-L216) **preproc_def** `#define D3DRMXOFSAVE_NORMALS 1`
+- [L216–217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L216-L217) **preproc_def** `#define D3DRMXOFSAVE_TEXTURECOORDINATES 2`
+- [L217–218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L217-L218) **preproc_def** `#define D3DRMXOFSAVE_MATERIALS 4`
+- [L218–219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L218-L219) **preproc_def** `#define D3DRMXOFSAVE_TEXTURENAMES 8`
+- [L219–220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L219-L220) **preproc_def** `#define D3DRMXOFSAVE_ALL 15`
+- [L220–221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L220-L221) **preproc_def** `#define D3DRMXOFSAVE_TEMPLATES 16`
+- [L221–222](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L221-L222) **preproc_def** `#define D3DRMXOFSAVE_TEXTURETOPOLOGY 32`
+- [L223–226](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L223-L226) **enum_specifier** `_D3DRMCOLORSOURCE`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L224) **enumerator** `D3DRMCOLOR_FROMFACE`
+- [L225](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L225) **enumerator** `D3DRMCOLOR_FROMVERTEX`
+- [L228–232](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L228-L232) **enum_specifier** `_D3DRMFRAMECONSTRAINT`
+- [L229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L229) **enumerator** `D3DRMCONSTRAIN_Z`
+- [L230](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L230) **enumerator** `D3DRMCONSTRAIN_Y`
+- [L231](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L231) **enumerator** `D3DRMCONSTRAIN_X`
+- [L234–238](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L234-L238) **enum_specifier** `_D3DRMMATERIALMODE`
+- [L235](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L235) **enumerator** `D3DRMMATERIAL_FROMMESH`
+- [L236](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L236) **enumerator** `D3DRMMATERIAL_FROMPARENT`
+- [L237](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L237) **enumerator** `D3DRMMATERIAL_FROMFRAME`
+- [L240–244](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L240-L244) **enum_specifier** `_D3DRMFOGMODE`
+- [L241](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L241) **enumerator** `D3DRMFOG_LINEAR`
+- [L242](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L242) **enumerator** `D3DRMFOG_EXPONENTIAL`
+- [L243](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L243) **enumerator** `D3DRMFOG_EXPONENTIALSQUARED`
+- [L246–250](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L246-L250) **enum_specifier** `_D3DRMZBUFFERMODE`
+- [L247](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L247) **enumerator** `D3DRMZBUFFER_FROMPARENT`
+- [L248](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L248) **enumerator** `D3DRMZBUFFER_ENABLE`
+- [L249](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L249) **enumerator** `D3DRMZBUFFER_DISABLE`
+- [L252–257](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L252-L257) **enum_specifier** `_D3DRMSORTMODE`
+- [L253](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L253) **enumerator** `D3DRMSORT_FROMPARENT`
+- [L254](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L254) **enumerator** `D3DRMSORT_NONE`
+- [L255](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L255) **enumerator** `D3DRMSORT_FRONTTOBACK`
+- [L256](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L256) **enumerator** `D3DRMSORT_BACKTOFRONT`
+- [L259–269](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L259-L269) **struct_specifier** `_D3DRMMATERIALOVERRIDE`
+- [L261](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L261) **field_declaration** `DWORD dwSize;`
+- [L262](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L262) **field_declaration** `DWORD dwFlags;`
+- [L263](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L263) **field_declaration** `D3DCOLORVALUE dcDiffuse;`
+- [L264](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L264) **field_declaration** `D3DCOLORVALUE dcAmbient;`
+- [L265](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L265) **field_declaration** `D3DCOLORVALUE dcEmissive;`
+- [L266](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L266) **field_declaration** `D3DCOLORVALUE dcSpecular;`
+- [L267](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L267) **field_declaration** `D3DVALUE dvPower;`
+- [L268](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L268) **field_declaration** `LPUNKNOWN lpD3DRMTex;`
+- [L271–272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L271-L272) **preproc_def** `#define D3DRMMATERIALOVERRIDE_DIFFUSE_ALPHAONLY 0x00000001L`
+- [L272–273](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L272-L273) **preproc_def** `#define D3DRMMATERIALOVERRIDE_DIFFUSE_RGBONLY 0x00000002L`
+- [L273–274](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L273-L274) **preproc_def** `#define D3DRMMATERIALOVERRIDE_DIFFUSE 0x00000003L`
+- [L274–275](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L274-L275) **preproc_def** `#define D3DRMMATERIALOVERRIDE_AMBIENT 0x00000004L`
+- [L275–276](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L275-L276) **preproc_def** `#define D3DRMMATERIALOVERRIDE_EMISSIVE 0x00000008L`
+- [L276–277](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L276-L277) **preproc_def** `#define D3DRMMATERIALOVERRIDE_SPECULAR 0x00000010L`
+- [L277–278](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L277-L278) **preproc_def** `#define D3DRMMATERIALOVERRIDE_POWER 0x00000020L`
+- [L278–279](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L278-L279) **preproc_def** `#define D3DRMMATERIALOVERRIDE_TEXTURE 0x00000040L`
+- [L279–280](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L279-L280) **preproc_def** `#define D3DRMMATERIALOVERRIDE_DIFFUSE_ALPHAMULTIPLY 0x00000080L`
+- [L280–281](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L280-L281) **preproc_def** `#define D3DRMMATERIALOVERRIDE_ALL 0x000000FFL`
+- [L282–283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L282-L283) **preproc_def** `#define D3DRMFPTF_ALPHA 0x00000001L`
+- [L283–284](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L283-L284) **preproc_def** `#define D3DRMFPTF_NOALPHA 0x00000002L`
+- [L284–285](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L284-L285) **preproc_def** `#define D3DRMFPTF_PALETTIZED 0x00000004L`
+- [L285–286](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L285-L286) **preproc_def** `#define D3DRMFPTF_NOTPALETTIZED 0x00000008L`
+- [L287–288](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L287-L288) **preproc_def** `#define D3DRMSTATECHANGE_UPDATEONLY 0x000000001L`
+- [L288–289](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L288-L289) **preproc_def** `#define D3DRMSTATECHANGE_VOLATILE 0x000000002L`
+- [L289–290](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L289-L290) **preproc_def** `#define D3DRMSTATECHANGE_NONVOLATILE 0x000000004L`
+- [L290–291](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L290-L291) **preproc_def** `#define D3DRMSTATECHANGE_RENDER 0x000000020L`
+- [L291–292](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L291-L292) **preproc_def** `#define D3DRMSTATECHANGE_LIGHT 0x000000040L`
+- [L296–297](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L296-L297) **preproc_def** `#define D3DRMDEVICE_NOZBUFFER 0x00000001L`
+- [L301–302](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L301-L302) **preproc_def** `#define D3DRMCLIENTDATA_NONE 0x00000001L`
+- [L302–303](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L302-L303) **preproc_def** `#define D3DRMCLIENTDATA_LOCALFREE 0x00000002L`
+- [L303–304](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L303-L304) **preproc_def** `#define D3DRMCLIENTDATA_IUNKNOWN 0x00000004L`
+- [L308–309](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L308-L309) **preproc_def** `#define D3DRMCALLBACK_PREORDER 0`
+- [L309–310](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L309-L310) **preproc_def** `#define D3DRMCALLBACK_POSTORDER 1`
+- [L314–315](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L314-L315) **preproc_def** `#define D3DRMRAYPICK_ONLYBOUNDINGBOXES 1`
+- [L315–316](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L315-L316) **preproc_def** `#define D3DRMRAYPICK_IGNOREFURTHERPRIMITIVES 2`
+- [L316–317](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L316-L317) **preproc_def** `#define D3DRMRAYPICK_INTERPOLATEUV 4`
+- [L317–318](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L317-L318) **preproc_def** `#define D3DRMRAYPICK_INTERPOLATECOLOR 8`
+- [L318–319](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L318-L319) **preproc_def** `#define D3DRMRAYPICK_INTERPOLATENORMAL 0x10`
+- [L323–324](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L323-L324) **preproc_def** `#define D3DRMADDFACES_VERTICESONLY 1`
+- [L328–329](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L328-L329) **preproc_def** `#define D3DRMGENERATENORMALS_PRECOMPACT 1`
+- [L329–330](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L329-L330) **preproc_def** `#define D3DRMGENERATENORMALS_USECREASEANGLE 2`
+- [L334–335](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L334-L335) **preproc_def** `#define D3DRMMESHBUILDER_DIRECTPARENT 1`
+- [L335–336](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L335-L336) **preproc_def** `#define D3DRMMESHBUILDER_ROOTMESH 2`
+- [L340–341](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L340-L341) **preproc_def** `#define D3DRMMESHBUILDER_RENDERENABLE 0x00000001L`
+- [L341–342](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L341-L342) **preproc_def** `#define D3DRMMESHBUILDER_PICKENABLE 0x00000002L`
+- [L346–347](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L346-L347) **preproc_def** `#define D3DRMADDMESHBUILDER_DONTCOPYAPPDATA 1`
+- [L347–348](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L347-L348) **preproc_def** `#define D3DRMADDMESHBUILDER_FLATTENSUBMESHES 2`
+- [L348–349](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L348-L349) **preproc_def** `#define D3DRMADDMESHBUILDER_NOSUBMESHES 4`
+- [L353–354](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L353-L354) **preproc_def** `#define D3DRMMESHBUILDERAGE_GEOMETRY 0x00000001L`
+- [L354–355](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L354-L355) **preproc_def** `#define D3DRMMESHBUILDERAGE_MATERIALS 0x00000002L`
+- [L355–356](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L355-L356) **preproc_def** `#define D3DRMMESHBUILDERAGE_TEXTURES 0x00000004L`
+- [L360–361](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L360-L361) **preproc_def** `#define D3DRMFVF_TYPE 0x00000001L`
+- [L361–362](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L361-L362) **preproc_def** `#define D3DRMFVF_NORMAL 0x00000002L`
+- [L362–363](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L362-L363) **preproc_def** `#define D3DRMFVF_COLOR 0x00000004L`
+- [L363–364](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L363-L364) **preproc_def** `#define D3DRMFVF_TEXTURECOORDS 0x00000008L`
+- [L365–366](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L365-L366) **preproc_def** `#define D3DRMVERTEX_STRIP 0x00000001L`
+- [L366–367](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L366-L367) **preproc_def** `#define D3DRMVERTEX_FAN 0x00000002L`
+- [L367–368](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L367-L368) **preproc_def** `#define D3DRMVERTEX_LIST 0x00000004L`
+- [L372–373](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L372-L373) **preproc_def** `#define D3DRMCLEAR_TARGET 0x00000001L`
+- [L373–374](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L373-L374) **preproc_def** `#define D3DRMCLEAR_ZBUFFER 0x00000002L`
+- [L374–375](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L374-L375) **preproc_def** `#define D3DRMCLEAR_DIRTYRECTS 0x00000004L`
+- [L375–378](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L375-L378) **preproc_def** `#define D3DRMCLEAR_ALL (D3DRMCLEAR_TARGET \| \ D3DRMCLEAR_ZBUFFER \| \ D3DRMCLEAR_DIRTYRECTS)`
+- [L382–383](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L382-L383) **preproc_def** `#define D3DRMFOGMETHOD_VERTEX 0x00000001L`
+- [L383–384](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L383-L384) **preproc_def** `#define D3DRMFOGMETHOD_TABLE 0x00000002L`
+- [L384–385](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L384-L385) **preproc_def** `#define D3DRMFOGMETHOD_ANY 0x00000004L`
+- [L389–390](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L389-L390) **preproc_def** `#define D3DRMFRAME_RENDERENABLE 0x00000001L`
+- [L390–391](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L390-L391) **preproc_def** `#define D3DRMFRAME_PICKENABLE 0x00000002L`
+- [L392](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L392) **type_definition** `typedef DWORD D3DRMANIMATIONOPTIONS;`
+- [L393–394](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L393-L394) **preproc_def** `#define D3DRMANIMATION_OPEN 0x01L`
+- [L394–395](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L394-L395) **preproc_def** `#define D3DRMANIMATION_CLOSED 0x02L`
+- [L395–396](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L395-L396) **preproc_def** `#define D3DRMANIMATION_LINEARPOSITION 0x04L`
+- [L396–397](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L396-L397) **preproc_def** `#define D3DRMANIMATION_SPLINEPOSITION 0x08L`
+- [L397–398](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L397-L398) **preproc_def** `#define D3DRMANIMATION_SCALEANDROTATION 0x00000010L`
+- [L398–399](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L398-L399) **preproc_def** `#define D3DRMANIMATION_POSITION 0x00000020L`
+- [L400](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L400) **type_definition** `typedef DWORD D3DRMINTERPOLATIONOPTIONS;`
+- [L401–402](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L401-L402) **preproc_def** `#define D3DRMINTERPOLATION_OPEN 0x01L`
+- [L402–403](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L402-L403) **preproc_def** `#define D3DRMINTERPOLATION_CLOSED 0x02L`
+- [L403–404](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L403-L404) **preproc_def** `#define D3DRMINTERPOLATION_NEAREST 0x0100L`
+- [L404–405](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L404-L405) **preproc_def** `#define D3DRMINTERPOLATION_LINEAR 0x04L`
+- [L405–406](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L405-L406) **preproc_def** `#define D3DRMINTERPOLATION_SPLINE 0x08L`
+- [L406–407](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L406-L407) **preproc_def** `#define D3DRMINTERPOLATION_VERTEXCOLOR 0x40L`
+- [L407–408](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L407-L408) **preproc_def** `#define D3DRMINTERPOLATION_SLERPNORMALS 0x80L`
+- [L409](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L409) **type_definition** `typedef DWORD D3DRMLOADOPTIONS;`
+- [L411–412](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L411-L412) **preproc_def** `#define D3DRMLOAD_FROMFILE 0x00L`
+- [L412–413](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L412-L413) **preproc_def** `#define D3DRMLOAD_FROMRESOURCE 0x01L`
+- [L413–414](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L413-L414) **preproc_def** `#define D3DRMLOAD_FROMMEMORY 0x02L`
+- [L414–415](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L414-L415) **preproc_def** `#define D3DRMLOAD_FROMSTREAM 0x04L`
+- [L415–416](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L415-L416) **preproc_def** `#define D3DRMLOAD_FROMURL 0x08L`
+- [L417–418](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L417-L418) **preproc_def** `#define D3DRMLOAD_BYNAME 0x10L`
+- [L418–419](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L418-L419) **preproc_def** `#define D3DRMLOAD_BYPOSITION 0x20L`
+- [L419–420](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L419-L420) **preproc_def** `#define D3DRMLOAD_BYGUID 0x40L`
+- [L420–421](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L420-L421) **preproc_def** `#define D3DRMLOAD_FIRST 0x80L`
+- [L422–423](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L422-L423) **preproc_def** `#define D3DRMLOAD_INSTANCEBYREFERENCE 0x100L`
+- [L423–424](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L423-L424) **preproc_def** `#define D3DRMLOAD_INSTANCEBYCOPYING 0x200L`
+- [L425–426](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L425-L426) **preproc_def** `#define D3DRMLOAD_ASYNCHRONOUS 0x400L`
+- [L427–431](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L427-L431) **struct_specifier** `_D3DRMLOADRESOURCE`
+- [L428](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L428) **field_declaration** `HMODULE hModule;`
+- [L429](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L429) **field_declaration** `LPCTSTR lpName;`
+- [L430](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L430) **field_declaration** `LPCTSTR lpType;`
+- [L433–436](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L433-L436) **struct_specifier** `_D3DRMLOADMEMORY`
+- [L434](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L434) **field_declaration** `LPVOID lpMemory;`
+- [L435](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L435) **field_declaration** `DWORD dSize;`
+- [L438–439](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L438-L439) **preproc_def** `#define D3DRMPMESHSTATUS_VALID 0x01L`
+- [L439–440](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L439-L440) **preproc_def** `#define D3DRMPMESHSTATUS_INTERRUPTED 0x02L`
+- [L440–441](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L440-L441) **preproc_def** `#define D3DRMPMESHSTATUS_BASEMESHCOMPLETE 0x04L`
+- [L441–442](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L441-L442) **preproc_def** `#define D3DRMPMESHSTATUS_COMPLETE 0x08L`
+- [L442–443](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L442-L443) **preproc_def** `#define D3DRMPMESHSTATUS_RENDERABLE 0x10L`
+- [L444–445](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L444-L445) **preproc_def** `#define D3DRMPMESHEVENT_BASEMESH 0x01L`
+- [L445–446](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L445-L446) **preproc_def** `#define D3DRMPMESHEVENT_COMPLETE 0x02L`
+- [L447–456](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L447-L456) **struct_specifier** `_D3DRMPMESHLOADSTATUS`
+- [L448](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L448) **field_declaration** `DWORD dwSize;`
+- [L449](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L449) **field_declaration** `DWORD dwPMeshSize;`
+- [L450](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L450) **field_declaration** `DWORD dwBaseMeshSize;`
+- [L451](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L451) **field_declaration** `DWORD dwBytesLoaded;`
+- [L452](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L452) **field_declaration** `DWORD dwVerticesLoaded;`
+- [L453](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L453) **field_declaration** `DWORD dwFacesLoaded;`
+- [L454](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L454) **field_declaration** `HRESULT dwLoadResult;`
+- [L455](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L455) **field_declaration** `DWORD dwFlags;`
+- [L458–461](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L458-L461) **enum_specifier** `_D3DRMUSERVISUALREASON`
+- [L459](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L459) **enumerator** `D3DRMUSERVISUAL_CANSEE`
+- [L460](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L460) **enumerator** `D3DRMUSERVISUAL_RENDER`
+- [L464–485](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L464-L485) **struct_specifier** `_D3DRMANIMATIONKEY`
+- [L466](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L466) **field_declaration** `DWORD dwSize;`
+- [L467](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L467) **field_declaration** `DWORD dwKeyType;`
+- [L468](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L468) **field_declaration** `D3DVALUE dvTime;`
+- [L469](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L469) **field_declaration** `DWORD dwID;`
+- [L473](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L473) **field_declaration** `D3DRMQUATERNION dqRotateKey;`
+- [L474](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L474) **field_declaration** `D3DVECTOR dvScaleKey;`
+- [L475](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L475) **field_declaration** `D3DVECTOR dvPositionKey;`
+- [L483](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L483) **field_declaration** `D3DVALUE dvK[4];`
+- [L486](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L486) **type_definition** `typedef D3DRMANIMATIONKEY *LPD3DRMANIMATIONKEY;`
+- [L539–540](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L539-L540) **preproc_def** `#define D3DRMANIMATION_ROTATEKEY 0x01`
+- [L540–541](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L540-L541) **preproc_def** `#define D3DRMANIMATION_SCALEKEY 0x02`
+- [L541–542](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L541-L542) **preproc_def** `#define D3DRMANIMATION_POSITIONKEY 0x03`
+- [L544](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L544) **type_definition** `typedef DWORD D3DRMMAPPING, D3DRMMAPPINGFLAG, *LPD3DRMMAPPING;`
+- [L545](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L545) **declaration** `static const D3DRMMAPPINGFLAG D3DRMMAP_WRAPU = 1;`
+- [L546](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L546) **declaration** `static const D3DRMMAPPINGFLAG D3DRMMAP_WRAPV = 2;`
+- [L547](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L547) **declaration** `static const D3DRMMAPPINGFLAG D3DRMMAP_PERSPCORRECT = 4;`
+- [L549–554](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L549-L554) **struct_specifier** `_D3DRMVERTEX`
+- [L550](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L550) **field_declaration** `D3DVECTOR position;`
+- [L551](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L551) **field_declaration** `D3DVECTOR normal;`
+- [L552](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L552) **field_declaration** `D3DVALUE tu, tv;`
+- [L553](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L553) **field_declaration** `D3DCOLOR color;`
+- [L556](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L556) **type_definition** `typedef LONG D3DRMGROUPINDEX;`
+- [L557](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L557) **declaration** `static const D3DRMGROUPINDEX D3DRMGROUP_ALLGROUPS = -1;`
+- [L562–564](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L562-L564) **declaration** `extern D3DCOLOR D3DRMAPI D3DRMCreateColorRGB(D3DVALUE red, D3DVALUE green, D3DVALUE blue);`
+- [L569–572](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L569-L572) **declaration** `extern D3DCOLOR D3DRMAPI D3DRMCreateColorRGBA(D3DVALUE red, D3DVALUE green, D3DVALUE blue, D3DVALUE alpha);`
+- [L577](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L577) **declaration** `extern D3DVALUE D3DRMAPI D3DRMColorGetRed(D3DCOLOR);`
+- [L582](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L582) **declaration** `extern D3DVALUE D3DRMAPI D3DRMColorGetGreen(D3DCOLOR);`
+- [L587](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L587) **declaration** `extern D3DVALUE D3DRMAPI D3DRMColorGetBlue(D3DCOLOR);`
+- [L592](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L592) **declaration** `extern D3DVALUE D3DRMAPI D3DRMColorGetAlpha(D3DCOLOR);`
+- [L597–599](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L597-L599) **declaration** `extern LPD3DVECTOR D3DRMAPI D3DRMVectorAdd(LPD3DVECTOR d, LPD3DVECTOR s1, LPD3DVECTOR s2);`
+- [L604–606](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L604-L606) **declaration** `extern LPD3DVECTOR D3DRMAPI D3DRMVectorSubtract(LPD3DVECTOR d, LPD3DVECTOR s1, LPD3DVECTOR s2);`
+- [L610–612](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L610-L612) **declaration** `extern LPD3DVECTOR D3DRMAPI D3DRMVectorReflect(LPD3DVECTOR d, LPD3DVECTOR ray, LPD3DVECTOR norm);`
+- [L617–619](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L617-L619) **declaration** `extern LPD3DVECTOR D3DRMAPI D3DRMVectorCrossProduct(LPD3DVECTOR d, LPD3DVECTOR s1, LPD3DVECTOR s2);`
+- [L623–624](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L623-L624) **declaration** `extern D3DVALUE D3DRMAPI D3DRMVectorDotProduct(LPD3DVECTOR s1, LPD3DVECTOR s2);`
+- [L630](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L630) **declaration** `extern LPD3DVECTOR D3DRMAPI D3DRMVectorNormalize(LPD3DVECTOR);`
+- [L631–632](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L631-L632) **preproc_def** `#define D3DRMVectorNormalise D3DRMVectorNormalize`
+- [L636](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L636) **declaration** `extern D3DVALUE D3DRMAPI D3DRMVectorModulus(LPD3DVECTOR v);`
+- [L643](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L643) **declaration** `extern LPD3DVECTOR D3DRMAPI D3DRMVectorRotate(LPD3DVECTOR r, LPD3DVECTOR v, LPD3DVECTOR axis, D3DVALUE theta);`
+- [L648](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L648) **declaration** `extern LPD3DVECTOR D3DRMAPI D3DRMVectorScale(LPD3DVECTOR d, LPD3DVECTOR s, D3DVALUE factor);`
+- [L653](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L653) **declaration** `extern LPD3DVECTOR D3DRMAPI D3DRMVectorRandom(LPD3DVECTOR d);`
+- [L660–662](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L660-L662) **declaration** `extern LPD3DRMQUATERNION D3DRMAPI D3DRMQuaternionFromRotation(LPD3DRMQUATERNION quat, LPD3DVECTOR v, D3DVALUE theta);`
+- [L667–669](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L667-L669) **declaration** `extern LPD3DRMQUATERNION D3DRMAPI D3DRMQuaternionMultiply(LPD3DRMQUATERNION q, LPD3DRMQUATERNION a, LPD3DRMQUATERNION b);`
+- [L674–677](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L674-L677) **declaration** `extern LPD3DRMQUATERNION D3DRMAPI D3DRMQuaternionSlerp(LPD3DRMQUATERNION q, LPD3DRMQUATERNION a, LPD3DRMQUATERNION b, D3DVALUE alpha);`
+- [L682](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L682) **declaration** `extern void D3DRMAPI D3DRMMatrixFromQuaternion(D3DRMMATRIX4D dmMat, LPD3DRMQUATERNION lpDqQuat);`
+- [L687](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L687) **declaration** `extern LPD3DRMQUATERNION D3DRMAPI D3DRMQuaternionFromMatrix(LPD3DRMQUATERNION, D3DRMMATRIX4D);`
+
+## Conditional compilation and directives
+- [L10](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L10) `#ifndef __D3DRMDEFS_H__`
+- [L11](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L11) `#define __D3DRMDEFS_H__`
+- [L16](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L16) `#ifdef WIN32`
+- [L17](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L17) `#define D3DRMAPI __stdcall`
+- [L18](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L18) `#else`
+- [L19](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L19) `#define D3DRMAPI`
+- [L20](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L20) `#endif`
+- [L22](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L22) `#if defined(__cplusplus)`
+- [L24](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L24) `#endif`
+- [L26](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L26) `#ifndef TRUE`
+- [L27](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L27) `#define FALSE 0`
+- [L28](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L28) `#define TRUE 1`
+- [L29](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L29) `#endif`
+- [L90](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L90) `#define D3DRMRENDER_WIREFRAME (D3DRMSHADE_FLAT+D3DRMLIGHT_OFF+D3DRMFILL_WIREFRAME)`
+- [L91](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L91) `#define D3DRMRENDER_UNLITFLAT (D3DRMSHADE_FLAT+D3DRMLIGHT_OFF+D3DRMFILL_SOLID)`
+- [L92](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L92) `#define D3DRMRENDER_FLAT (D3DRMSHADE_FLAT+D3DRMLIGHT_ON+D3DRMFILL_SOLID)`
+- [L93](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L93) `#define D3DRMRENDER_GOURAUD (D3DRMSHADE_GOURAUD+D3DRMLIGHT_ON+D3DRMFILL_SOLID)`
+- [L94](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L94) `#define D3DRMRENDER_PHONG (D3DRMSHADE_PHONG+D3DRMLIGHT_ON+D3DRMFILL_SOLID)`
+- [L96](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L96) `#define D3DRMRENDERMODE_BLENDEDTRANSPARENCY 1`
+- [L97](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L97) `#define D3DRMRENDERMODE_SORTEDTRANSPARENCY 2`
+- [L98](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L98) `#define D3DRMRENDERMODE_LIGHTINMODELSPACE 8`
+- [L99](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L99) `#define D3DRMRENDERMODE_VIEWDEPENDENTSPECULAR 16`
+- [L100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L100) `#define D3DRMRENDERMODE_DISABLESORTEDALPHAZWRITE 32`
+- [L114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L114) `#define D3DRMTEXTURE_FORCERESIDENT 0x00000001`
+- [L115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L115) `#define D3DRMTEXTURE_STATIC 0x00000002`
+- [L116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L116) `#define D3DRMTEXTURE_DOWNSAMPLEPOINT 0x00000004`
+- [L117](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L117) `#define D3DRMTEXTURE_DOWNSAMPLEBILINEAR 0x00000008`
+- [L118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L118) `#define D3DRMTEXTURE_DOWNSAMPLEREDUCEDEPTH 0x00000010`
+- [L119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L119) `#define D3DRMTEXTURE_DOWNSAMPLENONE 0x00000020`
+- [L120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L120) `#define D3DRMTEXTURE_CHANGEDPIXELS 0x00000040`
+- [L121](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L121) `#define D3DRMTEXTURE_CHANGEDPALETTE 0x00000080`
+- [L122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L122) `#define D3DRMTEXTURE_INVALIDATEONLY 0x00000100`
+- [L127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L127) `#define D3DRMSHADOW_TRUEALPHA 0x00000001`
+- [L191](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L191) `#define D3DRMWIREFRAME_CULL 1`
+- [L192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L192) `#define D3DRMWIREFRAME_HIDDENLINE 2`
+- [L205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L205) `#define D3DRMOPTIONS_LEFTHANDED 0x00000001L`
+- [L206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L206) `#define D3DRMOPTIONS_RIGHTHANDED 0x00000002L`
+- [L215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L215) `#define D3DRMXOFSAVE_NORMALS 1`
+- [L216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L216) `#define D3DRMXOFSAVE_TEXTURECOORDINATES 2`
+- [L217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L217) `#define D3DRMXOFSAVE_MATERIALS 4`
+- [L218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L218) `#define D3DRMXOFSAVE_TEXTURENAMES 8`
+- [L219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L219) `#define D3DRMXOFSAVE_ALL 15`
+- [L220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L220) `#define D3DRMXOFSAVE_TEMPLATES 16`
+- [L221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L221) `#define D3DRMXOFSAVE_TEXTURETOPOLOGY 32`
+- [L271](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L271) `#define D3DRMMATERIALOVERRIDE_DIFFUSE_ALPHAONLY 0x00000001L`
+- [L272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L272) `#define D3DRMMATERIALOVERRIDE_DIFFUSE_RGBONLY 0x00000002L`
+- [L273](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L273) `#define D3DRMMATERIALOVERRIDE_DIFFUSE 0x00000003L`
+- [L274](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L274) `#define D3DRMMATERIALOVERRIDE_AMBIENT 0x00000004L`
+- [L275](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L275) `#define D3DRMMATERIALOVERRIDE_EMISSIVE 0x00000008L`
+- [L276](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L276) `#define D3DRMMATERIALOVERRIDE_SPECULAR 0x00000010L`
+- [L277](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L277) `#define D3DRMMATERIALOVERRIDE_POWER 0x00000020L`
+- [L278](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L278) `#define D3DRMMATERIALOVERRIDE_TEXTURE 0x00000040L`
+- [L279](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L279) `#define D3DRMMATERIALOVERRIDE_DIFFUSE_ALPHAMULTIPLY 0x00000080L`
+- [L280](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L280) `#define D3DRMMATERIALOVERRIDE_ALL 0x000000FFL`
+- [L282](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L282) `#define D3DRMFPTF_ALPHA 0x00000001L`
+- [L283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L283) `#define D3DRMFPTF_NOALPHA 0x00000002L`
+- [L284](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L284) `#define D3DRMFPTF_PALETTIZED 0x00000004L`
+- [L285](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L285) `#define D3DRMFPTF_NOTPALETTIZED 0x00000008L`
+- [L287](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L287) `#define D3DRMSTATECHANGE_UPDATEONLY 0x000000001L`
+- [L288](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L288) `#define D3DRMSTATECHANGE_VOLATILE 0x000000002L`
+- [L289](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L289) `#define D3DRMSTATECHANGE_NONVOLATILE 0x000000004L`
+- [L290](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L290) `#define D3DRMSTATECHANGE_RENDER 0x000000020L`
+- [L291](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L291) `#define D3DRMSTATECHANGE_LIGHT 0x000000040L`
+- [L296](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L296) `#define D3DRMDEVICE_NOZBUFFER 0x00000001L`
+- [L301](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L301) `#define D3DRMCLIENTDATA_NONE 0x00000001L`
+- [L302](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L302) `#define D3DRMCLIENTDATA_LOCALFREE 0x00000002L`
+- [L303](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L303) `#define D3DRMCLIENTDATA_IUNKNOWN 0x00000004L`
+- [L308](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L308) `#define D3DRMCALLBACK_PREORDER 0`
+- [L309](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L309) `#define D3DRMCALLBACK_POSTORDER 1`
+- [L314](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L314) `#define D3DRMRAYPICK_ONLYBOUNDINGBOXES 1`
+- [L315](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L315) `#define D3DRMRAYPICK_IGNOREFURTHERPRIMITIVES 2`
+- [L316](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L316) `#define D3DRMRAYPICK_INTERPOLATEUV 4`
+- [L317](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L317) `#define D3DRMRAYPICK_INTERPOLATECOLOR 8`
+- [L318](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L318) `#define D3DRMRAYPICK_INTERPOLATENORMAL 0x10`
+- [L323](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L323) `#define D3DRMADDFACES_VERTICESONLY 1`
+- [L328](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L328) `#define D3DRMGENERATENORMALS_PRECOMPACT 1`
+- [L329](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L329) `#define D3DRMGENERATENORMALS_USECREASEANGLE 2`
+- [L334](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L334) `#define D3DRMMESHBUILDER_DIRECTPARENT 1`
+- [L335](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L335) `#define D3DRMMESHBUILDER_ROOTMESH 2`
+- [L340](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L340) `#define D3DRMMESHBUILDER_RENDERENABLE 0x00000001L`
+- [L341](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L341) `#define D3DRMMESHBUILDER_PICKENABLE 0x00000002L`
+- [L346](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L346) `#define D3DRMADDMESHBUILDER_DONTCOPYAPPDATA 1`
+- [L347](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L347) `#define D3DRMADDMESHBUILDER_FLATTENSUBMESHES 2`
+- [L348](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L348) `#define D3DRMADDMESHBUILDER_NOSUBMESHES 4`
+- [L353](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L353) `#define D3DRMMESHBUILDERAGE_GEOMETRY 0x00000001L`
+- [L354](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L354) `#define D3DRMMESHBUILDERAGE_MATERIALS 0x00000002L`
+- [L355](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L355) `#define D3DRMMESHBUILDERAGE_TEXTURES 0x00000004L`
+- [L360](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L360) `#define D3DRMFVF_TYPE 0x00000001L`
+- [L361](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L361) `#define D3DRMFVF_NORMAL 0x00000002L`
+- [L362](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L362) `#define D3DRMFVF_COLOR 0x00000004L`
+- [L363](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L363) `#define D3DRMFVF_TEXTURECOORDS 0x00000008L`
+- [L365](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L365) `#define D3DRMVERTEX_STRIP 0x00000001L`
+- [L366](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L366) `#define D3DRMVERTEX_FAN 0x00000002L`
+- [L367](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L367) `#define D3DRMVERTEX_LIST 0x00000004L`
+- [L372](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L372) `#define D3DRMCLEAR_TARGET 0x00000001L`
+- [L373](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L373) `#define D3DRMCLEAR_ZBUFFER 0x00000002L`
+- [L374](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L374) `#define D3DRMCLEAR_DIRTYRECTS 0x00000004L`
+- [L375](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L375) `#define D3DRMCLEAR_ALL (D3DRMCLEAR_TARGET \| \`
+- [L382](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L382) `#define D3DRMFOGMETHOD_VERTEX 0x00000001L`
+- [L383](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L383) `#define D3DRMFOGMETHOD_TABLE 0x00000002L`
+- [L384](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L384) `#define D3DRMFOGMETHOD_ANY 0x00000004L`
+- [L389](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L389) `#define D3DRMFRAME_RENDERENABLE 0x00000001L`
+- [L390](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L390) `#define D3DRMFRAME_PICKENABLE 0x00000002L`
+- [L393](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L393) `#define D3DRMANIMATION_OPEN 0x01L`
+- [L394](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L394) `#define D3DRMANIMATION_CLOSED 0x02L`
+- [L395](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L395) `#define D3DRMANIMATION_LINEARPOSITION 0x04L`
+- [L396](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L396) `#define D3DRMANIMATION_SPLINEPOSITION 0x08L`
+- [L397](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L397) `#define D3DRMANIMATION_SCALEANDROTATION 0x00000010L`
+- [L398](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L398) `#define D3DRMANIMATION_POSITION 0x00000020L`
+- [L401](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L401) `#define D3DRMINTERPOLATION_OPEN 0x01L`
+- [L402](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L402) `#define D3DRMINTERPOLATION_CLOSED 0x02L`
+- [L403](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L403) `#define D3DRMINTERPOLATION_NEAREST 0x0100L`
+- [L404](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L404) `#define D3DRMINTERPOLATION_LINEAR 0x04L`
+- [L405](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L405) `#define D3DRMINTERPOLATION_SPLINE 0x08L`
+- [L406](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L406) `#define D3DRMINTERPOLATION_VERTEXCOLOR 0x40L`
+- [L407](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L407) `#define D3DRMINTERPOLATION_SLERPNORMALS 0x80L`
+- [L411](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L411) `#define D3DRMLOAD_FROMFILE 0x00L`
+- [L412](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L412) `#define D3DRMLOAD_FROMRESOURCE 0x01L`
+- [L413](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L413) `#define D3DRMLOAD_FROMMEMORY 0x02L`
+- [L414](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L414) `#define D3DRMLOAD_FROMSTREAM 0x04L`
+- [L415](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L415) `#define D3DRMLOAD_FROMURL 0x08L`
+- [L417](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L417) `#define D3DRMLOAD_BYNAME 0x10L`
+- [L418](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L418) `#define D3DRMLOAD_BYPOSITION 0x20L`
+- [L419](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L419) `#define D3DRMLOAD_BYGUID 0x40L`
+- [L420](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L420) `#define D3DRMLOAD_FIRST 0x80L`
+- [L422](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L422) `#define D3DRMLOAD_INSTANCEBYREFERENCE 0x100L`
+- [L423](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L423) `#define D3DRMLOAD_INSTANCEBYCOPYING 0x200L`
+- [L425](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L425) `#define D3DRMLOAD_ASYNCHRONOUS 0x400L`
+- [L438](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L438) `#define D3DRMPMESHSTATUS_VALID 0x01L`
+- [L439](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L439) `#define D3DRMPMESHSTATUS_INTERRUPTED 0x02L`
+- [L440](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L440) `#define D3DRMPMESHSTATUS_BASEMESHCOMPLETE 0x04L`
+- [L441](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L441) `#define D3DRMPMESHSTATUS_COMPLETE 0x08L`
+- [L442](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L442) `#define D3DRMPMESHSTATUS_RENDERABLE 0x10L`
+- [L444](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L444) `#define D3DRMPMESHEVENT_BASEMESH 0x01L`
+- [L445](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L445) `#define D3DRMPMESHEVENT_COMPLETE 0x02L`
+- [L470](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L470) `#if (!defined __cplusplus) \|\| (!defined D3D_OVERLOADS)`
+- [L477](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L477) `#else`
+- [L484](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L484) `#endif`
+- [L488](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L488) `#if (defined __cplusplus) && (defined D3D_OVERLOADS)`
+- [L537](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L537) `#endif`
+- [L539](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L539) `#define D3DRMANIMATION_ROTATEKEY 0x01`
+- [L540](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L540) `#define D3DRMANIMATION_SCALEKEY 0x02`
+- [L541](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L541) `#define D3DRMANIMATION_POSITIONKEY 0x03`
+- [L631](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L631) `#define D3DRMVectorNormalise D3DRMVectorNormalize`
+- [L690](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L690) `#if defined(__cplusplus)`
+- [L692](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L692) `#endif`
+- [L694](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L694) `#endif`
+
+## Function list
+- [L489–495](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L489-L495) `inline VOID D3DRMAnimationGetRotateKey(const D3DRMANIMATIONKEY& rmKey, D3DRMQUATERNION& rmQuat)` → [`D3DRMAnimationGetRotateKey`](../../../symbols/8e.md#sym-8e7766f1fa09f7f88217e1d60cfa2fb1f4c94403)
+- [L497–502](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L497-L502) `inline VOID D3DRMAnimationGetScaleKey(const D3DRMANIMATIONKEY& rmKey, D3DVECTOR& dvVec)` → [`D3DRMAnimationGetScaleKey`](../../../symbols/9f.md#sym-9fac88034cbe016e945365bd2bdefffdae4899c3)
+- [L504–509](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L504-L509) `inline VOID D3DRMAnimationGetPositionKey(const D3DRMANIMATIONKEY& rmKey, D3DVECTOR& dvVec)` → [`D3DRMAnimationGetPositionKey`](../../../symbols/b5.md#sym-b5b0508faea120f91d9ec27e668083d83646ee25)
+- [L510–518](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L510-L518) `inline VOID D3DRMAnimationSetRotateKey(D3DRMANIMATIONKEY& rmKey, const D3DRMQUATERNION& rmQuat)` → [`D3DRMAnimationSetRotateKey`](../../../symbols/2f.md#sym-2f67f72e4aaa9ec3a07127dd71c6742e4f8e7a3b)
+- [L520–527](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L520-L527) `inline VOID D3DRMAnimationSetScaleKey(D3DRMANIMATIONKEY& rmKey, const D3DVECTOR& dvVec)` → [`D3DRMAnimationSetScaleKey`](../../../symbols/7c.md#sym-7c13c32168fc1ce560852a3b8826336ea82115a6)
+- [L529–536](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L529-L536) `inline VOID D3DRMAnimationSetPositionKey(D3DRMANIMATIONKEY& rmKey, const D3DVECTOR& dvVec)` → [`D3DRMAnimationSetPositionKey`](../../../symbols/c1.md#sym-c1f470f31988ea23e48f41e3b4fa211c503c88b3)
+
+### D3DRMAnimationGetRotateKey — [L489–495](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L489-L495)
+
+`inline VOID D3DRMAnimationGetRotateKey(const D3DRMANIMATIONKEY& rmKey, D3DRMQUATERNION& rmQuat)`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L493](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L493) **assignment_expression** `rmQuat.s = rmKey.dvK[0]`
+- [L494](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L494) **assignment_expression** `rmQuat.v = D3DVECTOR(rmKey.dvK[1], rmKey.dvK[2], rmKey.dvK[3])`
+- [L494](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L494) **call_expression** `D3DVECTOR(rmKey.dvK[1], rmKey.dvK[2], rmKey.dvK[3])`
+
+### D3DRMAnimationGetScaleKey — [L497–502](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L497-L502)
+
+`inline VOID D3DRMAnimationGetScaleKey(const D3DRMANIMATIONKEY& rmKey, D3DVECTOR& dvVec)`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L501](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L501) **assignment_expression** `dvVec = D3DVECTOR(rmKey.dvK[0], rmKey.dvK[1], rmKey.dvK[2])`
+- [L501](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L501) **call_expression** `D3DVECTOR(rmKey.dvK[0], rmKey.dvK[1], rmKey.dvK[2])`
+
+### D3DRMAnimationGetPositionKey — [L504–509](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L504-L509)
+
+`inline VOID D3DRMAnimationGetPositionKey(const D3DRMANIMATIONKEY& rmKey, D3DVECTOR& dvVec)`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L508](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L508) **assignment_expression** `dvVec = D3DVECTOR(rmKey.dvK[0], rmKey.dvK[1], rmKey.dvK[2])`
+- [L508](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L508) **call_expression** `D3DVECTOR(rmKey.dvK[0], rmKey.dvK[1], rmKey.dvK[2])`
+
+### D3DRMAnimationSetRotateKey — [L510–518](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L510-L518)
+
+`inline VOID D3DRMAnimationSetRotateKey(D3DRMANIMATIONKEY& rmKey, const D3DRMQUATERNION& rmQuat)`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L514](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L514) **assignment_expression** `rmKey.dvK[0] = rmQuat.s`
+- [L515](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L515) **assignment_expression** `rmKey.dvK[1] = rmQuat.v.x`
+- [L516](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L516) **assignment_expression** `rmKey.dvK[2] = rmQuat.v.y`
+- [L517](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L517) **assignment_expression** `rmKey.dvK[3] = rmQuat.v.z`
+
+### D3DRMAnimationSetScaleKey — [L520–527](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L520-L527)
+
+`inline VOID D3DRMAnimationSetScaleKey(D3DRMANIMATIONKEY& rmKey, const D3DVECTOR& dvVec)`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L524](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L524) **assignment_expression** `rmKey.dvK[0] = dvVec.x`
+- [L525](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L525) **assignment_expression** `rmKey.dvK[1] = dvVec.y`
+- [L526](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L526) **assignment_expression** `rmKey.dvK[2] = dvVec.z`
+
+### D3DRMAnimationSetPositionKey — [L529–536](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L529-L536)
+
+`inline VOID D3DRMAnimationSetPositionKey(D3DRMANIMATIONKEY& rmKey, const D3DVECTOR& dvVec)`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L533](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L533) **assignment_expression** `rmKey.dvK[0] = dvVec.x`
+- [L534](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L534) **assignment_expression** `rmKey.dvK[1] = dvVec.y`
+- [L535](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L535) **assignment_expression** `rmKey.dvK[2] = dvVec.z`
+
+## Global, member initializer and inline expression evidence
+- [L72](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L72) **binary_expression** `0 * D3DRMSHADE_MAX`
+- [L73](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L73) **binary_expression** `1 * D3DRMSHADE_MAX`
+- [L75](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L75) **binary_expression** `7 * D3DRMSHADE_MAX`
+- [L76](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L76) **binary_expression** `8 * D3DRMSHADE_MAX`
+- [L80](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L80) **binary_expression** `0 * D3DRMLIGHT_MAX`
+- [L81](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L81) **binary_expression** `1 * D3DRMLIGHT_MAX`
+- [L82](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L82) **binary_expression** `2 * D3DRMLIGHT_MAX`
+- [L84](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L84) **binary_expression** `7 * D3DRMLIGHT_MAX`
+- [L85](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L85) **binary_expression** `8 * D3DRMLIGHT_MAX`
+- [L470](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L470) **binary_expression** `(!defined __cplusplus) \|\| (!defined D3D_OVERLOADS)`
+- [L470](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L470) **unary_expression** `!defined D3D_OVERLOADS`
+- [L470](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L470) **unary_expression** `!defined __cplusplus`
+- [L488](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L488) **binary_expression** `(defined __cplusplus) && (defined D3D_OVERLOADS)`
+- [L545](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L545) **init_declarator** `D3DRMMAP_WRAPU = 1`
+- [L546](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L546) **init_declarator** `D3DRMMAP_WRAPV = 2`
+- [L547](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L547) **init_declarator** `D3DRMMAP_PERSPCORRECT = 4`
+- [L557](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L557) **init_declarator** `D3DRMGROUP_ALLGROUPS = -1`
+
+## Call-name cross-reference candidates
+- [`D3DVECTOR`](../../../symbols/98.md#sym-98421a97a9d7d0441c3762352cfb92b81311324b): [L494](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L494), [L501](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L501), [L508](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L508)
+
+## Lexical fallback (review macro or parser coverage)
+- [L33](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L33) `} D3DRMVECTOR4D, *LPD3DRMVECTOR4D;`
+- [L40](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L40) `} D3DRMQUATERNION, *LPD3DRMQUATERNION;`
+- [L45](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L45) `} D3DRMRAY, *LPD3DRMRAY;`
+- [L49](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L49) `} D3DRMBOX, *LPD3DRMBOX;`
+- [L51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L51) `typedef void (*D3DRMWRAPCALLBACK)`
+- [L52](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L52) `(LPD3DVECTOR, int* u, int* v, LPD3DVECTOR a, LPD3DVECTOR b, LPVOID);`
+- [L60](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L60) `} D3DRMLIGHTTYPE, *LPD3DRMLIGHTTYPE;`
+- [L63](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L63) `D3DRMSHADE_FLAT = 0,`
+- [L64](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L64) `D3DRMSHADE_GOURAUD = 1,`
+- [L65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L65) `D3DRMSHADE_PHONG = 2,`
+- [L67](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L67) `D3DRMSHADE_MASK = 7,`
+- [L68](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L68) `D3DRMSHADE_MAX = 8`
+- [L69](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L69) `} D3DRMSHADEMODE, *LPD3DRMSHADEMODE;`
+- [L77](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L77) `} D3DRMLIGHTMODE, *LPD3DRMLIGHTMODE;`
+- [L86](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L86) `} D3DRMFILLMODE, *LPD3DRMFILLMODE;`
+- [L88](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L88) `typedef DWORD D3DRMRENDERQUALITY, *LPD3DRMRENDERQUALITY;`
+- [L109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L109) `} D3DRMTEXTUREQUALITY, *LPD3DRMTEXTUREQUALITY;`
+- [L133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L133) `} D3DRMCOMBINETYPE, *LPD3DRMCOMBINETYPE;`
+- [L135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L135) `typedef D3DCOLORMODEL D3DRMCOLORMODEL, *LPD3DRMCOLORMODEL;`
+- [L141](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L141) `} D3DRMPALETTEFLAGS, *LPD3DRMPALETTEFLAGS;`
+- [L148](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L148) `} D3DRMPALETTEENTRY, *LPD3DRMPALETTEENTRY;`
+- [L160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L160) `void* buffer1;`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L161) `void* buffer2;`
+- [L177](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L177) `D3DRMPALETTEENTRY* palette;`
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L180) `} D3DRMIMAGE, *LPD3DRMIMAGE;`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L189) `} D3DRMWRAPTYPE, *LPD3DRMWRAPTYPE;`
+- [L203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L203) `} D3DRMPROJECTIONTYPE, *LPD3DRMPROJECTIONTYPE;`
+- [L212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L212) `} D3DRMXOFFORMAT, *LPD3DRMXOFFORMAT;`
+- [L226](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L226) `} D3DRMCOLORSOURCE, *LPD3DRMCOLORSOURCE;`
+- [L232](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L232) `} D3DRMFRAMECONSTRAINT, *LPD3DRMFRAMECONSTRAINT;`
+- [L238](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L238) `} D3DRMMATERIALMODE, *LPD3DRMMATERIALMODE;`
+- [L244](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L244) `} D3DRMFOGMODE, *LPD3DRMFOGMODE;`
+- [L250](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L250) `} D3DRMZBUFFERMODE, *LPD3DRMZBUFFERMODE;`
+- [L257](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L257) `} D3DRMSORTMODE, *LPD3DRMSORTMODE;`
+- [L269](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L269) `} D3DRMMATERIALOVERRIDE, *LPD3DRMMATERIALOVERRIDE;`
+- [L431](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L431) `} D3DRMLOADRESOURCE, *LPD3DRMLOADRESOURCE;`
+- [L436](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L436) `} D3DRMLOADMEMORY, *LPD3DRMLOADMEMORY;`
+- [L456](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L456) `} D3DRMPMESHLOADSTATUS, *LPD3DRMPMESHLOADSTATUS;`
+- [L461](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L461) `} D3DRMUSERVISUALREASON, *LPD3DRMUSERVISUALREASON;`
+- [L486](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L486) `typedef D3DRMANIMATIONKEY *LPD3DRMANIMATIONKEY;`
+- [L544](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L544) `typedef DWORD D3DRMMAPPING, D3DRMMAPPINGFLAG, *LPD3DRMMAPPING;`
+- [L554](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L554) `} D3DRMVERTEX, *LPD3DRMVERTEX;`
+
+## Parser issue locations
+- [L562](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L562) ERROR
+- [L569](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L569) ERROR
+- [L577](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L577) ERROR
+- [L582](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L582) ERROR
+- [L587](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L587) ERROR
+- [L592](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L592) ERROR
+- [L597](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L597) ERROR
+- [L604](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L604) ERROR
+- [L610](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L610) ERROR
+- [L617](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L617) ERROR
+- [L623](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L623) ERROR
+- [L630](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L630) ERROR
+- [L636](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L636) ERROR
+- [L643](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L643) ERROR
+- [L648](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L648) ERROR
+- [L653](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L653) ERROR
+- [L660](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L660) ERROR
+- [L667](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L667) ERROR
+- [L674](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L674) ERROR
+- [L682](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L682) ERROR
+- [L687](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3drmdef.h#L687) ERROR

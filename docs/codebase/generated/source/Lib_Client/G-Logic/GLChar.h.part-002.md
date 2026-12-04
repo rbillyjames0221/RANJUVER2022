@@ -1,0 +1,208 @@
+# RanSource/Lib_Client/G-Logic/GLChar.h — part 2
+
+[Back to file index](GLChar.h.md)
+
+- [L561](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L561) `bool DoQuestProgress ( GLQUESTPROG* pQUEST_PROG );`
+- [L562](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L562) `void DoQuestGenerateReward ( GLQUEST* pQUEST );`
+- [L581](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L581) `bool IsInsertToInven ( PITEMDROP pItemDrop, bool bVietnamInven = FALSE );`
+- [L597](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L597) `bool DoDrugSlotItem ( EMSLOT emSLOT, WORD wNum = 1 );`
+- [L601](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L601) `ITEM_COOLTIME* GetCoolTime( DWORD dwCoolID, EMCOOL_TYPE emCoolType );`
+- [L640](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L640) `HRESULT MsgReady ( NET_MSG_GENERIC* nmg );`
+- [L641](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L641) `HRESULT MsgActState ( NET_MSG_GENERIC* nmg );`
+- [L642](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L642) `HRESULT MsgMoveState ( NET_MSG_GENERIC* nmg );`
+- [L643](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L643) `HRESULT MsgGoto ( NET_MSG_GENERIC* nmg );`
+- [L644](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L644) `HRESULT MsgAttack ( NET_MSG_GENERIC* nmg );`
+- [L645](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L645) `HRESULT MsgAttackCancel ( NET_MSG_GENERIC* nmg );`
+- [L647](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L647) `HRESULT MsgReqFieldToInven ( NET_MSG_GENERIC* nmg );`
+- [L648](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L648) `HRESULT MsgReqFieldToHold ( NET_MSG_GENERIC* nmg );`
+- [L649](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L649) `HRESULT MsgReqLearnSkillNonInven ( NET_MSG_GENERIC* nmg );`
+- [L650](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L650) `HRESULT MsgReqInvenToHold ( NET_MSG_GENERIC* nmg );`
+- [L651](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L651) `HRESULT MsgReqInvenExHold ( NET_MSG_GENERIC* nmg );`
+- [L652](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L652) `HRESULT MsgReqInvenToSlot ( NET_MSG_GENERIC* nmg );`
+- [L654](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L654) `HRESULT MsgReqVNGainToHold ( NET_MSG_GENERIC* nmg );`
+- [L655](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L655) `HRESULT MsgReqVNGainExHold ( NET_MSG_GENERIC* nmg );`
+- [L656](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L656) `HRESULT MsgReqHoldToVNGain ( NET_MSG_GENERIC* nmg );`
+- [L657](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L657) `HRESULT MsgReqVNGainInvenReset ( NET_MSG_GENERIC* nmg );`
+- [L658](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L658) `HRESULT MsgReqVNInvenToInven ( NET_MSG_GENERIC* nmg );`
+- [L660](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L660) `HRESULT MsgReqInvenSplit ( NET_MSG_GENERIC* nmg );`
+- [L662](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L662) `HRESULT MsgReqSlotToHold ( NET_MSG_GENERIC* nmg );`
+- [L663](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L663) `HRESULT MsgReqSlotExHold ( NET_MSG_GENERIC* nmg );`
+- [L665](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L665) `HRESULT MsgReqHoldToInven ( NET_MSG_GENERIC* nmg );`
+- [L666](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L666) `HRESULT MsgReqHoldArray ( NET_MSG_GENERIC* nmg );`
+- [L668](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L668) `HRESULT MsgReqHoldToField ( NET_MSG_GENERIC* nmg );`
+- [L669](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L669) `HRESULT MsgReqHoldToSlot ( NET_MSG_GENERIC* nmg );`
+- [L670](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L670) `HRESULT MsgReqSlotChange ( NET_MSG_GENERIC* nmg );`
+- [L671](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L671) `HRESULT MsgReqMoneyToField ( NET_MSG_GENERIC* nmg );`
+- [L673](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L673) `HRESULT MsgReqBuyFromNpc ( NET_MSG_GENERIC* nmg );`
+- [L674](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L674) `HRESULT MsgReqSaleToNpc ( NET_MSG_GENERIC* nmg );`
+- [L676](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L676) `HRESULT MsgReqReBirth ( NET_MSG_GENERIC* nmg );`
+- [L677](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L677) `HRESULT MsgReqLevelUp ( NET_MSG_GENERIC* nmg );`
+- [L678](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L678) `HRESULT MsgReqStatsUp ( NET_MSG_GENERIC* nmg );`
+- [L679](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L679) `HRESULT MsgReqInvenDrug ( NET_MSG_GENERIC* nmg );`
+- [L680](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L680) `HRESULT MsgReqDamageOverlap ( NET_MSG_GENERIC* nmg );`
+- [L681](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L681) `HRESULT MsgReqSuicideCmd ( NET_MSG_GENERIC* nmg );`
+- [L682](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L682) `HRESULT MsgReqInvenBoxOpen ( NET_MSG_GENERIC* nmg );`
+- [L683](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L683) `HRESULT MsgReqInvenGMItem ( NET_MSG_GENERIC* nmg );`
+- [L684](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L684) `HRESULT MsgReqInvenBoxInfo ( NET_MSG_GENERIC* nmg );`
+- [L685](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L685) `HRESULT MsgReqInvenDisguise ( NET_MSG_GENERIC* nmg );`
+- [L686](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L686) `HRESULT MsgReqInvenCleanser ( NET_MSG_GENERIC* nmg );`
+- [L688](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L688) `HRESULT MsgReqInvenChargedItem ( NET_MSG_GENERIC* nmg );`
+- [L690](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L690) `HRESULT MsgReqSkill ( NET_MSG_GENERIC* nmg );`
+- [L691](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L691) `HRESULT MsgReqSkillCancel ( NET_MSG_GENERIC* nmg );`
+- [L692](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L692) `HRESULT MsgReqLearnSkill ( NET_MSG_GENERIC* nmg );`
+- [L693](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L693) `HRESULT MsgReqSkillUp ( NET_MSG_GENERIC* nmg );`
+- [L695](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L695) `HRESULT MsgReqSkillQSetActive ( NET_MSG_GENERIC* nmg );`
+- [L696](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L696) `HRESULT MsgReqSkillQSet ( NET_MSG_GENERIC* nmg );`
+- [L697](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L697) `HRESULT MsgReqSkillQReSet ( NET_MSG_GENERIC* nmg );`
+- [L699](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L699) `HRESULT MsgReqActionQSet ( NET_MSG_GENERIC* nmg );`
+- [L700](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L700) `HRESULT MsgReqActionQReSet ( NET_MSG_GENERIC* nmg );`
+- [L702](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L702) `HRESULT MsgReqGetStorage ( NET_MSG_GENERIC* nmg );`
+- [L703](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L703) `HRESULT MsgReqStorageDrug ( NET_MSG_GENERIC* nmg );`
+- [L704](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L704) `HRESULT MsgReqStorageSkill ( NET_MSG_GENERIC* nmg );`
+- [L706](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L706) `HRESULT MsgReqStorageToHold ( NET_MSG_GENERIC* nmg );`
+- [L707](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L707) `HRESULT MsgReqStorageExHold ( NET_MSG_GENERIC* nmg );`
+- [L708](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L708) `HRESULT MsgReqHoldToStorage ( NET_MSG_GENERIC* nmg );`
+- [L710](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L710) `HRESULT MsgReqStorageSaveMoney ( NET_MSG_GENERIC* nmg );`
+- [L711](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L711) `HRESULT MsgReqStorageDrawMoney ( NET_MSG_GENERIC* nmg );`
+- [L712](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L712) `HRESULT MsgReqStorageSplit ( NET_MSG_GENERIC* nmg );`
+- [L714](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L714) `HRESULT MsgReqInvenGrinding ( NET_MSG_GENERIC* nmg );`
+- [L715](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L715) `HRESULT MsgReqInvenResetSkSt ( NET_MSG_GENERIC* nmg );`
+- [L717](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L717) `HRESULT MsgReqReGenGate ( NET_MSG_GENERIC* nmg );`
+- [L718](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L718) `HRESULT MsgReqCure ( NET_MSG_GENERIC* nmg );`
+- [L719](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L719) `HRESULT MsgReqRevive ( NET_MSG_GENERIC* nmg );`
+- [L720](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L720) `HRESULT MsgReqFriendFld ( NET_MSG_GENERIC* nmg );`
+- [L721](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L721) `HRESULT MsgReqMove2CharFld ( NET_MSG_GENERIC* nmg );`
+- [L723](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L723) `HRESULT MsgReqGetExpRecovery ( NET_MSG_GENERIC* nmg );`
+- [L724](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L724) `HRESULT MsgReqRecovery ( NET_MSG_GENERIC* nmg );`
+- [L725](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L725) `HRESULT MsgReqGetExpRecoveryNpc ( NET_MSG_GENERIC* nmg );`
+- [L726](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L726) `HRESULT MsgReqRecoveryNpc ( NET_MSG_GENERIC* nmg );`
+- [L729](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L729) `HRESULT MsgReqCharReset ( NET_MSG_GENERIC* nmg );`
+- [L730](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L730) `HRESULT MsgReqCharCard ( NET_MSG_GENERIC* nmg );`
+- [L731](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L731) `HRESULT MsgReqStorageCard ( NET_MSG_GENERIC* nmg );`
+- [L732](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L732) `HRESULT MsgReqInvenLine ( NET_MSG_GENERIC* nmg );`
+- [L733](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L733) `HRESULT MsgReqInvenStorageOpen ( NET_MSG_GENERIC* nmg );`
+- [L734](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L734) `HRESULT MsgReqInvenStorageClose ( NET_MSG_GENERIC* nmg );`
+- [L735](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L735) `HRESULT MsgReqInvenRemodelOpen ( NET_MSG_GENERIC* nmg );`
+- [L736](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L736) `HRESULT MsgReqInvenGarbageOpen( NET_MSG_GENERIC* nmg );`
+- [L737](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L737) `HRESULT MsgReqInvenPremiumSet ( NET_MSG_GENERIC* nmg );`
+- [L738](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L738) `HRESULT MsgReqFireCracker ( NET_MSG_GENERIC* nmg );`
+- [L739](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L739) `HRESULT MsgReqInvenRandomBoxOpen ( NET_MSG_GENERIC* nmg );`
+- [L740](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L740) `HRESULT MsgReqInvenDisJunction ( NET_MSG_GENERIC* nmg );`
+- [L742](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L742) `HRESULT MsgReqInvenHairChange ( NET_MSG_GENERIC* nmg );`
+- [L743](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L743) `HRESULT MsgReqInvenHairStyleChange ( NET_MSG_GENERIC* nmg );`
+- [L744](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L744) `HRESULT MsgReqInvenHairColorChange ( NET_MSG_GENERIC* nmg );`
+- [L745](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L745) `HRESULT MsgReqInvenFaceChange ( NET_MSG_GENERIC* nmg );`
+- [L746](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L746) `HRESULT MsgReqInvenFaceStyleChange ( NET_MSG_GENERIC* nmg );`
+- [L747](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L747) `HRESULT MsgReqInvenGenderChange( NET_MSG_GENERIC* nmg );`
+- [L749](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L749) `HRESULT MsgReqInvenRename ( NET_MSG_GENERIC* nmg );`
+- [L750](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L750) `HRESULT MsgInvenRename ( NET_MSG_GENERIC* nmg );`
+- [L752](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L752) `HRESULT MsgInvenVietnamGet ( NET_MSG_GENERIC* nmg );`
+- [L754](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L754) `HRESULT MsgReqConFrontStart ( NET_MSG_GENERIC* nmg );`
+- [L755](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L755) `HRESULT MsgReqConFrontEnd ( NET_MSG_GENERIC* nmg );`
+- [L757](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L757) `HRESULT MsgReqGesture ( NET_MSG_GENERIC* nmg );`
+- [L759](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L759) `HRESULT MsgReqNpcItemTrade ( NET_MSG_GENERIC* nmg );`
+- [L761](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L761) `HRESULT MsgReqNpcQuestStart ( NET_MSG_GENERIC* nmg );`
+- [L762](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L762) `HRESULT MsgReqNpcQuestTalk ( NET_MSG_GENERIC* nmg );`
+- [L764](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L764) `HRESULT MsgReqQuestGiveUp ( NET_MSG_GENERIC* nmg );`
+- [L765](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L765) `HRESULT MsgReqQuestReadReset ( NET_MSG_GENERIC* nmg );`
+- [L766](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L766) `HRESULT MsgReqQuestComplete ( NET_MSG_GENERIC* nmg );`
+- [L768](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L768) `HRESULT MsgLoudSpeaker ( NET_MSG_GENERIC* nmg );`
+- [L770](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L770) `HRESULT MsgPMarketTitle ( NET_MSG_GENERIC* nmg );`
+- [L771](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L771) `HRESULT MsgPMarketReqItem ( NET_MSG_GENERIC* nmg );`
+- [L772](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L772) `HRESULT MsgPMarketDisItem ( NET_MSG_GENERIC* nmg );`
+- [L773](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L773) `HRESULT MsgPMarketOpen ( NET_MSG_GENERIC* nmg );`
+- [L774](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L774) `HRESULT MsgPMarketClose ( NET_MSG_GENERIC* nmg );`
+- [L775](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L775) `HRESULT MsgPMarketItemInfo ( NET_MSG_GENERIC* nmg );`
+- [L776](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L776) `HRESULT MsgPMarketBuy ( NET_MSG_GENERIC* nmg );`
+- [L778](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L778) `HRESULT MsgClubNew ( NET_MSG_GENERIC* nmg );`
+- [L779](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L779) `HRESULT MsgClubRank ( NET_MSG_GENERIC* nmg );`
+- [L780](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L780) `HRESULT MsgClubNew2FLD ( NET_MSG_GENERIC* nmg );`
+- [L781](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L781) `HRESULT MsgClubMemberReq ( NET_MSG_GENERIC* nmg );`
+- [L782](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L782) `HRESULT MsgClubMemberAns ( NET_MSG_GENERIC* nmg );`
+- [L783](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L783) `HRESULT MsgClubMemberNick ( NET_MSG_GENERIC* nmg );`
+- [L784](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L784) `HRESULT MsgClubCDCertify ( NET_MSG_GENERIC* nmg );`
+- [L786](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L786) `HRESULT MsgReqClubGetStorage ( NET_MSG_GENERIC* nmg );`
+- [L787](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L787) `HRESULT MsgReqClubStorageToHold ( NET_MSG_GENERIC* nmg );`
+- [L788](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L788) `HRESULT MsgReqClubStorageExHold ( NET_MSG_GENERIC* nmg );`
+- [L789](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L789) `HRESULT MsgReqClubHoldToStorage ( NET_MSG_GENERIC* nmg );`
+- [L790](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L790) `HRESULT MsgReqClubStorageSplit ( NET_MSG_GENERIC* nmg );`
+- [L792](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L792) `HRESULT MsgReqClubStorageSaveMoney ( NET_MSG_GENERIC* nmg );`
+- [L793](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L793) `HRESULT MsgReqClubStorageDrawMoney ( NET_MSG_GENERIC* nmg );`
+- [L794](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L794) `HRESULT MsgReqClubInComeReNew ( NET_MSG_GENERIC* nmg );`
+- [L796](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L796) `HRESULT MsgReqRebuildMoveSeal( NET_MSG_GENERIC* nmg );`
+- [L797](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L797) `HRESULT MsgReqRebuildResult( NET_MSG_GENERIC* nmg );`
+- [L798](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L798) `HRESULT MsgReqRebuildMoveItem( NET_MSG_GENERIC* nmg );`
+- [L800](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L800) `HRESULT MsgReqRebuildInputMoney( NET_MSG_GENERIC* nmg );`
+- [L802](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L802) `HRESULT MsgReqGarbageResult( NET_MSG_GENERIC* nmg );`
+- [L804](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L804) `HRESULT MsgReqPhoneNumber( NET_MSG_GENERIC* nmg );`
+- [L805](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L805) `HRESULT MsgPhoneNumber( NET_MSG_GENERIC* nmg );`
+- [L806](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L806) `HRESULT MsgSendSMS( NET_MSG_GENERIC* nmg );`
+- [L807](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L807) `HRESULT MsgReqSendSMS( NET_MSG_GENERIC* nmg );`
+- [L809](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L809) `HRESULT MsgReqMGameOddEvenEvent( NET_MSG_GENERIC* nmg );`
+- [L811](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L811) `HRESULT MsgItemShopOpen( NET_MSG_GENERIC* nmg );`
+- [L813](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L813) `HRESULT MsgReqItemMix( NET_MSG_GENERIC* nmg );`
+- [L817](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L817) `HRESULT MsgReqGetRightOfItem_A ( NET_MSG_GENERIC* nmg );`
+- [L818](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L818) `HRESULT MsgReqGetRightOfItem_B ( NET_MSG_GENERIC* nmg );`
+- [L821](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L821) `HRESULT MsgGetFieldAllItem_A ( NET_MSG_GENERIC* nmg );`
+- [L822](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L822) `HRESULT MsgGetFieldRareItem_A ( NET_MSG_GENERIC* nmg );`
+- [L823](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L823) `HRESULT MsgGetFieldPotions_A ( NET_MSG_GENERIC* nmg );`
+- [L824](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L824) `HRESULT MsgGetFieldMoney_A ( NET_MSG_GENERIC* nmg );`
+- [L825](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L825) `HRESULT MsgGetFieldStone_A ( NET_MSG_GENERIC* nmg );`
+- [L828](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L828) `HRESULT MsgGetFieldAllItem_B ( NET_MSG_GENERIC* nmg );`
+- [L829](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L829) `HRESULT MsgGetFieldRareItem_B ( NET_MSG_GENERIC* nmg );`
+- [L830](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L830) `HRESULT MsgGetFieldPotions_B ( NET_MSG_GENERIC* nmg );`
+- [L831](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L831) `HRESULT MsgGetFieldMoney_B ( NET_MSG_GENERIC* nmg );`
+- [L832](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L832) `HRESULT MsgGetFieldStone_B ( NET_MSG_GENERIC* nmg );`
+- [L834](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L834) `HRESULT MsgGiveFood ( NET_MSG_GENERIC* nmg );`
+- [L835](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L835) `HRESULT MsgGetPetFullFromDB ( NET_MSG_GENERIC* nmg );`
+- [L836](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L836) `HRESULT MsgPetReviveInfo ( NET_MSG_GENERIC* nmg );`
+- [L839](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L839) `HRESULT MsgEnableDualSkill ( NET_MSG_GENERIC* nmg );`
+- [L842](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L842) `HRESULT MsgVehicleSlotExHold( NET_MSG_GENERIC* nmg );`
+- [L843](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L843) `HRESULT MsgVehicleHoldToSlot( NET_MSG_GENERIC* nmg );`
+- [L844](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L844) `HRESULT MsgVehicleSlotToHold( NET_MSG_GENERIC* nmg );`
+- [L845](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L845) `HRESULT MsgVehicleRemoveSlot( NET_MSG_GENERIC* nmg );`
+- [L846](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L846) `HRESULT MsgVehicleGiveBattery( NET_MSG_GENERIC* nmg );`
+- [L847](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L847) `HRESULT MsgGetVehicleFullFromDB ( NET_MSG_GENERIC* nmg );`
+- [L850](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L850) `HRESULT MsgVehicleEnableBooster( NET_MSG_GENERIC* nmg );`
+- [L851](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L851) `HRESULT MsgReqVehicleBooster( NET_MSG_GENERIC* nmg );`
+- [L854](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L854) `HRESULT MsgReqVietnamGainType ( NET_MSG_GENERIC* nmg );`
+- [L856](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L856) `HRESULT MsgAttendReward ( NET_MSG_GENERIC* nmg );`
+- [L858](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L858) `HRESULT MsgGathering( NET_MSG_GENERIC* nmg );`
+- [L859](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L859) `HRESULT MsgGatheringCancel ( NET_MSG_GENERIC* nmg );`
+- [L862](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L862) `HRESULT MsgVehicleChangeColor( NET_MSG_GENERIC* nmg );`
+- [L865](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L865) `HRESULT MsgCarChangeColor( NET_MSG_GENERIC* nmg );`
+- [L868](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L868) `HRESULT MsgAllVehicleEnableBooster( NET_MSG_GENERIC* nmg );`
+- [L871](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L871) `HRESULT MsgProcess ( NET_MSG_GENERIC* nmg );`
+- [L890](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L890) `HRESULT MsgReqConsumeFood( NET_MSG_GENERIC* nmg );`
+- [L891](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L891) `HRESULT MsgReqUnlockFood( NET_MSG_GENERIC* nmg );`
+- [L894](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L894) `HRESULT MsgReplyPing( NET_MSG_GENERIC* nmg );`
+- [L910](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L910) `HRESULT MsgHPCheck ( NET_MSG_GENERIC* nmg );`
+- [L912](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L912) `HRESULT MsgReqInvenToWear ( NET_MSG_GENERIC* nmg );`
+- [L913](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L913) `HRESULT MsgReqWearToInven ( NET_MSG_GENERIC* nmg );`
+- [L916](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L916) `HRESULT ReqNpcShopPurchaseMoney ( NET_MSG_GENERIC* nmg );`
+- [L932](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L932) `HRESULT ReqNpcItemExchangeTrade ( NET_MSG_GENERIC* nmg );`
+- [L935](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L935) `HRESULT ReqItemCompoundStart ( NET_MSG_GENERIC* nmg );`
+- [L939](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L939) `HRESULT ReqCharacterBadgeChange ( NET_MSG_GENERIC* nmg );`
+- [L956](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L956) `HRESULT MsgReqCharInfo( NET_MSG_GENERIC* nmg );`
+- [L964](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L964) `HRESULT MsgRandomOptionChange( NET_MSG_GENERIC* nmg );`
+- [L967](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L967) `HRESULT MsgNonDropCard( NET_MSG_GENERIC* nmg );`
+- [L970](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L970) `HRESULT MsgRegionalChatPay( NET_MSG_GENERIC* nmg );`
+- [L981](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L981) `void hs_client_callback( NET_MSG_GENERIC* nmg );`
+- [L982](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L982) `void hs_client_hearbeat( NET_MSG_GENERIC* nmg );`
+- [L987](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L987) `HRESULT MsgChangeScale( NET_MSG_GENERIC* nmg );`
+- [L990](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L990) `HRESULT MsgReqInvenItemColorChange ( NET_MSG_GENERIC* nmg );`
+- [L993](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L993) `HRESULT MsgReqInvenItemWrap ( NET_MSG_GENERIC* nmg );`
+- [L994](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L994) `HRESULT MsgReqInvenItemUnWrap ( NET_MSG_GENERIC* nmg );`
+- [L997](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L997) `HRESULT MsgReqInvenChangeSchool ( NET_MSG_GENERIC* nmg );`
+- [L1000](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L1000) `HRESULT MsgReqInvenEnableEquipmentLock ( NET_MSG_GENERIC* nmg );`
+- [L1001](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L1001) `HRESULT MsgReqInvenEnableEquipmentLockDB ( NET_MSG_GENERIC* nmg );`
+- [L1002](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L1002) `HRESULT MsgReqInvenInputEquipmentLock ( NET_MSG_GENERIC* nmg );`
+- [L1003](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L1003) `HRESULT MsgReqInvenInputEquipmentLockDB ( NET_MSG_GENERIC* nmg );`
+- [L1004](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L1004) `HRESULT MsgReqInvenRecoverEquipmentLock ( NET_MSG_GENERIC* nmg );`
+- [L1005](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L1005) `HRESULT MsgReqInvenRecoverEquipmentLockDB ( NET_MSG_GENERIC* nmg );`
+- [L1006](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L1006) `HRESULT MsgReqInvenRecoverEquipmentLockChange ( NET_MSG_GENERIC* nmg );`
+- [L1007](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L1007) `HRESULT MsgReqInvenRecoverEquipmentLockChangeDB ( NET_MSG_GENERIC* nmg );`
+- [L1008](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L1008) `HRESULT MsgReqInvenRecoverEquipmentLockDelete ( NET_MSG_GENERIC* nmg );`
+- [L1009](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L1009) `HRESULT MsgReqInvenRecoverEquipmentLockDeleteDB ( NET_MSG_GENERIC* nmg );`
+- [L1012](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L1012) `HRESULT MsgReqInvenItemTransfer ( NET_MSG_GENERIC* nmg );`
+- [L1027](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLChar.h#L1027) `typedef GLChar* PGLCHAR;`

@@ -1,0 +1,204 @@
+# RanSource/Tik/Include/ogg/ogg.h
+
+Source: [RanSource/Tik/Include/ogg/ogg.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h)
+
+- Encoding: `utf-8-sig`; lines: 202
+- Parsed function definitions: 0; syntax errors: 0
+- Project membership: not explicitly resolved from project XML
+- Purpose evidence: implementation signatures, declarations, control flow, exact static expressions and calls below; the [directory inventory](../../../../../DIRECTORY_INDEX.md) supplies subsystem context.
+
+Generated static syntax evidence. Expressions retain casts, operators and numeric literals, with string/sensitive values redacted. A call/name link is a candidate, not an executed or compiler-resolved edge. Preprocessor alternatives may be inactive.
+
+## Includes
+- [L23](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L23) `os_types.h` — relative-exact: [RanSource/Tik/Include/ogg/os_types.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/os_types.h)
+
+## Types, fields, declarations, enumerators and macros
+- [L18–19](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L18-L19) **preproc_def** `#define _OGG_H`
+- [L27](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L27) **field_declaration** `long endbyte;`
+- [L28](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L28) **field_declaration** `int endbit;`
+- [L30](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L30) **field_declaration** `unsigned char *buffer;`
+- [L31](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L31) **field_declaration** `unsigned char *ptr;`
+- [L32](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L32) **field_declaration** `long storage;`
+- [L38](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L38) **field_declaration** `unsigned char *header;`
+- [L39](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L39) **field_declaration** `long header_len;`
+- [L40](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L40) **field_declaration** `unsigned char *body;`
+- [L41](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L41) **field_declaration** `long body_len;`
+- [L48](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L48) **field_declaration** `unsigned char *body_data;`
+- [L49](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L49) **field_declaration** `long body_storage;`
+- [L50](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L50) **field_declaration** `long body_fill;`
+- [L51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L51) **field_declaration** `long body_returned;`
+- [L54](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L54) **field_declaration** `int *lacing_vals;`
+- [L55](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L55) **field_declaration** `ogg_int64_t *granule_vals;`
+- [L58](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L58) **field_declaration** `long lacing_storage;`
+- [L59](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L59) **field_declaration** `long lacing_fill;`
+- [L60](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L60) **field_declaration** `long lacing_packet;`
+- [L61](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L61) **field_declaration** `long lacing_returned;`
+- [L63](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L63) **field_declaration** `unsigned char header[282];`
+- [L64](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L64) **field_declaration** `int header_fill;`
+- [L66](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L66) **field_declaration** `int e_o_s;`
+- [L68](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L68) **field_declaration** `int b_o_s;`
+- [L70](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L70) **field_declaration** `long serialno;`
+- [L71](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L71) **field_declaration** `long pageno;`
+- [L72](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L72) **field_declaration** `ogg_int64_t packetno;`
+- [L77](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L77) **field_declaration** `ogg_int64_t granulepos;`
+- [L85](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L85) **field_declaration** `unsigned char *packet;`
+- [L86](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L86) **field_declaration** `long bytes;`
+- [L87](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L87) **field_declaration** `long b_o_s;`
+- [L88](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L88) **field_declaration** `long e_o_s;`
+- [L90](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L90) **field_declaration** `ogg_int64_t granulepos;`
+- [L92](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L92) **field_declaration** `ogg_int64_t packetno;`
+- [L100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L100) **field_declaration** `unsigned char *data;`
+- [L101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L101) **field_declaration** `int storage;`
+- [L102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L102) **field_declaration** `int fill;`
+- [L103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L103) **field_declaration** `int returned;`
+- [L105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L105) **field_declaration** `int unsynced;`
+- [L106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L106) **field_declaration** `int headerbytes;`
+- [L107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L107) **field_declaration** `int bodybytes;`
+- [L112](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L112) **declaration** `extern void oggpack_writeinit(oggpack_buffer *b);`
+- [L113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L113) **declaration** `extern void oggpack_writetrunc(oggpack_buffer *b,long bits);`
+- [L114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L114) **declaration** `extern void oggpack_writealign(oggpack_buffer *b);`
+- [L115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L115) **declaration** `extern void oggpack_writecopy(oggpack_buffer *b,void *source,long bits);`
+- [L116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L116) **declaration** `extern void oggpack_reset(oggpack_buffer *b);`
+- [L117](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L117) **declaration** `extern void oggpack_writeclear(oggpack_buffer *b);`
+- [L118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L118) **declaration** `extern void oggpack_readinit(oggpack_buffer *b,unsigned char *buf,int bytes);`
+- [L119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L119) **declaration** `extern void oggpack_write(oggpack_buffer *b,unsigned long value,int bits);`
+- [L120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L120) **declaration** `extern long oggpack_look(oggpack_buffer *b,int bits);`
+- [L121](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L121) **declaration** `extern long oggpack_look1(oggpack_buffer *b);`
+- [L122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L122) **declaration** `extern void oggpack_adv(oggpack_buffer *b,int bits);`
+- [L123](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L123) **declaration** `extern void oggpack_adv1(oggpack_buffer *b);`
+- [L124](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L124) **declaration** `extern long oggpack_read(oggpack_buffer *b,int bits);`
+- [L125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L125) **declaration** `extern long oggpack_read1(oggpack_buffer *b);`
+- [L126](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L126) **declaration** `extern long oggpack_bytes(oggpack_buffer *b);`
+- [L127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L127) **declaration** `extern long oggpack_bits(oggpack_buffer *b);`
+- [L128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L128) **declaration** `extern unsigned char *oggpack_get_buffer(oggpack_buffer *b);`
+- [L130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L130) **declaration** `extern void oggpackB_writeinit(oggpack_buffer *b);`
+- [L131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L131) **declaration** `extern void oggpackB_writetrunc(oggpack_buffer *b,long bits);`
+- [L132](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L132) **declaration** `extern void oggpackB_writealign(oggpack_buffer *b);`
+- [L133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L133) **declaration** `extern void oggpackB_writecopy(oggpack_buffer *b,void *source,long bits);`
+- [L134](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L134) **declaration** `extern void oggpackB_reset(oggpack_buffer *b);`
+- [L135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L135) **declaration** `extern void oggpackB_writeclear(oggpack_buffer *b);`
+- [L136](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L136) **declaration** `extern void oggpackB_readinit(oggpack_buffer *b,unsigned char *buf,int bytes);`
+- [L137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L137) **declaration** `extern void oggpackB_write(oggpack_buffer *b,unsigned long value,int bits);`
+- [L138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L138) **declaration** `extern long oggpackB_look(oggpack_buffer *b,int bits);`
+- [L139](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L139) **declaration** `extern long oggpackB_look1(oggpack_buffer *b);`
+- [L140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L140) **declaration** `extern void oggpackB_adv(oggpack_buffer *b,int bits);`
+- [L141](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L141) **declaration** `extern void oggpackB_adv1(oggpack_buffer *b);`
+- [L142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L142) **declaration** `extern long oggpackB_read(oggpack_buffer *b,int bits);`
+- [L143](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L143) **declaration** `extern long oggpackB_read1(oggpack_buffer *b);`
+- [L144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L144) **declaration** `extern long oggpackB_bytes(oggpack_buffer *b);`
+- [L145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L145) **declaration** `extern long oggpackB_bits(oggpack_buffer *b);`
+- [L146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L146) **declaration** `extern unsigned char *oggpackB_get_buffer(oggpack_buffer *b);`
+- [L150](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L150) **declaration** `extern int ogg_stream_packetin(ogg_stream_state *os, ogg_packet *op);`
+- [L151](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L151) **declaration** `extern int ogg_stream_pageout(ogg_stream_state *os, ogg_page *og);`
+- [L152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L152) **declaration** `extern int ogg_stream_flush(ogg_stream_state *os, ogg_page *og);`
+- [L156](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L156) **declaration** `extern int ogg_sync_init(ogg_sync_state *oy);`
+- [L157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L157) **declaration** `extern int ogg_sync_clear(ogg_sync_state *oy);`
+- [L158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L158) **declaration** `extern int ogg_sync_reset(ogg_sync_state *oy);`
+- [L159](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L159) **declaration** `extern int ogg_sync_destroy(ogg_sync_state *oy);`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L161) **declaration** `extern char *ogg_sync_buffer(ogg_sync_state *oy, long size);`
+- [L162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L162) **declaration** `extern int ogg_sync_wrote(ogg_sync_state *oy, long bytes);`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L163) **declaration** `extern long ogg_sync_pageseek(ogg_sync_state *oy,ogg_page *og);`
+- [L164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L164) **declaration** `extern int ogg_sync_pageout(ogg_sync_state *oy, ogg_page *og);`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L165) **declaration** `extern int ogg_stream_pagein(ogg_stream_state *os, ogg_page *og);`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L166) **declaration** `extern int ogg_stream_packetout(ogg_stream_state *os,ogg_packet *op);`
+- [L167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L167) **declaration** `extern int ogg_stream_packetpeek(ogg_stream_state *os,ogg_packet *op);`
+- [L171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L171) **declaration** `extern int ogg_stream_init(ogg_stream_state *os,int serialno);`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L172) **declaration** `extern int ogg_stream_clear(ogg_stream_state *os);`
+- [L173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L173) **declaration** `extern int ogg_stream_reset(ogg_stream_state *os);`
+- [L174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L174) **declaration** `extern int ogg_stream_reset_serialno(ogg_stream_state *os,int serialno);`
+- [L175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L175) **declaration** `extern int ogg_stream_destroy(ogg_stream_state *os);`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L176) **declaration** `extern int ogg_stream_eos(ogg_stream_state *os);`
+- [L178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L178) **declaration** `extern void ogg_page_checksum_set(ogg_page *og);`
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L180) **declaration** `extern int ogg_page_version(ogg_page *og);`
+- [L181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L181) **declaration** `extern int ogg_page_continued(ogg_page *og);`
+- [L182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L182) **declaration** `extern int ogg_page_bos(ogg_page *og);`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L183) **declaration** `extern int ogg_page_eos(ogg_page *og);`
+- [L184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L184) **declaration** `extern ogg_int64_t ogg_page_granulepos(ogg_page *og);`
+- [L185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L185) **declaration** `extern int ogg_page_serialno(ogg_page *og);`
+- [L186](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L186) **declaration** `extern long ogg_page_pageno(ogg_page *og);`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L187) **declaration** `extern int ogg_page_packets(ogg_page *og);`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L189) **declaration** `extern void ogg_packet_clear(ogg_packet *op);`
+
+## Conditional compilation and directives
+- [L17](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L17) `#ifndef _OGG_H`
+- [L18](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L18) `#define _OGG_H`
+- [L20](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L20) `#ifdef __cplusplus`
+- [L22](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L22) `#endif`
+- [L192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L192) `#ifdef __cplusplus`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L194) `#endif`
+- [L196](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L196) `#endif`
+
+## Lexical fallback (review macro or parser coverage)
+- [L30](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L30) `unsigned char *buffer;`
+- [L31](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L31) `unsigned char *ptr;`
+- [L38](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L38) `unsigned char *header;`
+- [L40](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L40) `unsigned char *body;`
+- [L48](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L48) `unsigned char *body_data;`
+- [L54](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L54) `int *lacing_vals;`
+- [L55](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L55) `ogg_int64_t *granule_vals;`
+- [L85](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L85) `unsigned char *packet;`
+- [L100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L100) `unsigned char *data;`
+- [L112](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L112) `extern void oggpack_writeinit(oggpack_buffer *b);`
+- [L113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L113) `extern void oggpack_writetrunc(oggpack_buffer *b,long bits);`
+- [L114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L114) `extern void oggpack_writealign(oggpack_buffer *b);`
+- [L115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L115) `extern void oggpack_writecopy(oggpack_buffer *b,void *source,long bits);`
+- [L116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L116) `extern void oggpack_reset(oggpack_buffer *b);`
+- [L117](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L117) `extern void oggpack_writeclear(oggpack_buffer *b);`
+- [L118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L118) `extern void oggpack_readinit(oggpack_buffer *b,unsigned char *buf,int bytes);`
+- [L119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L119) `extern void oggpack_write(oggpack_buffer *b,unsigned long value,int bits);`
+- [L120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L120) `extern long oggpack_look(oggpack_buffer *b,int bits);`
+- [L121](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L121) `extern long oggpack_look1(oggpack_buffer *b);`
+- [L122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L122) `extern void oggpack_adv(oggpack_buffer *b,int bits);`
+- [L123](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L123) `extern void oggpack_adv1(oggpack_buffer *b);`
+- [L124](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L124) `extern long oggpack_read(oggpack_buffer *b,int bits);`
+- [L125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L125) `extern long oggpack_read1(oggpack_buffer *b);`
+- [L126](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L126) `extern long oggpack_bytes(oggpack_buffer *b);`
+- [L127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L127) `extern long oggpack_bits(oggpack_buffer *b);`
+- [L128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L128) `extern unsigned char *oggpack_get_buffer(oggpack_buffer *b);`
+- [L130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L130) `extern void oggpackB_writeinit(oggpack_buffer *b);`
+- [L131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L131) `extern void oggpackB_writetrunc(oggpack_buffer *b,long bits);`
+- [L132](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L132) `extern void oggpackB_writealign(oggpack_buffer *b);`
+- [L133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L133) `extern void oggpackB_writecopy(oggpack_buffer *b,void *source,long bits);`
+- [L134](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L134) `extern void oggpackB_reset(oggpack_buffer *b);`
+- [L135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L135) `extern void oggpackB_writeclear(oggpack_buffer *b);`
+- [L136](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L136) `extern void oggpackB_readinit(oggpack_buffer *b,unsigned char *buf,int bytes);`
+- [L137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L137) `extern void oggpackB_write(oggpack_buffer *b,unsigned long value,int bits);`
+- [L138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L138) `extern long oggpackB_look(oggpack_buffer *b,int bits);`
+- [L139](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L139) `extern long oggpackB_look1(oggpack_buffer *b);`
+- [L140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L140) `extern void oggpackB_adv(oggpack_buffer *b,int bits);`
+- [L141](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L141) `extern void oggpackB_adv1(oggpack_buffer *b);`
+- [L142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L142) `extern long oggpackB_read(oggpack_buffer *b,int bits);`
+- [L143](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L143) `extern long oggpackB_read1(oggpack_buffer *b);`
+- [L144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L144) `extern long oggpackB_bytes(oggpack_buffer *b);`
+- [L145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L145) `extern long oggpackB_bits(oggpack_buffer *b);`
+- [L146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L146) `extern unsigned char *oggpackB_get_buffer(oggpack_buffer *b);`
+- [L150](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L150) `extern int ogg_stream_packetin(ogg_stream_state *os, ogg_packet *op);`
+- [L151](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L151) `extern int ogg_stream_pageout(ogg_stream_state *os, ogg_page *og);`
+- [L152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L152) `extern int ogg_stream_flush(ogg_stream_state *os, ogg_page *og);`
+- [L156](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L156) `extern int ogg_sync_init(ogg_sync_state *oy);`
+- [L157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L157) `extern int ogg_sync_clear(ogg_sync_state *oy);`
+- [L158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L158) `extern int ogg_sync_reset(ogg_sync_state *oy);`
+- [L159](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L159) `extern int ogg_sync_destroy(ogg_sync_state *oy);`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L161) `extern char *ogg_sync_buffer(ogg_sync_state *oy, long size);`
+- [L162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L162) `extern int ogg_sync_wrote(ogg_sync_state *oy, long bytes);`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L163) `extern long ogg_sync_pageseek(ogg_sync_state *oy,ogg_page *og);`
+- [L164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L164) `extern int ogg_sync_pageout(ogg_sync_state *oy, ogg_page *og);`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L165) `extern int ogg_stream_pagein(ogg_stream_state *os, ogg_page *og);`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L166) `extern int ogg_stream_packetout(ogg_stream_state *os,ogg_packet *op);`
+- [L167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L167) `extern int ogg_stream_packetpeek(ogg_stream_state *os,ogg_packet *op);`
+- [L171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L171) `extern int ogg_stream_init(ogg_stream_state *os,int serialno);`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L172) `extern int ogg_stream_clear(ogg_stream_state *os);`
+- [L173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L173) `extern int ogg_stream_reset(ogg_stream_state *os);`
+- [L174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L174) `extern int ogg_stream_reset_serialno(ogg_stream_state *os,int serialno);`
+- [L175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L175) `extern int ogg_stream_destroy(ogg_stream_state *os);`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L176) `extern int ogg_stream_eos(ogg_stream_state *os);`
+- [L178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L178) `extern void ogg_page_checksum_set(ogg_page *og);`
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L180) `extern int ogg_page_version(ogg_page *og);`
+- [L181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L181) `extern int ogg_page_continued(ogg_page *og);`
+- [L182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L182) `extern int ogg_page_bos(ogg_page *og);`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L183) `extern int ogg_page_eos(ogg_page *og);`
+- [L184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L184) `extern ogg_int64_t ogg_page_granulepos(ogg_page *og);`
+- [L185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L185) `extern int ogg_page_serialno(ogg_page *og);`
+- [L186](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L186) `extern long ogg_page_pageno(ogg_page *og);`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L187) `extern int ogg_page_packets(ogg_page *og);`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h#L189) `extern void ogg_packet_clear(ogg_packet *op);`

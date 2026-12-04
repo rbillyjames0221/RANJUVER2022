@@ -1,0 +1,198 @@
+# RanSource/Tik/Include/vorbis/codec.h
+
+Source: [RanSource/Tik/Include/vorbis/codec.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h)
+
+- Encoding: `utf-8-sig`; lines: 236
+- Parsed function definitions: 0; syntax errors: 0
+- Project membership: not explicitly resolved from project XML
+- Purpose evidence: implementation signatures, declarations, control flow, exact static expressions and calls below; the [directory inventory](../../../../../DIRECTORY_INDEX.md) supplies subsystem context.
+
+Generated static syntax evidence. Expressions retain casts, operators and numeric literals, with string/sensitive values redacted. A call/name link is a candidate, not an executed or compiler-resolved edge. Preprocessor alternatives may be inactive.
+
+## Includes
+- [L25](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L25) `../ogg/ogg.h` — relative-exact: [RanSource/Tik/Include/ogg/ogg.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/ogg/ogg.h)
+
+## Types, fields, declarations, enumerators and macros
+- [L19–20](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L19-L20) **preproc_def** `#define _vorbis_codec_h_`
+- [L28–54](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L28-L54) **struct_specifier** `vorbis_info`
+- [L29](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L29) **field_declaration** `int version;`
+- [L30](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L30) **field_declaration** `int channels;`
+- [L31](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L31) **field_declaration** `long rate;`
+- [L48](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L48) **field_declaration** `long bitrate_upper;`
+- [L49](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L49) **field_declaration** `long bitrate_nominal;`
+- [L50](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L50) **field_declaration** `long bitrate_lower;`
+- [L51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L51) **field_declaration** `long bitrate_window;`
+- [L53](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L53) **field_declaration** `void *codec_setup;`
+- [L59–86](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L59-L86) **struct_specifier** `vorbis_dsp_state`
+- [L60](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L60) **field_declaration** `int analysisp;`
+- [L61](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L61) **field_declaration** `vorbis_info *vi;`
+- [L63](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L63) **field_declaration** `float **pcm;`
+- [L64](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L64) **field_declaration** `float **pcmret;`
+- [L65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L65) **field_declaration** `int pcm_storage;`
+- [L66](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L66) **field_declaration** `int pcm_current;`
+- [L67](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L67) **field_declaration** `int pcm_returned;`
+- [L69](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L69) **field_declaration** `int preextrapolate;`
+- [L70](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L70) **field_declaration** `int eofflag;`
+- [L72](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L72) **field_declaration** `long lW;`
+- [L73](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L73) **field_declaration** `long W;`
+- [L74](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L74) **field_declaration** `long nW;`
+- [L75](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L75) **field_declaration** `long centerW;`
+- [L77](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L77) **field_declaration** `ogg_int64_t granulepos;`
+- [L78](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L78) **field_declaration** `ogg_int64_t sequence;`
+- [L80](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L80) **field_declaration** `ogg_int64_t glue_bits;`
+- [L81](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L81) **field_declaration** `ogg_int64_t time_bits;`
+- [L82](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L82) **field_declaration** `ogg_int64_t floor_bits;`
+- [L83](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L83) **field_declaration** `ogg_int64_t res_bits;`
+- [L85](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L85) **field_declaration** `void *backend_state;`
+- [L88–120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L88-L120) **struct_specifier** `vorbis_block`
+- [L90](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L90) **field_declaration** `float **pcm;`
+- [L91](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L91) **field_declaration** `oggpack_buffer opb;`
+- [L93](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L93) **field_declaration** `long lW;`
+- [L94](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L94) **field_declaration** `long W;`
+- [L95](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L95) **field_declaration** `long nW;`
+- [L96](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L96) **field_declaration** `int pcmend;`
+- [L97](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L97) **field_declaration** `int mode;`
+- [L99](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L99) **field_declaration** `int eofflag;`
+- [L100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L100) **field_declaration** `ogg_int64_t granulepos;`
+- [L101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L101) **field_declaration** `ogg_int64_t sequence;`
+- [L102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L102) **field_declaration** `vorbis_dsp_state *vd;`
+- [L106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L106) **field_declaration** `void *localstore;`
+- [L107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L107) **field_declaration** `long localtop;`
+- [L108](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L108) **field_declaration** `long localalloc;`
+- [L109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L109) **field_declaration** `long totaluse;`
+- [L110](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L110) **struct_specifier** `alloc_chain`
+- [L113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L113) **field_declaration** `long glue_bits;`
+- [L114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L114) **field_declaration** `long time_bits;`
+- [L115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L115) **field_declaration** `long floor_bits;`
+- [L116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L116) **field_declaration** `long res_bits;`
+- [L118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L118) **field_declaration** `void *internal;`
+- [L127–130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L127-L130) **struct_specifier** `alloc_chain`
+- [L128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L128) **field_declaration** `void *ptr;`
+- [L129](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L129) **struct_specifier** `alloc_chain`
+- [L140–148](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L140-L148) **struct_specifier** `vorbis_comment`
+- [L143](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L143) **field_declaration** `char **user_comments;`
+- [L144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L144) **field_declaration** `int *comment_lengths;`
+- [L145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L145) **field_declaration** `int comments;`
+- [L146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L146) **field_declaration** `char *vendor;`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L165) **declaration** `extern void vorbis_info_init(vorbis_info *vi);`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L166) **declaration** `extern void vorbis_info_clear(vorbis_info *vi);`
+- [L167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L167) **declaration** `extern int vorbis_info_blocksize(vorbis_info *vi,int zo);`
+- [L168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L168) **declaration** `extern void vorbis_comment_init(vorbis_comment *vc);`
+- [L169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L169) **declaration** `extern void vorbis_comment_add(vorbis_comment *vc, char *comment);`
+- [L170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L170) **declaration** `extern void vorbis_comment_clear(vorbis_comment *vc);`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L172) **declaration** `extern int vorbis_block_init(vorbis_dsp_state *v, vorbis_block *vb);`
+- [L173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L173) **declaration** `extern int vorbis_block_clear(vorbis_block *vb);`
+- [L174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L174) **declaration** `extern void vorbis_dsp_clear(vorbis_dsp_state *v);`
+- [L175–176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L175-L176) **declaration** `extern double vorbis_granule_time(vorbis_dsp_state *v, ogg_int64_t granulepos);`
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L180) **declaration** `extern int vorbis_analysis_init(vorbis_dsp_state *v,vorbis_info *vi);`
+- [L181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L181) **declaration** `extern int vorbis_commentheader_out(vorbis_comment *vc, ogg_packet *op);`
+- [L182–186](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L182-L186) **declaration** `extern int vorbis_analysis_headerout(vorbis_dsp_state *v, vorbis_comment *vc, ogg_packet *op, ogg_packet *op_comm, ogg_packet *op_code);`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L187) **declaration** `extern float **vorbis_analysis_buffer(vorbis_dsp_state *v,int vals);`
+- [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L188) **declaration** `extern int vorbis_analysis_wrote(vorbis_dsp_state *v,int vals);`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L189) **declaration** `extern int vorbis_analysis_blockout(vorbis_dsp_state *v,vorbis_block *vb);`
+- [L190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L190) **declaration** `extern int vorbis_analysis(vorbis_block *vb,ogg_packet *op);`
+- [L192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L192) **declaration** `extern int vorbis_bitrate_addblock(vorbis_block *vb);`
+- [L193–194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L193-L194) **declaration** `extern int vorbis_bitrate_flushpacket(vorbis_dsp_state *vd, ogg_packet *op);`
+- [L197–198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L197-L198) **declaration** `extern int vorbis_synthesis_headerin(vorbis_info *vi,vorbis_comment *vc, ogg_packet *op);`
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L200) **declaration** `extern int vorbis_synthesis_init(vorbis_dsp_state *v,vorbis_info *vi);`
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L201) **declaration** `extern int vorbis_synthesis_restart(vorbis_dsp_state *v);`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L202) **declaration** `extern int vorbis_synthesis(vorbis_block *vb,ogg_packet *op);`
+- [L203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L203) **declaration** `extern int vorbis_synthesis_trackonly(vorbis_block *vb,ogg_packet *op);`
+- [L204](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L204) **declaration** `extern int vorbis_synthesis_blockin(vorbis_dsp_state *v,vorbis_block *vb);`
+- [L205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L205) **declaration** `extern int vorbis_synthesis_pcmout(vorbis_dsp_state *v,float ***pcm);`
+- [L206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L206) **declaration** `extern int vorbis_synthesis_lapout(vorbis_dsp_state *v,float ***pcm);`
+- [L207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L207) **declaration** `extern int vorbis_synthesis_read(vorbis_dsp_state *v,int samples);`
+- [L208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L208) **declaration** `extern long vorbis_packet_blocksize(vorbis_info *vi,ogg_packet *op);`
+- [L210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L210) **declaration** `extern int vorbis_synthesis_halfrate(vorbis_info *v,int flag);`
+- [L211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L211) **declaration** `extern int vorbis_synthesis_halfrate_p(vorbis_info *v);`
+- [L215–216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L215-L216) **preproc_def** `#define OV_FALSE -1`
+- [L216–217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L216-L217) **preproc_def** `#define OV_EOF -2`
+- [L217–218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L217-L218) **preproc_def** `#define OV_HOLE -3`
+- [L219–220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L219-L220) **preproc_def** `#define OV_EREAD -128`
+- [L220–221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L220-L221) **preproc_def** `#define OV_EFAULT -129`
+- [L221–222](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L221-L222) **preproc_def** `#define OV_EIMPL -130`
+- [L222–223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L222-L223) **preproc_def** `#define OV_EINVAL -131`
+- [L223–224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L223-L224) **preproc_def** `#define OV_ENOTVORBIS -132`
+- [L224–225](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L224-L225) **preproc_def** `#define OV_EBADHEADER -133`
+- [L225–226](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L225-L226) **preproc_def** `#define OV_EVERSION -134`
+- [L226–227](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L226-L227) **preproc_def** `#define OV_ENOTAUDIO -135`
+- [L227–228](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L227-L228) **preproc_def** `#define OV_EBADPACKET -136`
+- [L228–229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L228-L229) **preproc_def** `#define OV_EBADLINK -137`
+- [L229–230](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L229-L230) **preproc_def** `#define OV_ENOSEEK -138`
+
+## Conditional compilation and directives
+- [L18](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L18) `#ifndef _vorbis_codec_h_`
+- [L19](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L19) `#define _vorbis_codec_h_`
+- [L21](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L21) `#ifdef __cplusplus`
+- [L24](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L24) `#endif`
+- [L215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L215) `#define OV_FALSE -1`
+- [L216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L216) `#define OV_EOF -2`
+- [L217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L217) `#define OV_HOLE -3`
+- [L219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L219) `#define OV_EREAD -128`
+- [L220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L220) `#define OV_EFAULT -129`
+- [L221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L221) `#define OV_EIMPL -130`
+- [L222](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L222) `#define OV_EINVAL -131`
+- [L223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L223) `#define OV_ENOTVORBIS -132`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L224) `#define OV_EBADHEADER -133`
+- [L225](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L225) `#define OV_EVERSION -134`
+- [L226](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L226) `#define OV_ENOTAUDIO -135`
+- [L227](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L227) `#define OV_EBADPACKET -136`
+- [L228](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L228) `#define OV_EBADLINK -137`
+- [L229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L229) `#define OV_ENOSEEK -138`
+- [L231](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L231) `#ifdef __cplusplus`
+- [L233](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L233) `#endif`
+- [L235](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L235) `#endif`
+
+## Lexical fallback (review macro or parser coverage)
+- [L53](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L53) `void *codec_setup;`
+- [L61](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L61) `vorbis_info *vi;`
+- [L63](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L63) `float **pcm;`
+- [L64](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L64) `float **pcmret;`
+- [L85](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L85) `void *backend_state;`
+- [L90](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L90) `float **pcm;`
+- [L102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L102) `vorbis_dsp_state *vd;`
+- [L106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L106) `void *localstore;`
+- [L110](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L110) `struct alloc_chain *reap;`
+- [L118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L118) `void *internal;`
+- [L128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L128) `void *ptr;`
+- [L129](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L129) `struct alloc_chain *next;`
+- [L143](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L143) `char **user_comments;`
+- [L144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L144) `int *comment_lengths;`
+- [L146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L146) `char *vendor;`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L165) `extern void vorbis_info_init(vorbis_info *vi);`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L166) `extern void vorbis_info_clear(vorbis_info *vi);`
+- [L167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L167) `extern int vorbis_info_blocksize(vorbis_info *vi,int zo);`
+- [L168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L168) `extern void vorbis_comment_init(vorbis_comment *vc);`
+- [L169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L169) `extern void vorbis_comment_add(vorbis_comment *vc, char *comment);`
+- [L170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L170) `extern void vorbis_comment_clear(vorbis_comment *vc);`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L172) `extern int vorbis_block_init(vorbis_dsp_state *v, vorbis_block *vb);`
+- [L173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L173) `extern int vorbis_block_clear(vorbis_block *vb);`
+- [L174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L174) `extern void vorbis_dsp_clear(vorbis_dsp_state *v);`
+- [L175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L175) `extern double vorbis_granule_time(vorbis_dsp_state *v,`
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L180) `extern int vorbis_analysis_init(vorbis_dsp_state *v,vorbis_info *vi);`
+- [L181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L181) `extern int vorbis_commentheader_out(vorbis_comment *vc, ogg_packet *op);`
+- [L182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L182) `extern int vorbis_analysis_headerout(vorbis_dsp_state *v,`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L183) `vorbis_comment *vc,`
+- [L184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L184) `ogg_packet *op,`
+- [L185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L185) `ogg_packet *op_comm,`
+- [L186](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L186) `ogg_packet *op_code);`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L187) `extern float **vorbis_analysis_buffer(vorbis_dsp_state *v,int vals);`
+- [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L188) `extern int vorbis_analysis_wrote(vorbis_dsp_state *v,int vals);`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L189) `extern int vorbis_analysis_blockout(vorbis_dsp_state *v,vorbis_block *vb);`
+- [L190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L190) `extern int vorbis_analysis(vorbis_block *vb,ogg_packet *op);`
+- [L192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L192) `extern int vorbis_bitrate_addblock(vorbis_block *vb);`
+- [L193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L193) `extern int vorbis_bitrate_flushpacket(vorbis_dsp_state *vd,`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L194) `ogg_packet *op);`
+- [L197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L197) `extern int vorbis_synthesis_headerin(vorbis_info *vi,vorbis_comment *vc,`
+- [L198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L198) `ogg_packet *op);`
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L200) `extern int vorbis_synthesis_init(vorbis_dsp_state *v,vorbis_info *vi);`
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L201) `extern int vorbis_synthesis_restart(vorbis_dsp_state *v);`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L202) `extern int vorbis_synthesis(vorbis_block *vb,ogg_packet *op);`
+- [L203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L203) `extern int vorbis_synthesis_trackonly(vorbis_block *vb,ogg_packet *op);`
+- [L204](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L204) `extern int vorbis_synthesis_blockin(vorbis_dsp_state *v,vorbis_block *vb);`
+- [L205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L205) `extern int vorbis_synthesis_pcmout(vorbis_dsp_state *v,float ***pcm);`
+- [L206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L206) `extern int vorbis_synthesis_lapout(vorbis_dsp_state *v,float ***pcm);`
+- [L207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L207) `extern int vorbis_synthesis_read(vorbis_dsp_state *v,int samples);`
+- [L208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L208) `extern long vorbis_packet_blocksize(vorbis_info *vi,ogg_packet *op);`
+- [L210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L210) `extern int vorbis_synthesis_halfrate(vorbis_info *v,int flag);`
+- [L211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/vorbis/codec.h#L211) `extern int vorbis_synthesis_halfrate_p(vorbis_info *v);`

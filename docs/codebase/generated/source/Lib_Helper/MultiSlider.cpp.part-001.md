@@ -1,0 +1,901 @@
+# RanSource/Lib_Helper/MultiSlider.cpp — part 1
+
+[Back to file index](MultiSlider.cpp.md)
+
+## Includes
+- [L1](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L1) `stdafx.h` — relative-exact: [RanSource/Lib_Helper/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/stdafx.h)
+- [L5](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L5) `WusDV_Util.h` — relative-exact: [RanSource/Lib_Helper/WusDV_Util.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/WusDV_Util.h)
+- [L7](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L7) `MultiSlider.h` — relative-exact: [RanSource/Lib_Helper/MultiSlider.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.h)
+
+
+## Types, fields, declarations, enumerators and macros
+- [L11–12](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L11-L12) **preproc_def** `#define new DEBUG_NEW`
+
+
+## Conditional compilation and directives
+- [L10](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L10) `#ifdef _DEBUG`
+- [L11](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L11) `#define new DEBUG_NEW`
+- [L12](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L12) `#endif`
+- [L69](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L69) `#ifndef DOXYGEN_SHOULD_SKIP_THIS`
+- [L82](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L82) `#endif`
+
+
+## Function list
+- [L21–57](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L21-L57) `CMultiSlider::CMultiSlider(int LayoutMask)` → [`CMultiSlider`](../../symbols/12.md#sym-1242e4bc45ba4ab315d8ce5abbcdcef15e7b68c2)
+- [L61–66](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L61-L66) `CMultiSlider::~CMultiSlider()` → [`~CMultiSlider`](../../symbols/04.md#sym-0450f59d6593f1b3f84c4e3bf591fe2b101dc1b4)
+- [L92–684](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L92-L684) `void CMultiSlider::OnPaint()` → [`OnPaint`](../../symbols/84.md#sym-84e3dcb1fce4926a35d97c63ac37663200378fca)
+- [L688–694](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L688-L694) `void CMultiSlider::OnSetFocus(CWnd* pOldWnd)` → [`OnSetFocus`](../../symbols/50.md#sym-50c0657df4df080a869d681b4c23b9882b9c17dd)
+- [L698–704](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L698-L704) `void CMultiSlider::OnKillFocus(CWnd* pNewWnd)` → [`OnKillFocus`](../../symbols/e4.md#sym-e4e74292e9144087930ca596417c85e7bdcca6fa)
+- [L712–769](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L712-L769) `void CMultiSlider::OnLButtonDown(UINT nFlags, CPoint point)` → [`OnLButtonDown`](../../symbols/3e.md#sym-3eebe818e6401b6b5488490a3ab7ec5d1caaf94e)
+- [L786–893](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L786-L893) `void CMultiSlider::OnLButtonUp(UINT nFlags, CPoint point)` → [`OnLButtonUp`](../../symbols/fd.md#sym-fdad8c702551068c02ee879bb2de18eb3dd1f267)
+- [L898–925](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L898-L925) `CMarker* CMultiSlider::MarkerHitTest(CPoint pt)` → [`MarkerHitTest`](../../symbols/ad.md#sym-ad0a1a1ba5cbc7fabdecd878fa617a140b785dd9)
+- [L933–1053](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L933-L1053) `void CMultiSlider::OnMouseMove(UINT nFlags, CPoint point)` → [`OnMouseMove`](../../symbols/8e.md#sym-8e355ca5ee4cc8298f634fa33c4d68201af06211)
+- [L1057–1068](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L1057-L1068) `void CMultiSlider::BuildTooltipText(CMarker* pMI, CString &text)` → [`BuildTooltipText`](../../symbols/b1.md#sym-b1e79c0487d168730463edced71abae567b5063b)
+- [L1072–1114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L1072-L1114) `void CMultiSlider::SetInfoWindow(CPoint &point)` → [`SetInfoWindow`](../../symbols/5e.md#sym-5eaf11e89d57d120852d36681163087c26ef8197)
+- [L1119–1162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L1119-L1162) `void CMultiSlider::OnTimer(UINT nIDEvent)` → [`OnTimer`](../../symbols/3d.md#sym-3d5441d0bbff0f8d768de0b1760ce311173b318d)
+- [L1166–1271](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L1166-L1271) `void CMultiSlider::Initialize()` → [`Initialize`](../../symbols/a4.md#sym-a459dff3012da591453989e5860a6fd825f63ce3)
+- [L1294–1326](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L1294-L1326) `bool CMultiSlider::SetRanges(float min, float max, int MarkersNum, float *NewPos)` → [`SetRanges`](../../symbols/f7.md#sym-f725a782d2a8e2faa7e17abf696be8a847130284)
+- [L1330–1336](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L1330-L1336) `bool CMultiSlider::GetRanges(float &min, float &max)` → [`GetRanges`](../../symbols/2c.md#sym-2c159dc098c65e168b888518f272c54c9da42014)
+- [L1340–1343](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L1340-L1343) `float CMultiSlider::GetMinRange()` → [`GetMinRange`](../../symbols/13.md#sym-1387d1f72636d57fdd00d07c9c9e08cfc9387967)
+- [L1347–1350](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L1347-L1350) `float CMultiSlider::GetMaxRange()` → [`GetMaxRange`](../../symbols/9f.md#sym-9fc232136ad82424cf4bec056a2c54dab6865e63)
+- [L1354–1382](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L1354-L1382) `bool CMultiSlider::RemoveLevelMarker(CMarker *pRemoved)` → [`RemoveLevelMarker`](../../symbols/f2.md#sym-f20bcacc2e2108fe8a43b4c9aa918e2d9cea54a1)
+- [L1386–1413](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L1386-L1413) `int CMultiSlider::InsertMarker(CMarker *pNewMarker)` → [`InsertMarker`](../../symbols/6f.md#sym-6fccfdd8926f7f8807ae7ce42e480940f49c968d)
+- [L1417–1421](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L1417-L1421) `void CMultiSlider::CleanUp()` → [`CleanUp`](../../symbols/c9.md#sym-c9388b9aa41a9bd92c263b896929b8c40494f059)
+- [L1425–1436](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L1425-L1436) `void CMultiSlider::ResetMarkers()` → [`ResetMarkers`](../../symbols/4d.md#sym-4d89d3931f9ae8a61d29375f7457252de246ac31)
+- [L1441–1530](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L1441-L1530) `void CMultiSlider::SetRectangles(CMarker *pMarker)` → [`SetRectangles`](../../symbols/f5.md#sym-f51f624c4eb7d53e45343a433bff9b89357d8067)
+- [L1534–1537](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L1534-L1537) `int CMultiSlider::GetMarkersNum()` → [`GetMarkersNum`](../../symbols/0a.md#sym-0a0cc02e3ecb123635203502d819ec8bf81e2fb7)
+- [L1541–1555](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L1541-L1555) `int CMultiSlider::GetMarkers(float *value)` → [`GetMarkers`](../../symbols/28.md#sym-28e95a625ab3fea5ef83e07d1a79fa1b7acba08e)
+- [L1559–1567](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L1559-L1567) `CRect CMultiSlider::GetMarkerRect(CMarker *pMI)` → [`GetMarkerRect`](../../symbols/04.md#sym-0470882c7f9961c9ad9ab168e227e9efbb96346e)
+- [L1684–1720](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L1684-L1720) `void CMultiSlider::GetMinMax(CPoint point)` → [`GetMinMax`](../../symbols/60.md#sym-607b581f5b0be6fea0f020171936f8ba3ab9f862)
+- [L1724–1751](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L1724-L1751) `void CMultiSlider::AvoidCrossing(CMarker *pMarker, float *Position)` → [`AvoidCrossing`](../../symbols/19.md#sym-19d97a8168904a910d6ff7f8deb7eae06a50e694)
+- [L1767–1799](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L1767-L1799) `void CMultiSlider::Init(float Min, float Max, int TicFreq, int MarkersNum, float *InitPos, COLORREF* ColorsList, int LayoutMask)` → [`Init`](../../symbols/19.md#sym-19682bdb9185a5fa9d763d414d0443d3a0bc2456)
+- [L1803–1814](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L1803-L1814) `bool CMultiSlider::SetColors(COLORREF *ColorsList)` → [`SetColors`](../../symbols/97.md#sym-97040bb6a0be05190617252991c0f8dd456f6526)
+- [L1818–1848](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L1818-L1848) `void CMultiSlider::SetSliderValues(float *SliderMin, float *SliderWidth)` → [`SetSliderValues`](../../symbols/1a.md#sym-1a44b21009953469626053e16e847badec0ff4cf)
+- [L1855–1865](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L1855-L1865) `CMarker *CMultiSlider::GetNextMarker(POSITION &Pos)` → [`GetNextMarker`](../../symbols/15.md#sym-151264ca8719b95c22cae879bd59ca21255726f6)
+- [L1872–1882](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L1872-L1882) `CMarker *CMultiSlider::GetPrevMarker(POSITION &Pos)` → [`GetPrevMarker`](../../symbols/20.md#sym-20db35300b52ba0d7863c30740d216f0f97fc3d7)
+
+
+### CMultiSlider::CMultiSlider — [L21–57](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L21-L57)
+
+`CMultiSlider::CMultiSlider(int LayoutMask)`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L23](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L23) **assignment_expression** `m_hCursorDelete = ::LoadCursor (AfxGetInstanceHandle(), IDC_CROSS)`
+- [L23](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L23) **call_expression** `::LoadCursor (AfxGetInstanceHandle(), IDC_CROSS)`
+- [L23](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L23) **call_expression** `AfxGetInstanceHandle()`
+- [L24](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L24) **assignment_expression** `m_hCursorArrow = ::LoadCursor (NULL, IDC_ARROW)`
+- [L24](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L24) **call_expression** `::LoadCursor (NULL, IDC_ARROW)`
+- [L27](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L27) **call_expression** `memset(&lf, 0, sizeof(LOGFONT))`
+- [L27](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L27) **sizeof_expression** `sizeof(LOGFONT)`
+- [L28](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L28) **call_expression** `StringCchCopy(lf.lfFaceName,32,"<string>")`
+- [L29](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L29) **assignment_expression** `lf.lfHeight = 12`
+- [L30](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L30) **call_expression** `m_labelFont.CreateFontIndirect(&lf)`
+- [L31](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L31) **assignment_expression** `fFocus = false`
+- [L32](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L32) **assignment_expression** `m_nLabelWidth = 0`
+- [L34](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L34) **assignment_expression** `m_MarkersNum = 1`
+- [L35](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L35) **call_expression** `RGB(255, 255, 255)`
+- [L35](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L35) **call_expression** `m_Colors.InsertAt(0, (UINT)RGB(255, 255, 255))`
+- [L35](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L35) **cast_expression** `(UINT)RGB(255, 255, 255)`
+- [L37](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L37) **call_expression** `m_TTRect.SetRectEmpty()`
+- [L39](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L39) **assignment_expression** `fInit = false`
+- [L41](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L41) **assignment_expression** `m_LayoutMask = LayoutMask`
+- [L42](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L42) **assignment_expression** `m_RangeDir = 1`
+- [L43](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L43) **assignment_expression** `iToolTipEventDelay = 1000`
+- [L44](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L44) **assignment_expression** `uiToolTipEventId = 2`
+- [L46](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L46) **assignment_expression** `m_bDragBoth = false`
+- [L47](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L47) **assignment_expression** `m_pdraggedMarker = NULL`
+- [L48](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L48) **assignment_expression** `m_DraggedMarkerIsBlocked = 0`
+- [L49](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L49) **assignment_expression** `m_pnewMarker = NULL`
+- [L50](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L50) **assignment_expression** `m_pSelectedMarker = NULL`
+- [L51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L51) **assignment_expression** `m_pTTMarker = NULL`
+- [L52](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L52) **assignment_expression** `m_DragStartingPos = 0.0`
+- [L54](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L54) **call_expression** `m_wndInfo.Create (this, TRUE /* Shadow */)`
+- [L55](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L55) **call_expression** `m_wndInfo.SetOwner (this)`
+- [L56](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L56) **call_expression** `m_wndInfo.Hide ()`
+
+
+### CMultiSlider::~CMultiSlider — [L61–66](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L61-L66)
+
+`CMultiSlider::~CMultiSlider()`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L63](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L63) **call_expression** `m_wndInfo.DestroyWindow()`
+- [L64](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L64) **call_expression** `CleanUp ()`
+- [L65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L65) **call_expression** `DestroyCursor (m_hCursorDelete)`
+
+
+### CMultiSlider::OnPaint — [L92–684](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L92-L684)
+
+`void CMultiSlider::OnPaint()`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L94](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L94) **init_declarator** `dc(this)`
+- [L95](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L95) **if_statement** `if(!fInit)`
+- [L95](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L95) **unary_expression** `!fInit`
+- [L96](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L96) **call_expression** `Initialize()`
+- [L102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L102) **init_declarator** `m_bMemDC = FALSE`
+- [L103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L103) **init_declarator** `* pDC = &dc`
+- [L106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L106) **init_declarator** `* pOldBmp = NULL`
+- [L109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L109) **call_expression** `GetSysColor(COLOR_3DDKSHADOW)`
+- [L109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L109) **init_declarator** `penDark(PS_SOLID, 1, GetSysColor(COLOR_3DDKSHADOW))`
+- [L118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L118) **call_expression** `clientRect.Width()`
+- [L118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L118) **call_expression** `dcMem.CreateCompatibleDC(&dc)`
+- [L118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L118) **if_statement** `if(dcMem.CreateCompatibleDC(&dc) && bmp.CreateCompatibleBitmap(&dc, clientRect.Width(), clientRect.Height()))`
+- [L118–119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L118-L119) **binary_expression** `dcMem.CreateCompatibleDC(&dc) && bmp.CreateCompatibleBitmap(&dc, clientRect.Width(), clientRect.Height())`
+- [L118–119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L118-L119) **call_expression** `bmp.CreateCompatibleBitmap(&dc, clientRect.Width(), clientRect.Height())`
+- [L119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L119) **call_expression** `clientRect.Height()`
+- [L121](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L121) **assignment_expression** `m_bMemDC = TRUE`
+- [L122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L122) **assignment_expression** `pOldBmp = dcMem.SelectObject(&bmp)`
+- [L122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L122) **call_expression** `dcMem.SelectObject(&bmp)`
+- [L123](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L123) **assignment_expression** `pDC = &dcMem`
+- [L126](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L126) **assignment_expression** `pOldPen = (CPen*)pDC->SelectStockObject(NULL_PEN)`
+- [L126](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L126) **call_expression** `pDC->SelectStockObject(NULL_PEN)`
+- [L126](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L126) **cast_expression** `(CPen*)pDC->SelectStockObject(NULL_PEN)`
+- [L129](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L129) **call_expression** `GetSysColor(COLOR_BTNFACE)`
+- [L129](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L129) **call_expression** `pDC->FillSolidRect(&clientRect, GetSysColor(COLOR_BTNFACE))`
+- [L130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L130) **call_expression** `GetSysColor(COLOR_WINDOW)`
+- [L130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L130) **call_expression** `pDC->FillSolidRect(&channelRect, GetSysColor(COLOR_WINDOW))`
+- [L131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L131) **binary_expression** `BDR_SUNKENOUTER\|BDR_SUNKENINNER`
+- [L131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L131) **call_expression** `pDC->DrawEdge(&channelRect, BDR_SUNKENOUTER\|BDR_SUNKENINNER, BF_RECT)`
+- [L133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L133) **binary_expression** `fFocus && (m_LayoutMask & MLTSLD_FOCUS_RECT)`
+- [L133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L133) **binary_expression** `m_LayoutMask & MLTSLD_FOCUS_RECT`
+- [L133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L133) **if_statement** `if(fFocus && (m_LayoutMask & MLTSLD_FOCUS_RECT))`
+- [L135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L135) **call_expression** `pDC->DrawFocusRect(&clientRect)`
+- [L140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L140) **call_expression** `pDC->SetBkMode(TRANSPARENT)`
+- [L141](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L141) **call_expression** `GetSysColor(COLOR_BTNTEXT)`
+- [L141](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L141) **call_expression** `pDC->SetTextColor(GetSysColor(COLOR_BTNTEXT))`
+- [L142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L142) **call_expression** `pDC->SelectObject(&m_labelFont)`
+- [L142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L142) **cast_expression** `(CFont*)pDC->SelectObject(&m_labelFont)`
+- [L142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L142) **init_declarator** `* pOldFont = (CFont*)pDC->SelectObject(&m_labelFont)`
+- [L143](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L143) **call_expression** `pDC->GetTextMetrics (&tm)`
+- [L145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L145) **call_expression** `SetSliderValues(&SliderMin, &SliderWidth)`
+- [L147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L147) **binary_expression** `m_nLabelWidth == 0`
+- [L147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L147) **if_statement** `if(m_nLabelWidth == 0)//Calculate maximum label width`
+- [L149](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L149) **assignment_expression** `i+=1.0f`
+- [L149](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L149) **assignment_expression** `i=GetMinRange()`
+- [L149](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L149) **binary_expression** `i<=GetMaxRange()`
+- [L149](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L149) **call_expression** `GetMaxRange()`
+- [L149](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L149) **call_expression** `GetMinRange()`
+- [L149](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L149) **for_statement** `for(i=GetMinRange();i<=GetMaxRange();i+=1.0f)`
+- [L151](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L151) **binary_expression** `m_LayoutMask & MLTSLD_INTEGERS`
+- [L151](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L151) **if_statement** `if(m_LayoutMask & MLTSLD_INTEGERS)`
+- [L152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L152) **call_expression** `text.Format("<string>",i)`
+- [L154](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L154) **call_expression** `text.Format("<string>",i)`
+- [L156](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L156) **assignment_expression** `width = dc.GetTextExtent(text).cx`
+- [L156](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L156) **call_expression** `dc.GetTextExtent(text)`
+- [L157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L157) **binary_expression** `width > m_nLabelWidth`
+- [L157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L157) **if_statement** `if(width > m_nLabelWidth)`
+- [L159](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L159) **assignment_expression** `m_nLabelWidth = width`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L165) **call_expression** `pDC->SelectObject(&penDark)`
+- [L168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L168) **binary_expression** `m_LayoutMask & MLTSLD_DISPLAY_COLORS`
+- [L168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L168) **if_statement** `if(m_LayoutMask & MLTSLD_DISPLAY_COLORS) // Color Interval`
+- [L170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L170) **assignment_expression** `index = 0`
+- [L171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L171) **assignment_expression** `intervalRect = channelRect`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L172) **call_expression** `intervalRect.DeflateRect(2,2)`
+- [L174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L174) **call_expression** `GetNumTics()`
+- [L174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L174) **init_declarator** `TicCount = GetNumTics()`
+- [L175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L175) **binary_expression** `SliderWidth/(TicCount-1)`
+- [L175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L175) **binary_expression** `TicCount-1`
+- [L175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L175) **init_declarator** `SliderStep = SliderWidth/(TicCount-1)`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L176) **binary_expression** `(m_RangeMax-m_RangeMin)/(TicCount-1)`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L176) **binary_expression** `TicCount-1`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L176) **binary_expression** `m_RangeMax-m_RangeMin`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L176) **init_declarator** `RangeStep = (m_RangeMax-m_RangeMin)/(TicCount-1)`
+- [L178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L178) **if_statement** `if (m_bStyleBoth)`
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L180) **binary_expression** `m_StyleIdx & SLIDER_VERT`
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L180) **if_statement** `if (m_StyleIdx & SLIDER_VERT)`
+- [L182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L182) **assignment_expression** `Help1 = channelRect.right + (int)RoundTo((float)channelRect.Width()/2.0f, 0)`
+- [L182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L182) **binary_expression** `(float)channelRect.Width()/2.0f`
+- [L182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L182) **binary_expression** `channelRect.right + (int)RoundTo((float)channelRect.Width()/2.0f, 0)`
+- [L182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L182) **call_expression** `RoundTo((float)channelRect.Width()/2.0f, 0)`
+- [L182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L182) **call_expression** `channelRect.Width()`
+- [L182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L182) **cast_expression** `(float)channelRect.Width()`
+- [L182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L182) **cast_expression** `(int)RoundTo((float)channelRect.Width()/2.0f, 0)`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L183) **assignment_expression** `Help2 = channelRect.left - (int)RoundTo((float)channelRect.Width()/2.0f, 0)`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L183) **binary_expression** `(float)channelRect.Width()/2.0f`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L183) **binary_expression** `channelRect.left - (int)RoundTo((float)channelRect.Width()/2.0f, 0)`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L183) **call_expression** `RoundTo((float)channelRect.Width()/2.0f, 0)`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L183) **call_expression** `channelRect.Width()`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L183) **cast_expression** `(float)channelRect.Width()`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L183) **cast_expression** `(int)RoundTo((float)channelRect.Width()/2.0f, 0)`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L187) **assignment_expression** `i=0`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L187) **binary_expression** `i<TicCount`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L187) **for_statement** `for (i=0; i<TicCount; ++i)`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L187) **update_expression** `++i`
+- [L190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L190) **assignment_expression** `x = SliderMin + i*SliderStep`
+- [L190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L190) **binary_expression** `SliderMin + i*SliderStep`
+- [L190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L190) **binary_expression** `i*SliderStep`
+- [L192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L192) **assignment_expression** `x = RoundTo(x, 0)`
+- [L192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L192) **call_expression** `RoundTo(x, 0)`
+- [L193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L193) **call_expression** `pDC->MoveTo(channelRect.right, (int) x)`
+- [L193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L193) **cast_expression** `(int) x`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L194) **call_expression** `pDC->LineTo(Help1, (int) x)`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L194) **cast_expression** `(int) x`
+- [L196](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L196) **call_expression** `pDC->MoveTo(channelRect.left, (int) x)`
+- [L196](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L196) **cast_expression** `(int) x`
+- [L197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L197) **call_expression** `pDC->LineTo(Help2, (int) x)`
+- [L197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L197) **cast_expression** `(int) x`
+- [L199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L199) **binary_expression** `!i \|\| i == TicCount-1`
+- [L199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L199) **binary_expression** `(!i \|\| i == TicCount-1) && (m_LayoutMask & MLTSLD_DISPLAY_VALUES)`
+- [L199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L199) **binary_expression** `TicCount-1`
+- [L199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L199) **binary_expression** `i == TicCount-1`
+- [L199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L199) **binary_expression** `m_LayoutMask & MLTSLD_DISPLAY_VALUES`
+- [L199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L199) **if_statement** `if((!i \|\| i == TicCount-1) && (m_LayoutMask & MLTSLD_DISPLAY_VALUES))`
+- [L199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L199) **unary_expression** `!i`
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L201) **binary_expression** `m_LayoutMask & MLTSLD_INTEGERS`
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L201) **if_statement** `if(m_LayoutMask & MLTSLD_INTEGERS)`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L202) **binary_expression** `i*RangeStep`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L202) **binary_expression** `i*RangeStep + m_RangeMin`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L202) **call_expression** `str.Format("<string>",i*RangeStep + m_RangeMin)`
+- [L204](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L204) **binary_expression** `i*RangeStep`
+- [L204](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L204) **binary_expression** `i*RangeStep + m_RangeMin`
+- [L204](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L204) **call_expression** `str.Format("<string>",i*RangeStep + m_RangeMin)`
+- [L206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L206) **binary_expression** `TA_LEFT\|TA_BASELINE`
+- [L206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L206) **call_expression** `pDC->SetTextAlign(TA_LEFT\|TA_BASELINE)`
+- [L207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L207) **binary_expression** `Help1 + 1`
+- [L207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L207) **call_expression** `pDC->TextOut(Help1 + 1, (int) x, str)`
+- [L207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L207) **cast_expression** `(int) x`
+- [L209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L209) **binary_expression** `TA_RIGHT\|TA_BASELINE`
+- [L209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L209) **call_expression** `pDC->SetTextAlign(TA_RIGHT\|TA_BASELINE)`
+- [L210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L210) **call_expression** `pDC->TextOut(Help2, (int) x, str)`
+- [L210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L210) **cast_expression** `(int) x`
+- [L215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L215) **binary_expression** `m_LayoutMask & MLTSLD_DISPLAY_VALUES`
+- [L215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L215) **if_statement** `if (m_LayoutMask & MLTSLD_DISPLAY_VALUES)`
+- [L217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L217) **assignment_expression** `pos=m_Markers.GetHeadPosition()`
+- [L217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L217) **binary_expression** `pos != NULL`
+- [L217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L217) **call_expression** `m_Markers.GetHeadPosition()`
+- [L217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L217) **for_statement** `for(pos=m_Markers.GetHeadPosition();pos != NULL;)`
+- [L219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L219) **call_expression** `m_Markers.GetNext(pos)`
+- [L219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L219) **cast_expression** `(CMarker*)m_Markers.GetNext(pos)`
+- [L219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L219) **init_declarator** `* pMarker = (CMarker*)m_Markers.GetNext(pos)`
+- [L220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L220) **binary_expression** `pMarker != NULL`
+- [L220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L220) **call_expression** `ASSERT(pMarker != NULL)`
+- [L221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L221) **binary_expression** `pMarker != m_pdraggedMarker`
+- [L221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L221) **binary_expression** `pMarker != m_pdraggedMarker \|\| m_bDragBoth`
+- [L221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L221) **if_statement** `if(pMarker != m_pdraggedMarker \|\| m_bDragBoth)`
+- [L223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L223) **assignment_expression** `rect = pMarker->m_mainRect`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L224) **assignment_expression** `x = (((pMarker->m_Pos - (float)m_RangeMin) / (float)m_RangeWidth) * (float)SliderWidth) + SliderMin`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L224) **binary_expression** `(((pMarker->m_Pos - (float)m_RangeMin) / (float)m_RangeWidth) * (float)SliderWidth) + SliderMin`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L224) **binary_expression** `((pMarker->m_Pos - (float)m_RangeMin) / (float)m_RangeWidth) * (float)SliderWidth`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L224) **binary_expression** `(pMarker->m_Pos - (float)m_RangeMin) / (float)m_RangeWidth`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L224) **binary_expression** `pMarker->m_Pos - (float)m_RangeMin`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L224) **cast_expression** `(float)SliderWidth`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L224) **cast_expression** `(float)m_RangeMin`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L224) **cast_expression** `(float)m_RangeWidth`
+- [L225](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L225) **assignment_expression** `x = RoundTo(x, 0)`
+- [L225](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L225) **call_expression** `RoundTo(x, 0)`
+- [L226](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L226) **call_expression** `pDC->MoveTo(channelRect.right, (int) x)`
+- [L226](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L226) **cast_expression** `(int) x`
+- [L227](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L227) **call_expression** `pDC->LineTo(Help1, (int) x)`
+- [L227](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L227) **cast_expression** `(int) x`
+- [L229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L229) **call_expression** `pDC->MoveTo(channelRect.left, (int) x)`
+- [L229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L229) **cast_expression** `(int) x`
+- [L230](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L230) **call_expression** `pDC->LineTo(Help2, (int) x)`
+- [L230](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L230) **cast_expression** `(int) x`
+- [L232](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L232) **binary_expression** `m_LayoutMask & MLTSLD_INTEGERS`
+- [L232](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L232) **if_statement** `if(m_LayoutMask & MLTSLD_INTEGERS)`
+- [L233](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L233) **call_expression** `str.Format("<string>",pMarker->m_Pos)`
+- [L235](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L235) **call_expression** `str.Format("<string>",pMarker->m_Pos)`
+- [L237](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L237) **binary_expression** `TA_LEFT\|TA_BASELINE`
+- [L237](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L237) **call_expression** `pDC->SetTextAlign(TA_LEFT\|TA_BASELINE)`
+- [L238](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L238) **binary_expression** `Help1 + 1`
+- [L238](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L238) **call_expression** `pDC->TextOut(Help1 + 1, (int) x, str)`
+- [L238](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L238) **cast_expression** `(int) x`
+- [L240](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L240) **binary_expression** `TA_RIGHT\|TA_BASELINE`
+- [L240](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L240) **call_expression** `pDC->SetTextAlign(TA_RIGHT\|TA_BASELINE)`
+- [L241](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L241) **call_expression** `pDC->TextOut(Help2, (int) x, str)`
+- [L241](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L241) **cast_expression** `(int) x`
+- [L248](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L248) **binary_expression** `m_LayoutMask & MLTSLD_DISPLAY_COLORS`
+- [L248](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L248) **if_statement** `if (m_LayoutMask & MLTSLD_DISPLAY_COLORS)`
+- [L250](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L250) **assignment_expression** `x = SliderMin`
+- [L251](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L251) **assignment_expression** `intervalRect.top = (int)RoundTo(x, 0) + ((m_LayoutMask & MLTSLD_INVERT_RANGES) ? 2 : -1)`
+- [L251](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L251) **binary_expression** `(int)RoundTo(x, 0) + ((m_LayoutMask & MLTSLD_INVERT_RANGES) ? 2 : -1)`
+- [L251](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L251) **binary_expression** `m_LayoutMask & MLTSLD_INVERT_RANGES`
+- [L251](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L251) **call_expression** `RoundTo(x, 0)`
+- [L251](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L251) **cast_expression** `(int)RoundTo(x, 0)`
+- [L251](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L251) **conditional_expression** `(m_LayoutMask & MLTSLD_INVERT_RANGES) ? 2 : -1`
+- [L252](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L252) **assignment_expression** `pos=m_Markers.GetHeadPosition()`
+- [L252](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L252) **binary_expression** `pos != NULL`
+- [L252](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L252) **call_expression** `m_Markers.GetHeadPosition()`
+- [L252](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L252) **for_statement** `for(pos=m_Markers.GetHeadPosition(); pos != NULL;)`
+- [L254](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L254) **call_expression** `m_Markers.GetNext(pos)`
+- [L254](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L254) **cast_expression** `(CMarker*)m_Markers.GetNext(pos)`
+- [L254](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L254) **init_declarator** `* pMarker = (CMarker*)m_Markers.GetNext(pos)`
+- [L255](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L255) **binary_expression** `pMarker != NULL`
+- [L255](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L255) **call_expression** `ASSERT(pMarker != NULL)`
+- [L256](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L256) **assignment_expression** `intervalRect.bottom = pMarker->m_mainRect.bottom - (int) RoundTo((float) pMarker->m_mainRect.Height()/2.0f, 0)`
+- [L256](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L256) **binary_expression** `(float) pMarker->m_mainRect.Height()/2.0f`
+- [L256](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L256) **binary_expression** `pMarker->m_mainRect.bottom - (int) RoundTo((float) pMarker->m_mainRect.Height()/2.0f, 0)`
+- [L256](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L256) **call_expression** `RoundTo((float) pMarker->m_mainRect.Height()/2.0f, 0)`
+- [L256](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L256) **call_expression** `pMarker->m_mainRect.Height()`
+- [L256](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L256) **cast_expression** `(float) pMarker->m_mainRect.Height()`
+- [L256](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L256) **cast_expression** `(int) RoundTo((float) pMarker->m_mainRect.Height()/2.0f, 0)`
+- [L257](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L257) **call_expression** `m_Colors.GetAt(index)`
+- [L257](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L257) **call_expression** `pDC->FillSolidRect(intervalRect, m_Colors.GetAt(index))`
+- [L258](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L258) **assignment_expression** `intervalRect.top = intervalRect.bottom`
+- [L259](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L259) **update_expression** `index++`
+- [L262](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L262) **assignment_expression** `intervalRect.bottom = (long) (SliderMin + SliderWidth) + (m_LayoutMask & MLTSLD_INVERT_RANGES ? -2 : +2)`
+- [L262](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L262) **binary_expression** `(long) (SliderMin + SliderWidth) + (m_LayoutMask & MLTSLD_INVERT_RANGES ? -2 : +2)`
+- [L262](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L262) **binary_expression** `SliderMin + SliderWidth`
+- [L262](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L262) **binary_expression** `m_LayoutMask & MLTSLD_INVERT_RANGES`
+- [L262](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L262) **cast_expression** `(long) (SliderMin + SliderWidth)`
+- [L262](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L262) **conditional_expression** `m_LayoutMask & MLTSLD_INVERT_RANGES ? -2 : +2`
+- [L263](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L263) **call_expression** `m_Colors.GetAt(index)`
+- [L263](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L263) **call_expression** `pDC->FillSolidRect(intervalRect, m_Colors.GetAt(index))`
+- [L268](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L268) **assignment_expression** `Help1 = channelRect.bottom + (int)RoundTo((float)channelRect.Height()/2.0f, 0)`
+- [L268](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L268) **binary_expression** `(float)channelRect.Height()/2.0f`
+- [L268](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L268) **binary_expression** `channelRect.bottom + (int)RoundTo((float)channelRect.Height()/2.0f, 0)`
+- [L268](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L268) **call_expression** `RoundTo((float)channelRect.Height()/2.0f, 0)`
+- [L268](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L268) **call_expression** `channelRect.Height()`
+- [L268](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L268) **cast_expression** `(float)channelRect.Height()`
+- [L268](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L268) **cast_expression** `(int)RoundTo((float)channelRect.Height()/2.0f, 0)`
+- [L269](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L269) **assignment_expression** `Help2 = channelRect.top - (int)RoundTo((float)channelRect.Height()/2.0f, 0)`
+- [L269](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L269) **binary_expression** `(float)channelRect.Height()/2.0f`
+- [L269](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L269) **binary_expression** `channelRect.top - (int)RoundTo((float)channelRect.Height()/2.0f, 0)`
+- [L269](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L269) **call_expression** `RoundTo((float)channelRect.Height()/2.0f, 0)`
+- [L269](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L269) **call_expression** `channelRect.Height()`
+- [L269](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L269) **cast_expression** `(float)channelRect.Height()`
+- [L269](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L269) **cast_expression** `(int)RoundTo((float)channelRect.Height()/2.0f, 0)`
+- [L272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L272) **assignment_expression** `i=0`
+- [L272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L272) **binary_expression** `i<TicCount`
+- [L272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L272) **for_statement** `for (i=0; i<TicCount; ++i)`
+- [L272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L272) **update_expression** `++i`
+- [L275](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L275) **assignment_expression** `x = SliderMin + i*SliderStep`
+- [L275](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L275) **binary_expression** `SliderMin + i*SliderStep`
+- [L275](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L275) **binary_expression** `i*SliderStep`
+- [L276](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L276) **assignment_expression** `x = RoundTo(x, 0)`
+- [L276](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L276) **call_expression** `RoundTo(x, 0)`
+- [L277](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L277) **call_expression** `pDC->MoveTo((int)x, channelRect.bottom)`
+- [L277](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L277) **cast_expression** `(int)x`
+- [L278](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L278) **call_expression** `pDC->LineTo((int)x, Help1)`
+- [L278](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L278) **cast_expression** `(int)x`
+- [L280](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L280) **call_expression** `pDC->MoveTo((int)x, channelRect.top)`
+- [L280](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L280) **cast_expression** `(int)x`
+- [L281](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L281) **call_expression** `pDC->LineTo((int)x, Help2)`
+- [L281](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L281) **cast_expression** `(int)x`
+- [L283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L283) **binary_expression** `!i \|\| i == TicCount-1`
+- [L283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L283) **binary_expression** `(!i \|\| i == TicCount-1) && (m_LayoutMask & MLTSLD_DISPLAY_VALUES)`
+- [L283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L283) **binary_expression** `TicCount-1`
+- [L283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L283) **binary_expression** `i == TicCount-1`
+- [L283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L283) **binary_expression** `m_LayoutMask & MLTSLD_DISPLAY_VALUES`
+- [L283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L283) **if_statement** `if((!i \|\| i == TicCount-1) && (m_LayoutMask & MLTSLD_DISPLAY_VALUES))`
+- [L283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L283) **unary_expression** `!i`
+- [L285](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L285) **binary_expression** `m_LayoutMask & MLTSLD_INTEGERS`
+- [L285](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L285) **if_statement** `if(m_LayoutMask & MLTSLD_INTEGERS)`
+- [L286](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L286) **binary_expression** `i*RangeStep`
+- [L286](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L286) **binary_expression** `i*RangeStep + m_RangeMin`
+- [L286](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L286) **call_expression** `str.Format("<string>",i*RangeStep + m_RangeMin)`
+- [L288](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L288) **binary_expression** `i*RangeStep`
+- [L288](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L288) **binary_expression** `i*RangeStep + m_RangeMin`
+- [L288](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L288) **call_expression** `str.Format("<string>",i*RangeStep + m_RangeMin)`
+- [L290](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L290) **binary_expression** `TA_CENTER\|TA_BOTTOM`
+- [L290](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L290) **call_expression** `pDC->SetTextAlign(TA_CENTER\|TA_BOTTOM)`
+- [L291](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L291) **call_expression** `pDC->TextOut((int)x, clientRect.bottom, str)`
+- [L291](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L291) **cast_expression** `(int)x`
+- [L292](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L292) **binary_expression** `TA_CENTER\|TA_BASELINE`
+- [L292](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L292) **call_expression** `pDC->SetTextAlign(TA_CENTER\|TA_BASELINE)`
+- [L293](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L293) **call_expression** `pDC->TextOut((int)x, Help2, str)`
+- [L293](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L293) **cast_expression** `(int)x`
+- [L298](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L298) **binary_expression** `m_LayoutMask & MLTSLD_DISPLAY_VALUES`
+- [L298](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L298) **if_statement** `if (m_LayoutMask & MLTSLD_DISPLAY_VALUES)`
+- [L300](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L300) **assignment_expression** `pos=m_Markers.GetHeadPosition()`
+- [L300](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L300) **binary_expression** `pos != NULL`
+- [L300](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L300) **call_expression** `m_Markers.GetHeadPosition()`
+- [L300](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L300) **for_statement** `for(pos=m_Markers.GetHeadPosition();pos != NULL;)`
+- [L302](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L302) **call_expression** `m_Markers.GetNext(pos)`
+- [L302](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L302) **cast_expression** `(CMarker*)m_Markers.GetNext(pos)`
+- [L302](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L302) **init_declarator** `* pMarker = (CMarker*)m_Markers.GetNext(pos)`
+- [L303](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L303) **binary_expression** `pMarker != NULL`
+- [L303](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L303) **call_expression** `ASSERT(pMarker != NULL)`
+- [L304](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L304) **binary_expression** `pMarker != m_pdraggedMarker`
+- [L304](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L304) **binary_expression** `pMarker != m_pdraggedMarker \|\| m_bDragBoth`
+- [L304](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L304) **if_statement** `if(pMarker != m_pdraggedMarker \|\| m_bDragBoth)`
+- [L306](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L306) **assignment_expression** `rect = pMarker->m_mainRect`
+- [L307](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L307) **assignment_expression** `x = (((pMarker->m_Pos - (float)m_RangeMin) / (float)m_RangeWidth) * (float)SliderWidth) + SliderMin`
+- [L307](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L307) **binary_expression** `(((pMarker->m_Pos - (float)m_RangeMin) / (float)m_RangeWidth) * (float)SliderWidth) + SliderMin`
+- [L307](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L307) **binary_expression** `((pMarker->m_Pos - (float)m_RangeMin) / (float)m_RangeWidth) * (float)SliderWidth`
+- [L307](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L307) **binary_expression** `(pMarker->m_Pos - (float)m_RangeMin) / (float)m_RangeWidth`
+- [L307](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L307) **binary_expression** `pMarker->m_Pos - (float)m_RangeMin`
+- [L307](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L307) **cast_expression** `(float)SliderWidth`
+- [L307](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L307) **cast_expression** `(float)m_RangeMin`
+- [L307](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L307) **cast_expression** `(float)m_RangeWidth`
+- [L308](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L308) **assignment_expression** `x = RoundTo(x, 0)`
+- [L308](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L308) **call_expression** `RoundTo(x, 0)`
+- [L309](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L309) **call_expression** `pDC->MoveTo((int)x, channelRect.bottom)`
+- [L309](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L309) **cast_expression** `(int)x`
+- [L310](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L310) **call_expression** `pDC->LineTo((int)x, Help1)`
+- [L310](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L310) **cast_expression** `(int)x`
+- [L312](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L312) **call_expression** `pDC->MoveTo((int)x, channelRect.top)`
+- [L312](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L312) **cast_expression** `(int)x`
+- [L313](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L313) **call_expression** `pDC->LineTo((int)x, Help2)`
+- [L313](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L313) **cast_expression** `(int)x`
+- [L315](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L315) **binary_expression** `m_LayoutMask & MLTSLD_INTEGERS`
+- [L315](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L315) **if_statement** `if(m_LayoutMask & MLTSLD_INTEGERS)`
+- [L316](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L316) **call_expression** `str.Format("<string>",pMarker->m_Pos)`
+- [L318](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L318) **call_expression** `str.Format("<string>",pMarker->m_Pos)`
+- [L320](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L320) **binary_expression** `TA_CENTER\|TA_BOTTOM`
+- [L320](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L320) **call_expression** `pDC->SetTextAlign(TA_CENTER\|TA_BOTTOM)`
+- [L321](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L321) **call_expression** `pDC->TextOut((int)x, clientRect.bottom, str)`
+- [L321](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L321) **cast_expression** `(int)x`
+- [L322](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L322) **binary_expression** `TA_CENTER\|TA_BASELINE`
+- [L322](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L322) **call_expression** `pDC->SetTextAlign(TA_CENTER\|TA_BASELINE)`
+- [L323](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L323) **call_expression** `pDC->TextOut((int)x, Help2, str)`
+- [L323](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L323) **cast_expression** `(int)x`
+- [L329](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L329) **binary_expression** `m_LayoutMask & MLTSLD_DISPLAY_COLORS`
+- [L329](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L329) **if_statement** `if (m_LayoutMask & MLTSLD_DISPLAY_COLORS)`
+- [L331](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L331) **assignment_expression** `x = SliderMin`
+- [L332](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L332) **assignment_expression** `intervalRect.left = (int)RoundTo(x, 0)`
+- [L332](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L332) **call_expression** `RoundTo(x, 0)`
+- [L332](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L332) **cast_expression** `(int)RoundTo(x, 0)`
+- [L333](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L333) **assignment_expression** `pos=m_Markers.GetHeadPosition()`
+- [L333](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L333) **binary_expression** `pos != NULL`
+- [L333](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L333) **call_expression** `m_Markers.GetHeadPosition()`
+- [L333](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L333) **for_statement** `for(pos=m_Markers.GetHeadPosition(); pos != NULL;)`
+- [L335](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L335) **call_expression** `m_Markers.GetNext(pos)`
+- [L335](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L335) **cast_expression** `(CMarker*)m_Markers.GetNext(pos)`
+- [L335](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L335) **init_declarator** `* pMarker = (CMarker*)m_Markers.GetNext(pos)`
+- [L336](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L336) **binary_expression** `pMarker != NULL`
+- [L336](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L336) **call_expression** `ASSERT(pMarker != NULL)`
+- [L337](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L337) **assignment_expression** `intervalRect.right = pMarker->m_mainRect.right - (int) RoundTo((float) pMarker->m_mainRect.Width()/2.0f, 0)`
+- [L337](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L337) **binary_expression** `(float) pMarker->m_mainRect.Width()/2.0f`
+- [L337](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L337) **binary_expression** `pMarker->m_mainRect.right - (int) RoundTo((float) pMarker->m_mainRect.Width()/2.0f, 0)`
+- [L337](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L337) **call_expression** `RoundTo((float) pMarker->m_mainRect.Width()/2.0f, 0)`
+- [L337](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L337) **call_expression** `pMarker->m_mainRect.Width()`
+- [L337](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L337) **cast_expression** `(float) pMarker->m_mainRect.Width()`
+- [L337](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L337) **cast_expression** `(int) RoundTo((float) pMarker->m_mainRect.Width()/2.0f, 0)`
+- [L338](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L338) **call_expression** `m_Colors.GetAt(index)`
+- [L338](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L338) **call_expression** `pDC->FillSolidRect(intervalRect, m_Colors.GetAt(index))`
+- [L339](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L339) **assignment_expression** `intervalRect.left = intervalRect.right`
+- [L340](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L340) **update_expression** `index++`
+- [L343](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L343) **assignment_expression** `intervalRect.right = (long) (SliderMin + SliderWidth)`
+- [L343](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L343) **binary_expression** `SliderMin + SliderWidth`
+- [L343](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L343) **cast_expression** `(long) (SliderMin + SliderWidth)`
+- [L344](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L344) **call_expression** `m_Colors.GetAt(index)`
+- [L344](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L344) **call_expression** `pDC->FillSolidRect(intervalRect, m_Colors.GetAt(index))`
+- [L351](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L351) **switch_statement** `switch(m_StyleIdx)`
+- [L353](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L353) **case_statement** `case 0`
+- [L354](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L354) **binary_expression** `TA_CENTER\|TA_BOTTOM`
+- [L354](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L354) **call_expression** `pDC->SetTextAlign(TA_CENTER\|TA_BOTTOM)`
+- [L355](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L355) **assignment_expression** `Help1 = channelRect.bottom + (int)RoundTo((float)channelRect.Height()/2.0f, 0)`
+- [L355](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L355) **binary_expression** `(float)channelRect.Height()/2.0f`
+- [L355](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L355) **binary_expression** `channelRect.bottom + (int)RoundTo((float)channelRect.Height()/2.0f, 0)`
+- [L355](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L355) **call_expression** `RoundTo((float)channelRect.Height()/2.0f, 0)`
+- [L355](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L355) **call_expression** `channelRect.Height()`
+- [L355](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L355) **cast_expression** `(float)channelRect.Height()`
+- [L355](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L355) **cast_expression** `(int)RoundTo((float)channelRect.Height()/2.0f, 0)`
+- [L357](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L357) **assignment_expression** `i=0`
+- [L357](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L357) **binary_expression** `i<TicCount`
+- [L357](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L357) **for_statement** `for (i=0; i<TicCount; ++i)`
+- [L357](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L357) **update_expression** `++i`
+- [L361](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L361) **assignment_expression** `x = SliderMin + i*SliderStep`
+- [L361](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L361) **binary_expression** `SliderMin + i*SliderStep`
+- [L361](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L361) **binary_expression** `i*SliderStep`
+- [L362](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L362) **assignment_expression** `x = RoundTo(x, 0)`
+- [L362](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L362) **call_expression** `RoundTo(x, 0)`
+- [L363](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L363) **call_expression** `pDC->MoveTo((int)x, channelRect.bottom)`
+- [L363](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L363) **cast_expression** `(int)x`
+- [L364](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L364) **call_expression** `pDC->LineTo((int)x, Help1)`
+- [L364](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L364) **cast_expression** `(int)x`
+- [L365](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L365) **binary_expression** `!i \|\| i == TicCount-1`
+- [L365](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L365) **binary_expression** `(!i \|\| i == TicCount-1) && (m_LayoutMask & MLTSLD_DISPLAY_VALUES)`
+- [L365](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L365) **binary_expression** `TicCount-1`
+- [L365](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L365) **binary_expression** `i == TicCount-1`
+- [L365](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L365) **binary_expression** `m_LayoutMask & MLTSLD_DISPLAY_VALUES`
+- [L365](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L365) **if_statement** `if((!i \|\| i == TicCount-1) && (m_LayoutMask & MLTSLD_DISPLAY_VALUES))`
+- [L365](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L365) **unary_expression** `!i`
+- [L367](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L367) **binary_expression** `m_LayoutMask & MLTSLD_INTEGERS`
+- [L367](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L367) **if_statement** `if(m_LayoutMask & MLTSLD_INTEGERS)`
+- [L368](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L368) **binary_expression** `i*RangeStep`
+- [L368](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L368) **binary_expression** `i*RangeStep + m_RangeMin`
+- [L368](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L368) **call_expression** `str.Format("<string>",i*RangeStep + m_RangeMin)`
+- [L370](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L370) **binary_expression** `i*RangeStep`
+- [L370](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L370) **binary_expression** `i*RangeStep + m_RangeMin`
+- [L370](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L370) **call_expression** `str.Format("<string>",i*RangeStep + m_RangeMin)`
+- [L372](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L372) **call_expression** `pDC->TextOut((int)x, clientRect.bottom, str)`
+- [L372](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L372) **cast_expression** `(int)x`
+- [L377](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L377) **binary_expression** `m_LayoutMask & MLTSLD_DISPLAY_VALUES`
+- [L377](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L377) **if_statement** `if (m_LayoutMask & MLTSLD_DISPLAY_VALUES)`
+- [L379](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L379) **assignment_expression** `pos=m_Markers.GetHeadPosition()`
+- [L379](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L379) **binary_expression** `pos != NULL`
+- [L379](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L379) **call_expression** `m_Markers.GetHeadPosition()`
+- [L379](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L379) **for_statement** `for(pos=m_Markers.GetHeadPosition();pos != NULL;)`
+- [L381](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L381) **call_expression** `m_Markers.GetNext(pos)`
+- [L381](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L381) **cast_expression** `(CMarker*)m_Markers.GetNext(pos)`
+- [L381](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L381) **init_declarator** `* pMarker = (CMarker*)m_Markers.GetNext(pos)`
+- [L382](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L382) **binary_expression** `pMarker != NULL`
+- [L382](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L382) **call_expression** `ASSERT(pMarker != NULL)`
+- [L383](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L383) **binary_expression** `pMarker != m_pdraggedMarker`
+- [L383](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L383) **binary_expression** `pMarker != m_pdraggedMarker \|\| m_bDragBoth`
+- [L383](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L383) **if_statement** `if(pMarker != m_pdraggedMarker \|\| m_bDragBoth)`
+- [L385](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L385) **assignment_expression** `rect = pMarker->m_mainRect`
+- [L386](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L386) **assignment_expression** `x = (((pMarker->m_Pos - (float)m_RangeMin) / (float)m_RangeWidth) * (float)SliderWidth) + SliderMin`
+- [L386](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L386) **binary_expression** `(((pMarker->m_Pos - (float)m_RangeMin) / (float)m_RangeWidth) * (float)SliderWidth) + SliderMin`
+- [L386](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L386) **binary_expression** `((pMarker->m_Pos - (float)m_RangeMin) / (float)m_RangeWidth) * (float)SliderWidth`
+- [L386](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L386) **binary_expression** `(pMarker->m_Pos - (float)m_RangeMin) / (float)m_RangeWidth`
+- [L386](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L386) **binary_expression** `pMarker->m_Pos - (float)m_RangeMin`
+- [L386](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L386) **cast_expression** `(float)SliderWidth`
+- [L386](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L386) **cast_expression** `(float)m_RangeMin`
+- [L386](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L386) **cast_expression** `(float)m_RangeWidth`
+- [L387](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L387) **assignment_expression** `x = RoundTo(x, 0)`
+- [L387](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L387) **call_expression** `RoundTo(x, 0)`
+- [L388](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L388) **call_expression** `pDC->MoveTo((int)x, channelRect.bottom)`
+- [L388](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L388) **cast_expression** `(int)x`
+- [L389](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L389) **call_expression** `pDC->LineTo((int)x, Help1)`
+- [L389](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L389) **cast_expression** `(int)x`
+- [L391](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L391) **binary_expression** `m_LayoutMask & MLTSLD_INTEGERS`
+- [L391](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L391) **if_statement** `if(m_LayoutMask & MLTSLD_INTEGERS)`
+- [L392](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L392) **call_expression** `str.Format("<string>",pMarker->m_Pos)`
+- [L394](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L394) **call_expression** `str.Format("<string>",pMarker->m_Pos)`
+- [L396](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L396) **call_expression** `pDC->TextOut((int)x, clientRect.bottom, str)`
+- [L396](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L396) **cast_expression** `(int)x`
+- [L402](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L402) **binary_expression** `m_LayoutMask & MLTSLD_DISPLAY_COLORS`
+- [L402](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L402) **if_statement** `if (m_LayoutMask & MLTSLD_DISPLAY_COLORS)`
+- [L404](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L404) **assignment_expression** `x = SliderMin`
+- [L405](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L405) **assignment_expression** `intervalRect.left = (int)RoundTo(x, 0)`
+- [L405](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L405) **call_expression** `RoundTo(x, 0)`
+- [L405](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L405) **cast_expression** `(int)RoundTo(x, 0)`
+- [L406](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L406) **assignment_expression** `pos=m_Markers.GetHeadPosition()`
+- [L406](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L406) **binary_expression** `pos != NULL`
+- [L406](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L406) **call_expression** `m_Markers.GetHeadPosition()`
+- [L406](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L406) **for_statement** `for(pos=m_Markers.GetHeadPosition(); pos != NULL;)`
+- [L408](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L408) **call_expression** `m_Markers.GetNext(pos)`
+- [L408](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L408) **cast_expression** `(CMarker*)m_Markers.GetNext(pos)`
+- [L408](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L408) **init_declarator** `* pMarker = (CMarker*)m_Markers.GetNext(pos)`
+- [L409](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L409) **binary_expression** `pMarker != NULL`
+- [L409](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L409) **call_expression** `ASSERT(pMarker != NULL)`
+- [L410](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L410) **assignment_expression** `intervalRect.right = (int)RoundTo(pMarker->m_leftRect.left + 6.0f, 0)`
+- [L410](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L410) **binary_expression** `pMarker->m_leftRect.left + 6.0f`
+- [L410](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L410) **call_expression** `RoundTo(pMarker->m_leftRect.left + 6.0f, 0)`
+- [L410](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L410) **cast_expression** `(int)RoundTo(pMarker->m_leftRect.left + 6.0f, 0)`
+- [L411](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L411) **call_expression** `m_Colors.GetAt(index)`
+- [L411](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L411) **call_expression** `pDC->FillSolidRect(intervalRect, m_Colors.GetAt(index))`
+- [L412](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L412) **assignment_expression** `intervalRect.left = pMarker->m_leftRect.right`
+- [L413](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L413) **update_expression** `index++`
+- [L416](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L416) **assignment_expression** `intervalRect.right = (long) (SliderMin + SliderWidth)`
+- [L416](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L416) **binary_expression** `SliderMin + SliderWidth`
+- [L416](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L416) **cast_expression** `(long) (SliderMin + SliderWidth)`
+- [L417](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L417) **call_expression** `m_Colors.GetAt(index)`
+- [L417](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L417) **call_expression** `pDC->FillSolidRect(intervalRect, m_Colors.GetAt(index))`
+- [L420](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L420) **break_statement** `break;`
+- [L421](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L421) **case_statement** `case 1`
+- [L422](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L422) **assignment_expression** `Help1 = channelRect.right + (int)RoundTo((float)channelRect.right/3.0f, 0)`
+- [L422](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L422) **binary_expression** `(float)channelRect.right/3.0f`
+- [L422](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L422) **binary_expression** `channelRect.right + (int)RoundTo((float)channelRect.right/3.0f, 0)`
+- [L422](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L422) **call_expression** `RoundTo((float)channelRect.right/3.0f, 0)`
+- [L422](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L422) **cast_expression** `(float)channelRect.right`
+- [L422](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L422) **cast_expression** `(int)RoundTo((float)channelRect.right/3.0f, 0)`
+- [L423](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L423) **binary_expression** `TA_LEFT\|TA_BASELINE`
+- [L423](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L423) **call_expression** `pDC->SetTextAlign(TA_LEFT\|TA_BASELINE)`
+- [L426](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L426) **assignment_expression** `i=0`
+- [L426](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L426) **binary_expression** `i<TicCount`
+- [L426](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L426) **for_statement** `for (i=0; i<TicCount; ++i)`
+- [L426](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L426) **update_expression** `++i`
+- [L429](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L429) **assignment_expression** `x = SliderMin + i*SliderStep`
+- [L429](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L429) **binary_expression** `SliderMin + i*SliderStep`
+- [L429](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L429) **binary_expression** `i*SliderStep`
+- [L430](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L430) **assignment_expression** `x = RoundTo(x, 0)`
+- [L430](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L430) **call_expression** `RoundTo(x, 0)`
+- [L431](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L431) **call_expression** `pDC->MoveTo(channelRect.right, (int) x)`
+- [L431](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L431) **cast_expression** `(int) x`
+- [L432](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L432) **call_expression** `pDC->LineTo(Help1, (int) x)`
+- [L432](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L432) **cast_expression** `(int) x`
+- [L433](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L433) **binary_expression** `!i \|\| i == TicCount-1`
+- [L433](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L433) **binary_expression** `(!i \|\| i == TicCount-1) && (m_LayoutMask & MLTSLD_DISPLAY_VALUES)`
+- [L433](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L433) **binary_expression** `TicCount-1`
+- [L433](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L433) **binary_expression** `i == TicCount-1`
+- [L433](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L433) **binary_expression** `m_LayoutMask & MLTSLD_DISPLAY_VALUES`
+- [L433](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L433) **if_statement** `if((!i \|\| i == TicCount-1) && (m_LayoutMask & MLTSLD_DISPLAY_VALUES))`
+- [L433](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L433) **unary_expression** `!i`
+- [L435](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L435) **binary_expression** `m_LayoutMask & MLTSLD_INTEGERS`
+- [L435](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L435) **if_statement** `if(m_LayoutMask & MLTSLD_INTEGERS)`
+- [L436](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L436) **binary_expression** `i*RangeStep`
+- [L436](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L436) **binary_expression** `i*RangeStep + m_RangeMin`
+- [L436](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L436) **call_expression** `str.Format("<string>",i*RangeStep + m_RangeMin)`
+- [L438](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L438) **binary_expression** `i*RangeStep`
+- [L438](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L438) **binary_expression** `i*RangeStep + m_RangeMin`
+- [L438](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L438) **call_expression** `str.Format("<string>",i*RangeStep + m_RangeMin)`
+- [L440](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L440) **binary_expression** `Help1 + 1`
+- [L440](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L440) **call_expression** `pDC->TextOut(Help1 + 1, (int) x, str)`
+- [L440](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L440) **cast_expression** `(int) x`
+- [L445](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L445) **binary_expression** `m_LayoutMask & MLTSLD_DISPLAY_VALUES`
+- [L445](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L445) **if_statement** `if (m_LayoutMask & MLTSLD_DISPLAY_VALUES)`
+- [L447](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L447) **assignment_expression** `pos=m_Markers.GetHeadPosition()`
+- [L447](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L447) **binary_expression** `pos != NULL`
+- [L447](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L447) **call_expression** `m_Markers.GetHeadPosition()`
+- [L447](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L447) **for_statement** `for(pos=m_Markers.GetHeadPosition();pos != NULL;)`
+- [L449](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L449) **call_expression** `m_Markers.GetNext(pos)`
+- [L449](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L449) **cast_expression** `(CMarker*)m_Markers.GetNext(pos)`
+- [L449](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L449) **init_declarator** `* pMarker = (CMarker*)m_Markers.GetNext(pos)`
+- [L450](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L450) **binary_expression** `pMarker != NULL`
+- [L450](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L450) **call_expression** `ASSERT(pMarker != NULL)`
+- [L451](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L451) **binary_expression** `pMarker != m_pdraggedMarker`
+- [L451](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L451) **binary_expression** `pMarker != m_pdraggedMarker \|\| m_bDragBoth`
+- [L451](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L451) **if_statement** `if(pMarker != m_pdraggedMarker \|\| m_bDragBoth)`
+- [L453](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L453) **assignment_expression** `rect = pMarker->m_mainRect`
+- [L454](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L454) **assignment_expression** `x = (((pMarker->m_Pos - (float)m_RangeMin) / (float)m_RangeWidth) * (float)SliderWidth) + SliderMin`
+- [L454](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L454) **binary_expression** `(((pMarker->m_Pos - (float)m_RangeMin) / (float)m_RangeWidth) * (float)SliderWidth) + SliderMin`
+- [L454](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L454) **binary_expression** `((pMarker->m_Pos - (float)m_RangeMin) / (float)m_RangeWidth) * (float)SliderWidth`
+- [L454](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L454) **binary_expression** `(pMarker->m_Pos - (float)m_RangeMin) / (float)m_RangeWidth`
+- [L454](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L454) **binary_expression** `pMarker->m_Pos - (float)m_RangeMin`
+- [L454](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L454) **cast_expression** `(float)SliderWidth`
+- [L454](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L454) **cast_expression** `(float)m_RangeMin`
+- [L454](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L454) **cast_expression** `(float)m_RangeWidth`
+- [L455](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L455) **assignment_expression** `x = RoundTo(x, 0)`
+- [L455](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L455) **call_expression** `RoundTo(x, 0)`
+- [L456](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L456) **call_expression** `pDC->MoveTo(channelRect.right, (int) x)`
+- [L456](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L456) **cast_expression** `(int) x`
+- [L457](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L457) **call_expression** `pDC->LineTo(Help1, (int) x)`
+- [L457](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L457) **cast_expression** `(int) x`
+- [L459](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L459) **binary_expression** `m_LayoutMask & MLTSLD_INTEGERS`
+- [L459](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L459) **if_statement** `if(m_LayoutMask & MLTSLD_INTEGERS)`
+- [L460](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L460) **call_expression** `str.Format("<string>",pMarker->m_Pos)`
+- [L462](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L462) **call_expression** `str.Format("<string>",pMarker->m_Pos)`
+- [L464](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L464) **binary_expression** `Help1 + 1`
+- [L464](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L464) **call_expression** `pDC->TextOut(Help1 + 1, (int) x, str)`
+- [L464](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L464) **cast_expression** `(int) x`
+- [L470](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L470) **binary_expression** `m_LayoutMask & MLTSLD_DISPLAY_COLORS`
+- [L470](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L470) **if_statement** `if (m_LayoutMask & MLTSLD_DISPLAY_COLORS)`
+- [L472](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L472) **assignment_expression** `x = SliderMin`
+- [L473](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L473) **assignment_expression** `intervalRect.top = (int)RoundTo(x, 0) + ((m_LayoutMask & MLTSLD_INVERT_RANGES) ? 2 : -1)`
+- [L473](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L473) **binary_expression** `(int)RoundTo(x, 0) + ((m_LayoutMask & MLTSLD_INVERT_RANGES) ? 2 : -1)`
+- [L473](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L473) **binary_expression** `m_LayoutMask & MLTSLD_INVERT_RANGES`
+- [L473](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L473) **call_expression** `RoundTo(x, 0)`
+- [L473](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L473) **cast_expression** `(int)RoundTo(x, 0)`
+- [L473](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L473) **conditional_expression** `(m_LayoutMask & MLTSLD_INVERT_RANGES) ? 2 : -1`
+- [L474](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L474) **assignment_expression** `pos=m_Markers.GetHeadPosition()`
+- [L474](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L474) **binary_expression** `pos != NULL`
+- [L474](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L474) **call_expression** `m_Markers.GetHeadPosition()`
+- [L474](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L474) **for_statement** `for(pos=m_Markers.GetHeadPosition(); pos != NULL;)`
+- [L476](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L476) **call_expression** `m_Markers.GetNext(pos)`
+- [L476](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L476) **cast_expression** `(CMarker*)m_Markers.GetNext(pos)`
+- [L476](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L476) **init_declarator** `* pMarker = (CMarker*)m_Markers.GetNext(pos)`
+- [L477](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L477) **binary_expression** `pMarker != NULL`
+- [L477](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L477) **call_expression** `ASSERT(pMarker != NULL)`
+- [L478](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L478) **assignment_expression** `intervalRect.bottom = pMarker->m_leftRect.bottom`
+- [L479](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L479) **call_expression** `m_Colors.GetAt(index)`
+- [L479](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L479) **call_expression** `pDC->FillSolidRect(intervalRect, m_Colors.GetAt(index))`
+- [L480](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L480) **assignment_expression** `intervalRect.top = pMarker->m_leftRect.bottom`
+- [L481](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L481) **update_expression** `index++`
+- [L484](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L484) **assignment_expression** `intervalRect.bottom = (long) (SliderMin + SliderWidth) + (m_LayoutMask & MLTSLD_INVERT_RANGES ? -2 : +2)`
+- [L484](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L484) **binary_expression** `(long) (SliderMin + SliderWidth) + (m_LayoutMask & MLTSLD_INVERT_RANGES ? -2 : +2)`
+- [L484](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L484) **binary_expression** `SliderMin + SliderWidth`
+- [L484](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L484) **binary_expression** `m_LayoutMask & MLTSLD_INVERT_RANGES`
+- [L484](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L484) **cast_expression** `(long) (SliderMin + SliderWidth)`
+- [L484](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L484) **conditional_expression** `m_LayoutMask & MLTSLD_INVERT_RANGES ? -2 : +2`
+- [L485](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L485) **call_expression** `m_Colors.GetAt(index)`
+- [L485](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L485) **call_expression** `pDC->FillSolidRect(intervalRect, m_Colors.GetAt(index))`
+- [L488](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L488) **break_statement** `break;`
+- [L489](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L489) **case_statement** `case 2`
+- [L490](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L490) **assignment_expression** `Help1 = channelRect.top - (int)RoundTo((float)channelRect.Height()/2.0f, 0)`
+- [L490](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L490) **binary_expression** `(float)channelRect.Height()/2.0f`
+- [L490](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L490) **binary_expression** `channelRect.top - (int)RoundTo((float)channelRect.Height()/2.0f, 0)`
+- [L490](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L490) **call_expression** `RoundTo((float)channelRect.Height()/2.0f, 0)`
+- [L490](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L490) **call_expression** `channelRect.Height()`
+- [L490](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L490) **cast_expression** `(float)channelRect.Height()`
+- [L490](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L490) **cast_expression** `(int)RoundTo((float)channelRect.Height()/2.0f, 0)`
+- [L491](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L491) **binary_expression** `TA_CENTER\|TA_BASELINE`
+- [L491](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L491) **call_expression** `pDC->SetTextAlign(TA_CENTER\|TA_BASELINE)`
+- [L494](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L494) **assignment_expression** `i=0`
+- [L494](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L494) **binary_expression** `i<TicCount`
+- [L494](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L494) **for_statement** `for (i=0; i<TicCount; ++i)`
+- [L494](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L494) **update_expression** `++i`
+- [L497](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L497) **assignment_expression** `x = SliderMin + i*SliderStep`
+- [L497](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L497) **binary_expression** `SliderMin + i*SliderStep`
+- [L497](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L497) **binary_expression** `i*SliderStep`
+- [L498](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L498) **assignment_expression** `x = RoundTo(x, 0)`
+- [L498](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L498) **call_expression** `RoundTo(x, 0)`
+- [L499](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L499) **call_expression** `pDC->MoveTo((int)x, channelRect.top)`
+- [L499](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L499) **cast_expression** `(int)x`
+- [L500](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L500) **call_expression** `pDC->LineTo((int)x, Help1)`
+- [L500](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L500) **cast_expression** `(int)x`
+- [L501](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L501) **binary_expression** `!i \|\| i == TicCount-1`
+- [L501](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L501) **binary_expression** `(!i \|\| i == TicCount-1) && (m_LayoutMask & MLTSLD_DISPLAY_VALUES)`
+- [L501](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L501) **binary_expression** `TicCount-1`
+- [L501](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L501) **binary_expression** `i == TicCount-1`
+- [L501](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L501) **binary_expression** `m_LayoutMask & MLTSLD_DISPLAY_VALUES`
+- [L501](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L501) **if_statement** `if((!i \|\| i == TicCount-1) && (m_LayoutMask & MLTSLD_DISPLAY_VALUES))`
+- [L501](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L501) **unary_expression** `!i`
+- [L503](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L503) **binary_expression** `m_LayoutMask & MLTSLD_INTEGERS`
+- [L503](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L503) **if_statement** `if(m_LayoutMask & MLTSLD_INTEGERS)`
+- [L504](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L504) **binary_expression** `i*RangeStep`
+- [L504](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L504) **binary_expression** `i*RangeStep + m_RangeMin`
+- [L504](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L504) **call_expression** `str.Format("<string>",i*RangeStep + m_RangeMin)`
+- [L506](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L506) **binary_expression** `i*RangeStep`
+- [L506](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L506) **binary_expression** `i*RangeStep + m_RangeMin`
+- [L506](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L506) **call_expression** `str.Format("<string>",i*RangeStep + m_RangeMin)`
+- [L508](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L508) **call_expression** `pDC->TextOut((int)x, Help1, str)`
+- [L508](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L508) **cast_expression** `(int)x`
+- [L513](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L513) **binary_expression** `m_LayoutMask & MLTSLD_DISPLAY_VALUES`
+- [L513](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L513) **if_statement** `if (m_LayoutMask & MLTSLD_DISPLAY_VALUES)`
+- [L515](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L515) **assignment_expression** `pos=m_Markers.GetHeadPosition()`
+- [L515](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L515) **binary_expression** `pos != NULL`
+- [L515](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L515) **call_expression** `m_Markers.GetHeadPosition()`
+- [L515](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L515) **for_statement** `for(pos=m_Markers.GetHeadPosition();pos != NULL;)`
+- [L517](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L517) **call_expression** `m_Markers.GetNext(pos)`
+- [L517](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L517) **cast_expression** `(CMarker*)m_Markers.GetNext(pos)`
+- [L517](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L517) **init_declarator** `* pMarker = (CMarker*)m_Markers.GetNext(pos)`
+- [L518](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L518) **binary_expression** `pMarker != NULL`
+- [L518](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L518) **call_expression** `ASSERT(pMarker != NULL)`
+- [L519](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L519) **binary_expression** `pMarker != m_pdraggedMarker`
+- [L519](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L519) **binary_expression** `pMarker != m_pdraggedMarker \|\| m_bDragBoth`
+- [L519](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L519) **if_statement** `if(pMarker != m_pdraggedMarker \|\| m_bDragBoth)`
+- [L521](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L521) **assignment_expression** `rect = pMarker->m_mainRect`
+- [L522](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L522) **assignment_expression** `x = (((pMarker->m_Pos - (float)m_RangeMin) / (float)m_RangeWidth) * (float)SliderWidth) + SliderMin`
+- [L522](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L522) **binary_expression** `(((pMarker->m_Pos - (float)m_RangeMin) / (float)m_RangeWidth) * (float)SliderWidth) + SliderMin`
+- [L522](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L522) **binary_expression** `((pMarker->m_Pos - (float)m_RangeMin) / (float)m_RangeWidth) * (float)SliderWidth`
+- [L522](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L522) **binary_expression** `(pMarker->m_Pos - (float)m_RangeMin) / (float)m_RangeWidth`
+- [L522](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L522) **binary_expression** `pMarker->m_Pos - (float)m_RangeMin`
+- [L522](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L522) **cast_expression** `(float)SliderWidth`
+- [L522](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L522) **cast_expression** `(float)m_RangeMin`
+- [L522](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L522) **cast_expression** `(float)m_RangeWidth`
+- [L523](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L523) **assignment_expression** `x = RoundTo(x, 0)`
+- [L523](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L523) **call_expression** `RoundTo(x, 0)`
+- [L524](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L524) **call_expression** `pDC->MoveTo((int)x, channelRect.top)`
+- [L524](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L524) **cast_expression** `(int)x`
+- [L525](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L525) **call_expression** `pDC->LineTo((int)x, Help1)`
+- [L525](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L525) **cast_expression** `(int)x`
+- [L527](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L527) **binary_expression** `m_LayoutMask & MLTSLD_INTEGERS`
+- [L527](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L527) **if_statement** `if(m_LayoutMask & MLTSLD_INTEGERS)`
+- [L528](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L528) **call_expression** `str.Format("<string>",pMarker->m_Pos)`
+- [L530](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L530) **call_expression** `str.Format("<string>",pMarker->m_Pos)`
+- [L532](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L532) **call_expression** `pDC->TextOut((int)x, Help1, str)`
+- [L532](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L532) **cast_expression** `(int)x`
+- [L538](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L538) **binary_expression** `m_LayoutMask & MLTSLD_DISPLAY_COLORS`
+- [L538](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L538) **if_statement** `if (m_LayoutMask & MLTSLD_DISPLAY_COLORS)`
+- [L540](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L540) **assignment_expression** `x = SliderMin`
+- [L541](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L541) **assignment_expression** `intervalRect.left = (int)RoundTo(x, 0)`
+- [L541](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L541) **call_expression** `RoundTo(x, 0)`
+- [L541](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L541) **cast_expression** `(int)RoundTo(x, 0)`
+- [L542](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L542) **assignment_expression** `pos=m_Markers.GetHeadPosition()`
+- [L542](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L542) **binary_expression** `pos != NULL`
+- [L542](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L542) **call_expression** `m_Markers.GetHeadPosition()`
+- [L542](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L542) **for_statement** `for(pos=m_Markers.GetHeadPosition(); pos != NULL;)`
+- [L544](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L544) **call_expression** `m_Markers.GetNext(pos)`
+- [L544](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L544) **cast_expression** `(CMarker*)m_Markers.GetNext(pos)`
+- [L544](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L544) **init_declarator** `* pMarker = (CMarker*)m_Markers.GetNext(pos)`
+- [L545](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L545) **binary_expression** `pMarker != NULL`
+- [L545](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L545) **call_expression** `ASSERT(pMarker != NULL)`
+- [L546](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L546) **assignment_expression** `intervalRect.right = (int)RoundTo(pMarker->m_rightRect.left + 6.0f, 0)`
+- [L546](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L546) **binary_expression** `pMarker->m_rightRect.left + 6.0f`
+- [L546](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L546) **call_expression** `RoundTo(pMarker->m_rightRect.left + 6.0f, 0)`
+- [L546](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L546) **cast_expression** `(int)RoundTo(pMarker->m_rightRect.left + 6.0f, 0)`
+- [L547](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L547) **call_expression** `m_Colors.GetAt(index)`
+- [L547](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L547) **call_expression** `pDC->FillSolidRect(intervalRect, m_Colors.GetAt(index))`
+- [L548](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L548) **assignment_expression** `intervalRect.left = pMarker->m_rightRect.right`
+- [L549](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L549) **update_expression** `index++`
+- [L552](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L552) **assignment_expression** `intervalRect.right = (long) (SliderMin + SliderWidth)`
+- [L552](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L552) **binary_expression** `SliderMin + SliderWidth`
+- [L552](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L552) **cast_expression** `(long) (SliderMin + SliderWidth)`
+- [L553](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L553) **call_expression** `m_Colors.GetAt(index)`
+- [L553](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L553) **call_expression** `pDC->FillSolidRect(intervalRect, m_Colors.GetAt(index))`
+- [L556](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L556) **break_statement** `break;`
+- [L557](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L557) **case_statement** `case 3`
+- [L558](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L558) **assignment_expression** `Help1 = channelRect.left - (int)RoundTo((float)channelRect.Width()/2.0f, 0)`
+- [L558](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L558) **binary_expression** `(float)channelRect.Width()/2.0f`
+- [L558](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L558) **binary_expression** `channelRect.left - (int)RoundTo((float)channelRect.Width()/2.0f, 0)`
+- [L558](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L558) **call_expression** `RoundTo((float)channelRect.Width()/2.0f, 0)`
+- [L558](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L558) **call_expression** `channelRect.Width()`
+- [L558](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L558) **cast_expression** `(float)channelRect.Width()`
+- [L558](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L558) **cast_expression** `(int)RoundTo((float)channelRect.Width()/2.0f, 0)`
+- [L559](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L559) **binary_expression** `TA_RIGHT\|TA_BASELINE`
+- [L559](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L559) **call_expression** `pDC->SetTextAlign(TA_RIGHT\|TA_BASELINE)`
+- [L562](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L562) **assignment_expression** `i=0`
+- [L562](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L562) **binary_expression** `i<TicCount`
+- [L562](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L562) **for_statement** `for (i=0; i<TicCount; ++i)`
+- [L562](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L562) **update_expression** `++i`
+- [L565](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L565) **assignment_expression** `x = SliderMin + i*SliderStep`
+- [L565](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L565) **binary_expression** `SliderMin + i*SliderStep`
+- [L565](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L565) **binary_expression** `i*SliderStep`
+- [L566](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L566) **assignment_expression** `x = RoundTo(x, 0)`
+- [L566](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L566) **call_expression** `RoundTo(x, 0)`
+- [L567](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L567) **call_expression** `pDC->MoveTo(channelRect.left, (int) x)`
+- [L567](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L567) **cast_expression** `(int) x`
+- [L568](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L568) **call_expression** `pDC->LineTo(Help1, (int) x)`
+- [L568](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L568) **cast_expression** `(int) x`
+- [L569](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L569) **binary_expression** `!i \|\| i == TicCount-1`
+- [L569](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L569) **binary_expression** `(!i \|\| i == TicCount-1) && (m_LayoutMask & MLTSLD_DISPLAY_VALUES)`
+- [L569](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L569) **binary_expression** `TicCount-1`
+- [L569](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L569) **binary_expression** `i == TicCount-1`
+- [L569](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L569) **binary_expression** `m_LayoutMask & MLTSLD_DISPLAY_VALUES`
+- [L569](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L569) **if_statement** `if((!i \|\| i == TicCount-1) && (m_LayoutMask & MLTSLD_DISPLAY_VALUES))`
+- [L569](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L569) **unary_expression** `!i`
+- [L571](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L571) **binary_expression** `m_LayoutMask & MLTSLD_INTEGERS`
+- [L571](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L571) **if_statement** `if(m_LayoutMask & MLTSLD_INTEGERS)`
+- [L572](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L572) **binary_expression** `i*RangeStep`
+- [L572](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L572) **binary_expression** `i*RangeStep + m_RangeMin`
+- [L572](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L572) **call_expression** `str.Format("<string>",i*RangeStep + m_RangeMin)`
+- [L574](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L574) **binary_expression** `i*RangeStep`
+- [L574](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L574) **binary_expression** `i*RangeStep + m_RangeMin`
+- [L574](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L574) **call_expression** `str.Format("<string>",i*RangeStep + m_RangeMin)`
+- [L576](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L576) **call_expression** `pDC->TextOut(Help1, (int) x, str)`
+- [L576](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L576) **cast_expression** `(int) x`
+- [L582](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L582) **binary_expression** `m_LayoutMask & MLTSLD_DISPLAY_VALUES`
+- [L582](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L582) **if_statement** `if (m_LayoutMask & MLTSLD_DISPLAY_VALUES)`
+- [L584](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L584) **assignment_expression** `pos=m_Markers.GetHeadPosition()`
+- [L584](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L584) **binary_expression** `pos != NULL`
+- [L584](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L584) **call_expression** `m_Markers.GetHeadPosition()`
+- [L584](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L584) **for_statement** `for(pos=m_Markers.GetHeadPosition();pos != NULL;)`
+- [L586](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L586) **call_expression** `m_Markers.GetNext(pos)`
+- [L586](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L586) **cast_expression** `(CMarker*)m_Markers.GetNext(pos)`
+- [L586](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L586) **init_declarator** `* pMarker = (CMarker*)m_Markers.GetNext(pos)`
+- [L587](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L587) **binary_expression** `pMarker != NULL`
+- [L587](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L587) **call_expression** `ASSERT(pMarker != NULL)`
+- [L588](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L588) **binary_expression** `pMarker != m_pdraggedMarker`
+- [L588](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L588) **binary_expression** `pMarker != m_pdraggedMarker \|\| m_bDragBoth`
+- [L588](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L588) **if_statement** `if(pMarker != m_pdraggedMarker \|\| m_bDragBoth)`
+- [L590](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L590) **assignment_expression** `rect = pMarker->m_mainRect`
+- [L591](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L591) **assignment_expression** `x = (((pMarker->m_Pos - (float)m_RangeMin) / (float)m_RangeWidth) * (float)SliderWidth) + SliderMin`
+- [L591](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L591) **binary_expression** `(((pMarker->m_Pos - (float)m_RangeMin) / (float)m_RangeWidth) * (float)SliderWidth) + SliderMin`
+- [L591](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L591) **binary_expression** `((pMarker->m_Pos - (float)m_RangeMin) / (float)m_RangeWidth) * (float)SliderWidth`
+- [L591](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L591) **binary_expression** `(pMarker->m_Pos - (float)m_RangeMin) / (float)m_RangeWidth`
+- [L591](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L591) **binary_expression** `pMarker->m_Pos - (float)m_RangeMin`
+- [L591](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L591) **cast_expression** `(float)SliderWidth`
+- [L591](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L591) **cast_expression** `(float)m_RangeMin`
+- [L591](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L591) **cast_expression** `(float)m_RangeWidth`
+- [L592](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L592) **assignment_expression** `x = RoundTo(x, 0)`
+- [L592](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L592) **call_expression** `RoundTo(x, 0)`
+- [L593](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L593) **call_expression** `pDC->MoveTo(channelRect.left, (int) x)`
+- [L593](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L593) **cast_expression** `(int) x`
+- [L594](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L594) **call_expression** `pDC->LineTo(Help1, (int) x)`
+- [L594](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L594) **cast_expression** `(int) x`
+- [L596](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L596) **binary_expression** `m_LayoutMask & MLTSLD_INTEGERS`
+- [L596](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L596) **if_statement** `if(m_LayoutMask & MLTSLD_INTEGERS)`
+- [L597](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L597) **call_expression** `str.Format("<string>",pMarker->m_Pos)`
+- [L599](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L599) **call_expression** `str.Format("<string>",pMarker->m_Pos)`
+- [L601](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L601) **call_expression** `pDC->TextOut(Help1, (int) x, str)`
+- [L601](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L601) **cast_expression** `(int) x`
+- [L607](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L607) **binary_expression** `m_LayoutMask & MLTSLD_DISPLAY_COLORS`
+- [L607](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L607) **if_statement** `if (m_LayoutMask & MLTSLD_DISPLAY_COLORS)`
+- [L609](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L609) **assignment_expression** `x = SliderMin`
+- [L610](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L610) **assignment_expression** `intervalRect.top = (int)RoundTo(x, 0) + ((m_LayoutMask & MLTSLD_INVERT_RANGES) ? 2 : -1)`
+- [L610](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L610) **binary_expression** `(int)RoundTo(x, 0) + ((m_LayoutMask & MLTSLD_INVERT_RANGES) ? 2 : -1)`
+- [L610](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L610) **binary_expression** `m_LayoutMask & MLTSLD_INVERT_RANGES`
+- [L610](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L610) **call_expression** `RoundTo(x, 0)`
+- [L610](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L610) **cast_expression** `(int)RoundTo(x, 0)`
+- [L610](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L610) **conditional_expression** `(m_LayoutMask & MLTSLD_INVERT_RANGES) ? 2 : -1`
+- [L611](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L611) **assignment_expression** `pos=m_Markers.GetHeadPosition()`
+- [L611](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L611) **binary_expression** `pos != NULL`
+- [L611](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L611) **call_expression** `m_Markers.GetHeadPosition()`
+- [L611](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L611) **for_statement** `for(pos=m_Markers.GetHeadPosition(); pos != NULL;)`
+- [L613](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L613) **call_expression** `m_Markers.GetNext(pos)`
+- [L613](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L613) **cast_expression** `(CMarker*)m_Markers.GetNext(pos)`
+- [L613](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L613) **init_declarator** `* pMarker = (CMarker*)m_Markers.GetNext(pos)`
+- [L614](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L614) **binary_expression** `pMarker != NULL`
+- [L614](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L614) **call_expression** `ASSERT(pMarker != NULL)`
+- [L615](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L615) **assignment_expression** `intervalRect.bottom = pMarker->m_rightRect.bottom`
+- [L616](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L616) **call_expression** `m_Colors.GetAt(index)`
+- [L616](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L616) **call_expression** `pDC->FillSolidRect(intervalRect, m_Colors.GetAt(index))`
+- [L617](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L617) **assignment_expression** `intervalRect.top = pMarker->m_rightRect.bottom`
+- [L618](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L618) **update_expression** `index++`
+- [L621](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L621) **assignment_expression** `intervalRect.bottom = (long) (SliderMin + SliderWidth) + (m_LayoutMask & MLTSLD_INVERT_RANGES ? -2 : +2)`
+- [L621](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L621) **binary_expression** `(long) (SliderMin + SliderWidth) + (m_LayoutMask & MLTSLD_INVERT_RANGES ? -2 : +2)`
+- [L621](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L621) **binary_expression** `SliderMin + SliderWidth`
+- [L621](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L621) **binary_expression** `m_LayoutMask & MLTSLD_INVERT_RANGES`
+- [L621](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L621) **cast_expression** `(long) (SliderMin + SliderWidth)`
+- [L621](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L621) **conditional_expression** `m_LayoutMask & MLTSLD_INVERT_RANGES ? -2 : +2`
+- [L622](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L622) **call_expression** `m_Colors.GetAt(index)`
+- [L622](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L622) **call_expression** `pDC->FillSolidRect(intervalRect, m_Colors.GetAt(index))`
+- [L625](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L625) **break_statement** `break;`
+- [L631](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L631) **assignment_expression** `pos=m_Markers.GetHeadPosition()`
+- [L631](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L631) **binary_expression** `pos != NULL`
+- [L631](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L631) **call_expression** `m_Markers.GetHeadPosition()`
+- [L631](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L631) **for_statement** `for(pos=m_Markers.GetHeadPosition();pos != NULL;)`
+- [L633](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L633) **call_expression** `m_Markers.GetNext(pos)`
+- [L633](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L633) **cast_expression** `(CMarker*)m_Markers.GetNext(pos)`
+- [L633](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L633) **init_declarator** `* pMarker = (CMarker*)m_Markers.GetNext(pos)`
+- [L634](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L634) **binary_expression** `pMarker != NULL`
+- [L634](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L634) **call_expression** `ASSERT(pMarker != NULL)`
+- [L635](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L635) **assignment_expression** `mainRect = pMarker->m_mainRect`
+- [L637](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L637) **if_statement** `if (m_bStyleBoth)`
+- [L638](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L638) **binary_expression** `BDR_RAISEDOUTER\|BDR_RAISEDINNER`
+- [L638](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L638) **binary_expression** `BF_MIDDLE\|BF_LEFT`
+- [L638](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L638) **binary_expression** `BF_MIDDLE\|BF_LEFT\|BF_TOP`
+- [L638](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L638) **binary_expression** `BF_MIDDLE\|BF_LEFT\|BF_TOP\|BF_RIGHT`
+- [L638](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L638) **binary_expression** `BF_MIDDLE\|BF_LEFT\|BF_TOP\|BF_RIGHT\|BF_BOTTOM`
+- [L638](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L638) **call_expression** `pDC->DrawEdge(&mainRect, BDR_RAISEDOUTER\|BDR_RAISEDINNER, BF_MIDDLE\|BF_LEFT\|BF_TOP\|BF_RIGHT\|BF_BOTTOM)`
+- [L641](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L641) **assignment_expression** `rightRect = pMarker->m_rightRect`
+- [L642](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L642) **assignment_expression** `leftRect = pMarker->m_leftRect`
+- [L643](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L643) **binary_expression** `BDR_RAISEDOUTER\|BDR_RAISEDINNER`
+- [L643](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L643) **binary_expression** `BF_MIDDLE\|BF_LEFT`
+- [L643](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L643) **binary_expression** `BF_MIDDLE\|BF_LEFT\|BF_TOP`
+- [L643](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MultiSlider.cpp#L643) **binary_expression** `BF_MIDDLE\|BF_LEFT\|BF_TOP\|BF_RIGHT`

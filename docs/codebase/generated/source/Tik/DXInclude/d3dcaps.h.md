@@ -1,0 +1,663 @@
+# RanSource/Tik/DXInclude/d3dcaps.h
+
+Source: [RanSource/Tik/DXInclude/d3dcaps.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h)
+
+- Encoding: `utf-8-sig`; lines: 601
+- Parsed function definitions: 0; syntax errors: 3
+- Project membership: not explicitly resolved from project XML
+- Purpose evidence: implementation signatures, declarations, control flow, exact static expressions and calls below; the [directory inventory](../../../../DIRECTORY_INDEX.md) supplies subsystem context.
+
+Generated static syntax evidence. Expressions retain casts, operators and numeric literals, with string/sensitive values redacted. A call/name link is a candidate, not an executed or compiler-resolved edge. Preprocessor alternatives may be inactive.
+
+## Includes
+- [L12](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L12) `ddraw.h` — relative-exact: [RanSource/Tik/DXInclude/ddraw.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/ddraw.h)
+
+## Types, fields, declarations, enumerators and macros
+- [L11–12](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L11-L12) **preproc_def** `#define _D3DCAPS_H`
+- [L19–20](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L19-L20) **preproc_def** `#define DIRECT3D_VERSION 0x0700`
+- [L28–31](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L28-L31) **struct_specifier** `_D3DTRANSFORMCAPS`
+- [L29](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L29) **field_declaration** `DWORD dwSize;`
+- [L30](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L30) **field_declaration** `DWORD dwCaps;`
+- [L33–34](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L33-L34) **preproc_def** `#define D3DTRANSFORMCAPS_CLIP 0x00000001L /* Will clip whilst transforming */`
+- [L37–42](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L37-L42) **struct_specifier** `_D3DLIGHTINGCAPS`
+- [L38](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L38) **field_declaration** `DWORD dwSize;`
+- [L39](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L39) **field_declaration** `DWORD dwCaps;`
+- [L40](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L40) **field_declaration** `DWORD dwLightingModel;`
+- [L41](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L41) **field_declaration** `DWORD dwNumLights;`
+- [L44–45](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L44-L45) **preproc_def** `#define D3DLIGHTINGMODEL_RGB 0x00000001L`
+- [L45–46](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L45-L46) **preproc_def** `#define D3DLIGHTINGMODEL_MONO 0x00000002L`
+- [L47–48](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L47-L48) **preproc_def** `#define D3DLIGHTCAPS_POINT 0x00000001L /* Point lights supported */`
+- [L48–49](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L48-L49) **preproc_def** `#define D3DLIGHTCAPS_SPOT 0x00000002L /* Spot lights supported */`
+- [L49–50](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L49-L50) **preproc_def** `#define D3DLIGHTCAPS_DIRECTIONAL 0x00000004L /* Directional lights supported */`
+- [L51–52](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L51-L52) **preproc_def** `#define D3DLIGHTCAPS_PARALLELPOINT 0x00000008L /* Parallel point lights supported */`
+- [L54–55](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L54-L55) **preproc_def** `#define D3DLIGHTCAPS_GLSPOT 0x00000010L /* GL syle spot lights supported */`
+- [L59–74](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L59-L74) **struct_specifier** `_D3DPrimCaps`
+- [L60](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L60) **field_declaration** `DWORD dwSize;`
+- [L61](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L61) **field_declaration** `DWORD dwMiscCaps;`
+- [L62](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L62) **field_declaration** `DWORD dwRasterCaps;`
+- [L63](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L63) **field_declaration** `DWORD dwZCmpCaps;`
+- [L64](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L64) **field_declaration** `DWORD dwSrcBlendCaps;`
+- [L65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L65) **field_declaration** `DWORD dwDestBlendCaps;`
+- [L66](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L66) **field_declaration** `DWORD dwAlphaCmpCaps;`
+- [L67](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L67) **field_declaration** `DWORD dwShadeCaps;`
+- [L68](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L68) **field_declaration** `DWORD dwTextureCaps;`
+- [L69](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L69) **field_declaration** `DWORD dwTextureFilterCaps;`
+- [L70](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L70) **field_declaration** `DWORD dwTextureBlendCaps;`
+- [L71](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L71) **field_declaration** `DWORD dwTextureAddressCaps;`
+- [L72](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L72) **field_declaration** `DWORD dwStippleWidth;`
+- [L73](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L73) **field_declaration** `DWORD dwStippleHeight;`
+- [L78–79](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L78-L79) **preproc_def** `#define D3DPMISCCAPS_MASKPLANES 0x00000001L`
+- [L79–80](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L79-L80) **preproc_def** `#define D3DPMISCCAPS_MASKZ 0x00000002L`
+- [L80–81](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L80-L81) **preproc_def** `#define D3DPMISCCAPS_LINEPATTERNREP 0x00000004L`
+- [L81–82](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L81-L82) **preproc_def** `#define D3DPMISCCAPS_CONFORMANT 0x00000008L`
+- [L82–83](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L82-L83) **preproc_def** `#define D3DPMISCCAPS_CULLNONE 0x00000010L`
+- [L83–84](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L83-L84) **preproc_def** `#define D3DPMISCCAPS_CULLCW 0x00000020L`
+- [L84–85](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L84-L85) **preproc_def** `#define D3DPMISCCAPS_CULLCCW 0x00000040L`
+- [L88–89](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L88-L89) **preproc_def** `#define D3DPRASTERCAPS_DITHER 0x00000001L`
+- [L89–90](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L89-L90) **preproc_def** `#define D3DPRASTERCAPS_ROP2 0x00000002L`
+- [L90–91](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L90-L91) **preproc_def** `#define D3DPRASTERCAPS_XOR 0x00000004L`
+- [L91–92](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L91-L92) **preproc_def** `#define D3DPRASTERCAPS_PAT 0x00000008L`
+- [L92–93](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L92-L93) **preproc_def** `#define D3DPRASTERCAPS_ZTEST 0x00000010L`
+- [L93–94](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L93-L94) **preproc_def** `#define D3DPRASTERCAPS_SUBPIXEL 0x00000020L`
+- [L94–95](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L94-L95) **preproc_def** `#define D3DPRASTERCAPS_SUBPIXELX 0x00000040L`
+- [L95–96](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L95-L96) **preproc_def** `#define D3DPRASTERCAPS_FOGVERTEX 0x00000080L`
+- [L96–97](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L96-L97) **preproc_def** `#define D3DPRASTERCAPS_FOGTABLE 0x00000100L`
+- [L97–98](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L97-L98) **preproc_def** `#define D3DPRASTERCAPS_STIPPLE 0x00000200L`
+- [L99–100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L99-L100) **preproc_def** `#define D3DPRASTERCAPS_ANTIALIASSORTDEPENDENT 0x00000400L`
+- [L100–101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L100-L101) **preproc_def** `#define D3DPRASTERCAPS_ANTIALIASSORTINDEPENDENT 0x00000800L`
+- [L101–102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L101-L102) **preproc_def** `#define D3DPRASTERCAPS_ANTIALIASEDGES 0x00001000L`
+- [L102–103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L102-L103) **preproc_def** `#define D3DPRASTERCAPS_MIPMAPLODBIAS 0x00002000L`
+- [L103–104](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L103-L104) **preproc_def** `#define D3DPRASTERCAPS_ZBIAS 0x00004000L`
+- [L104–105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L104-L105) **preproc_def** `#define D3DPRASTERCAPS_ZBUFFERLESSHSR 0x00008000L`
+- [L105–106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L105-L106) **preproc_def** `#define D3DPRASTERCAPS_FOGRANGE 0x00010000L`
+- [L106–107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L106-L107) **preproc_def** `#define D3DPRASTERCAPS_ANISOTROPY 0x00020000L`
+- [L109–110](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L109-L110) **preproc_def** `#define D3DPRASTERCAPS_WBUFFER 0x00040000L`
+- [L110–111](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L110-L111) **preproc_def** `#define D3DPRASTERCAPS_TRANSLUCENTSORTINDEPENDENT 0x00080000L`
+- [L111–112](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L111-L112) **preproc_def** `#define D3DPRASTERCAPS_WFOG 0x00100000L`
+- [L112–113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L112-L113) **preproc_def** `#define D3DPRASTERCAPS_ZFOG 0x00200000L`
+- [L117–118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L117-L118) **preproc_def** `#define D3DPCMPCAPS_NEVER 0x00000001L`
+- [L118–119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L118-L119) **preproc_def** `#define D3DPCMPCAPS_LESS 0x00000002L`
+- [L119–120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L119-L120) **preproc_def** `#define D3DPCMPCAPS_EQUAL 0x00000004L`
+- [L120–121](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L120-L121) **preproc_def** `#define D3DPCMPCAPS_LESSEQUAL 0x00000008L`
+- [L121–122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L121-L122) **preproc_def** `#define D3DPCMPCAPS_GREATER 0x00000010L`
+- [L122–123](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L122-L123) **preproc_def** `#define D3DPCMPCAPS_NOTEQUAL 0x00000020L`
+- [L123–124](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L123-L124) **preproc_def** `#define D3DPCMPCAPS_GREATEREQUAL 0x00000040L`
+- [L124–125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L124-L125) **preproc_def** `#define D3DPCMPCAPS_ALWAYS 0x00000080L`
+- [L128–129](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L128-L129) **preproc_def** `#define D3DPBLENDCAPS_ZERO 0x00000001L`
+- [L129–130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L129-L130) **preproc_def** `#define D3DPBLENDCAPS_ONE 0x00000002L`
+- [L130–131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L130-L131) **preproc_def** `#define D3DPBLENDCAPS_SRCCOLOR 0x00000004L`
+- [L131–132](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L131-L132) **preproc_def** `#define D3DPBLENDCAPS_INVSRCCOLOR 0x00000008L`
+- [L132–133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L132-L133) **preproc_def** `#define D3DPBLENDCAPS_SRCALPHA 0x00000010L`
+- [L133–134](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L133-L134) **preproc_def** `#define D3DPBLENDCAPS_INVSRCALPHA 0x00000020L`
+- [L134–135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L134-L135) **preproc_def** `#define D3DPBLENDCAPS_DESTALPHA 0x00000040L`
+- [L135–136](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L135-L136) **preproc_def** `#define D3DPBLENDCAPS_INVDESTALPHA 0x00000080L`
+- [L136–137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L136-L137) **preproc_def** `#define D3DPBLENDCAPS_DESTCOLOR 0x00000100L`
+- [L137–138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L137-L138) **preproc_def** `#define D3DPBLENDCAPS_INVDESTCOLOR 0x00000200L`
+- [L138–139](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L138-L139) **preproc_def** `#define D3DPBLENDCAPS_SRCALPHASAT 0x00000400L`
+- [L139–140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L139-L140) **preproc_def** `#define D3DPBLENDCAPS_BOTHSRCALPHA 0x00000800L`
+- [L140–141](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L140-L141) **preproc_def** `#define D3DPBLENDCAPS_BOTHINVSRCALPHA 0x00001000L`
+- [L144–145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L144-L145) **preproc_def** `#define D3DPSHADECAPS_COLORFLATMONO 0x00000001L`
+- [L145–146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L145-L146) **preproc_def** `#define D3DPSHADECAPS_COLORFLATRGB 0x00000002L`
+- [L146–147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L146-L147) **preproc_def** `#define D3DPSHADECAPS_COLORGOURAUDMONO 0x00000004L`
+- [L147–148](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L147-L148) **preproc_def** `#define D3DPSHADECAPS_COLORGOURAUDRGB 0x00000008L`
+- [L148–149](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L148-L149) **preproc_def** `#define D3DPSHADECAPS_COLORPHONGMONO 0x00000010L`
+- [L149–150](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L149-L150) **preproc_def** `#define D3DPSHADECAPS_COLORPHONGRGB 0x00000020L`
+- [L151–152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L151-L152) **preproc_def** `#define D3DPSHADECAPS_SPECULARFLATMONO 0x00000040L`
+- [L152–153](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L152-L153) **preproc_def** `#define D3DPSHADECAPS_SPECULARFLATRGB 0x00000080L`
+- [L153–154](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L153-L154) **preproc_def** `#define D3DPSHADECAPS_SPECULARGOURAUDMONO 0x00000100L`
+- [L154–155](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L154-L155) **preproc_def** `#define D3DPSHADECAPS_SPECULARGOURAUDRGB 0x00000200L`
+- [L155–156](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L155-L156) **preproc_def** `#define D3DPSHADECAPS_SPECULARPHONGMONO 0x00000400L`
+- [L156–157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L156-L157) **preproc_def** `#define D3DPSHADECAPS_SPECULARPHONGRGB 0x00000800L`
+- [L158–159](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L158-L159) **preproc_def** `#define D3DPSHADECAPS_ALPHAFLATBLEND 0x00001000L`
+- [L159–160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L159-L160) **preproc_def** `#define D3DPSHADECAPS_ALPHAFLATSTIPPLED 0x00002000L`
+- [L160–161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L160-L161) **preproc_def** `#define D3DPSHADECAPS_ALPHAGOURAUDBLEND 0x00004000L`
+- [L161–162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L161-L162) **preproc_def** `#define D3DPSHADECAPS_ALPHAGOURAUDSTIPPLED 0x00008000L`
+- [L162–163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L162-L163) **preproc_def** `#define D3DPSHADECAPS_ALPHAPHONGBLEND 0x00010000L`
+- [L163–164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L163-L164) **preproc_def** `#define D3DPSHADECAPS_ALPHAPHONGSTIPPLED 0x00020000L`
+- [L165–166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L165-L166) **preproc_def** `#define D3DPSHADECAPS_FOGFLAT 0x00040000L`
+- [L166–167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L166-L167) **preproc_def** `#define D3DPSHADECAPS_FOGGOURAUD 0x00080000L`
+- [L167–168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L167-L168) **preproc_def** `#define D3DPSHADECAPS_FOGPHONG 0x00100000L`
+- [L174–175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L174-L175) **preproc_def** `#define D3DPTEXTURECAPS_PERSPECTIVE 0x00000001L`
+- [L179–180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L179-L180) **preproc_def** `#define D3DPTEXTURECAPS_POW2 0x00000002L`
+- [L184–185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L184-L185) **preproc_def** `#define D3DPTEXTURECAPS_ALPHA 0x00000004L`
+- [L189–190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L189-L190) **preproc_def** `#define D3DPTEXTURECAPS_TRANSPARENCY 0x00000008L`
+- [L194–195](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L194-L195) **preproc_def** `#define D3DPTEXTURECAPS_BORDER 0x00000010L`
+- [L199–200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L199-L200) **preproc_def** `#define D3DPTEXTURECAPS_SQUAREONLY 0x00000020L`
+- [L206–207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L206-L207) **preproc_def** `#define D3DPTEXTURECAPS_TEXREPEATNOTSCALEDBYSIZE 0x00000040L`
+- [L211–212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L211-L212) **preproc_def** `#define D3DPTEXTURECAPS_ALPHAPALETTE 0x00000080L`
+- [L219–220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L219-L220) **preproc_def** `#define D3DPTEXTURECAPS_NONPOW2CONDITIONAL 0x00000100L`
+- [L230–231](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L230-L231) **preproc_def** `#define D3DPTEXTURECAPS_PROJECTED 0x00000400L`
+- [L235–236](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L235-L236) **preproc_def** `#define D3DPTEXTURECAPS_CUBEMAP 0x00000800L`
+- [L237–238](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L237-L238) **preproc_def** `#define D3DPTEXTURECAPS_COLORKEYBLEND 0x00001000L`
+- [L242–243](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L242-L243) **preproc_def** `#define D3DPTFILTERCAPS_NEAREST 0x00000001L`
+- [L243–244](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L243-L244) **preproc_def** `#define D3DPTFILTERCAPS_LINEAR 0x00000002L`
+- [L244–245](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L244-L245) **preproc_def** `#define D3DPTFILTERCAPS_MIPNEAREST 0x00000004L`
+- [L245–246](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L245-L246) **preproc_def** `#define D3DPTFILTERCAPS_MIPLINEAR 0x00000008L`
+- [L246–247](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L246-L247) **preproc_def** `#define D3DPTFILTERCAPS_LINEARMIPNEAREST 0x00000010L`
+- [L247–248](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L247-L248) **preproc_def** `#define D3DPTFILTERCAPS_LINEARMIPLINEAR 0x00000020L`
+- [L251–252](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L251-L252) **preproc_def** `#define D3DPTFILTERCAPS_MINFPOINT 0x00000100L`
+- [L252–253](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L252-L253) **preproc_def** `#define D3DPTFILTERCAPS_MINFLINEAR 0x00000200L`
+- [L253–254](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L253-L254) **preproc_def** `#define D3DPTFILTERCAPS_MINFANISOTROPIC 0x00000400L`
+- [L256–257](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L256-L257) **preproc_def** `#define D3DPTFILTERCAPS_MIPFPOINT 0x00010000L`
+- [L257–258](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L257-L258) **preproc_def** `#define D3DPTFILTERCAPS_MIPFLINEAR 0x00020000L`
+- [L260–261](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L260-L261) **preproc_def** `#define D3DPTFILTERCAPS_MAGFPOINT 0x01000000L`
+- [L261–262](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L261-L262) **preproc_def** `#define D3DPTFILTERCAPS_MAGFLINEAR 0x02000000L`
+- [L262–263](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L262-L263) **preproc_def** `#define D3DPTFILTERCAPS_MAGFANISOTROPIC 0x04000000L`
+- [L263–264](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L263-L264) **preproc_def** `#define D3DPTFILTERCAPS_MAGFAFLATCUBIC 0x08000000L`
+- [L264–265](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L264-L265) **preproc_def** `#define D3DPTFILTERCAPS_MAGFGAUSSIANCUBIC 0x10000000L`
+- [L269–270](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L269-L270) **preproc_def** `#define D3DPTBLENDCAPS_DECAL 0x00000001L`
+- [L270–271](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L270-L271) **preproc_def** `#define D3DPTBLENDCAPS_MODULATE 0x00000002L`
+- [L271–272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L271-L272) **preproc_def** `#define D3DPTBLENDCAPS_DECALALPHA 0x00000004L`
+- [L272–273](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L272-L273) **preproc_def** `#define D3DPTBLENDCAPS_MODULATEALPHA 0x00000008L`
+- [L273–274](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L273-L274) **preproc_def** `#define D3DPTBLENDCAPS_DECALMASK 0x00000010L`
+- [L274–275](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L274-L275) **preproc_def** `#define D3DPTBLENDCAPS_MODULATEMASK 0x00000020L`
+- [L275–276](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L275-L276) **preproc_def** `#define D3DPTBLENDCAPS_COPY 0x00000040L`
+- [L277–278](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L277-L278) **preproc_def** `#define D3DPTBLENDCAPS_ADD 0x00000080L`
+- [L281–282](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L281-L282) **preproc_def** `#define D3DPTADDRESSCAPS_WRAP 0x00000001L`
+- [L282–283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L282-L283) **preproc_def** `#define D3DPTADDRESSCAPS_MIRROR 0x00000002L`
+- [L283–284](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L283-L284) **preproc_def** `#define D3DPTADDRESSCAPS_CLAMP 0x00000004L`
+- [L285–286](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L285-L286) **preproc_def** `#define D3DPTADDRESSCAPS_BORDER 0x00000008L`
+- [L286–287](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L286-L287) **preproc_def** `#define D3DPTADDRESSCAPS_INDEPENDENTUV 0x00000010L`
+- [L293–294](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L293-L294) **preproc_def** `#define D3DSTENCILCAPS_KEEP 0x00000001L`
+- [L294–295](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L294-L295) **preproc_def** `#define D3DSTENCILCAPS_ZERO 0x00000002L`
+- [L295–296](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L295-L296) **preproc_def** `#define D3DSTENCILCAPS_REPLACE 0x00000004L`
+- [L296–297](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L296-L297) **preproc_def** `#define D3DSTENCILCAPS_INCRSAT 0x00000008L`
+- [L297–298](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L297-L298) **preproc_def** `#define D3DSTENCILCAPS_DECRSAT 0x00000010L`
+- [L298–299](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L298-L299) **preproc_def** `#define D3DSTENCILCAPS_INVERT 0x00000020L`
+- [L299–300](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L299-L300) **preproc_def** `#define D3DSTENCILCAPS_INCR 0x00000040L`
+- [L300–301](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L300-L301) **preproc_def** `#define D3DSTENCILCAPS_DECR 0x00000080L`
+- [L304–305](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L304-L305) **preproc_def** `#define D3DTEXOPCAPS_DISABLE 0x00000001L`
+- [L305–306](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L305-L306) **preproc_def** `#define D3DTEXOPCAPS_SELECTARG1 0x00000002L`
+- [L306–307](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L306-L307) **preproc_def** `#define D3DTEXOPCAPS_SELECTARG2 0x00000004L`
+- [L307–308](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L307-L308) **preproc_def** `#define D3DTEXOPCAPS_MODULATE 0x00000008L`
+- [L308–309](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L308-L309) **preproc_def** `#define D3DTEXOPCAPS_MODULATE2X 0x00000010L`
+- [L309–310](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L309-L310) **preproc_def** `#define D3DTEXOPCAPS_MODULATE4X 0x00000020L`
+- [L310–311](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L310-L311) **preproc_def** `#define D3DTEXOPCAPS_ADD 0x00000040L`
+- [L311–312](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L311-L312) **preproc_def** `#define D3DTEXOPCAPS_ADDSIGNED 0x00000080L`
+- [L312–313](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L312-L313) **preproc_def** `#define D3DTEXOPCAPS_ADDSIGNED2X 0x00000100L`
+- [L313–314](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L313-L314) **preproc_def** `#define D3DTEXOPCAPS_SUBTRACT 0x00000200L`
+- [L314–315](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L314-L315) **preproc_def** `#define D3DTEXOPCAPS_ADDSMOOTH 0x00000400L`
+- [L315–316](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L315-L316) **preproc_def** `#define D3DTEXOPCAPS_BLENDDIFFUSEALPHA 0x00000800L`
+- [L316–317](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L316-L317) **preproc_def** `#define D3DTEXOPCAPS_BLENDTEXTUREALPHA 0x00001000L`
+- [L317–318](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L317-L318) **preproc_def** `#define D3DTEXOPCAPS_BLENDFACTORALPHA 0x00002000L`
+- [L318–319](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L318-L319) **preproc_def** `#define D3DTEXOPCAPS_BLENDTEXTUREALPHAPM 0x00004000L`
+- [L319–320](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L319-L320) **preproc_def** `#define D3DTEXOPCAPS_BLENDCURRENTALPHA 0x00008000L`
+- [L320–321](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L320-L321) **preproc_def** `#define D3DTEXOPCAPS_PREMODULATE 0x00010000L`
+- [L321–322](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L321-L322) **preproc_def** `#define D3DTEXOPCAPS_MODULATEALPHA_ADDCOLOR 0x00020000L`
+- [L322–323](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L322-L323) **preproc_def** `#define D3DTEXOPCAPS_MODULATECOLOR_ADDALPHA 0x00040000L`
+- [L323–324](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L323-L324) **preproc_def** `#define D3DTEXOPCAPS_MODULATEINVALPHA_ADDCOLOR 0x00080000L`
+- [L324–325](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L324-L325) **preproc_def** `#define D3DTEXOPCAPS_MODULATEINVCOLOR_ADDALPHA 0x00100000L`
+- [L325–326](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L325-L326) **preproc_def** `#define D3DTEXOPCAPS_BUMPENVMAP 0x00200000L`
+- [L326–327](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L326-L327) **preproc_def** `#define D3DTEXOPCAPS_BUMPENVMAPLUMINANCE 0x00400000L`
+- [L327–328](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L327-L328) **preproc_def** `#define D3DTEXOPCAPS_DOTPRODUCT3 0x00800000L`
+- [L331–332](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L331-L332) **preproc_def** `#define D3DFVFCAPS_TEXCOORDCOUNTMASK 0x0000ffffL /* mask for texture coordinate count field */`
+- [L332–333](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L332-L333) **preproc_def** `#define D3DFVFCAPS_DONOTSTRIPELEMENTS 0x00080000L /* Device prefers that vertex elements not be stripped */`
+- [L341–387](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L341-L387) **struct_specifier** `_D3DDeviceDesc`
+- [L342](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L342) **field_declaration** `DWORD dwSize;`
+- [L343](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L343) **field_declaration** `DWORD dwFlags;`
+- [L344](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L344) **field_declaration** `D3DCOLORMODEL dcmColorModel;`
+- [L345](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L345) **field_declaration** `DWORD dwDevCaps;`
+- [L346](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L346) **field_declaration** `D3DTRANSFORMCAPS dtcTransformCaps;`
+- [L347](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L347) **field_declaration** `BOOL bClipping;`
+- [L348](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L348) **field_declaration** `D3DLIGHTINGCAPS dlcLightingCaps;`
+- [L349](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L349) **field_declaration** `D3DPRIMCAPS dpcLineCaps;`
+- [L350](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L350) **field_declaration** `D3DPRIMCAPS dpcTriCaps;`
+- [L351](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L351) **field_declaration** `DWORD dwDeviceRenderBitDepth;`
+- [L352](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L352) **field_declaration** `DWORD dwDeviceZBufferBitDepth;`
+- [L353](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L353) **field_declaration** `DWORD dwMaxBufferSize;`
+- [L354](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L354) **field_declaration** `DWORD dwMaxVertexCount;`
+- [L359](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L359) **field_declaration** `DWORD dwMinTextureWidth, dwMinTextureHeight;`
+- [L360](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L360) **field_declaration** `DWORD dwMaxTextureWidth, dwMaxTextureHeight;`
+- [L361](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L361) **field_declaration** `DWORD dwMinStippleWidth, dwMaxStippleWidth;`
+- [L362](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L362) **field_declaration** `DWORD dwMinStippleHeight, dwMaxStippleHeight;`
+- [L367](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L367) **field_declaration** `DWORD dwMaxTextureRepeat;`
+- [L368](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L368) **field_declaration** `DWORD dwMaxTextureAspectRatio;`
+- [L369](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L369) **field_declaration** `DWORD dwMaxAnisotropy;`
+- [L374](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L374) **field_declaration** `D3DVALUE dvGuardBandLeft;`
+- [L375](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L375) **field_declaration** `D3DVALUE dvGuardBandTop;`
+- [L376](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L376) **field_declaration** `D3DVALUE dvGuardBandRight;`
+- [L377](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L377) **field_declaration** `D3DVALUE dvGuardBandBottom;`
+- [L379](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L379) **field_declaration** `D3DVALUE dvExtentsAdjust;`
+- [L380](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L380) **field_declaration** `DWORD dwStencilCaps;`
+- [L382](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L382) **field_declaration** `DWORD dwFVFCaps;`
+- [L383](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L383) **field_declaration** `DWORD dwTextureOpCaps;`
+- [L384](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L384) **field_declaration** `WORD wMaxTextureBlendStages;`
+- [L385](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L385) **field_declaration** `WORD wMaxSimultaneousTextures;`
+- [L390–430](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L390-L430) **struct_specifier** `_D3DDeviceDesc7`
+- [L391](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L391) **field_declaration** `DWORD dwDevCaps;`
+- [L392](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L392) **field_declaration** `D3DPRIMCAPS dpcLineCaps;`
+- [L393](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L393) **field_declaration** `D3DPRIMCAPS dpcTriCaps;`
+- [L394](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L394) **field_declaration** `DWORD dwDeviceRenderBitDepth;`
+- [L395](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L395) **field_declaration** `DWORD dwDeviceZBufferBitDepth;`
+- [L397](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L397) **field_declaration** `DWORD dwMinTextureWidth, dwMinTextureHeight;`
+- [L398](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L398) **field_declaration** `DWORD dwMaxTextureWidth, dwMaxTextureHeight;`
+- [L400](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L400) **field_declaration** `DWORD dwMaxTextureRepeat;`
+- [L401](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L401) **field_declaration** `DWORD dwMaxTextureAspectRatio;`
+- [L402](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L402) **field_declaration** `DWORD dwMaxAnisotropy;`
+- [L404](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L404) **field_declaration** `D3DVALUE dvGuardBandLeft;`
+- [L405](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L405) **field_declaration** `D3DVALUE dvGuardBandTop;`
+- [L406](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L406) **field_declaration** `D3DVALUE dvGuardBandRight;`
+- [L407](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L407) **field_declaration** `D3DVALUE dvGuardBandBottom;`
+- [L409](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L409) **field_declaration** `D3DVALUE dvExtentsAdjust;`
+- [L410](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L410) **field_declaration** `DWORD dwStencilCaps;`
+- [L412](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L412) **field_declaration** `DWORD dwFVFCaps;`
+- [L413](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L413) **field_declaration** `DWORD dwTextureOpCaps;`
+- [L414](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L414) **field_declaration** `WORD wMaxTextureBlendStages;`
+- [L415](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L415) **field_declaration** `WORD wMaxSimultaneousTextures;`
+- [L417](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L417) **field_declaration** `DWORD dwMaxActiveLights;`
+- [L418](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L418) **field_declaration** `D3DVALUE dvMaxVertexW;`
+- [L419](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L419) **field_declaration** `GUID deviceGUID;`
+- [L421](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L421) **field_declaration** `WORD wMaxUserClipPlanes;`
+- [L422](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L422) **field_declaration** `WORD wMaxVertexBlendMatrices;`
+- [L424](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L424) **field_declaration** `DWORD dwVertexProcessingCaps;`
+- [L426](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L426) **field_declaration** `DWORD dwReserved1;`
+- [L427](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L427) **field_declaration** `DWORD dwReserved2;`
+- [L428](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L428) **field_declaration** `DWORD dwReserved3;`
+- [L429](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L429) **field_declaration** `DWORD dwReserved4;`
+- [L433–434](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L433-L434) **preproc_def** `#define D3DDEVICEDESCSIZE (sizeof(D3DDEVICEDESC))`
+- [L434–435](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L434-L435) **preproc_def** `#define D3DDEVICEDESC7SIZE (sizeof(D3DDEVICEDESC7))`
+- [L436](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L436) **type_definition** `typedef HRESULT (CALLBACK * LPD3DENUMDEVICESCALLBACK)(GUID FAR *lpGuid, LPSTR lpDeviceDescription, LPSTR lpDeviceName, LPD3DDEVICEDESC, LPD3DDEVICEDESC, LPVOID);`
+- [L439](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L439) **type_definition** `typedef HRESULT (CALLBACK * LPD3DENUMDEVICESCALLBACK7)(LPSTR lpDeviceDescription, LPSTR lpDeviceName, LPD3DDEVICEDESC7, LPVOID);`
+- [L444–445](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L444-L445) **preproc_def** `#define D3DDD_COLORMODEL 0x00000001L /* dcmColorModel is valid */`
+- [L445–446](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L445-L446) **preproc_def** `#define D3DDD_DEVCAPS 0x00000002L /* dwDevCaps is valid */`
+- [L446–447](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L446-L447) **preproc_def** `#define D3DDD_TRANSFORMCAPS 0x00000004L /* dtcTransformCaps is valid */`
+- [L447–448](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L447-L448) **preproc_def** `#define D3DDD_LIGHTINGCAPS 0x00000008L /* dlcLightingCaps is valid */`
+- [L448–449](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L448-L449) **preproc_def** `#define D3DDD_BCLIPPING 0x00000010L /* bClipping is valid */`
+- [L449–450](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L449-L450) **preproc_def** `#define D3DDD_LINECAPS 0x00000020L /* dpcLineCaps is valid */`
+- [L450–451](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L450-L451) **preproc_def** `#define D3DDD_TRICAPS 0x00000040L /* dpcTriCaps is valid */`
+- [L451–452](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L451-L452) **preproc_def** `#define D3DDD_DEVICERENDERBITDEPTH 0x00000080L /* dwDeviceRenderBitDepth is valid */`
+- [L452–453](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L452-L453) **preproc_def** `#define D3DDD_DEVICEZBUFFERBITDEPTH 0x00000100L /* dwDeviceZBufferBitDepth is valid */`
+- [L453–454](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L453-L454) **preproc_def** `#define D3DDD_MAXBUFFERSIZE 0x00000200L /* dwMaxBufferSize is valid */`
+- [L454–455](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L454-L455) **preproc_def** `#define D3DDD_MAXVERTEXCOUNT 0x00000400L /* dwMaxVertexCount is valid */`
+- [L458–459](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L458-L459) **preproc_def** `#define D3DDEVCAPS_FLOATTLVERTEX 0x00000001L /* Device accepts floating point */`
+- [L460–461](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L460-L461) **preproc_def** `#define D3DDEVCAPS_SORTINCREASINGZ 0x00000002L /* Device needs data sorted for increasing Z */`
+- [L461–462](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L461-L462) **preproc_def** `#define D3DDEVCAPS_SORTDECREASINGZ 0X00000004L /* Device needs data sorted for decreasing Z */`
+- [L462–463](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L462-L463) **preproc_def** `#define D3DDEVCAPS_SORTEXACT 0x00000008L /* Device needs data sorted exactly */`
+- [L464–465](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L464-L465) **preproc_def** `#define D3DDEVCAPS_EXECUTESYSTEMMEMORY 0x00000010L /* Device can use execute buffers from system memory */`
+- [L465–466](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L465-L466) **preproc_def** `#define D3DDEVCAPS_EXECUTEVIDEOMEMORY 0x00000020L /* Device can use execute buffers from video memory */`
+- [L466–467](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L466-L467) **preproc_def** `#define D3DDEVCAPS_TLVERTEXSYSTEMMEMORY 0x00000040L /* Device can use TL buffers from system memory */`
+- [L467–468](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L467-L468) **preproc_def** `#define D3DDEVCAPS_TLVERTEXVIDEOMEMORY 0x00000080L /* Device can use TL buffers from video memory */`
+- [L468–469](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L468-L469) **preproc_def** `#define D3DDEVCAPS_TEXTURESYSTEMMEMORY 0x00000100L /* Device can texture from system memory */`
+- [L469–470](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L469-L470) **preproc_def** `#define D3DDEVCAPS_TEXTUREVIDEOMEMORY 0x00000200L /* Device can texture from device memory */`
+- [L471–472](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L471-L472) **preproc_def** `#define D3DDEVCAPS_DRAWPRIMTLVERTEX 0x00000400L /* Device can draw TLVERTEX primitives */`
+- [L472–473](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L472-L473) **preproc_def** `#define D3DDEVCAPS_CANRENDERAFTERFLIP 0x00000800L /* Device can render without waiting for flip to complete */`
+- [L473–474](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L473-L474) **preproc_def** `#define D3DDEVCAPS_TEXTURENONLOCALVIDMEM 0x00001000L /* Device can texture from nonlocal video memory */`
+- [L476–477](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L476-L477) **preproc_def** `#define D3DDEVCAPS_DRAWPRIMITIVES2 0x00002000L /* Device can support DrawPrimitives2 */`
+- [L477–478](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L477-L478) **preproc_def** `#define D3DDEVCAPS_SEPARATETEXTUREMEMORIES 0x00004000L /* Device is texturing from separate memory pools */`
+- [L478–479](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L478-L479) **preproc_def** `#define D3DDEVCAPS_DRAWPRIMITIVES2EX 0x00008000L /* Device can support Extended DrawPrimitives2 i.e. DX7 compliant driver*/`
+- [L481–482](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L481-L482) **preproc_def** `#define D3DDEVCAPS_HWTRANSFORMANDLIGHT 0x00010000L /* Device can support transformation and lighting in hardware and DRAWPRIMITIVES2EX must be also */`
+- [L482–483](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L482-L483) **preproc_def** `#define D3DDEVCAPS_CANBLTSYSTONONLOCAL 0x00020000L /* Device supports a Tex Blt from system memory to non-local vidmem */`
+- [L483–484](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L483-L484) **preproc_def** `#define D3DDEVCAPS_HWRASTERIZATION 0x00080000L /* Device has HW acceleration for rasterization */`
+- [L490–491](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L490-L491) **preproc_def** `#define D3DVTXPCAPS_TEXGEN 0x00000001L`
+- [L492–493](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L492-L493) **preproc_def** `#define D3DVTXPCAPS_MATERIALSOURCE7 0x00000002L`
+- [L494–495](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L494-L495) **preproc_def** `#define D3DVTXPCAPS_VERTEXFOG 0x00000004L`
+- [L496–497](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L496-L497) **preproc_def** `#define D3DVTXPCAPS_DIRECTIONALLIGHTS 0x00000008L`
+- [L498–499](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L498-L499) **preproc_def** `#define D3DVTXPCAPS_POSITIONALLIGHTS 0x00000010L`
+- [L500–501](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L500-L501) **preproc_def** `#define D3DVTXPCAPS_LOCALVIEWER 0x00000020L`
+- [L504–505](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L504-L505) **preproc_def** `#define D3DFDS_COLORMODEL 0x00000001L /* Match color model */`
+- [L505–506](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L505-L506) **preproc_def** `#define D3DFDS_GUID 0x00000002L /* Match guid */`
+- [L506–507](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L506-L507) **preproc_def** `#define D3DFDS_HARDWARE 0x00000004L /* Match hardware/software */`
+- [L507–508](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L507-L508) **preproc_def** `#define D3DFDS_TRIANGLES 0x00000008L /* Match in triCaps */`
+- [L508–509](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L508-L509) **preproc_def** `#define D3DFDS_LINES 0x00000010L /* Match in lineCaps */`
+- [L509–510](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L509-L510) **preproc_def** `#define D3DFDS_MISCCAPS 0x00000020L /* Match primCaps.dwMiscCaps */`
+- [L510–511](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L510-L511) **preproc_def** `#define D3DFDS_RASTERCAPS 0x00000040L /* Match primCaps.dwRasterCaps */`
+- [L511–512](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L511-L512) **preproc_def** `#define D3DFDS_ZCMPCAPS 0x00000080L /* Match primCaps.dwZCmpCaps */`
+- [L512–513](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L512-L513) **preproc_def** `#define D3DFDS_ALPHACMPCAPS 0x00000100L /* Match primCaps.dwAlphaCmpCaps */`
+- [L513–514](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L513-L514) **preproc_def** `#define D3DFDS_SRCBLENDCAPS 0x00000200L /* Match primCaps.dwSourceBlendCaps */`
+- [L514–515](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L514-L515) **preproc_def** `#define D3DFDS_DSTBLENDCAPS 0x00000400L /* Match primCaps.dwDestBlendCaps */`
+- [L515–516](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L515-L516) **preproc_def** `#define D3DFDS_SHADECAPS 0x00000800L /* Match primCaps.dwShadeCaps */`
+- [L516–517](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L516-L517) **preproc_def** `#define D3DFDS_TEXTURECAPS 0x00001000L /* Match primCaps.dwTextureCaps */`
+- [L517–518](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L517-L518) **preproc_def** `#define D3DFDS_TEXTUREFILTERCAPS 0x00002000L /* Match primCaps.dwTextureFilterCaps */`
+- [L518–519](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L518-L519) **preproc_def** `#define D3DFDS_TEXTUREBLENDCAPS 0x00004000L /* Match primCaps.dwTextureBlendCaps */`
+- [L519–520](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L519-L520) **preproc_def** `#define D3DFDS_TEXTUREADDRESSCAPS 0x00008000L /* Match primCaps.dwTextureBlendCaps */`
+- [L524–532](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L524-L532) **struct_specifier** `_D3DFINDDEVICESEARCH`
+- [L525](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L525) **field_declaration** `DWORD dwSize;`
+- [L526](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L526) **field_declaration** `DWORD dwFlags;`
+- [L527](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L527) **field_declaration** `BOOL bHardware;`
+- [L528](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L528) **field_declaration** `D3DCOLORMODEL dcmColorModel;`
+- [L529](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L529) **field_declaration** `GUID guid;`
+- [L530](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L530) **field_declaration** `DWORD dwCaps;`
+- [L531](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L531) **field_declaration** `D3DPRIMCAPS dpcPrimCaps;`
+- [L534–539](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L534-L539) **struct_specifier** `_D3DFINDDEVICERESULT`
+- [L535](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L535) **field_declaration** `DWORD dwSize;`
+- [L536](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L536) **field_declaration** `GUID guid;`
+- [L537](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L537) **field_declaration** `D3DDEVICEDESC ddHwDesc;`
+- [L538](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L538) **field_declaration** `D3DDEVICEDESC ddSwDesc;`
+- [L544–550](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L544-L550) **struct_specifier** `_D3DExecuteBufferDesc`
+- [L545](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L545) **field_declaration** `DWORD dwSize;`
+- [L546](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L546) **field_declaration** `DWORD dwFlags;`
+- [L547](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L547) **field_declaration** `DWORD dwCaps;`
+- [L548](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L548) **field_declaration** `DWORD dwBufferSize;`
+- [L549](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L549) **field_declaration** `LPVOID lpData;`
+- [L554–555](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L554-L555) **preproc_def** `#define D3DDEB_BUFSIZE 0x00000001l /* buffer size valid */`
+- [L555–556](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L555-L556) **preproc_def** `#define D3DDEB_CAPS 0x00000002l /* caps valid */`
+- [L556–557](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L556-L557) **preproc_def** `#define D3DDEB_LPDATA 0x00000004l /* lpData valid */`
+- [L560–561](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L560-L561) **preproc_def** `#define D3DDEBCAPS_SYSTEMMEMORY 0x00000001l /* buffer in system memory */`
+- [L561–562](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L561-L562) **preproc_def** `#define D3DDEBCAPS_VIDEOMEMORY 0x00000002l /* buffer in device memory */`
+- [L562–563](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L562-L563) **preproc_def** `#define D3DDEBCAPS_MEM (D3DDEBCAPS_SYSTEMMEMORY\|D3DDEBCAPS_VIDEOMEMORY)`
+- [L567–579](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L567-L579) **struct_specifier** `_D3DDEVINFO_TEXTUREMANAGER`
+- [L568](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L568) **field_declaration** `BOOL bThrashing;`
+- [L569](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L569) **field_declaration** `DWORD dwApproxBytesDownloaded;`
+- [L570](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L570) **field_declaration** `DWORD dwNumEvicts;`
+- [L571](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L571) **field_declaration** `DWORD dwNumVidCreates;`
+- [L572](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L572) **field_declaration** `DWORD dwNumTexturesUsed;`
+- [L573](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L573) **field_declaration** `DWORD dwNumUsedTexInVid;`
+- [L574](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L574) **field_declaration** `DWORD dwWorkingSet;`
+- [L575](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L575) **field_declaration** `DWORD dwWorkingSetBytes;`
+- [L576](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L576) **field_declaration** `DWORD dwTotalManaged;`
+- [L577](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L577) **field_declaration** `DWORD dwTotalBytes;`
+- [L578](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L578) **field_declaration** `DWORD dwLastPri;`
+- [L581–592](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L581-L592) **struct_specifier** `_D3DDEVINFO_TEXTURING`
+- [L582](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L582) **field_declaration** `DWORD dwNumLoads;`
+- [L583](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L583) **field_declaration** `DWORD dwApproxBytesLoaded;`
+- [L584](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L584) **field_declaration** `DWORD dwNumPreLoads;`
+- [L585](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L585) **field_declaration** `DWORD dwNumSet;`
+- [L586](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L586) **field_declaration** `DWORD dwNumCreates;`
+- [L587](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L587) **field_declaration** `DWORD dwNumDestroys;`
+- [L588](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L588) **field_declaration** `DWORD dwNumSetPriorities;`
+- [L589](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L589) **field_declaration** `DWORD dwNumSetLODs;`
+- [L590](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L590) **field_declaration** `DWORD dwNumLocks;`
+- [L591](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L591) **field_declaration** `DWORD dwNumGetDCs;`
+
+## Conditional compilation and directives
+- [L10](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L10) `#ifndef _D3DCAPS_H`
+- [L11](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L11) `#define _D3DCAPS_H`
+- [L18](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L18) `#ifndef DIRECT3D_VERSION`
+- [L19](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L19) `#define DIRECT3D_VERSION 0x0700`
+- [L20](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L20) `#endif`
+- [L22](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L22) `#if defined(_X86_) \|\| defined(_IA64_)`
+- [L24](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L24) `#endif`
+- [L33](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L33) `#define D3DTRANSFORMCAPS_CLIP 0x00000001L`
+- [L44](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L44) `#define D3DLIGHTINGMODEL_RGB 0x00000001L`
+- [L45](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L45) `#define D3DLIGHTINGMODEL_MONO 0x00000002L`
+- [L47](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L47) `#define D3DLIGHTCAPS_POINT 0x00000001L`
+- [L48](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L48) `#define D3DLIGHTCAPS_SPOT 0x00000002L`
+- [L49](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L49) `#define D3DLIGHTCAPS_DIRECTIONAL 0x00000004L`
+- [L50](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L50) `#if(DIRECT3D_VERSION < 0x700)`
+- [L51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L51) `#define D3DLIGHTCAPS_PARALLELPOINT 0x00000008L`
+- [L52](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L52) `#endif`
+- [L53](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L53) `#if(DIRECT3D_VERSION < 0x500)`
+- [L54](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L54) `#define D3DLIGHTCAPS_GLSPOT 0x00000010L`
+- [L55](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L55) `#endif`
+- [L78](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L78) `#define D3DPMISCCAPS_MASKPLANES 0x00000001L`
+- [L79](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L79) `#define D3DPMISCCAPS_MASKZ 0x00000002L`
+- [L80](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L80) `#define D3DPMISCCAPS_LINEPATTERNREP 0x00000004L`
+- [L81](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L81) `#define D3DPMISCCAPS_CONFORMANT 0x00000008L`
+- [L82](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L82) `#define D3DPMISCCAPS_CULLNONE 0x00000010L`
+- [L83](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L83) `#define D3DPMISCCAPS_CULLCW 0x00000020L`
+- [L84](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L84) `#define D3DPMISCCAPS_CULLCCW 0x00000040L`
+- [L88](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L88) `#define D3DPRASTERCAPS_DITHER 0x00000001L`
+- [L89](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L89) `#define D3DPRASTERCAPS_ROP2 0x00000002L`
+- [L90](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L90) `#define D3DPRASTERCAPS_XOR 0x00000004L`
+- [L91](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L91) `#define D3DPRASTERCAPS_PAT 0x00000008L`
+- [L92](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L92) `#define D3DPRASTERCAPS_ZTEST 0x00000010L`
+- [L93](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L93) `#define D3DPRASTERCAPS_SUBPIXEL 0x00000020L`
+- [L94](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L94) `#define D3DPRASTERCAPS_SUBPIXELX 0x00000040L`
+- [L95](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L95) `#define D3DPRASTERCAPS_FOGVERTEX 0x00000080L`
+- [L96](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L96) `#define D3DPRASTERCAPS_FOGTABLE 0x00000100L`
+- [L97](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L97) `#define D3DPRASTERCAPS_STIPPLE 0x00000200L`
+- [L98](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L98) `#if(DIRECT3D_VERSION >= 0x0500)`
+- [L99](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L99) `#define D3DPRASTERCAPS_ANTIALIASSORTDEPENDENT 0x00000400L`
+- [L100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L100) `#define D3DPRASTERCAPS_ANTIALIASSORTINDEPENDENT 0x00000800L`
+- [L101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L101) `#define D3DPRASTERCAPS_ANTIALIASEDGES 0x00001000L`
+- [L102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L102) `#define D3DPRASTERCAPS_MIPMAPLODBIAS 0x00002000L`
+- [L103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L103) `#define D3DPRASTERCAPS_ZBIAS 0x00004000L`
+- [L104](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L104) `#define D3DPRASTERCAPS_ZBUFFERLESSHSR 0x00008000L`
+- [L105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L105) `#define D3DPRASTERCAPS_FOGRANGE 0x00010000L`
+- [L106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L106) `#define D3DPRASTERCAPS_ANISOTROPY 0x00020000L`
+- [L107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L107) `#endif`
+- [L108](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L108) `#if(DIRECT3D_VERSION >= 0x0600)`
+- [L109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L109) `#define D3DPRASTERCAPS_WBUFFER 0x00040000L`
+- [L110](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L110) `#define D3DPRASTERCAPS_TRANSLUCENTSORTINDEPENDENT 0x00080000L`
+- [L111](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L111) `#define D3DPRASTERCAPS_WFOG 0x00100000L`
+- [L112](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L112) `#define D3DPRASTERCAPS_ZFOG 0x00200000L`
+- [L113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L113) `#endif`
+- [L117](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L117) `#define D3DPCMPCAPS_NEVER 0x00000001L`
+- [L118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L118) `#define D3DPCMPCAPS_LESS 0x00000002L`
+- [L119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L119) `#define D3DPCMPCAPS_EQUAL 0x00000004L`
+- [L120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L120) `#define D3DPCMPCAPS_LESSEQUAL 0x00000008L`
+- [L121](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L121) `#define D3DPCMPCAPS_GREATER 0x00000010L`
+- [L122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L122) `#define D3DPCMPCAPS_NOTEQUAL 0x00000020L`
+- [L123](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L123) `#define D3DPCMPCAPS_GREATEREQUAL 0x00000040L`
+- [L124](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L124) `#define D3DPCMPCAPS_ALWAYS 0x00000080L`
+- [L128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L128) `#define D3DPBLENDCAPS_ZERO 0x00000001L`
+- [L129](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L129) `#define D3DPBLENDCAPS_ONE 0x00000002L`
+- [L130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L130) `#define D3DPBLENDCAPS_SRCCOLOR 0x00000004L`
+- [L131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L131) `#define D3DPBLENDCAPS_INVSRCCOLOR 0x00000008L`
+- [L132](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L132) `#define D3DPBLENDCAPS_SRCALPHA 0x00000010L`
+- [L133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L133) `#define D3DPBLENDCAPS_INVSRCALPHA 0x00000020L`
+- [L134](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L134) `#define D3DPBLENDCAPS_DESTALPHA 0x00000040L`
+- [L135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L135) `#define D3DPBLENDCAPS_INVDESTALPHA 0x00000080L`
+- [L136](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L136) `#define D3DPBLENDCAPS_DESTCOLOR 0x00000100L`
+- [L137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L137) `#define D3DPBLENDCAPS_INVDESTCOLOR 0x00000200L`
+- [L138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L138) `#define D3DPBLENDCAPS_SRCALPHASAT 0x00000400L`
+- [L139](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L139) `#define D3DPBLENDCAPS_BOTHSRCALPHA 0x00000800L`
+- [L140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L140) `#define D3DPBLENDCAPS_BOTHINVSRCALPHA 0x00001000L`
+- [L144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L144) `#define D3DPSHADECAPS_COLORFLATMONO 0x00000001L`
+- [L145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L145) `#define D3DPSHADECAPS_COLORFLATRGB 0x00000002L`
+- [L146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L146) `#define D3DPSHADECAPS_COLORGOURAUDMONO 0x00000004L`
+- [L147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L147) `#define D3DPSHADECAPS_COLORGOURAUDRGB 0x00000008L`
+- [L148](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L148) `#define D3DPSHADECAPS_COLORPHONGMONO 0x00000010L`
+- [L149](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L149) `#define D3DPSHADECAPS_COLORPHONGRGB 0x00000020L`
+- [L151](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L151) `#define D3DPSHADECAPS_SPECULARFLATMONO 0x00000040L`
+- [L152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L152) `#define D3DPSHADECAPS_SPECULARFLATRGB 0x00000080L`
+- [L153](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L153) `#define D3DPSHADECAPS_SPECULARGOURAUDMONO 0x00000100L`
+- [L154](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L154) `#define D3DPSHADECAPS_SPECULARGOURAUDRGB 0x00000200L`
+- [L155](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L155) `#define D3DPSHADECAPS_SPECULARPHONGMONO 0x00000400L`
+- [L156](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L156) `#define D3DPSHADECAPS_SPECULARPHONGRGB 0x00000800L`
+- [L158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L158) `#define D3DPSHADECAPS_ALPHAFLATBLEND 0x00001000L`
+- [L159](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L159) `#define D3DPSHADECAPS_ALPHAFLATSTIPPLED 0x00002000L`
+- [L160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L160) `#define D3DPSHADECAPS_ALPHAGOURAUDBLEND 0x00004000L`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L161) `#define D3DPSHADECAPS_ALPHAGOURAUDSTIPPLED 0x00008000L`
+- [L162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L162) `#define D3DPSHADECAPS_ALPHAPHONGBLEND 0x00010000L`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L163) `#define D3DPSHADECAPS_ALPHAPHONGSTIPPLED 0x00020000L`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L165) `#define D3DPSHADECAPS_FOGFLAT 0x00040000L`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L166) `#define D3DPSHADECAPS_FOGGOURAUD 0x00080000L`
+- [L167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L167) `#define D3DPSHADECAPS_FOGPHONG 0x00100000L`
+- [L174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L174) `#define D3DPTEXTURECAPS_PERSPECTIVE 0x00000001L`
+- [L179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L179) `#define D3DPTEXTURECAPS_POW2 0x00000002L`
+- [L184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L184) `#define D3DPTEXTURECAPS_ALPHA 0x00000004L`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L189) `#define D3DPTEXTURECAPS_TRANSPARENCY 0x00000008L`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L194) `#define D3DPTEXTURECAPS_BORDER 0x00000010L`
+- [L199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L199) `#define D3DPTEXTURECAPS_SQUAREONLY 0x00000020L`
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L201) `#if(DIRECT3D_VERSION >= 0x0600)`
+- [L206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L206) `#define D3DPTEXTURECAPS_TEXREPEATNOTSCALEDBYSIZE 0x00000040L`
+- [L211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L211) `#define D3DPTEXTURECAPS_ALPHAPALETTE 0x00000080L`
+- [L219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L219) `#define D3DPTEXTURECAPS_NONPOW2CONDITIONAL 0x00000100L`
+- [L221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L221) `#endif`
+- [L222](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L222) `#if(DIRECT3D_VERSION >= 0x0700)`
+- [L230](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L230) `#define D3DPTEXTURECAPS_PROJECTED 0x00000400L`
+- [L235](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L235) `#define D3DPTEXTURECAPS_CUBEMAP 0x00000800L`
+- [L237](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L237) `#define D3DPTEXTURECAPS_COLORKEYBLEND 0x00001000L`
+- [L238](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L238) `#endif`
+- [L242](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L242) `#define D3DPTFILTERCAPS_NEAREST 0x00000001L`
+- [L243](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L243) `#define D3DPTFILTERCAPS_LINEAR 0x00000002L`
+- [L244](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L244) `#define D3DPTFILTERCAPS_MIPNEAREST 0x00000004L`
+- [L245](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L245) `#define D3DPTFILTERCAPS_MIPLINEAR 0x00000008L`
+- [L246](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L246) `#define D3DPTFILTERCAPS_LINEARMIPNEAREST 0x00000010L`
+- [L247](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L247) `#define D3DPTFILTERCAPS_LINEARMIPLINEAR 0x00000020L`
+- [L249](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L249) `#if(DIRECT3D_VERSION >= 0x0600)`
+- [L251](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L251) `#define D3DPTFILTERCAPS_MINFPOINT 0x00000100L`
+- [L252](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L252) `#define D3DPTFILTERCAPS_MINFLINEAR 0x00000200L`
+- [L253](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L253) `#define D3DPTFILTERCAPS_MINFANISOTROPIC 0x00000400L`
+- [L256](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L256) `#define D3DPTFILTERCAPS_MIPFPOINT 0x00010000L`
+- [L257](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L257) `#define D3DPTFILTERCAPS_MIPFLINEAR 0x00020000L`
+- [L260](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L260) `#define D3DPTFILTERCAPS_MAGFPOINT 0x01000000L`
+- [L261](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L261) `#define D3DPTFILTERCAPS_MAGFLINEAR 0x02000000L`
+- [L262](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L262) `#define D3DPTFILTERCAPS_MAGFANISOTROPIC 0x04000000L`
+- [L263](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L263) `#define D3DPTFILTERCAPS_MAGFAFLATCUBIC 0x08000000L`
+- [L264](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L264) `#define D3DPTFILTERCAPS_MAGFGAUSSIANCUBIC 0x10000000L`
+- [L265](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L265) `#endif`
+- [L269](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L269) `#define D3DPTBLENDCAPS_DECAL 0x00000001L`
+- [L270](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L270) `#define D3DPTBLENDCAPS_MODULATE 0x00000002L`
+- [L271](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L271) `#define D3DPTBLENDCAPS_DECALALPHA 0x00000004L`
+- [L272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L272) `#define D3DPTBLENDCAPS_MODULATEALPHA 0x00000008L`
+- [L273](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L273) `#define D3DPTBLENDCAPS_DECALMASK 0x00000010L`
+- [L274](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L274) `#define D3DPTBLENDCAPS_MODULATEMASK 0x00000020L`
+- [L275](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L275) `#define D3DPTBLENDCAPS_COPY 0x00000040L`
+- [L276](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L276) `#if(DIRECT3D_VERSION >= 0x0500)`
+- [L277](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L277) `#define D3DPTBLENDCAPS_ADD 0x00000080L`
+- [L278](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L278) `#endif`
+- [L281](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L281) `#define D3DPTADDRESSCAPS_WRAP 0x00000001L`
+- [L282](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L282) `#define D3DPTADDRESSCAPS_MIRROR 0x00000002L`
+- [L283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L283) `#define D3DPTADDRESSCAPS_CLAMP 0x00000004L`
+- [L284](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L284) `#if(DIRECT3D_VERSION >= 0x0500)`
+- [L285](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L285) `#define D3DPTADDRESSCAPS_BORDER 0x00000008L`
+- [L286](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L286) `#define D3DPTADDRESSCAPS_INDEPENDENTUV 0x00000010L`
+- [L287](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L287) `#endif`
+- [L289](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L289) `#if(DIRECT3D_VERSION >= 0x0600)`
+- [L293](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L293) `#define D3DSTENCILCAPS_KEEP 0x00000001L`
+- [L294](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L294) `#define D3DSTENCILCAPS_ZERO 0x00000002L`
+- [L295](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L295) `#define D3DSTENCILCAPS_REPLACE 0x00000004L`
+- [L296](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L296) `#define D3DSTENCILCAPS_INCRSAT 0x00000008L`
+- [L297](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L297) `#define D3DSTENCILCAPS_DECRSAT 0x00000010L`
+- [L298](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L298) `#define D3DSTENCILCAPS_INVERT 0x00000020L`
+- [L299](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L299) `#define D3DSTENCILCAPS_INCR 0x00000040L`
+- [L300](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L300) `#define D3DSTENCILCAPS_DECR 0x00000080L`
+- [L304](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L304) `#define D3DTEXOPCAPS_DISABLE 0x00000001L`
+- [L305](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L305) `#define D3DTEXOPCAPS_SELECTARG1 0x00000002L`
+- [L306](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L306) `#define D3DTEXOPCAPS_SELECTARG2 0x00000004L`
+- [L307](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L307) `#define D3DTEXOPCAPS_MODULATE 0x00000008L`
+- [L308](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L308) `#define D3DTEXOPCAPS_MODULATE2X 0x00000010L`
+- [L309](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L309) `#define D3DTEXOPCAPS_MODULATE4X 0x00000020L`
+- [L310](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L310) `#define D3DTEXOPCAPS_ADD 0x00000040L`
+- [L311](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L311) `#define D3DTEXOPCAPS_ADDSIGNED 0x00000080L`
+- [L312](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L312) `#define D3DTEXOPCAPS_ADDSIGNED2X 0x00000100L`
+- [L313](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L313) `#define D3DTEXOPCAPS_SUBTRACT 0x00000200L`
+- [L314](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L314) `#define D3DTEXOPCAPS_ADDSMOOTH 0x00000400L`
+- [L315](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L315) `#define D3DTEXOPCAPS_BLENDDIFFUSEALPHA 0x00000800L`
+- [L316](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L316) `#define D3DTEXOPCAPS_BLENDTEXTUREALPHA 0x00001000L`
+- [L317](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L317) `#define D3DTEXOPCAPS_BLENDFACTORALPHA 0x00002000L`
+- [L318](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L318) `#define D3DTEXOPCAPS_BLENDTEXTUREALPHAPM 0x00004000L`
+- [L319](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L319) `#define D3DTEXOPCAPS_BLENDCURRENTALPHA 0x00008000L`
+- [L320](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L320) `#define D3DTEXOPCAPS_PREMODULATE 0x00010000L`
+- [L321](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L321) `#define D3DTEXOPCAPS_MODULATEALPHA_ADDCOLOR 0x00020000L`
+- [L322](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L322) `#define D3DTEXOPCAPS_MODULATECOLOR_ADDALPHA 0x00040000L`
+- [L323](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L323) `#define D3DTEXOPCAPS_MODULATEINVALPHA_ADDCOLOR 0x00080000L`
+- [L324](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L324) `#define D3DTEXOPCAPS_MODULATEINVCOLOR_ADDALPHA 0x00100000L`
+- [L325](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L325) `#define D3DTEXOPCAPS_BUMPENVMAP 0x00200000L`
+- [L326](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L326) `#define D3DTEXOPCAPS_BUMPENVMAPLUMINANCE 0x00400000L`
+- [L327](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L327) `#define D3DTEXOPCAPS_DOTPRODUCT3 0x00800000L`
+- [L331](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L331) `#define D3DFVFCAPS_TEXCOORDCOUNTMASK 0x0000ffffL`
+- [L332](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L332) `#define D3DFVFCAPS_DONOTSTRIPELEMENTS 0x00080000L`
+- [L334](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L334) `#endif`
+- [L355](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L355) `#if(DIRECT3D_VERSION >= 0x0500)`
+- [L363](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L363) `#endif`
+- [L365](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L365) `#if(DIRECT3D_VERSION >= 0x0600)`
+- [L386](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L386) `#endif`
+- [L389](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L389) `#if(DIRECT3D_VERSION >= 0x0700)`
+- [L431](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L431) `#endif`
+- [L433](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L433) `#define D3DDEVICEDESCSIZE (sizeof(D3DDEVICEDESC))`
+- [L434](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L434) `#define D3DDEVICEDESC7SIZE (sizeof(D3DDEVICEDESC7))`
+- [L438](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L438) `#if(DIRECT3D_VERSION >= 0x0700)`
+- [L440](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L440) `#endif`
+- [L444](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L444) `#define D3DDD_COLORMODEL 0x00000001L`
+- [L445](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L445) `#define D3DDD_DEVCAPS 0x00000002L`
+- [L446](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L446) `#define D3DDD_TRANSFORMCAPS 0x00000004L`
+- [L447](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L447) `#define D3DDD_LIGHTINGCAPS 0x00000008L`
+- [L448](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L448) `#define D3DDD_BCLIPPING 0x00000010L`
+- [L449](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L449) `#define D3DDD_LINECAPS 0x00000020L`
+- [L450](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L450) `#define D3DDD_TRICAPS 0x00000040L`
+- [L451](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L451) `#define D3DDD_DEVICERENDERBITDEPTH 0x00000080L`
+- [L452](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L452) `#define D3DDD_DEVICEZBUFFERBITDEPTH 0x00000100L`
+- [L453](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L453) `#define D3DDD_MAXBUFFERSIZE 0x00000200L`
+- [L454](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L454) `#define D3DDD_MAXVERTEXCOUNT 0x00000400L`
+- [L458](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L458) `#define D3DDEVCAPS_FLOATTLVERTEX 0x00000001L`
+- [L460](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L460) `#define D3DDEVCAPS_SORTINCREASINGZ 0x00000002L`
+- [L461](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L461) `#define D3DDEVCAPS_SORTDECREASINGZ 0X00000004L`
+- [L462](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L462) `#define D3DDEVCAPS_SORTEXACT 0x00000008L`
+- [L464](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L464) `#define D3DDEVCAPS_EXECUTESYSTEMMEMORY 0x00000010L`
+- [L465](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L465) `#define D3DDEVCAPS_EXECUTEVIDEOMEMORY 0x00000020L`
+- [L466](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L466) `#define D3DDEVCAPS_TLVERTEXSYSTEMMEMORY 0x00000040L`
+- [L467](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L467) `#define D3DDEVCAPS_TLVERTEXVIDEOMEMORY 0x00000080L`
+- [L468](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L468) `#define D3DDEVCAPS_TEXTURESYSTEMMEMORY 0x00000100L`
+- [L469](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L469) `#define D3DDEVCAPS_TEXTUREVIDEOMEMORY 0x00000200L`
+- [L470](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L470) `#if(DIRECT3D_VERSION >= 0x0500)`
+- [L471](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L471) `#define D3DDEVCAPS_DRAWPRIMTLVERTEX 0x00000400L`
+- [L472](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L472) `#define D3DDEVCAPS_CANRENDERAFTERFLIP 0x00000800L`
+- [L473](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L473) `#define D3DDEVCAPS_TEXTURENONLOCALVIDMEM 0x00001000L`
+- [L474](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L474) `#endif`
+- [L475](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L475) `#if(DIRECT3D_VERSION >= 0x0600)`
+- [L476](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L476) `#define D3DDEVCAPS_DRAWPRIMITIVES2 0x00002000L`
+- [L477](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L477) `#define D3DDEVCAPS_SEPARATETEXTUREMEMORIES 0x00004000L`
+- [L478](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L478) `#define D3DDEVCAPS_DRAWPRIMITIVES2EX 0x00008000L`
+- [L479](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L479) `#endif`
+- [L480](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L480) `#if(DIRECT3D_VERSION >= 0x0700)`
+- [L481](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L481) `#define D3DDEVCAPS_HWTRANSFORMANDLIGHT 0x00010000L`
+- [L482](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L482) `#define D3DDEVCAPS_CANBLTSYSTONONLOCAL 0x00020000L`
+- [L483](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L483) `#define D3DDEVCAPS_HWRASTERIZATION 0x00080000L`
+- [L490](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L490) `#define D3DVTXPCAPS_TEXGEN 0x00000001L`
+- [L492](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L492) `#define D3DVTXPCAPS_MATERIALSOURCE7 0x00000002L`
+- [L494](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L494) `#define D3DVTXPCAPS_VERTEXFOG 0x00000004L`
+- [L496](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L496) `#define D3DVTXPCAPS_DIRECTIONALLIGHTS 0x00000008L`
+- [L498](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L498) `#define D3DVTXPCAPS_POSITIONALLIGHTS 0x00000010L`
+- [L500](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L500) `#define D3DVTXPCAPS_LOCALVIEWER 0x00000020L`
+- [L502](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L502) `#endif`
+- [L504](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L504) `#define D3DFDS_COLORMODEL 0x00000001L`
+- [L505](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L505) `#define D3DFDS_GUID 0x00000002L`
+- [L506](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L506) `#define D3DFDS_HARDWARE 0x00000004L`
+- [L507](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L507) `#define D3DFDS_TRIANGLES 0x00000008L`
+- [L508](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L508) `#define D3DFDS_LINES 0x00000010L`
+- [L509](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L509) `#define D3DFDS_MISCCAPS 0x00000020L`
+- [L510](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L510) `#define D3DFDS_RASTERCAPS 0x00000040L`
+- [L511](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L511) `#define D3DFDS_ZCMPCAPS 0x00000080L`
+- [L512](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L512) `#define D3DFDS_ALPHACMPCAPS 0x00000100L`
+- [L513](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L513) `#define D3DFDS_SRCBLENDCAPS 0x00000200L`
+- [L514](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L514) `#define D3DFDS_DSTBLENDCAPS 0x00000400L`
+- [L515](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L515) `#define D3DFDS_SHADECAPS 0x00000800L`
+- [L516](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L516) `#define D3DFDS_TEXTURECAPS 0x00001000L`
+- [L517](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L517) `#define D3DFDS_TEXTUREFILTERCAPS 0x00002000L`
+- [L518](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L518) `#define D3DFDS_TEXTUREBLENDCAPS 0x00004000L`
+- [L519](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L519) `#define D3DFDS_TEXTUREADDRESSCAPS 0x00008000L`
+- [L554](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L554) `#define D3DDEB_BUFSIZE 0x00000001l`
+- [L555](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L555) `#define D3DDEB_CAPS 0x00000002l`
+- [L556](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L556) `#define D3DDEB_LPDATA 0x00000004l`
+- [L560](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L560) `#define D3DDEBCAPS_SYSTEMMEMORY 0x00000001l`
+- [L561](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L561) `#define D3DDEBCAPS_VIDEOMEMORY 0x00000002l`
+- [L562](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L562) `#define D3DDEBCAPS_MEM (D3DDEBCAPS_SYSTEMMEMORY\|D3DDEBCAPS_VIDEOMEMORY)`
+- [L564](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L564) `#if(DIRECT3D_VERSION < 0x0800)`
+- [L566](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L566) `#if(DIRECT3D_VERSION >= 0x0700)`
+- [L593](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L593) `#endif`
+- [L595](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L595) `#endif`
+- [L600](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L600) `#endif`
+
+## Global, member initializer and inline expression evidence
+- [L22](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L22) **binary_expression** `defined(_X86_) \|\| defined(_IA64_)`
+- [L50](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L50) **binary_expression** `DIRECT3D_VERSION < 0x700`
+- [L53](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L53) **binary_expression** `DIRECT3D_VERSION < 0x500`
+- [L98](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L98) **binary_expression** `DIRECT3D_VERSION >= 0x0500`
+- [L108](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L108) **binary_expression** `DIRECT3D_VERSION >= 0x0600`
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L201) **binary_expression** `DIRECT3D_VERSION >= 0x0600`
+- [L222](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L222) **binary_expression** `DIRECT3D_VERSION >= 0x0700`
+- [L249](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L249) **binary_expression** `DIRECT3D_VERSION >= 0x0600`
+- [L276](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L276) **binary_expression** `DIRECT3D_VERSION >= 0x0500`
+- [L284](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L284) **binary_expression** `DIRECT3D_VERSION >= 0x0500`
+- [L289](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L289) **binary_expression** `DIRECT3D_VERSION >= 0x0600`
+- [L355](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L355) **binary_expression** `DIRECT3D_VERSION >= 0x0500`
+- [L365](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L365) **binary_expression** `DIRECT3D_VERSION >= 0x0600`
+- [L389](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L389) **binary_expression** `DIRECT3D_VERSION >= 0x0700`
+- [L438](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L438) **binary_expression** `DIRECT3D_VERSION >= 0x0700`
+- [L470](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L470) **binary_expression** `DIRECT3D_VERSION >= 0x0500`
+- [L475](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L475) **binary_expression** `DIRECT3D_VERSION >= 0x0600`
+- [L480](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L480) **binary_expression** `DIRECT3D_VERSION >= 0x0700`
+- [L564](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L564) **binary_expression** `DIRECT3D_VERSION < 0x0800`
+- [L566](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L566) **binary_expression** `DIRECT3D_VERSION >= 0x0700`
+
+## Lexical fallback (review macro or parser coverage)
+- [L31](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L31) `} D3DTRANSFORMCAPS, *LPD3DTRANSFORMCAPS;`
+- [L42](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L42) `} D3DLIGHTINGCAPS, *LPD3DLIGHTINGCAPS;`
+- [L74](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L74) `} D3DPRIMCAPS, *LPD3DPRIMCAPS;`
+- [L387](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L387) `} D3DDEVICEDESC, *LPD3DDEVICEDESC;`
+- [L430](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L430) `} D3DDEVICEDESC7, *LPD3DDEVICEDESC7;`
+- [L436](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L436) `typedef HRESULT (CALLBACK * LPD3DENUMDEVICESCALLBACK)(GUID FAR *lpGuid, LPSTR lpDeviceDescription, LPSTR lpDeviceName, LPD3DDEVICEDESC, LPD3DDEVICEDESC, LPVOID);`
+- [L439](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L439) `typedef HRESULT (CALLBACK * LPD3DENUMDEVICESCALLBACK7)(LPSTR lpDeviceDescription, LPSTR lpDeviceName, LPD3DDEVICEDESC7, LPVOID);`
+- [L532](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L532) `} D3DFINDDEVICESEARCH, *LPD3DFINDDEVICESEARCH;`
+- [L539](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L539) `} D3DFINDDEVICERESULT, *LPD3DFINDDEVICERESULT;`
+- [L550](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L550) `} D3DEXECUTEBUFFERDESC, *LPD3DEXECUTEBUFFERDESC;`
+- [L579](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L579) `} D3DDEVINFO_TEXTUREMANAGER, *LPD3DDEVINFO_TEXTUREMANAGER;`
+- [L592](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L592) `} D3DDEVINFO_TEXTURING, *LPD3DDEVINFO_TEXTURING;`
+
+## Parser issue locations
+- [L436](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L436) ERROR
+- [L436](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L436) ERROR
+- [L439](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/d3dcaps.h#L439) ERROR

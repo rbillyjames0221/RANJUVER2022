@@ -1,0 +1,406 @@
+# RanSource/Tik/Lua/include/lua.h
+
+Source: [RanSource/Tik/Lua/include/lua.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h)
+
+- Encoding: `utf-8-sig`; lines: 391
+- Parsed function definitions: 0; syntax errors: 73
+- Project membership: not explicitly resolved from project XML
+- Purpose evidence: implementation signatures, declarations, control flow, exact static expressions and calls below; the [directory inventory](../../../../../DIRECTORY_INDEX.md) supplies subsystem context.
+
+Generated static syntax evidence. Expressions retain casts, operators and numeric literals, with string/sensitive values redacted. A call/name link is a candidate, not an executed or compiler-resolved edge. Preprocessor alternatives may be inactive.
+
+## Includes
+- [L12](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L12) `stdarg.h` — external/unresolved
+- [L14](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L14) `stddef.h` — external/unresolved
+
+## Types, fields, declarations, enumerators and macros
+- [L11–12](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L11-L12) **preproc_def** `#define lua_h`
+- [L17–18](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L17-L18) **preproc_def** `#define LUA_VERSION "<string>"`
+- [L18–19](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L18-L19) **preproc_def** `#define LUA_COPYRIGHT "<string>"`
+- [L19–20](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L19-L20) **preproc_def** `#define LUA_AUTHORS "<string>"`
+- [L24–25](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L24-L25) **preproc_def** `#define LUA_MULTRET (-1)`
+- [L30–31](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L30-L31) **preproc_def** `#define LUA_REGISTRYINDEX (-10000)`
+- [L31–32](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L31-L32) **preproc_def** `#define LUA_GLOBALSINDEX (-10001)`
+- [L32–33](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L32-L33) **preproc_function_def** `#define lua_upvalueindex(i) (LUA_GLOBALSINDEX-(i))`
+- [L36–37](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L36-L37) **preproc_def** `#define LUA_ERRRUN 1`
+- [L37–38](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L37-L38) **preproc_def** `#define LUA_ERRFILE 2`
+- [L38–39](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L38-L39) **preproc_def** `#define LUA_ERRSYNTAX 3`
+- [L39–40](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L39-L40) **preproc_def** `#define LUA_ERRMEM 4`
+- [L40–41](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L40-L41) **preproc_def** `#define LUA_ERRERR 5`
+- [L43](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L43) **struct_specifier** `lua_State`
+- [L45](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L45) **type_definition** `typedef int (*lua_CFunction) (lua_State *L);`
+- [L51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L51) **type_definition** `typedef const char * (*lua_Chunkreader) (lua_State *L, void *ud, size_t *sz);`
+- [L53–54](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L53-L54) **type_definition** `typedef int (*lua_Chunkwriter) (lua_State *L, const void* p, size_t sz, void* ud);`
+- [L60–61](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L60-L61) **preproc_def** `#define LUA_TNONE (-1)`
+- [L62–63](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L62-L63) **preproc_def** `#define LUA_TNIL 0`
+- [L63–64](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L63-L64) **preproc_def** `#define LUA_TBOOLEAN 1`
+- [L64–65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L64-L65) **preproc_def** `#define LUA_TLIGHTUSERDATA 2`
+- [L65–66](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L65-L66) **preproc_def** `#define LUA_TNUMBER 3`
+- [L66–67](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L66-L67) **preproc_def** `#define LUA_TSTRING 4`
+- [L67–68](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L67-L68) **preproc_def** `#define LUA_TTABLE 5`
+- [L68–69](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L68-L69) **preproc_def** `#define LUA_TFUNCTION 6`
+- [L69–70](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L69-L70) **preproc_def** `#define LUA_TUSERDATA 7`
+- [L70–71](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L70-L71) **preproc_def** `#define LUA_TTHREAD 8`
+- [L74–75](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L74-L75) **preproc_def** `#define LUA_MINSTACK 20`
+- [L87](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L87) **type_definition** `typedef double lua_Number;`
+- [L89](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L89) **type_definition** `typedef LUA_NUMBER lua_Number;`
+- [L95–96](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L95-L96) **preproc_def** `#define LUA_API extern`
+- [L102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L102) **declaration** `LUA_API lua_State *lua_open (void);`
+- [L103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L103) **declaration** `LUA_API void lua_close (lua_State *L);`
+- [L104](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L104) **declaration** `LUA_API lua_State *lua_newthread (lua_State *L);`
+- [L106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L106) **declaration** `LUA_API lua_CFunction lua_atpanic (lua_State *L, lua_CFunction panicf);`
+- [L112](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L112) **declaration** `LUA_API int lua_gettop (lua_State *L);`
+- [L113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L113) **declaration** `LUA_API void lua_settop (lua_State *L, int idx);`
+- [L114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L114) **declaration** `LUA_API void lua_pushvalue (lua_State *L, int idx);`
+- [L115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L115) **declaration** `LUA_API void lua_remove (lua_State *L, int idx);`
+- [L116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L116) **declaration** `LUA_API void lua_insert (lua_State *L, int idx);`
+- [L117](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L117) **declaration** `LUA_API void lua_replace (lua_State *L, int idx);`
+- [L118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L118) **declaration** `LUA_API int lua_checkstack (lua_State *L, int sz);`
+- [L120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L120) **declaration** `LUA_API void lua_xmove (lua_State *from, lua_State *to, int n);`
+- [L127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L127) **declaration** `LUA_API int lua_isnumber (lua_State *L, int idx);`
+- [L128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L128) **declaration** `LUA_API int lua_isstring (lua_State *L, int idx);`
+- [L129](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L129) **declaration** `LUA_API int lua_iscfunction (lua_State *L, int idx);`
+- [L130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L130) **declaration** `LUA_API int lua_isuserdata (lua_State *L, int idx);`
+- [L131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L131) **declaration** `LUA_API int lua_type (lua_State *L, int idx);`
+- [L132](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L132) **declaration** `LUA_API const char *lua_typename (lua_State *L, int tp);`
+- [L134](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L134) **declaration** `LUA_API int lua_equal (lua_State *L, int idx1, int idx2);`
+- [L135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L135) **declaration** `LUA_API int lua_rawequal (lua_State *L, int idx1, int idx2);`
+- [L136](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L136) **declaration** `LUA_API int lua_lessthan (lua_State *L, int idx1, int idx2);`
+- [L138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L138) **declaration** `LUA_API lua_Number lua_tonumber (lua_State *L, int idx);`
+- [L139](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L139) **declaration** `LUA_API int lua_toboolean (lua_State *L, int idx);`
+- [L140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L140) **declaration** `LUA_API const char *lua_tostring (lua_State *L, int idx);`
+- [L141](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L141) **declaration** `LUA_API size_t lua_strlen (lua_State *L, int idx);`
+- [L142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L142) **declaration** `LUA_API lua_CFunction lua_tocfunction (lua_State *L, int idx);`
+- [L143](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L143) **declaration** `LUA_API void *lua_touserdata (lua_State *L, int idx);`
+- [L144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L144) **declaration** `LUA_API lua_State *lua_tothread (lua_State *L, int idx);`
+- [L145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L145) **declaration** `LUA_API const void *lua_topointer (lua_State *L, int idx);`
+- [L151](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L151) **declaration** `LUA_API void lua_pushnil (lua_State *L);`
+- [L152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L152) **declaration** `LUA_API void lua_pushnumber (lua_State *L, lua_Number n);`
+- [L153](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L153) **declaration** `LUA_API void lua_pushlstring (lua_State *L, const char *s, size_t l);`
+- [L154](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L154) **declaration** `LUA_API void lua_pushstring (lua_State *L, const char *s);`
+- [L155–156](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L155-L156) **declaration** `LUA_API const char *lua_pushvfstring (lua_State *L, const char *fmt, va_list argp);`
+- [L157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L157) **declaration** `LUA_API const char *lua_pushfstring (lua_State *L, const char *fmt, ...);`
+- [L158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L158) **declaration** `LUA_API void lua_pushcclosure (lua_State *L, lua_CFunction fn, int n);`
+- [L159](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L159) **declaration** `LUA_API void lua_pushboolean (lua_State *L, int b);`
+- [L160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L160) **declaration** `LUA_API void lua_pushlightuserdata (lua_State *L, void *p);`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L166) **declaration** `LUA_API void lua_gettable (lua_State *L, int idx);`
+- [L167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L167) **declaration** `LUA_API void lua_rawget (lua_State *L, int idx);`
+- [L168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L168) **declaration** `LUA_API void lua_rawgeti (lua_State *L, int idx, int n);`
+- [L169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L169) **declaration** `LUA_API void lua_newtable (lua_State *L);`
+- [L170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L170) **declaration** `LUA_API void *lua_newuserdata (lua_State *L, size_t sz);`
+- [L171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L171) **declaration** `LUA_API int lua_getmetatable (lua_State *L, int objindex);`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L172) **declaration** `LUA_API void lua_getfenv (lua_State *L, int idx);`
+- [L178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L178) **declaration** `LUA_API void lua_settable (lua_State *L, int idx);`
+- [L179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L179) **declaration** `LUA_API void lua_rawset (lua_State *L, int idx);`
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L180) **declaration** `LUA_API void lua_rawseti (lua_State *L, int idx, int n);`
+- [L181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L181) **declaration** `LUA_API int lua_setmetatable (lua_State *L, int objindex);`
+- [L182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L182) **declaration** `LUA_API int lua_setfenv (lua_State *L, int idx);`
+- [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L188) **declaration** `LUA_API void lua_call (lua_State *L, int nargs, int nresults);`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L189) **declaration** `LUA_API int lua_pcall (lua_State *L, int nargs, int nresults, int errfunc);`
+- [L190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L190) **declaration** `LUA_API int lua_cpcall (lua_State *L, lua_CFunction func, void *ud);`
+- [L191–192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L191-L192) **declaration** `LUA_API int lua_load (lua_State *L, lua_Chunkreader reader, void *dt, const char *chunkname);`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L194) **declaration** `LUA_API int lua_dump (lua_State *L, lua_Chunkwriter writer, void *data);`
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L200) **declaration** `LUA_API int lua_yield (lua_State *L, int nresults);`
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L201) **declaration** `LUA_API int lua_resume (lua_State *L, int narg);`
+- [L206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L206) **declaration** `LUA_API int lua_getgcthreshold (lua_State *L);`
+- [L207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L207) **declaration** `LUA_API int lua_getgccount (lua_State *L);`
+- [L208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L208) **declaration** `LUA_API void lua_setgcthreshold (lua_State *L, int newthreshold);`
+- [L214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L214) **declaration** `LUA_API const char *lua_version (void);`
+- [L216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L216) **declaration** `LUA_API int lua_error (lua_State *L);`
+- [L218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L218) **declaration** `LUA_API int lua_next (lua_State *L, int idx);`
+- [L220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L220) **declaration** `LUA_API void lua_concat (lua_State *L, int n);`
+- [L230–232](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L230-L232) **preproc_function_def** `#define lua_boxpointer(L,u) \ (*(void **)(lua_newuserdata(L, sizeof(void *))) = (u))`
+- [L233–234](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L233-L234) **preproc_function_def** `#define lua_unboxpointer(L,i) (*(void **)(lua_touserdata(L, i)))`
+- [L235–236](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L235-L236) **preproc_function_def** `#define lua_pop(L,n) lua_settop(L, -(n)-1)`
+- [L237–241](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L237-L241) **preproc_function_def** `#define lua_register(L,n,f) \ (lua_pushstring(L, n), \ lua_pushcfunction(L, f), \ lua_settable(L, LUA_GLOBALSINDEX))`
+- [L242–243](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L242-L243) **preproc_function_def** `#define lua_pushcfunction(L,f) lua_pushcclosure(L, f, 0)`
+- [L244–245](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L244-L245) **preproc_function_def** `#define lua_isfunction(L,n) (lua_type(L,n) == LUA_TFUNCTION)`
+- [L245–246](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L245-L246) **preproc_function_def** `#define lua_istable(L,n) (lua_type(L,n) == LUA_TTABLE)`
+- [L246–247](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L246-L247) **preproc_function_def** `#define lua_islightuserdata(L,n) (lua_type(L,n) == LUA_TLIGHTUSERDATA)`
+- [L247–248](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L247-L248) **preproc_function_def** `#define lua_isnil(L,n) (lua_type(L,n) == LUA_TNIL)`
+- [L248–249](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L248-L249) **preproc_function_def** `#define lua_isboolean(L,n) (lua_type(L,n) == LUA_TBOOLEAN)`
+- [L249–250](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L249-L250) **preproc_function_def** `#define lua_isnone(L,n) (lua_type(L,n) == LUA_TNONE)`
+- [L250–251](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L250-L251) **preproc_function_def** `#define lua_isnoneornil(L, n) (lua_type(L,n) <= 0)`
+- [L252–254](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L252-L254) **preproc_function_def** `#define lua_pushliteral(L, s) \ lua_pushlstring(L, "<string>" s, (sizeof(s)/sizeof(char))-1)`
+- [L262](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L262) **declaration** `LUA_API int lua_pushupvalues (lua_State *L);`
+- [L264–265](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L264-L265) **preproc_function_def** `#define lua_getregistry(L) lua_pushvalue(L, LUA_REGISTRYINDEX)`
+- [L265–267](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L265-L267) **preproc_function_def** `#define lua_setglobal(L,s) \ (lua_pushstring(L, s), lua_insert(L, -2), lua_settable(L, LUA_GLOBALSINDEX))`
+- [L268–270](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L268-L270) **preproc_function_def** `#define lua_getglobal(L,s) \ (lua_pushstring(L, s), lua_gettable(L, LUA_GLOBALSINDEX))`
+- [L275–276](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L275-L276) **preproc_def** `#define LUA_NOREF (-2)`
+- [L276–277](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L276-L277) **preproc_def** `#define LUA_REFNIL (-1)`
+- [L278–280](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L278-L280) **preproc_function_def** `#define lua_ref(L,lock) ((lock) ? luaL_ref(L, LUA_REGISTRYINDEX) : \ (lua_pushstring(L, "<string>"), lua_error(L), 0))`
+- [L281–282](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L281-L282) **preproc_function_def** `#define lua_unref(L,ref) luaL_unref(L, LUA_REGISTRYINDEX, (ref))`
+- [L283–284](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L283-L284) **preproc_function_def** `#define lua_getref(L,ref) lua_rawgeti(L, LUA_REGISTRYINDEX, ref)`
+- [L295–296](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L295-L296) **preproc_def** `#define LUA_NUMBER_SCAN "<string>"`
+- [L299–300](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L299-L300) **preproc_def** `#define LUA_NUMBER_FMT "<string>"`
+- [L315–316](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L315-L316) **preproc_def** `#define LUA_HOOKCALL 0`
+- [L316–317](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L316-L317) **preproc_def** `#define LUA_HOOKRET 1`
+- [L317–318](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L317-L318) **preproc_def** `#define LUA_HOOKLINE 2`
+- [L318–319](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L318-L319) **preproc_def** `#define LUA_HOOKCOUNT 3`
+- [L319–320](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L319-L320) **preproc_def** `#define LUA_HOOKTAILRET 4`
+- [L325–326](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L325-L326) **preproc_def** `#define LUA_MASKCALL (1 << LUA_HOOKCALL)`
+- [L326–327](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L326-L327) **preproc_def** `#define LUA_MASKRET (1 << LUA_HOOKRET)`
+- [L327–328](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L327-L328) **preproc_def** `#define LUA_MASKLINE (1 << LUA_HOOKLINE)`
+- [L328–329](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L328-L329) **preproc_def** `#define LUA_MASKCOUNT (1 << LUA_HOOKCOUNT)`
+- [L330](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L330) **struct_specifier** `lua_Debug`
+- [L332](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L332) **type_definition** `typedef void (*lua_Hook) (lua_State *L, lua_Debug *ar);`
+- [L335](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L335) **declaration** `LUA_API int lua_getstack (lua_State *L, int level, lua_Debug *ar);`
+- [L336](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L336) **declaration** `LUA_API int lua_getinfo (lua_State *L, const char *what, lua_Debug *ar);`
+- [L337](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L337) **declaration** `LUA_API const char *lua_getlocal (lua_State *L, const lua_Debug *ar, int n);`
+- [L338](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L338) **declaration** `LUA_API const char *lua_setlocal (lua_State *L, const lua_Debug *ar, int n);`
+- [L339](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L339) **declaration** `LUA_API const char *lua_getupvalue (lua_State *L, int funcindex, int n);`
+- [L340](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L340) **declaration** `LUA_API const char *lua_setupvalue (lua_State *L, int funcindex, int n);`
+- [L342](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L342) **declaration** `LUA_API int lua_sethook (lua_State *L, lua_Hook func, int mask, int count);`
+- [L343](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L343) **declaration** `LUA_API lua_Hook lua_gethook (lua_State *L);`
+- [L344](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L344) **declaration** `LUA_API int lua_gethookmask (lua_State *L);`
+- [L345](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L345) **declaration** `LUA_API int lua_gethookcount (lua_State *L);`
+- [L348–349](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L348-L349) **preproc_def** `#define LUA_IDSIZE 60`
+- [L350–362](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L350-L362) **struct_specifier** `lua_Debug`
+- [L351](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L351) **field_declaration** `int event;`
+- [L352](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L352) **field_declaration** `const char *name;`
+- [L353](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L353) **field_declaration** `const char *namewhat;`
+- [L354](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L354) **field_declaration** `const char *what;`
+- [L355](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L355) **field_declaration** `const char *source;`
+- [L356](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L356) **field_declaration** `int currentline;`
+- [L357](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L357) **field_declaration** `int nups;`
+- [L358](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L358) **field_declaration** `int linedefined;`
+- [L359](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L359) **field_declaration** `char short_src[LUA_IDSIZE];`
+- [L361](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L361) **field_declaration** `int i_ci;`
+
+## Conditional compilation and directives
+- [L10](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L10) `#ifndef lua_h`
+- [L11](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L11) `#define lua_h`
+- [L17](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L17) `#define LUA_VERSION "<string>"`
+- [L18](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L18) `#define LUA_COPYRIGHT "<string>"`
+- [L19](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L19) `#define LUA_AUTHORS "<string>"`
+- [L24](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L24) `#define LUA_MULTRET (-1)`
+- [L30](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L30) `#define LUA_REGISTRYINDEX (-10000)`
+- [L31](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L31) `#define LUA_GLOBALSINDEX (-10001)`
+- [L32](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L32) `#define lua_upvalueindex(i) (LUA_GLOBALSINDEX-(i))`
+- [L36](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L36) `#define LUA_ERRRUN 1`
+- [L37](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L37) `#define LUA_ERRFILE 2`
+- [L38](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L38) `#define LUA_ERRSYNTAX 3`
+- [L39](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L39) `#define LUA_ERRMEM 4`
+- [L40](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L40) `#define LUA_ERRERR 5`
+- [L60](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L60) `#define LUA_TNONE (-1)`
+- [L62](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L62) `#define LUA_TNIL 0`
+- [L63](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L63) `#define LUA_TBOOLEAN 1`
+- [L64](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L64) `#define LUA_TLIGHTUSERDATA 2`
+- [L65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L65) `#define LUA_TNUMBER 3`
+- [L66](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L66) `#define LUA_TSTRING 4`
+- [L67](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L67) `#define LUA_TTABLE 5`
+- [L68](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L68) `#define LUA_TFUNCTION 6`
+- [L69](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L69) `#define LUA_TUSERDATA 7`
+- [L70](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L70) `#define LUA_TTHREAD 8`
+- [L74](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L74) `#define LUA_MINSTACK 20`
+- [L80](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L80) `#ifdef LUA_USER_H`
+- [L82](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L82) `#endif`
+- [L86](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L86) `#ifndef LUA_NUMBER`
+- [L88](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L88) `#else`
+- [L90](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L90) `#endif`
+- [L94](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L94) `#ifndef LUA_API`
+- [L95](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L95) `#define LUA_API extern`
+- [L96](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L96) `#endif`
+- [L230](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L230) `#define lua_boxpointer(L,u) \`
+- [L233](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L233) `#define lua_unboxpointer(L,i) (*(void **)(lua_touserdata(L, i)))`
+- [L235](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L235) `#define lua_pop(L,n) lua_settop(L, -(n)-1)`
+- [L237](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L237) `#define lua_register(L,n,f) \`
+- [L242](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L242) `#define lua_pushcfunction(L,f) lua_pushcclosure(L, f, 0)`
+- [L244](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L244) `#define lua_isfunction(L,n) (lua_type(L,n) == LUA_TFUNCTION)`
+- [L245](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L245) `#define lua_istable(L,n) (lua_type(L,n) == LUA_TTABLE)`
+- [L246](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L246) `#define lua_islightuserdata(L,n) (lua_type(L,n) == LUA_TLIGHTUSERDATA)`
+- [L247](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L247) `#define lua_isnil(L,n) (lua_type(L,n) == LUA_TNIL)`
+- [L248](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L248) `#define lua_isboolean(L,n) (lua_type(L,n) == LUA_TBOOLEAN)`
+- [L249](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L249) `#define lua_isnone(L,n) (lua_type(L,n) == LUA_TNONE)`
+- [L250](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L250) `#define lua_isnoneornil(L, n) (lua_type(L,n) <= 0)`
+- [L252](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L252) `#define lua_pushliteral(L, s) \`
+- [L264](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L264) `#define lua_getregistry(L) lua_pushvalue(L, LUA_REGISTRYINDEX)`
+- [L265](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L265) `#define lua_setglobal(L,s) \`
+- [L268](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L268) `#define lua_getglobal(L,s) \`
+- [L275](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L275) `#define LUA_NOREF (-2)`
+- [L276](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L276) `#define LUA_REFNIL (-1)`
+- [L278](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L278) `#define lua_ref(L,lock) ((lock) ? luaL_ref(L, LUA_REGISTRYINDEX) : \`
+- [L281](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L281) `#define lua_unref(L,ref) luaL_unref(L, LUA_REGISTRYINDEX, (ref))`
+- [L283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L283) `#define lua_getref(L,ref) lua_rawgeti(L, LUA_REGISTRYINDEX, ref)`
+- [L294](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L294) `#ifndef LUA_NUMBER_SCAN`
+- [L295](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L295) `#define LUA_NUMBER_SCAN "<string>"`
+- [L296](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L296) `#endif`
+- [L298](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L298) `#ifndef LUA_NUMBER_FMT`
+- [L299](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L299) `#define LUA_NUMBER_FMT "<string>"`
+- [L300](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L300) `#endif`
+- [L315](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L315) `#define LUA_HOOKCALL 0`
+- [L316](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L316) `#define LUA_HOOKRET 1`
+- [L317](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L317) `#define LUA_HOOKLINE 2`
+- [L318](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L318) `#define LUA_HOOKCOUNT 3`
+- [L319](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L319) `#define LUA_HOOKTAILRET 4`
+- [L325](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L325) `#define LUA_MASKCALL (1 << LUA_HOOKCALL)`
+- [L326](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L326) `#define LUA_MASKRET (1 << LUA_HOOKRET)`
+- [L327](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L327) `#define LUA_MASKLINE (1 << LUA_HOOKLINE)`
+- [L328](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L328) `#define LUA_MASKCOUNT (1 << LUA_HOOKCOUNT)`
+- [L348](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L348) `#define LUA_IDSIZE 60`
+- [L391](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L391) `#endif`
+
+## Lexical fallback (review macro or parser coverage)
+- [L45](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L45) `typedef int (*lua_CFunction) (lua_State *L);`
+- [L51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L51) `typedef const char * (*lua_Chunkreader) (lua_State *L, void *ud, size_t *sz);`
+- [L53](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L53) `typedef int (*lua_Chunkwriter) (lua_State *L, const void* p,`
+- [L54](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L54) `size_t sz, void* ud);`
+- [L102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L102) `LUA_API lua_State *lua_open (void);`
+- [L103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L103) `LUA_API void lua_close (lua_State *L);`
+- [L104](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L104) `LUA_API lua_State *lua_newthread (lua_State *L);`
+- [L106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L106) `LUA_API lua_CFunction lua_atpanic (lua_State *L, lua_CFunction panicf);`
+- [L112](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L112) `LUA_API int lua_gettop (lua_State *L);`
+- [L113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L113) `LUA_API void lua_settop (lua_State *L, int idx);`
+- [L114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L114) `LUA_API void lua_pushvalue (lua_State *L, int idx);`
+- [L115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L115) `LUA_API void lua_remove (lua_State *L, int idx);`
+- [L116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L116) `LUA_API void lua_insert (lua_State *L, int idx);`
+- [L117](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L117) `LUA_API void lua_replace (lua_State *L, int idx);`
+- [L118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L118) `LUA_API int lua_checkstack (lua_State *L, int sz);`
+- [L120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L120) `LUA_API void lua_xmove (lua_State *from, lua_State *to, int n);`
+- [L127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L127) `LUA_API int lua_isnumber (lua_State *L, int idx);`
+- [L128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L128) `LUA_API int lua_isstring (lua_State *L, int idx);`
+- [L129](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L129) `LUA_API int lua_iscfunction (lua_State *L, int idx);`
+- [L130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L130) `LUA_API int lua_isuserdata (lua_State *L, int idx);`
+- [L131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L131) `LUA_API int lua_type (lua_State *L, int idx);`
+- [L132](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L132) `LUA_API const char *lua_typename (lua_State *L, int tp);`
+- [L134](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L134) `LUA_API int lua_equal (lua_State *L, int idx1, int idx2);`
+- [L135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L135) `LUA_API int lua_rawequal (lua_State *L, int idx1, int idx2);`
+- [L136](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L136) `LUA_API int lua_lessthan (lua_State *L, int idx1, int idx2);`
+- [L138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L138) `LUA_API lua_Number lua_tonumber (lua_State *L, int idx);`
+- [L139](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L139) `LUA_API int lua_toboolean (lua_State *L, int idx);`
+- [L140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L140) `LUA_API const char *lua_tostring (lua_State *L, int idx);`
+- [L141](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L141) `LUA_API size_t lua_strlen (lua_State *L, int idx);`
+- [L142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L142) `LUA_API lua_CFunction lua_tocfunction (lua_State *L, int idx);`
+- [L143](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L143) `LUA_API void *lua_touserdata (lua_State *L, int idx);`
+- [L144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L144) `LUA_API lua_State *lua_tothread (lua_State *L, int idx);`
+- [L145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L145) `LUA_API const void *lua_topointer (lua_State *L, int idx);`
+- [L151](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L151) `LUA_API void lua_pushnil (lua_State *L);`
+- [L152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L152) `LUA_API void lua_pushnumber (lua_State *L, lua_Number n);`
+- [L153](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L153) `LUA_API void lua_pushlstring (lua_State *L, const char *s, size_t l);`
+- [L154](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L154) `LUA_API void lua_pushstring (lua_State *L, const char *s);`
+- [L155](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L155) `LUA_API const char *lua_pushvfstring (lua_State *L, const char *fmt,`
+- [L157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L157) `LUA_API const char *lua_pushfstring (lua_State *L, const char *fmt, ...);`
+- [L158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L158) `LUA_API void lua_pushcclosure (lua_State *L, lua_CFunction fn, int n);`
+- [L159](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L159) `LUA_API void lua_pushboolean (lua_State *L, int b);`
+- [L160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L160) `LUA_API void lua_pushlightuserdata (lua_State *L, void *p);`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L166) `LUA_API void lua_gettable (lua_State *L, int idx);`
+- [L167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L167) `LUA_API void lua_rawget (lua_State *L, int idx);`
+- [L168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L168) `LUA_API void lua_rawgeti (lua_State *L, int idx, int n);`
+- [L169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L169) `LUA_API void lua_newtable (lua_State *L);`
+- [L170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L170) `LUA_API void *lua_newuserdata (lua_State *L, size_t sz);`
+- [L171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L171) `LUA_API int lua_getmetatable (lua_State *L, int objindex);`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L172) `LUA_API void lua_getfenv (lua_State *L, int idx);`
+- [L178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L178) `LUA_API void lua_settable (lua_State *L, int idx);`
+- [L179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L179) `LUA_API void lua_rawset (lua_State *L, int idx);`
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L180) `LUA_API void lua_rawseti (lua_State *L, int idx, int n);`
+- [L181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L181) `LUA_API int lua_setmetatable (lua_State *L, int objindex);`
+- [L182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L182) `LUA_API int lua_setfenv (lua_State *L, int idx);`
+- [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L188) `LUA_API void lua_call (lua_State *L, int nargs, int nresults);`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L189) `LUA_API int lua_pcall (lua_State *L, int nargs, int nresults, int errfunc);`
+- [L190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L190) `LUA_API int lua_cpcall (lua_State *L, lua_CFunction func, void *ud);`
+- [L191](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L191) `LUA_API int lua_load (lua_State *L, lua_Chunkreader reader, void *dt,`
+- [L192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L192) `const char *chunkname);`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L194) `LUA_API int lua_dump (lua_State *L, lua_Chunkwriter writer, void *data);`
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L200) `LUA_API int lua_yield (lua_State *L, int nresults);`
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L201) `LUA_API int lua_resume (lua_State *L, int narg);`
+- [L206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L206) `LUA_API int lua_getgcthreshold (lua_State *L);`
+- [L207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L207) `LUA_API int lua_getgccount (lua_State *L);`
+- [L208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L208) `LUA_API void lua_setgcthreshold (lua_State *L, int newthreshold);`
+- [L214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L214) `LUA_API const char *lua_version (void);`
+- [L216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L216) `LUA_API int lua_error (lua_State *L);`
+- [L218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L218) `LUA_API int lua_next (lua_State *L, int idx);`
+- [L220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L220) `LUA_API void lua_concat (lua_State *L, int n);`
+- [L231](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L231) `(*(void **)(lua_newuserdata(L, sizeof(void *))) = (u))`
+- [L253](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L253) `lua_pushlstring(L, "<string>" s, (sizeof(s)/sizeof(char))-1)`
+- [L262](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L262) `LUA_API int lua_pushupvalues (lua_State *L);`
+- [L266](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L266) `(lua_pushstring(L, s), lua_insert(L, -2), lua_settable(L, LUA_GLOBALSINDEX))`
+- [L332](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L332) `typedef void (*lua_Hook) (lua_State *L, lua_Debug *ar);`
+- [L335](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L335) `LUA_API int lua_getstack (lua_State *L, int level, lua_Debug *ar);`
+- [L336](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L336) `LUA_API int lua_getinfo (lua_State *L, const char *what, lua_Debug *ar);`
+- [L337](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L337) `LUA_API const char *lua_getlocal (lua_State *L, const lua_Debug *ar, int n);`
+- [L338](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L338) `LUA_API const char *lua_setlocal (lua_State *L, const lua_Debug *ar, int n);`
+- [L339](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L339) `LUA_API const char *lua_getupvalue (lua_State *L, int funcindex, int n);`
+- [L340](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L340) `LUA_API const char *lua_setupvalue (lua_State *L, int funcindex, int n);`
+- [L342](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L342) `LUA_API int lua_sethook (lua_State *L, lua_Hook func, int mask, int count);`
+- [L343](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L343) `LUA_API lua_Hook lua_gethook (lua_State *L);`
+- [L344](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L344) `LUA_API int lua_gethookmask (lua_State *L);`
+- [L345](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L345) `LUA_API int lua_gethookcount (lua_State *L);`
+- [L352](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L352) `const char *name;`
+- [L353](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L353) `const char *namewhat;`
+- [L354](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L354) `const char *what;`
+- [L355](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L355) `const char *source;`
+
+## Parser issue locations
+- [L102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L102) ERROR
+- [L103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L103) ERROR
+- [L104](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L104) ERROR
+- [L112](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L112) ERROR
+- [L113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L113) ERROR
+- [L114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L114) ERROR
+- [L115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L115) ERROR
+- [L116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L116) ERROR
+- [L117](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L117) ERROR
+- [L118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L118) ERROR
+- [L120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L120) ERROR
+- [L127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L127) ERROR
+- [L128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L128) ERROR
+- [L129](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L129) ERROR
+- [L130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L130) ERROR
+- [L131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L131) ERROR
+- [L132](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L132) ERROR
+- [L134](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L134) ERROR
+- [L135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L135) ERROR
+- [L136](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L136) ERROR
+- [L138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L138) ERROR
+- [L139](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L139) ERROR
+- [L140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L140) ERROR
+- [L141](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L141) ERROR
+- [L143](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L143) ERROR
+- [L144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L144) ERROR
+- [L145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L145) ERROR
+- [L151](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L151) ERROR
+- [L152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L152) ERROR
+- [L153](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L153) ERROR
+- [L154](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L154) ERROR
+- [L155](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L155) ERROR
+- [L157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L157) ERROR
+- [L158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L158) ERROR
+- [L159](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L159) ERROR
+- [L160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L160) ERROR
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L166) ERROR
+- [L167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L167) ERROR
+- [L168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L168) ERROR
+- [L169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L169) ERROR
+- [L170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L170) ERROR
+- [L171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L171) ERROR
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L172) ERROR
+- [L178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L178) ERROR
+- [L179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L179) ERROR
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L180) ERROR
+- [L181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L181) ERROR
+- [L182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L182) ERROR
+- [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L188) ERROR
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L189) ERROR
+- [L190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L190) ERROR
+- [L191](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L191) ERROR
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L194) ERROR
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L200) ERROR
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L201) ERROR
+- [L206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L206) ERROR
+- [L207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L207) ERROR
+- [L208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L208) ERROR
+- [L214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L214) ERROR
+- [L216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L216) ERROR
+- [L218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L218) ERROR
+- [L220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L220) ERROR
+- [L262](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L262) ERROR
+- [L335](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L335) ERROR
+- [L336](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L336) ERROR
+- [L337](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L337) ERROR
+- [L338](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L338) ERROR
+- [L339](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L339) ERROR
+- [L340](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L340) ERROR
+- [L342](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L342) ERROR
+- [L343](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L343) ERROR
+- [L344](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L344) ERROR
+- [L345](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Lua/include/lua.h#L345) ERROR

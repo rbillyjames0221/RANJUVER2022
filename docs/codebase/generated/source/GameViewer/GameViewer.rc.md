@@ -1,0 +1,12 @@
+# RanSource/GameViewer/GameViewer.rc
+
+Source: [RanSource/GameViewer/GameViewer.rc](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/GameViewer.rc)
+
+- Text resource / build metadata; 537 lines.
+- Windows resource identifiers: `IDC_BUTTON_ABF`, `IDC_BUTTON_ABF_LOAD`, `IDC_BUTTON_ANIM_PLAY`, `IDC_BUTTON_CHF_LOAD`, `IDC_BUTTON_CHF_LOAD_M`, `IDC_BUTTON_CHF_LOAD_W`, `IDC_BUTTON_CHF_RELOAD`, `IDC_BUTTON_EGP_LOAD`, `IDC_BUTTON_EGP_PLAY`, `IDC_BUTTON_EGP_RELOAD`, `IDC_BUTTON_EGP_SAVE`, `IDC_BUTTON_PIECE_CPS`, `IDC_BUTTON_PIECE_EFFSKIN`, `IDC_BUTTON_PIECE_EFFSKIN_ABF`, `IDC_BUTTON_PIECE_EFFSKIN_ABL`, `IDC_BUTTON_PIECE_EFFSKIN_CHF`, `IDC_BUTTON_PIECE_EFFSKIN_NEW_VCF`, `IDC_BUTTON_PIECE_RESET`, `IDC_BUTTON_PIECE_VCF`, `IDC_BUTTON_PIE_LOAD`, `IDC_BUTTON_PIE_SAVE`, `IDC_BUTTON_VCF_LOAD`, `IDC_CHECK_FLAG_ACCELERATE`, `IDC_CHECK_FLAG_AUTOAABBBOX`, `IDC_CHECK_FLAG_AVERAGE`, `IDC_CHECK_FLAG_DONE`, `IDC_CHECK_FLAG_END`, `IDC_CHECK_FLAG_EVENT`, `IDC_CHECK_FLAG_FASTSLOW`, `IDC_CHECK_FLAG_MOVE`, `IDC_CHECK_FLAG_NEVERDIE`, `IDC_CHECK_FLAG_NONE`, `IDC_CHECK_FLAG_PLAY`, `IDC_CHECK_FLAG_RENDPASS`, `IDC_CHECK_FLAG_SLOWFAST`, `IDC_CHECK_FLAG_TARGETID`, `IDC_CHECK_FLAG_TARGETLINE`, `IDC_CHECK_FLAG_TARGETPOS`, `IDC_EDIT_FILENAME`, `IDC_EDIT_MASKPIECE`, `IDC_LIST_ANIM`, `IDC_LIST_EFFECTS`, `IDC_LIST_PIECE`, `IDC_STATIC`, `IDC_STATIC_TOOL`, `IDD_ABOUTBOX`, `IDD_DLG_MAIN`, `IDD_PAGE_ABF`, `IDD_PAGE_ABL`, `IDD_PAGE_CHF`, `IDD_PAGE_EGP`, `IDD_PAGE_PIE`, `IDD_PAGE_VCF`, `IDR_GameViewerTYPE`, `IDR_MAINFRAME`
+
+## Includes
+- [L1](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/GameViewer.rc#L1) `resource.h` — relative-exact: RanSource/GameViewer/resource.h
+- [L6](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/GameViewer.rc#L6) `afxres.h` — external/unresolved
+- [L531](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/GameViewer.rc#L531) `res\GameViewer.rc2` — relative-exact: RanSource/GameViewer/res/GameViewer.rc2
+- [L532](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/GameViewer.rc#L532) `afxres.rc` — external/unresolved

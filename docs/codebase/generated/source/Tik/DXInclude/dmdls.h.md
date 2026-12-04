@@ -1,0 +1,147 @@
+# RanSource/Tik/DXInclude/dmdls.h
+
+Source: [RanSource/Tik/DXInclude/dmdls.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h)
+
+- Encoding: `utf-8-sig`; lines: 199
+- Parsed function definitions: 0; syntax errors: 0
+- Project membership: not explicitly resolved from project XML
+- Purpose evidence: implementation signatures, declarations, control flow, exact static expressions and calls below; the [directory inventory](../../../../DIRECTORY_INDEX.md) supplies subsystem context.
+
+Generated static syntax evidence. Expressions retain casts, operators and numeric literals, with string/sensitive values redacted. A call/name link is a candidate, not an executed or compiler-resolved edge. Preprocessor alternatives may be inactive.
+
+## Includes
+- [L11](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L11) `dls1.h` — relative-exact: [RanSource/Tik/DXInclude/dls1.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dls1.h)
+
+## Types, fields, declarations, enumerators and macros
+- [L10–11](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L10-L11) **preproc_def** `#define _DMDLS_`
+- [L14](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L14) **type_definition** `typedef long PCENT;`
+- [L15](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L15) **type_definition** `typedef long GCENT;`
+- [L16](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L16) **type_definition** `typedef long TCENT;`
+- [L17](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L17) **type_definition** `typedef long PERCENT;`
+- [L19](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L19) **type_definition** `typedef LONGLONG REFERENCE_TIME;`
+- [L20](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L20) **type_definition** `typedef REFERENCE_TIME *LPREFERENCE_TIME;`
+- [L23–26](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L23-L26) **preproc_function_def** `#define MAKEFOURCC(ch0, ch1, ch2, ch3) \ ((DWORD)(BYTE)(ch0) \| ((DWORD)(BYTE)(ch1) << 8) \| \ ((DWORD)(BYTE)(ch2) << 16) \| ((DWORD)(BYTE)(ch3) << 24 ))`
+- [L28](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L28) **type_definition** `typedef DWORD FOURCC;`
+- [L31–37](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L31-L37) **struct_specifier** `_DMUS_DOWNLOADINFO`
+- [L33](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L33) **field_declaration** `DWORD dwDLType;`
+- [L34](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L34) **field_declaration** `DWORD dwDLId;`
+- [L35](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L35) **field_declaration** `DWORD dwNumOffsetTableEntries;`
+- [L36](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L36) **field_declaration** `DWORD cbSize;`
+- [L39–40](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L39-L40) **preproc_def** `#define DMUS_DOWNLOADINFO_INSTRUMENT 1`
+- [L40–41](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L40-L41) **preproc_def** `#define DMUS_DOWNLOADINFO_WAVE 2`
+- [L41–42](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L41-L42) **preproc_def** `#define DMUS_DOWNLOADINFO_INSTRUMENT2 3 /* New version for better DLS2 support. */`
+- [L45–46](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L45-L46) **preproc_def** `#define DMUS_DOWNLOADINFO_WAVEARTICULATION 4 /* Wave articulation data */`
+- [L46–47](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L46-L47) **preproc_def** `#define DMUS_DOWNLOADINFO_STREAMINGWAVE 5 /* One chunk of a streaming */`
+- [L47–48](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L47-L48) **preproc_def** `#define DMUS_DOWNLOADINFO_ONESHOTWAVE 6`
+- [L49–50](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L49-L50) **preproc_def** `#define DMUS_DEFAULT_SIZE_OFFSETTABLE 1`
+- [L53–54](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L53-L54) **preproc_def** `#define DMUS_INSTRUMENT_GM_INSTRUMENT (1 << 0)`
+- [L55–58](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L55-L58) **struct_specifier** `_DMUS_OFFSETTABLE`
+- [L57](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L57) **field_declaration** `ULONG ulOffsetTable[DMUS_DEFAULT_SIZE_OFFSETTABLE];`
+- [L60–68](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L60-L68) **struct_specifier** `_DMUS_INSTRUMENT`
+- [L62](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L62) **field_declaration** `ULONG ulPatch;`
+- [L63](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L63) **field_declaration** `ULONG ulFirstRegionIdx;`
+- [L64](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L64) **field_declaration** `ULONG ulGlobalArtIdx;`
+- [L65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L65) **field_declaration** `ULONG ulFirstExtCkIdx;`
+- [L66](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L66) **field_declaration** `ULONG ulCopyrightIdx;`
+- [L67](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L67) **field_declaration** `ULONG ulFlags;`
+- [L70–82](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L70-L82) **struct_specifier** `_DMUS_REGION`
+- [L72](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L72) **field_declaration** `RGNRANGE RangeKey;`
+- [L73](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L73) **field_declaration** `RGNRANGE RangeVelocity;`
+- [L74](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L74) **field_declaration** `USHORT fusOptions;`
+- [L75](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L75) **field_declaration** `USHORT usKeyGroup;`
+- [L76](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L76) **field_declaration** `ULONG ulRegionArtIdx;`
+- [L77](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L77) **field_declaration** `ULONG ulNextRegionIdx;`
+- [L78](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L78) **field_declaration** `ULONG ulFirstExtCkIdx;`
+- [L79](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L79) **field_declaration** `WAVELINK WaveLink;`
+- [L80](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L80) **field_declaration** `WSMPL WSMP;`
+- [L81](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L81) **field_declaration** `WLOOP WLOOP[1];`
+- [L84–92](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L84-L92) **struct_specifier** `_DMUS_LFOPARAMS`
+- [L86](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L86) **field_declaration** `PCENT pcFrequency;`
+- [L87](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L87) **field_declaration** `TCENT tcDelay;`
+- [L88](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L88) **field_declaration** `GCENT gcVolumeScale;`
+- [L89](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L89) **field_declaration** `PCENT pcPitchScale;`
+- [L90](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L90) **field_declaration** `GCENT gcMWToVolume;`
+- [L91](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L91) **field_declaration** `PCENT pcMWToPitch;`
+- [L94–102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L94-L102) **struct_specifier** `_DMUS_VEGPARAMS`
+- [L96](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L96) **field_declaration** `TCENT tcAttack;`
+- [L97](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L97) **field_declaration** `TCENT tcDecay;`
+- [L98](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L98) **field_declaration** `PERCENT ptSustain;`
+- [L99](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L99) **field_declaration** `TCENT tcRelease;`
+- [L100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L100) **field_declaration** `TCENT tcVel2Attack;`
+- [L101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L101) **field_declaration** `TCENT tcKey2Decay;`
+- [L104–113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L104-L113) **struct_specifier** `_DMUS_PEGPARAMS`
+- [L106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L106) **field_declaration** `TCENT tcAttack;`
+- [L107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L107) **field_declaration** `TCENT tcDecay;`
+- [L108](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L108) **field_declaration** `PERCENT ptSustain;`
+- [L109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L109) **field_declaration** `TCENT tcRelease;`
+- [L110](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L110) **field_declaration** `TCENT tcVel2Attack;`
+- [L111](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L111) **field_declaration** `TCENT tcKey2Decay;`
+- [L112](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L112) **field_declaration** `PCENT pcRange;`
+- [L115–118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L115-L118) **struct_specifier** `_DMUS_MSCPARAMS`
+- [L117](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L117) **field_declaration** `PERCENT ptDefaultPan;`
+- [L120–126](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L120-L126) **struct_specifier** `_DMUS_ARTICPARAMS`
+- [L122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L122) **field_declaration** `DMUS_LFOPARAMS LFO;`
+- [L123](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L123) **field_declaration** `DMUS_VEGPARAMS VolEG;`
+- [L124](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L124) **field_declaration** `DMUS_PEGPARAMS PitchEG;`
+- [L125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L125) **field_declaration** `DMUS_MSCPARAMS Misc;`
+- [L128–132](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L128-L132) **struct_specifier** `_DMUS_ARTICULATION`
+- [L130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L130) **field_declaration** `ULONG ulArt1Idx;`
+- [L131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L131) **field_declaration** `ULONG ulFirstExtCkIdx;`
+- [L134–139](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L134-L139) **struct_specifier** `_DMUS_ARTICULATION2`
+- [L136](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L136) **field_declaration** `ULONG ulArtIdx;`
+- [L137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L137) **field_declaration** `ULONG ulFirstExtCkIdx;`
+- [L138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L138) **field_declaration** `ULONG ulNextArtIdx;`
+- [L141–142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L141-L142) **preproc_def** `#define DMUS_MIN_DATA_SIZE 4`
+- [L144–150](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L144-L150) **struct_specifier** `_DMUS_EXTENSIONCHUNK`
+- [L146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L146) **field_declaration** `ULONG cbSize;`
+- [L147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L147) **field_declaration** `ULONG ulNextExtCkIdx;`
+- [L148](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L148) **field_declaration** `FOURCC ExtCkID;`
+- [L149](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L149) **field_declaration** `BYTE byExtCk[DMUS_MIN_DATA_SIZE];`
+- [L154–158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L154-L158) **struct_specifier** `_DMUS_COPYRIGHT`
+- [L156](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L156) **field_declaration** `ULONG cbSize;`
+- [L157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L157) **field_declaration** `BYTE byCopyright[DMUS_MIN_DATA_SIZE];`
+- [L160–164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L160-L164) **struct_specifier** `_DMUS_WAVEDATA`
+- [L162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L162) **field_declaration** `ULONG cbSize;`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L163) **field_declaration** `BYTE byData[DMUS_MIN_DATA_SIZE];`
+- [L166–172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L166-L172) **struct_specifier** `_DMUS_WAVE`
+- [L168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L168) **field_declaration** `ULONG ulFirstExtCkIdx;`
+- [L169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L169) **field_declaration** `ULONG ulCopyrightIdx;`
+- [L170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L170) **field_declaration** `ULONG ulWaveDataIdx;`
+- [L171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L171) **field_declaration** `WAVEFORMATEX WaveformatEx;`
+- [L174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L174) **struct_specifier** `_DMUS_NOTERANGE`
+- [L175–179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L175-L179) **struct_specifier** `_DMUS_NOTERANGE`
+- [L177](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L177) **field_declaration** `DWORD dwLowNote;`
+- [L178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L178) **field_declaration** `DWORD dwHighNote;`
+- [L181–188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L181-L188) **struct_specifier** `_DMUS_WAVEARTDL`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L183) **field_declaration** `ULONG ulDownloadIdIdx;`
+- [L184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L184) **field_declaration** `ULONG ulBus;`
+- [L185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L185) **field_declaration** `ULONG ulBuffers;`
+- [L186](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L186) **field_declaration** `ULONG ulMasterDLId;`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L187) **field_declaration** `USHORT usOptions;`
+- [L191–194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L191-L194) **struct_specifier** `_DMUS_WAVEDL`
+- [L193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L193) **field_declaration** `ULONG cbWaveData;`
+
+## Conditional compilation and directives
+- [L9](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L9) `#ifndef _DMDLS_`
+- [L10](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L10) `#define _DMDLS_`
+- [L22](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L22) `#ifndef MAKE_FOURCC`
+- [L23](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L23) `#define MAKEFOURCC(ch0, ch1, ch2, ch3) \`
+- [L29](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L29) `#endif`
+- [L39](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L39) `#define DMUS_DOWNLOADINFO_INSTRUMENT 1`
+- [L40](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L40) `#define DMUS_DOWNLOADINFO_WAVE 2`
+- [L41](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L41) `#define DMUS_DOWNLOADINFO_INSTRUMENT2 3`
+- [L45](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L45) `#define DMUS_DOWNLOADINFO_WAVEARTICULATION 4`
+- [L46](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L46) `#define DMUS_DOWNLOADINFO_STREAMINGWAVE 5`
+- [L47](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L47) `#define DMUS_DOWNLOADINFO_ONESHOTWAVE 6`
+- [L49](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L49) `#define DMUS_DEFAULT_SIZE_OFFSETTABLE 1`
+- [L53](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L53) `#define DMUS_INSTRUMENT_GM_INSTRUMENT (1 << 0)`
+- [L141](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L141) `#define DMUS_MIN_DATA_SIZE 4`
+- [L197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L197) `#endif`
+
+## Lexical fallback (review macro or parser coverage)
+- [L20](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L20) `typedef REFERENCE_TIME *LPREFERENCE_TIME;`
+- [L24](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L24) `((DWORD)(BYTE)(ch0) \| ((DWORD)(BYTE)(ch1) << 8) \| \`
+- [L25](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L25) `((DWORD)(BYTE)(ch2) << 16) \| ((DWORD)(BYTE)(ch3) << 24 ))`
+- [L174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L174) `typedef struct _DMUS_NOTERANGE *LPDMUS_NOTERANGE;`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L189) `*LPDMUS_WAVEARTDL;`
+- [L195](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/DXInclude/dmdls.h#L195) `*LPDMUS_WAVEDL;`

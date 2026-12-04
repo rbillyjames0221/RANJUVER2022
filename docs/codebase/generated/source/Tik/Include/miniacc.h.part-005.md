@@ -1,0 +1,1021 @@
+# RanSource/Tik/Include/miniacc.h — part 5
+
+[Back to file index](miniacc.h.md)
+
+- [L2416](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2416) `# else`
+- [L2418](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2418) `# endif`
+- [L2419](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2419) `#endif`
+- [L2420](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2420) `#if !defined(ACC_INT64_C) && defined(acc_int64l_t)`
+- [L2421](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2421) `# if (ACC_BROKEN_INTEGRAL_CONSTANTS) && (ACC_SIZEOF_INT >= 8)`
+- [L2422](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2422) `# define ACC_INT64_C(c) ((c) + 0)`
+- [L2423](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2423) `# define ACC_UINT64_C(c) ((c) + 0U)`
+- [L2424](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2424) `# elif (ACC_BROKEN_INTEGRAL_CONSTANTS) && (ACC_SIZEOF_LONG >= 8)`
+- [L2425](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2425) `# define ACC_INT64_C(c) ((c) + 0L)`
+- [L2426](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2426) `# define ACC_UINT64_C(c) ((c) + 0UL)`
+- [L2427](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2427) `# elif (ACC_SIZEOF_INT >= 8)`
+- [L2428](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2428) `# define ACC_INT64_C(c) c`
+- [L2429](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2429) `# define ACC_UINT64_C(c) c##U`
+- [L2430](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2430) `# elif (ACC_SIZEOF_LONG >= 8)`
+- [L2431](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2431) `# define ACC_INT64_C(c) c##L`
+- [L2432](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2432) `# define ACC_UINT64_C(c) c##UL`
+- [L2433](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2433) `# else`
+- [L2435](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2435) `# endif`
+- [L2436](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2436) `#endif`
+- [L2437](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2437) `#if !defined(SIZEOF_ACC_INT16E_T) && defined(ACC_SIZEOF_ACC_INT16E_T)`
+- [L2438](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2438) `# define SIZEOF_ACC_INT16E_T ACC_SIZEOF_ACC_INT16E_T`
+- [L2439](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2439) `#endif`
+- [L2440](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2440) `#if !defined(SIZEOF_ACC_INT32E_T) && defined(ACC_SIZEOF_ACC_INT32E_T)`
+- [L2441](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2441) `# define SIZEOF_ACC_INT32E_T ACC_SIZEOF_ACC_INT32E_T`
+- [L2442](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2442) `#endif`
+- [L2443](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2443) `#if !defined(SIZEOF_ACC_INT32L_T) && defined(ACC_SIZEOF_ACC_INT32L_T)`
+- [L2444](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2444) `# define SIZEOF_ACC_INT32L_T ACC_SIZEOF_ACC_INT32L_T`
+- [L2445](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2445) `#endif`
+- [L2446](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2446) `#if !defined(SIZEOF_ACC_INT64L_T) && defined(ACC_SIZEOF_ACC_INT64L_T)`
+- [L2447](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2447) `# define SIZEOF_ACC_INT64L_T ACC_SIZEOF_ACC_INT64L_T`
+- [L2448](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2448) `#endif`
+- [L2449](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2449) `#if !defined(SIZEOF_ACC_INT32F_T) && defined(ACC_SIZEOF_ACC_INT32F_T)`
+- [L2450](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2450) `# define SIZEOF_ACC_INT32F_T ACC_SIZEOF_ACC_INT32F_T`
+- [L2451](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2451) `#endif`
+- [L2452](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2452) `#if !defined(SIZEOF_ACC_INTPTR_T) && defined(ACC_SIZEOF_ACC_INTPTR_T)`
+- [L2453](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2453) `# define SIZEOF_ACC_INTPTR_T ACC_SIZEOF_ACC_INTPTR_T`
+- [L2454](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2454) `#endif`
+- [L2455](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2455) `#if !defined(SIZEOF_ACC_WORD_T) && defined(ACC_SIZEOF_ACC_WORD_T)`
+- [L2456](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2456) `# define SIZEOF_ACC_WORD_T ACC_SIZEOF_ACC_WORD_T`
+- [L2457](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2457) `#endif`
+- [L2458](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2458) `#if 1 && !defined(acc_signo_t) && defined(__linux__) && defined(__dietlibc__) && (ACC_SIZEOF_INT != 4)`
+- [L2459](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2459) `# define acc_signo_t acc_int32e_t`
+- [L2460](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2460) `#endif`
+- [L2461](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2461) `#if !defined(acc_signo_t)`
+- [L2462](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2462) `# define acc_signo_t int`
+- [L2463](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2463) `#endif`
+- [L2464](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2464) `#if (ACC_BROKEN_CDECL_ALT_SYNTAX)`
+- [L2466](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2466) `#elif defined(RETSIGTYPE)`
+- [L2468](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2468) `#else`
+- [L2470](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2470) `#endif`
+- [L2471](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2471) `# if defined(ACC_CFG_NO_ACC_UA_H)`
+- [L2472](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2472) `# else`
+- [L2473](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2473) `#if (ACC_CC_GNUC && (ACC_CC_GNUC < 0x020700ul))`
+- [L2474](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2474) `#elif (ACC_CC_GNUC && (ACC_CC_GNUC < 0x020800ul)) && defined(__cplusplus)`
+- [L2475](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2475) `#elif (ACC_CC_INTELC) && defined(_WIN32)`
+- [L2476](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2476) `#elif (ACC_CC_INTELC && (__INTEL_COMPILER < 700))`
+- [L2477](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2477) `#elif (ACC_CC_LLVM)`
+- [L2478](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2478) `#elif (ACC_CC_GNUC \|\| ACC_CC_INTELC \|\| ACC_CC_PATHSCALE)`
+- [L2479](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2479) `#if !defined(__acc_ua16_t) && (ACC_OPT_UNALIGNED16) && defined(acc_int16e_t)`
+- [L2481](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2481) `# define __acc_ua16_t __acc_ua16_t`
+- [L2482](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2482) `#endif`
+- [L2483](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2483) `#if !defined(__acc_ua32_t) && (ACC_OPT_UNALIGNED32) && defined(acc_int32e_t)`
+- [L2485](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2485) `# define __acc_ua32_t __acc_ua32_t`
+- [L2486](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2486) `#endif`
+- [L2487](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2487) `#if !defined(__acc_ua64_t) && (ACC_OPT_UNALIGNED64) && defined(acc_int64l_t)`
+- [L2489](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2489) `# define __acc_ua64_t __acc_ua64_t`
+- [L2490](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2490) `#endif`
+- [L2491](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2491) `#endif`
+- [L2492](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2492) `#if (ACC_OPT_UNALIGNED16) && defined(acc_int16e_t)`
+- [L2493](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2493) `#define ACC_UA_GET16(p) (* (const acc_uint16e_t*) (const void*) (p))`
+- [L2494](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2494) `#define ACC_UA_SET16(p,v) (* (acc_uint16e_t*) (void*) (p) = (acc_uint16e_t) (v))`
+- [L2495](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2495) `#if (ACC_ABI_BIG_ENDIAN)`
+- [L2496](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2496) `# define ACC_UA_GET_BE16(p) ACC_UA_GET16(p)`
+- [L2497](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2497) `# define ACC_UA_SET_BE16(p,v) ACC_UA_SET16(p,v)`
+- [L2498](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2498) `#elif (ACC_ABI_LITTLE_ENDIAN)`
+- [L2499](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2499) `# define ACC_UA_GET_LE16(p) ACC_UA_GET16(p)`
+- [L2500](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2500) `# define ACC_UA_SET_LE16(p,v) ACC_UA_SET16(p,v)`
+- [L2501](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2501) `#endif`
+- [L2502](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2502) `#if !defined(ACC_CFG_NO_INLINE_ASM) && defined(__acc_forceinline)`
+- [L2503](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2503) `#if (ACC_ARCH_POWERPC && ACC_ABI_BIG_ENDIAN) && (ACC_CC_GNUC)`
+- [L2504](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2504) `#if !defined(ACC_UA_GET_LE16)`
+- [L2512](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2512) `#define ACC_UA_GET_LE16(p) __ACC_UA_GET_LE16(p)`
+- [L2513](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2513) `#endif`
+- [L2514](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2514) `#if !defined(ACC_UA_SET_LE16)`
+- [L2520](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2520) `#define ACC_UA_SET_LE16(p,v) __ACC_UA_SET_LE16(p,v)`
+- [L2521](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2521) `#endif`
+- [L2522](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2522) `#endif`
+- [L2523](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2523) `#endif`
+- [L2524](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2524) `#if !defined(ACC_UA_COPY16)`
+- [L2525](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2525) `# define ACC_UA_COPY16(d,s) ACC_UA_SET16(d, ACC_UA_GET16(s))`
+- [L2526](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2526) `#endif`
+- [L2527](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2527) `#endif`
+- [L2528](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2528) `#if (ACC_OPT_UNALIGNED32) && defined(acc_int32e_t)`
+- [L2529](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2529) `#define ACC_UA_GET32(p) (* (const acc_uint32e_t*) (const void*) (p))`
+- [L2530](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2530) `#define ACC_UA_SET32(p,v) (* (acc_uint32e_t*) (void*) (p) = (acc_uint32e_t) (v))`
+- [L2531](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2531) `#if (ACC_ABI_BIG_ENDIAN)`
+- [L2532](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2532) `# define ACC_UA_GET_BE32(p) ACC_UA_GET32(p)`
+- [L2533](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2533) `# define ACC_UA_SET_BE32(p,v) ACC_UA_SET32(p,v)`
+- [L2534](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2534) `#elif (ACC_ABI_LITTLE_ENDIAN)`
+- [L2535](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2535) `# define ACC_UA_GET_LE32(p) ACC_UA_GET32(p)`
+- [L2536](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2536) `# define ACC_UA_SET_LE32(p,v) ACC_UA_SET32(p,v)`
+- [L2537](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2537) `#endif`
+- [L2538](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2538) `#if !defined(ACC_CFG_NO_INLINE_ASM) && defined(__acc_forceinline)`
+- [L2539](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2539) `#if (ACC_ARCH_POWERPC && ACC_ABI_BIG_ENDIAN) && (ACC_CC_GNUC)`
+- [L2540](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2540) `#if !defined(ACC_UA_GET_LE32)`
+- [L2548](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2548) `#define ACC_UA_GET_LE32(p) __ACC_UA_GET_LE32(p)`
+- [L2549](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2549) `#endif`
+- [L2550](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2550) `#if !defined(ACC_UA_SET_LE32)`
+- [L2556](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2556) `#define ACC_UA_SET_LE32(p,v) __ACC_UA_SET_LE32(p,v)`
+- [L2557](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2557) `#endif`
+- [L2558](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2558) `#endif`
+- [L2559](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2559) `#endif`
+- [L2560](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2560) `#if !defined(ACC_UA_COPY32)`
+- [L2561](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2561) `# define ACC_UA_COPY32(d,s) ACC_UA_SET32(d, ACC_UA_GET32(s))`
+- [L2562](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2562) `#endif`
+- [L2563](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2563) `#endif`
+- [L2564](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2564) `#if (ACC_OPT_UNALIGNED64) && defined(acc_int64l_t)`
+- [L2565](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2565) `#define ACC_UA_GET64(p) (* (const acc_uint64l_t*) (const void*) (p))`
+- [L2566](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2566) `#define ACC_UA_SET64(p,v) (* (acc_uint64l_t*) (void*) (p) = (acc_uint64l_t) (v))`
+- [L2567](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2567) `#if (ACC_ABI_BIG_ENDIAN)`
+- [L2568](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2568) `# define ACC_UA_GET_BE64(p) ACC_UA_GET64(p)`
+- [L2569](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2569) `# define ACC_UA_SET_BE64(p,v) ACC_UA_SET64(p,v)`
+- [L2570](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2570) `#elif (ACC_ABI_LITTLE_ENDIAN)`
+- [L2571](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2571) `# define ACC_UA_GET_LE64(p) ACC_UA_GET64(p)`
+- [L2572](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2572) `# define ACC_UA_SET_LE64(p,v) ACC_UA_SET64(p,v)`
+- [L2573](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2573) `#endif`
+- [L2574](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2574) `#if !defined(ACC_UA_COPY64)`
+- [L2575](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2575) `# define ACC_UA_COPY64(d,s) ACC_UA_SET64(d, ACC_UA_GET64(s))`
+- [L2576](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2576) `#endif`
+- [L2577](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2577) `#endif`
+- [L2578](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2578) `# endif`
+- [L2579](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2579) `#endif`
+- [L2580](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2580) `#endif`
+- [L2581](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2581) `#if defined(ACC_WANT_ACC_TYPE_H)`
+- [L2582](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2582) `# undef ACC_WANT_ACC_TYPE_H`
+- [L2583](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2583) `# if defined(ACC_CFG_NO_ACC_TYPE_H)`
+- [L2585](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2585) `# endif`
+- [L2586](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2586) `#if (ACC_SIZEOF_LONG_LONG+0 > 0)`
+- [L2589](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2589) `#endif`
+- [L2590](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2590) `#if (!(ACC_SIZEOF_SHORT+0 > 0 && ACC_SIZEOF_INT+0 > 0 && ACC_SIZEOF_LONG+0 > 0))`
+- [L2592](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2592) `#endif`
+- [L2593](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2593) `#if (!(ACC_SIZEOF_PTRDIFF_T+0 > 0 && ACC_SIZEOF_SIZE_T+0 > 0 && ACC_SIZEOF_VOID_P+0 > 0))`
+- [L2595](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2595) `#endif`
+- [L2596](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2596) `#if !defined(acc_int16e_t)`
+- [L2597](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2597) `#if (ACC_SIZEOF_LONG == 2)`
+- [L2598](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2598) `# define acc_int16e_t long`
+- [L2599](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2599) `# define acc_uint16e_t unsigned long`
+- [L2600](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2600) `#elif (ACC_SIZEOF_INT == 2)`
+- [L2601](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2601) `# define acc_int16e_t int`
+- [L2602](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2602) `# define acc_uint16e_t unsigned int`
+- [L2603](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2603) `#elif (ACC_SIZEOF_SHORT == 2)`
+- [L2604](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2604) `# define acc_int16e_t short int`
+- [L2605](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2605) `# define acc_uint16e_t unsigned short int`
+- [L2606](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2606) `#elif 1 && !defined(ACC_CFG_TYPE_NO_MODE_HI) && (ACC_CC_GNUC >= 0x025f00ul)`
+- [L2609](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2609) `# define acc_int16e_t __acc_int16e_hi_t`
+- [L2610](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2610) `# define acc_uint16e_t __acc_uint16e_hi_t`
+- [L2611](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2611) `#elif (ACC_SIZEOF___INT16 == 2)`
+- [L2612](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2612) `# define acc_int16e_t __int16`
+- [L2613](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2613) `# define acc_uint16e_t unsigned __int16`
+- [L2614](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2614) `#else`
+- [L2615](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2615) `#endif`
+- [L2616](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2616) `#endif`
+- [L2617](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2617) `#if defined(acc_int16e_t)`
+- [L2618](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2618) `# define ACC_SIZEOF_ACC_INT16E_T 2`
+- [L2619](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2619) `#endif`
+- [L2620](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2620) `#if !defined(acc_int32e_t)`
+- [L2621](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2621) `#if (ACC_SIZEOF_LONG == 4)`
+- [L2622](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2622) `# define acc_int32e_t long int`
+- [L2623](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2623) `# define acc_uint32e_t unsigned long int`
+- [L2624](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2624) `#elif (ACC_SIZEOF_INT == 4)`
+- [L2625](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2625) `# define acc_int32e_t int`
+- [L2626](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2626) `# define acc_uint32e_t unsigned int`
+- [L2627](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2627) `#elif (ACC_SIZEOF_SHORT == 4)`
+- [L2628](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2628) `# define acc_int32e_t short int`
+- [L2629](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2629) `# define acc_uint32e_t unsigned short int`
+- [L2630](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2630) `#elif (ACC_SIZEOF_LONG_LONG == 4)`
+- [L2631](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2631) `# define acc_int32e_t acc_llong_t`
+- [L2632](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2632) `# define acc_uint32e_t acc_ullong_t`
+- [L2633](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2633) `#elif 1 && !defined(ACC_CFG_TYPE_NO_MODE_SI) && (ACC_CC_GNUC >= 0x025f00ul) && (__INT_MAX__+0 > 2147483647L)`
+- [L2636](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2636) `# define acc_int32e_t __acc_int32e_si_t`
+- [L2637](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2637) `# define acc_uint32e_t __acc_uint32e_si_t`
+- [L2638](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2638) `#elif 1 && !defined(ACC_CFG_TYPE_NO_MODE_SI) && (ACC_CC_GNUC >= 0x025f00ul) && defined(__AVR__) && (__LONG_MAX__+0 == 32767L)`
+- [L2641](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2641) `# define acc_int32e_t __acc_int32e_si_t`
+- [L2642](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2642) `# define acc_uint32e_t __acc_uint32e_si_t`
+- [L2643](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2643) `# define ACC_INT32_C(c) c##LL`
+- [L2644](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2644) `# define ACC_UINT32_C(c) c##ULL`
+- [L2645](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2645) `#elif (ACC_SIZEOF___INT32 == 4)`
+- [L2646](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2646) `# define acc_int32e_t __int32`
+- [L2647](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2647) `# define acc_uint32e_t unsigned __int32`
+- [L2648](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2648) `#else`
+- [L2649](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2649) `#endif`
+- [L2650](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2650) `#endif`
+- [L2651](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2651) `#if defined(acc_int32e_t)`
+- [L2652](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2652) `# define ACC_SIZEOF_ACC_INT32E_T 4`
+- [L2653](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2653) `#endif`
+- [L2654](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2654) `#if !defined(acc_int32l_t)`
+- [L2655](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2655) `#if defined(acc_int32e_t)`
+- [L2656](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2656) `# define acc_int32l_t acc_int32e_t`
+- [L2657](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2657) `# define acc_uint32l_t acc_uint32e_t`
+- [L2658](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2658) `# define ACC_SIZEOF_ACC_INT32L_T ACC_SIZEOF_ACC_INT32E_T`
+- [L2659](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2659) `#elif (ACC_SIZEOF_INT >= 4) && (ACC_SIZEOF_INT < ACC_SIZEOF_LONG)`
+- [L2660](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2660) `# define acc_int32l_t int`
+- [L2661](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2661) `# define acc_uint32l_t unsigned int`
+- [L2662](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2662) `# define ACC_SIZEOF_ACC_INT32L_T ACC_SIZEOF_INT`
+- [L2663](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2663) `#elif (ACC_SIZEOF_LONG >= 4)`
+- [L2664](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2664) `# define acc_int32l_t long int`
+- [L2665](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2665) `# define acc_uint32l_t unsigned long int`
+- [L2666](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2666) `# define ACC_SIZEOF_ACC_INT32L_T ACC_SIZEOF_LONG`
+- [L2667](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2667) `#else`
+- [L2669](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2669) `#endif`
+- [L2670](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2670) `#endif`
+- [L2671](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2671) `#if !defined(acc_int64l_t)`
+- [L2672](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2672) `#if (ACC_SIZEOF___INT64 >= 8)`
+- [L2673](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2673) `# if (ACC_CC_BORLANDC) && !defined(ACC_CFG_TYPE_PREFER___INT64)`
+- [L2674](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2674) `# define ACC_CFG_TYPE_PREFER___INT64 1`
+- [L2675](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2675) `# endif`
+- [L2676](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2676) `#endif`
+- [L2677](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2677) `#if (ACC_SIZEOF_INT >= 8) && (ACC_SIZEOF_INT < ACC_SIZEOF_LONG)`
+- [L2678](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2678) `# define acc_int64l_t int`
+- [L2679](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2679) `# define acc_uint64l_t unsigned int`
+- [L2680](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2680) `# define ACC_SIZEOF_ACC_INT64L_T ACC_SIZEOF_INT`
+- [L2681](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2681) `#elif (ACC_SIZEOF_LONG >= 8)`
+- [L2682](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2682) `# define acc_int64l_t long int`
+- [L2683](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2683) `# define acc_uint64l_t unsigned long int`
+- [L2684](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2684) `# define ACC_SIZEOF_ACC_INT64L_T ACC_SIZEOF_LONG`
+- [L2685](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2685) `#elif (ACC_SIZEOF_LONG_LONG >= 8) && !defined(ACC_CFG_TYPE_PREFER___INT64)`
+- [L2686](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2686) `# define acc_int64l_t acc_llong_t`
+- [L2687](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2687) `# define acc_uint64l_t acc_ullong_t`
+- [L2688](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2688) `# if (ACC_CC_BORLANDC)`
+- [L2689](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2689) `# define ACC_INT64_C(c) ((c) + 0ll)`
+- [L2690](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2690) `# define ACC_UINT64_C(c) ((c) + 0ull)`
+- [L2691](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2691) `# else`
+- [L2692](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2692) `# define ACC_INT64_C(c) c##LL`
+- [L2693](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2693) `# define ACC_UINT64_C(c) c##ULL`
+- [L2694](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2694) `# endif`
+- [L2695](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2695) `# define ACC_SIZEOF_ACC_INT64L_T ACC_SIZEOF_LONG_LONG`
+- [L2696](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2696) `#elif (ACC_SIZEOF___INT64 >= 8)`
+- [L2697](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2697) `# define acc_int64l_t __int64`
+- [L2698](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2698) `# define acc_uint64l_t unsigned __int64`
+- [L2699](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2699) `# if (ACC_CC_BORLANDC)`
+- [L2700](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2700) `# define ACC_INT64_C(c) ((c) + 0i64)`
+- [L2701](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2701) `# define ACC_UINT64_C(c) ((c) + 0ui64)`
+- [L2702](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2702) `# else`
+- [L2703](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2703) `# define ACC_INT64_C(c) c##i64`
+- [L2704](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2704) `# define ACC_UINT64_C(c) c##ui64`
+- [L2705](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2705) `# endif`
+- [L2706](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2706) `# define ACC_SIZEOF_ACC_INT64L_T ACC_SIZEOF___INT64`
+- [L2707](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2707) `#else`
+- [L2708](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2708) `#endif`
+- [L2709](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2709) `#endif`
+- [L2710](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2710) `#if !defined(acc_int32f_t)`
+- [L2711](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2711) `#if (ACC_SIZEOF_SIZE_T >= 8)`
+- [L2712](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2712) `# define acc_int32f_t acc_int64l_t`
+- [L2713](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2713) `# define acc_uint32f_t acc_uint64l_t`
+- [L2714](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2714) `# define ACC_SIZEOF_ACC_INT32F_T ACC_SIZEOF_ACC_INT64L_T`
+- [L2715](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2715) `#else`
+- [L2716](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2716) `# define acc_int32f_t acc_int32l_t`
+- [L2717](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2717) `# define acc_uint32f_t acc_uint32l_t`
+- [L2718](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2718) `# define ACC_SIZEOF_ACC_INT32F_T ACC_SIZEOF_ACC_INT32L_T`
+- [L2719](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2719) `#endif`
+- [L2720](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2720) `#endif`
+- [L2721](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2721) `#if !defined(acc_intptr_t)`
+- [L2722](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2722) `#if 1 && (ACC_OS_OS400 && (ACC_SIZEOF_VOID_P == 16))`
+- [L2723](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2723) `# define __ACC_INTPTR_T_IS_POINTER 1`
+- [L2726](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2726) `# define acc_intptr_t acc_intptr_t`
+- [L2727](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2727) `# define acc_uintptr_t acc_uintptr_t`
+- [L2728](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2728) `# define ACC_SIZEOF_ACC_INTPTR_T ACC_SIZEOF_VOID_P`
+- [L2729](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2729) `#elif (ACC_ARCH_I386 && ACC_CC_MSC && (_MSC_VER >= 1300))`
+- [L2732](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2732) `# define acc_intptr_t acc_intptr_t`
+- [L2733](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2733) `# define acc_uintptr_t acc_uintptr_t`
+- [L2734](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2734) `# define ACC_SIZEOF_ACC_INTPTR_T ACC_SIZEOF_INT`
+- [L2735](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2735) `#elif (ACC_SIZEOF_SHORT == ACC_SIZEOF_VOID_P) && (ACC_SIZEOF_INT > ACC_SIZEOF_VOID_P)`
+- [L2736](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2736) `# define acc_intptr_t short`
+- [L2737](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2737) `# define acc_uintptr_t unsigned short`
+- [L2738](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2738) `# define ACC_SIZEOF_ACC_INTPTR_T ACC_SIZEOF_SHORT`
+- [L2739](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2739) `#elif (ACC_SIZEOF_INT >= ACC_SIZEOF_VOID_P) && (ACC_SIZEOF_INT < ACC_SIZEOF_LONG)`
+- [L2740](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2740) `# define acc_intptr_t int`
+- [L2741](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2741) `# define acc_uintptr_t unsigned int`
+- [L2742](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2742) `# define ACC_SIZEOF_ACC_INTPTR_T ACC_SIZEOF_INT`
+- [L2743](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2743) `#elif (ACC_SIZEOF_LONG >= ACC_SIZEOF_VOID_P)`
+- [L2744](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2744) `# define acc_intptr_t long`
+- [L2745](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2745) `# define acc_uintptr_t unsigned long`
+- [L2746](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2746) `# define ACC_SIZEOF_ACC_INTPTR_T ACC_SIZEOF_LONG`
+- [L2747](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2747) `#elif (ACC_SIZEOF_ACC_INT64L_T >= ACC_SIZEOF_VOID_P)`
+- [L2748](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2748) `# define acc_intptr_t acc_int64l_t`
+- [L2749](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2749) `# define acc_uintptr_t acc_uint64l_t`
+- [L2750](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2750) `# define ACC_SIZEOF_ACC_INTPTR_T ACC_SIZEOF_ACC_INT64L_T`
+- [L2751](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2751) `#else`
+- [L2753](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2753) `#endif`
+- [L2754](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2754) `#endif`
+- [L2755](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2755) `#if !defined(acc_word_t)`
+- [L2756](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2756) `#if defined(ACC_WORDSIZE) && (ACC_WORDSIZE > 0)`
+- [L2757](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2757) `#if (ACC_WORDSIZE == ACC_SIZEOF_ACC_INTPTR_T) && !defined(__ACC_INTPTR_T_IS_POINTER)`
+- [L2758](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2758) `# define acc_word_t acc_uintptr_t`
+- [L2759](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2759) `# define acc_sword_t acc_intptr_t`
+- [L2760](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2760) `# define ACC_SIZEOF_ACC_WORD_T ACC_SIZEOF_ACC_INTPTR_T`
+- [L2761](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2761) `#elif (ACC_WORDSIZE == ACC_SIZEOF_LONG)`
+- [L2762](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2762) `# define acc_word_t unsigned long`
+- [L2763](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2763) `# define acc_sword_t long`
+- [L2764](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2764) `# define ACC_SIZEOF_ACC_WORD_T ACC_SIZEOF_LONG`
+- [L2765](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2765) `#elif (ACC_WORDSIZE == ACC_SIZEOF_INT)`
+- [L2766](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2766) `# define acc_word_t unsigned int`
+- [L2767](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2767) `# define acc_sword_t int`
+- [L2768](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2768) `# define ACC_SIZEOF_ACC_WORD_T ACC_SIZEOF_INT`
+- [L2769](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2769) `#elif (ACC_WORDSIZE == ACC_SIZEOF_SHORT)`
+- [L2770](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2770) `# define acc_word_t unsigned short`
+- [L2771](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2771) `# define acc_sword_t short`
+- [L2772](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2772) `# define ACC_SIZEOF_ACC_WORD_T ACC_SIZEOF_SHORT`
+- [L2773](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2773) `#elif (ACC_WORDSIZE == 1)`
+- [L2774](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2774) `# define acc_word_t unsigned char`
+- [L2775](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2775) `# define acc_sword_t signed char`
+- [L2776](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2776) `# define ACC_SIZEOF_ACC_WORD_T 1`
+- [L2777](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2777) `#elif (ACC_WORDSIZE == ACC_SIZEOF_ACC_INT64L_T)`
+- [L2778](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2778) `# define acc_word_t acc_uint64l_t`
+- [L2779](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2779) `# define acc_sword_t acc_int64l_t`
+- [L2780](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2780) `# define ACC_SIZEOF_ACC_WORD_T ACC_SIZEOF_ACC_INT64L_T`
+- [L2781](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2781) `#else`
+- [L2783](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2783) `#endif`
+- [L2784](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2784) `#endif`
+- [L2785](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2785) `#endif`
+- [L2786](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2786) `#if !defined(ACC_INT16_C)`
+- [L2787](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2787) `# if (ACC_BROKEN_INTEGRAL_CONSTANTS) && (ACC_SIZEOF_INT >= 2)`
+- [L2788](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2788) `# define ACC_INT16_C(c) ((c) + 0)`
+- [L2789](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2789) `# define ACC_UINT16_C(c) ((c) + 0U)`
+- [L2790](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2790) `# elif (ACC_BROKEN_INTEGRAL_CONSTANTS) && (ACC_SIZEOF_LONG >= 2)`
+- [L2791](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2791) `# define ACC_INT16_C(c) ((c) + 0L)`
+- [L2792](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2792) `# define ACC_UINT16_C(c) ((c) + 0UL)`
+- [L2793](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2793) `# elif (ACC_SIZEOF_INT >= 2)`
+- [L2794](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2794) `# define ACC_INT16_C(c) c`
+- [L2795](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2795) `# define ACC_UINT16_C(c) c##U`
+- [L2796](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2796) `# elif (ACC_SIZEOF_LONG >= 2)`
+- [L2797](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2797) `# define ACC_INT16_C(c) c##L`
+- [L2798](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2798) `# define ACC_UINT16_C(c) c##UL`
+- [L2799](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2799) `# else`
+- [L2801](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2801) `# endif`
+- [L2802](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2802) `#endif`
+- [L2803](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2803) `#if !defined(ACC_INT32_C)`
+- [L2804](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2804) `# if (ACC_BROKEN_INTEGRAL_CONSTANTS) && (ACC_SIZEOF_INT >= 4)`
+- [L2805](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2805) `# define ACC_INT32_C(c) ((c) + 0)`
+- [L2806](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2806) `# define ACC_UINT32_C(c) ((c) + 0U)`
+- [L2807](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2807) `# elif (ACC_BROKEN_INTEGRAL_CONSTANTS) && (ACC_SIZEOF_LONG >= 4)`
+- [L2808](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2808) `# define ACC_INT32_C(c) ((c) + 0L)`
+- [L2809](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2809) `# define ACC_UINT32_C(c) ((c) + 0UL)`
+- [L2810](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2810) `# elif (ACC_SIZEOF_INT >= 4)`
+- [L2811](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2811) `# define ACC_INT32_C(c) c`
+- [L2812](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2812) `# define ACC_UINT32_C(c) c##U`
+- [L2813](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2813) `# elif (ACC_SIZEOF_LONG >= 4)`
+- [L2814](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2814) `# define ACC_INT32_C(c) c##L`
+- [L2815](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2815) `# define ACC_UINT32_C(c) c##UL`
+- [L2816](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2816) `# else`
+- [L2818](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2818) `# endif`
+- [L2819](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2819) `#endif`
+- [L2820](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2820) `#if !defined(ACC_INT64_C) && defined(acc_int64l_t)`
+- [L2821](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2821) `# if (ACC_BROKEN_INTEGRAL_CONSTANTS) && (ACC_SIZEOF_INT >= 8)`
+- [L2822](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2822) `# define ACC_INT64_C(c) ((c) + 0)`
+- [L2823](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2823) `# define ACC_UINT64_C(c) ((c) + 0U)`
+- [L2824](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2824) `# elif (ACC_BROKEN_INTEGRAL_CONSTANTS) && (ACC_SIZEOF_LONG >= 8)`
+- [L2825](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2825) `# define ACC_INT64_C(c) ((c) + 0L)`
+- [L2826](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2826) `# define ACC_UINT64_C(c) ((c) + 0UL)`
+- [L2827](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2827) `# elif (ACC_SIZEOF_INT >= 8)`
+- [L2828](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2828) `# define ACC_INT64_C(c) c`
+- [L2829](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2829) `# define ACC_UINT64_C(c) c##U`
+- [L2830](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2830) `# elif (ACC_SIZEOF_LONG >= 8)`
+- [L2831](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2831) `# define ACC_INT64_C(c) c##L`
+- [L2832](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2832) `# define ACC_UINT64_C(c) c##UL`
+- [L2833](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2833) `# else`
+- [L2835](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2835) `# endif`
+- [L2836](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2836) `#endif`
+- [L2837](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2837) `#if !defined(SIZEOF_ACC_INT16E_T) && defined(ACC_SIZEOF_ACC_INT16E_T)`
+- [L2838](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2838) `# define SIZEOF_ACC_INT16E_T ACC_SIZEOF_ACC_INT16E_T`
+- [L2839](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2839) `#endif`
+- [L2840](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2840) `#if !defined(SIZEOF_ACC_INT32E_T) && defined(ACC_SIZEOF_ACC_INT32E_T)`
+- [L2841](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2841) `# define SIZEOF_ACC_INT32E_T ACC_SIZEOF_ACC_INT32E_T`
+- [L2842](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2842) `#endif`
+- [L2843](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2843) `#if !defined(SIZEOF_ACC_INT32L_T) && defined(ACC_SIZEOF_ACC_INT32L_T)`
+- [L2844](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2844) `# define SIZEOF_ACC_INT32L_T ACC_SIZEOF_ACC_INT32L_T`
+- [L2845](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2845) `#endif`
+- [L2846](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2846) `#if !defined(SIZEOF_ACC_INT64L_T) && defined(ACC_SIZEOF_ACC_INT64L_T)`
+- [L2847](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2847) `# define SIZEOF_ACC_INT64L_T ACC_SIZEOF_ACC_INT64L_T`
+- [L2848](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2848) `#endif`
+- [L2849](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2849) `#if !defined(SIZEOF_ACC_INT32F_T) && defined(ACC_SIZEOF_ACC_INT32F_T)`
+- [L2850](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2850) `# define SIZEOF_ACC_INT32F_T ACC_SIZEOF_ACC_INT32F_T`
+- [L2851](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2851) `#endif`
+- [L2852](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2852) `#if !defined(SIZEOF_ACC_INTPTR_T) && defined(ACC_SIZEOF_ACC_INTPTR_T)`
+- [L2853](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2853) `# define SIZEOF_ACC_INTPTR_T ACC_SIZEOF_ACC_INTPTR_T`
+- [L2854](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2854) `#endif`
+- [L2855](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2855) `#if !defined(SIZEOF_ACC_WORD_T) && defined(ACC_SIZEOF_ACC_WORD_T)`
+- [L2856](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2856) `# define SIZEOF_ACC_WORD_T ACC_SIZEOF_ACC_WORD_T`
+- [L2857](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2857) `#endif`
+- [L2858](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2858) `#if 1 && !defined(acc_signo_t) && defined(__linux__) && defined(__dietlibc__) && (ACC_SIZEOF_INT != 4)`
+- [L2859](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2859) `# define acc_signo_t acc_int32e_t`
+- [L2860](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2860) `#endif`
+- [L2861](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2861) `#if !defined(acc_signo_t)`
+- [L2862](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2862) `# define acc_signo_t int`
+- [L2863](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2863) `#endif`
+- [L2864](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2864) `#if (ACC_BROKEN_CDECL_ALT_SYNTAX)`
+- [L2866](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2866) `#elif defined(RETSIGTYPE)`
+- [L2868](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2868) `#else`
+- [L2870](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2870) `#endif`
+- [L2871](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2871) `# if !defined(ACC_CFG_NO_ACC_UA_H)`
+- [L2872](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2872) `#if (ACC_CC_GNUC && (ACC_CC_GNUC < 0x020700ul))`
+- [L2873](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2873) `#elif (ACC_CC_GNUC && (ACC_CC_GNUC < 0x020800ul)) && defined(__cplusplus)`
+- [L2874](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2874) `#elif (ACC_CC_INTELC) && defined(_WIN32)`
+- [L2875](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2875) `#elif (ACC_CC_INTELC && (__INTEL_COMPILER < 700))`
+- [L2876](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2876) `#elif (ACC_CC_LLVM)`
+- [L2877](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2877) `#elif (ACC_CC_GNUC \|\| ACC_CC_INTELC \|\| ACC_CC_PATHSCALE)`
+- [L2878](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2878) `#if !defined(__acc_ua16_t) && (ACC_OPT_UNALIGNED16) && defined(acc_int16e_t)`
+- [L2880](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2880) `# define __acc_ua16_t __acc_ua16_t`
+- [L2881](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2881) `#endif`
+- [L2882](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2882) `#if !defined(__acc_ua32_t) && (ACC_OPT_UNALIGNED32) && defined(acc_int32e_t)`
+- [L2884](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2884) `# define __acc_ua32_t __acc_ua32_t`
+- [L2885](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2885) `#endif`
+- [L2886](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2886) `#if !defined(__acc_ua64_t) && (ACC_OPT_UNALIGNED64) && defined(acc_int64l_t)`
+- [L2888](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2888) `# define __acc_ua64_t __acc_ua64_t`
+- [L2889](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2889) `#endif`
+- [L2890](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2890) `#endif`
+- [L2891](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2891) `#if (ACC_OPT_UNALIGNED16) && defined(acc_int16e_t)`
+- [L2892](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2892) `#define ACC_UA_GET16(p) (* (const acc_uint16e_t*) (const void*) (p))`
+- [L2893](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2893) `#define ACC_UA_SET16(p,v) (* (acc_uint16e_t*) (void*) (p) = (acc_uint16e_t) (v))`
+- [L2894](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2894) `#if (ACC_ABI_BIG_ENDIAN)`
+- [L2895](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2895) `# define ACC_UA_GET_BE16(p) ACC_UA_GET16(p)`
+- [L2896](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2896) `# define ACC_UA_SET_BE16(p,v) ACC_UA_SET16(p,v)`
+- [L2897](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2897) `#elif (ACC_ABI_LITTLE_ENDIAN)`
+- [L2898](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2898) `# define ACC_UA_GET_LE16(p) ACC_UA_GET16(p)`
+- [L2899](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2899) `# define ACC_UA_SET_LE16(p,v) ACC_UA_SET16(p,v)`
+- [L2900](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2900) `#endif`
+- [L2901](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2901) `#if !defined(ACC_CFG_NO_INLINE_ASM) && defined(__acc_forceinline)`
+- [L2902](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2902) `#if (ACC_ARCH_POWERPC && ACC_ABI_BIG_ENDIAN) && (ACC_CC_GNUC)`
+- [L2903](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2903) `#if !defined(ACC_UA_GET_LE16)`
+- [L2911](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2911) `#define ACC_UA_GET_LE16(p) __ACC_UA_GET_LE16(p)`
+- [L2912](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2912) `#endif`
+- [L2913](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2913) `#if !defined(ACC_UA_SET_LE16)`
+- [L2919](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2919) `#define ACC_UA_SET_LE16(p,v) __ACC_UA_SET_LE16(p,v)`
+- [L2920](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2920) `#endif`
+- [L2921](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2921) `#endif`
+- [L2922](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2922) `#endif`
+- [L2923](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2923) `#if !defined(ACC_UA_COPY16)`
+- [L2924](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2924) `# define ACC_UA_COPY16(d,s) ACC_UA_SET16(d, ACC_UA_GET16(s))`
+- [L2925](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2925) `#endif`
+- [L2926](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2926) `#endif`
+- [L2927](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2927) `#if (ACC_OPT_UNALIGNED32) && defined(acc_int32e_t)`
+- [L2928](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2928) `#define ACC_UA_GET32(p) (* (const acc_uint32e_t*) (const void*) (p))`
+- [L2929](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2929) `#define ACC_UA_SET32(p,v) (* (acc_uint32e_t*) (void*) (p) = (acc_uint32e_t) (v))`
+- [L2930](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2930) `#if (ACC_ABI_BIG_ENDIAN)`
+- [L2931](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2931) `# define ACC_UA_GET_BE32(p) ACC_UA_GET32(p)`
+- [L2932](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2932) `# define ACC_UA_SET_BE32(p,v) ACC_UA_SET32(p,v)`
+- [L2933](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2933) `#elif (ACC_ABI_LITTLE_ENDIAN)`
+- [L2934](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2934) `# define ACC_UA_GET_LE32(p) ACC_UA_GET32(p)`
+- [L2935](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2935) `# define ACC_UA_SET_LE32(p,v) ACC_UA_SET32(p,v)`
+- [L2936](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2936) `#endif`
+- [L2937](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2937) `#if !defined(ACC_CFG_NO_INLINE_ASM) && defined(__acc_forceinline)`
+- [L2938](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2938) `#if (ACC_ARCH_POWERPC && ACC_ABI_BIG_ENDIAN) && (ACC_CC_GNUC)`
+- [L2939](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2939) `#if !defined(ACC_UA_GET_LE32)`
+- [L2947](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2947) `#define ACC_UA_GET_LE32(p) __ACC_UA_GET_LE32(p)`
+- [L2948](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2948) `#endif`
+- [L2949](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2949) `#if !defined(ACC_UA_SET_LE32)`
+- [L2955](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2955) `#define ACC_UA_SET_LE32(p,v) __ACC_UA_SET_LE32(p,v)`
+- [L2956](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2956) `#endif`
+- [L2957](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2957) `#endif`
+- [L2958](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2958) `#endif`
+- [L2959](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2959) `#if !defined(ACC_UA_COPY32)`
+- [L2960](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2960) `# define ACC_UA_COPY32(d,s) ACC_UA_SET32(d, ACC_UA_GET32(s))`
+- [L2961](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2961) `#endif`
+- [L2962](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2962) `#endif`
+- [L2963](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2963) `#if (ACC_OPT_UNALIGNED64) && defined(acc_int64l_t)`
+- [L2964](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2964) `#define ACC_UA_GET64(p) (* (const acc_uint64l_t*) (const void*) (p))`
+- [L2965](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2965) `#define ACC_UA_SET64(p,v) (* (acc_uint64l_t*) (void*) (p) = (acc_uint64l_t) (v))`
+- [L2966](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2966) `#if (ACC_ABI_BIG_ENDIAN)`
+- [L2967](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2967) `# define ACC_UA_GET_BE64(p) ACC_UA_GET64(p)`
+- [L2968](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2968) `# define ACC_UA_SET_BE64(p,v) ACC_UA_SET64(p,v)`
+- [L2969](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2969) `#elif (ACC_ABI_LITTLE_ENDIAN)`
+- [L2970](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2970) `# define ACC_UA_GET_LE64(p) ACC_UA_GET64(p)`
+- [L2971](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2971) `# define ACC_UA_SET_LE64(p,v) ACC_UA_SET64(p,v)`
+- [L2972](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2972) `#endif`
+- [L2973](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2973) `#if !defined(ACC_UA_COPY64)`
+- [L2974](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2974) `# define ACC_UA_COPY64(d,s) ACC_UA_SET64(d, ACC_UA_GET64(s))`
+- [L2975](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2975) `#endif`
+- [L2976](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2976) `#endif`
+- [L2977](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2977) `# endif`
+- [L2978](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2978) `#endif`
+- [L2979](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2979) `#if defined(ACC_WANT_ACC_INCD_H)`
+- [L2980](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2980) `# undef ACC_WANT_ACC_INCD_H`
+- [L2981](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2981) `#ifndef __ACC_INCD_H_INCLUDED`
+- [L2982](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2982) `#define __ACC_INCD_H_INCLUDED 1`
+- [L2983](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2983) `#if defined(ACC_LIBC_NAKED)`
+- [L2984](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2984) `#ifndef __ACC_FALLBACK_STDDEF_H_INCLUDED`
+- [L2985](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2985) `#define __ACC_FALLBACK_STDDEF_H_INCLUDED`
+- [L2986](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2986) `#if defined(__PTRDIFF_TYPE__)`
+- [L2988](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2988) `#elif defined(__MIPS_PSX2__)`
+- [L2990](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2990) `#else`
+- [L2992](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2992) `#endif`
+- [L2993](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2993) `#if defined(__SIZE_TYPE__)`
+- [L2995](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2995) `#elif defined(__MIPS_PSX2__)`
+- [L2997](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2997) `#else`
+- [L2999](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L2999) `#endif`
+- [L3000](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3000) `#if !defined(ptrdiff_t)`
+- [L3002](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3002) `#ifndef _PTRDIFF_T_DEFINED`
+- [L3003](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3003) `#define _PTRDIFF_T_DEFINED 1`
+- [L3004](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3004) `#endif`
+- [L3005](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3005) `#endif`
+- [L3006](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3006) `#if !defined(size_t)`
+- [L3008](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3008) `#ifndef _SIZE_T_DEFINED`
+- [L3009](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3009) `#define _SIZE_T_DEFINED 1`
+- [L3010](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3010) `#endif`
+- [L3011](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3011) `#endif`
+- [L3012](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3012) `#if !defined(__cplusplus) && !defined(wchar_t)`
+- [L3014](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3014) `#ifndef _WCHAR_T_DEFINED`
+- [L3015](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3015) `#define _WCHAR_T_DEFINED 1`
+- [L3016](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3016) `#endif`
+- [L3017](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3017) `#endif`
+- [L3018](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3018) `#ifndef NULL`
+- [L3019](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3019) `#if defined(__cplusplus)`
+- [L3020](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3020) `#define NULL 0`
+- [L3021](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3021) `#else`
+- [L3022](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3022) `#define NULL ((void*)0)`
+- [L3023](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3023) `#endif`
+- [L3024](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3024) `#endif`
+- [L3025](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3025) `#ifndef offsetof`
+- [L3026](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3026) `#define offsetof(s,m) ((size_t)((ptrdiff_t)&(((s*)0)->m)))`
+- [L3027](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3027) `#endif`
+- [L3028](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3028) `#endif`
+- [L3029](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3029) `#elif defined(ACC_LIBC_FREESTANDING)`
+- [L3030](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3030) `# if HAVE_STDDEF_H`
+- [L3032](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3032) `# endif`
+- [L3033](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3033) `# if HAVE_STDINT_H`
+- [L3035](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3035) `# endif`
+- [L3036](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3036) `#elif defined(ACC_LIBC_MOSTLY_FREESTANDING)`
+- [L3037](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3037) `# if HAVE_STDIO_H`
+- [L3039](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3039) `# endif`
+- [L3040](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3040) `# if HAVE_STDDEF_H`
+- [L3042](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3042) `# endif`
+- [L3043](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3043) `# if HAVE_STDINT_H`
+- [L3045](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3045) `# endif`
+- [L3046](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3046) `#else`
+- [L3048](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3048) `#if defined(HAVE_TIME_H) && defined(__MSL__) && defined(__cplusplus)`
+- [L3050](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3050) `#endif`
+- [L3051](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3051) `#if HAVE_SYS_TYPES_H`
+- [L3053](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3053) `#endif`
+- [L3054](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3054) `#if HAVE_SYS_STAT_H`
+- [L3056](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3056) `#endif`
+- [L3057](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3057) `#if STDC_HEADERS`
+- [L3060](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3060) `#else`
+- [L3061](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3061) `# if HAVE_STDLIB_H`
+- [L3063](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3063) `# endif`
+- [L3064](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3064) `#endif`
+- [L3065](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3065) `#if HAVE_STRING_H`
+- [L3066](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3066) `# if !STDC_HEADERS && HAVE_MEMORY_H`
+- [L3068](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3068) `# endif`
+- [L3070](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3070) `#endif`
+- [L3071](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3071) `#if HAVE_STRINGS_H`
+- [L3073](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3073) `#endif`
+- [L3074](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3074) `#if HAVE_INTTYPES_H`
+- [L3076](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3076) `#else`
+- [L3077](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3077) `# if HAVE_STDINT_H`
+- [L3079](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3079) `# endif`
+- [L3080](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3080) `#endif`
+- [L3081](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3081) `#if HAVE_UNISTD_H`
+- [L3083](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3083) `#endif`
+- [L3084](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3084) `#endif`
+- [L3085](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3085) `#endif`
+- [L3086](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3086) `#endif`
+- [L3087](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3087) `#if defined(ACC_WANT_ACC_INCE_H)`
+- [L3088](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3088) `# undef ACC_WANT_ACC_INCE_H`
+- [L3089](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3089) `#ifndef __ACC_INCE_H_INCLUDED`
+- [L3090](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3090) `#define __ACC_INCE_H_INCLUDED 1`
+- [L3091](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3091) `#if defined(ACC_LIBC_NAKED)`
+- [L3092](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3092) `#elif defined(ACC_LIBC_FREESTANDING)`
+- [L3093](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3093) `#elif defined(ACC_LIBC_MOSTLY_FREESTANDING)`
+- [L3094](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3094) `# if defined(HAVE_SETJMP_H)`
+- [L3096](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3096) `# endif`
+- [L3097](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3097) `#else`
+- [L3098](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3098) `#if defined(HAVE_STDARG_H)`
+- [L3100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3100) `#endif`
+- [L3101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3101) `#if defined(HAVE_CTYPE_H)`
+- [L3103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3103) `#endif`
+- [L3104](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3104) `#if defined(HAVE_ERRNO_H)`
+- [L3106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3106) `#endif`
+- [L3107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3107) `#if defined(HAVE_MALLOC_H)`
+- [L3109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3109) `#endif`
+- [L3110](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3110) `#if defined(HAVE_ALLOCA_H)`
+- [L3112](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3112) `#endif`
+- [L3113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3113) `#if defined(HAVE_FCNTL_H)`
+- [L3115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3115) `#endif`
+- [L3116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3116) `#if defined(HAVE_DIRENT_H)`
+- [L3118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3118) `#endif`
+- [L3119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3119) `#if defined(HAVE_SETJMP_H)`
+- [L3121](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3121) `#endif`
+- [L3122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3122) `#if defined(HAVE_SIGNAL_H)`
+- [L3124](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3124) `#endif`
+- [L3125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3125) `#if defined(TIME_WITH_SYS_TIME)`
+- [L3128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3128) `#elif defined(HAVE_TIME_H)`
+- [L3130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3130) `#endif`
+- [L3131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3131) `#if defined(HAVE_UTIME_H)`
+- [L3133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3133) `#elif defined(HAVE_SYS_UTIME_H)`
+- [L3135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3135) `#endif`
+- [L3136](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3136) `#if defined(HAVE_IO_H)`
+- [L3138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3138) `#endif`
+- [L3139](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3139) `#if defined(HAVE_DOS_H)`
+- [L3141](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3141) `#endif`
+- [L3142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3142) `#if defined(HAVE_DIRECT_H)`
+- [L3144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3144) `#endif`
+- [L3145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3145) `#if defined(HAVE_SHARE_H)`
+- [L3147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3147) `#endif`
+- [L3148](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3148) `#if defined(ACC_CC_NDPC)`
+- [L3150](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3150) `#endif`
+- [L3151](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3151) `#if defined(__TOS__) && (defined(__PUREC__) \|\| defined(__TURBOC__))`
+- [L3153](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3153) `#endif`
+- [L3154](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3154) `#endif`
+- [L3155](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3155) `#endif`
+- [L3156](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3156) `#endif`
+- [L3157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3157) `#if defined(ACC_WANT_ACC_INCI_H)`
+- [L3158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3158) `# undef ACC_WANT_ACC_INCI_H`
+- [L3159](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3159) `#ifndef __ACC_INCI_H_INCLUDED`
+- [L3160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3160) `#define __ACC_INCI_H_INCLUDED 1`
+- [L3161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3161) `#if defined(ACC_LIBC_NAKED)`
+- [L3162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3162) `#elif defined(ACC_LIBC_FREESTANDING)`
+- [L3163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3163) `#elif defined(ACC_LIBC_MOSTLY_FREESTANDING)`
+- [L3164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3164) `#else`
+- [L3165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3165) `#if (ACC_OS_TOS && (ACC_CC_PUREC \|\| ACC_CC_TURBOC))`
+- [L3167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3167) `#elif (ACC_HAVE_WINDOWS_H)`
+- [L3168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3168) `# if 1 && !defined(WIN32_LEAN_AND_MEAN)`
+- [L3169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3169) `# define WIN32_LEAN_AND_MEAN 1`
+- [L3170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3170) `# endif`
+- [L3171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3171) `# if 1 && !defined(_WIN32_WINNT)`
+- [L3172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3172) `# define _WIN32_WINNT 0x0400`
+- [L3173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3173) `# endif`
+- [L3175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3175) `# if (ACC_CC_BORLANDC \|\| ACC_CC_TURBOC)`
+- [L3177](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3177) `# endif`
+- [L3178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3178) `#elif (ACC_OS_DOS16 \|\| ACC_OS_DOS32 \|\| ACC_OS_WIN16)`
+- [L3179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3179) `# if (ACC_CC_AZTECC)`
+- [L3182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3182) `# elif (ACC_CC_BORLANDC \|\| ACC_CC_TURBOC)`
+- [L3185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3185) `# elif (ACC_OS_DOS32 && ACC_CC_GNUC) && defined(__DJGPP__)`
+- [L3187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3187) `# elif (ACC_CC_PACIFICC)`
+- [L3191](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3191) `# elif (ACC_CC_WATCOMC)`
+- [L3193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3193) `# endif`
+- [L3194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3194) `#elif (ACC_OS_OS216)`
+- [L3195](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3195) `# if (ACC_CC_WATCOMC)`
+- [L3197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3197) `# endif`
+- [L3198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3198) `#endif`
+- [L3199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3199) `#if (ACC_OS_DOS16 \|\| ACC_OS_OS216 \|\| ACC_OS_WIN16)`
+- [L3200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3200) `# if defined(FP_OFF)`
+- [L3201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3201) `# define ACC_PTR_FP_OFF(x) FP_OFF(x)`
+- [L3202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3202) `# elif defined(_FP_OFF)`
+- [L3203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3203) `# define ACC_PTR_FP_OFF(x) _FP_OFF(x)`
+- [L3204](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3204) `# else`
+- [L3205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3205) `# define ACC_PTR_FP_OFF(x) (((const unsigned __far*)&(x))[0])`
+- [L3206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3206) `# endif`
+- [L3207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3207) `# if defined(FP_SEG)`
+- [L3208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3208) `# define ACC_PTR_FP_SEG(x) FP_SEG(x)`
+- [L3209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3209) `# elif defined(_FP_SEG)`
+- [L3210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3210) `# define ACC_PTR_FP_SEG(x) _FP_SEG(x)`
+- [L3211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3211) `# else`
+- [L3212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3212) `# define ACC_PTR_FP_SEG(x) (((const unsigned __far*)&(x))[1])`
+- [L3213](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3213) `# endif`
+- [L3214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3214) `# if defined(MK_FP)`
+- [L3215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3215) `# define ACC_PTR_MK_FP(s,o) MK_FP(s,o)`
+- [L3216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3216) `# elif defined(_MK_FP)`
+- [L3217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3217) `# define ACC_PTR_MK_FP(s,o) _MK_FP(s,o)`
+- [L3218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3218) `# else`
+- [L3219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3219) `# define ACC_PTR_MK_FP(s,o) ((void __far*)(((unsigned long)(s)<<16)+(unsigned)(o)))`
+- [L3220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3220) `# endif`
+- [L3221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3221) `# if 0`
+- [L3222](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3222) `# undef ACC_PTR_FP_OFF`
+- [L3223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3223) `# undef ACC_PTR_FP_SEG`
+- [L3224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3224) `# undef ACC_PTR_MK_FP`
+- [L3225](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3225) `# define ACC_PTR_FP_OFF(x) (((const unsigned __far*)&(x))[0])`
+- [L3226](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3226) `# define ACC_PTR_FP_SEG(x) (((const unsigned __far*)&(x))[1])`
+- [L3227](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3227) `# define ACC_PTR_MK_FP(s,o) ((void __far*)(((unsigned long)(s)<<16)+(unsigned)(o)))`
+- [L3228](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3228) `# endif`
+- [L3229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3229) `#endif`
+- [L3230](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3230) `#endif`
+- [L3231](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3231) `#endif`
+- [L3232](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3232) `#endif`
+- [L3233](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3233) `#if defined(ACC_WANT_ACC_LIB_H)`
+- [L3234](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3234) `# undef ACC_WANT_ACC_LIB_H`
+- [L3235](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3235) `#ifndef __ACC_LIB_H_INCLUDED`
+- [L3236](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3236) `#define __ACC_LIB_H_INCLUDED 1`
+- [L3237](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3237) `#if !defined(__ACCLIB_FUNCNAME)`
+- [L3238](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3238) `# define __ACCLIB_FUNCNAME(f) f`
+- [L3239](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3239) `#endif`
+- [L3240](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3240) `#if !defined(ACCLIB_EXTERN)`
+- [L3241](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3241) `# define ACCLIB_EXTERN(r,f) extern r __ACCLIB_FUNCNAME(f)`
+- [L3242](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3242) `#endif`
+- [L3243](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3243) `#if !defined(ACCLIB_EXTERN_NOINLINE)`
+- [L3244](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3244) `# if defined(__acc_noinline)`
+- [L3245](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3245) `# define ACCLIB_EXTERN_NOINLINE(r,f) extern __acc_noinline r __ACCLIB_FUNCNAME(f)`
+- [L3246](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3246) `# else`
+- [L3247](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3247) `# define ACCLIB_EXTERN_NOINLINE(r,f) extern r __ACCLIB_FUNCNAME(f)`
+- [L3248](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3248) `# endif`
+- [L3249](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3249) `#endif`
+- [L3250](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3250) `#if !defined(__ACCLIB_CONST_CAST_RETURN)`
+- [L3251](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3251) `#if 1 && (ACC_CC_GNUC \|\| ACC_CC_LLVM \|\| ACC_CC_PATHSCALE)`
+- [L3252](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3252) `# define __ACCLIB_CONST_CAST_RETURN(type,var) return (type) (acc_uintptr_t) (var);`
+- [L3253](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3253) `#elif (ACC_CC_GNUC \|\| ACC_CC_LLVM \|\| ACC_CC_PATHSCALE)`
+- [L3254](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3254) `# define __ACCLIB_CONST_CAST_RETURN(type,var) \`
+- [L3256](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3256) `#else`
+- [L3257](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3257) `# define __ACCLIB_CONST_CAST_RETURN(type,var) return (type) (var);`
+- [L3258](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3258) `#endif`
+- [L3259](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3259) `#endif`
+- [L3260](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3260) `#if (ACC_OS_WIN64)`
+- [L3261](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3261) `# define acclib_handle_t acc_int64l_t`
+- [L3262](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3262) `# define acclib_uhandle_t acc_uint64l_t`
+- [L3263](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3263) `#elif (ACC_ARCH_I386 && ACC_CC_MSC && (_MSC_VER >= 1300))`
+- [L3266](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3266) `# define acclib_handle_t acclib_handle_t`
+- [L3267](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3267) `# define acclib_uhandle_t acclib_uhandle_t`
+- [L3268](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3268) `#else`
+- [L3269](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3269) `# define acclib_handle_t long`
+- [L3270](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3270) `# define acclib_uhandle_t unsigned long`
+- [L3271](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3271) `#endif`
+- [L3272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3272) `#if 0`
+- [L3280](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3280) `#endif`
+- [L3281](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3281) `#define acc_ascii_isdigit(c) (((unsigned)(c) - 48) < 10)`
+- [L3282](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3282) `#define acc_ascii_islower(c) (((unsigned)(c) - 97) < 26)`
+- [L3283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3283) `#define acc_ascii_isupper(c) (((unsigned)(c) - 65) < 26)`
+- [L3284](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3284) `#define acc_ascii_tolower(c) ((int)(c) + (acc_ascii_isupper(c) << 5))`
+- [L3285](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3285) `#define acc_ascii_toupper(c) ((int)(c) - (acc_ascii_islower(c) << 5))`
+- [L3286](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3286) `#define acc_ascii_utolower(c) acc_ascii_tolower((unsigned char)(c))`
+- [L3287](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3287) `#define acc_ascii_utoupper(c) acc_ascii_toupper((unsigned char)(c))`
+- [L3288](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3288) `#ifndef acc_hsize_t`
+- [L3289](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3289) `#if (ACC_HAVE_MM_HUGE_PTR)`
+- [L3290](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3290) `# define acc_hsize_t unsigned long`
+- [L3291](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3291) `# define acc_hvoid_p void __huge *`
+- [L3292](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3292) `# define acc_hchar_p char __huge *`
+- [L3293](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3293) `# define acc_hchar_pp char __huge * __huge *`
+- [L3294](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3294) `# define acc_hbyte_p unsigned char __huge *`
+- [L3295](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3295) `#else`
+- [L3296](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3296) `# define acc_hsize_t size_t`
+- [L3297](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3297) `# define acc_hvoid_p void *`
+- [L3298](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3298) `# define acc_hchar_p char *`
+- [L3299](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3299) `# define acc_hchar_pp char **`
+- [L3300](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3300) `# define acc_hbyte_p unsigned char *`
+- [L3301](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3301) `#endif`
+- [L3302](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3302) `#endif`
+- [L3305](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3305) `#if (ACC_OS_DOS16 \|\| ACC_OS_OS216)`
+- [L3308](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3308) `#endif`
+- [L3353](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3353) `#if (ACC_HAVE_MM_HUGE_PTR)`
+- [L3356](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3356) `#endif`
+- [L3371](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3371) `#if defined(acc_int64l_t)`
+- [L3376](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3376) `#endif`
+- [L3379](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3379) `#if defined(acc_int64l_t)`
+- [L3381](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3381) `#endif`
+- [L3383](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3383) `#if !defined(ACC_CFG_NO_FLOAT)`
+- [L3385](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3385) `#endif`
+- [L3386](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3386) `#if !defined(ACC_CFG_NO_DOUBLE)`
+- [L3388](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3388) `#endif`
+- [L3391](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3391) `#if !defined(ACC_FN_PATH_MAX)`
+- [L3392](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3392) `#if (ACC_OS_DOS16 \|\| ACC_OS_WIN16)`
+- [L3393](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3393) `# define ACC_FN_PATH_MAX 143`
+- [L3394](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3394) `#elif (ACC_OS_DOS32 \|\| ACC_OS_OS2 \|\| ACC_OS_OS216 \|\| ACC_OS_WIN32 \|\| ACC_OS_WIN64)`
+- [L3395](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3395) `# define ACC_FN_PATH_MAX 259`
+- [L3396](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3396) `#elif (ACC_OS_TOS)`
+- [L3397](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3397) `# define ACC_FN_PATH_MAX 259`
+- [L3398](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3398) `#endif`
+- [L3399](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3399) `#endif`
+- [L3400](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3400) `#if !defined(ACC_FN_PATH_MAX)`
+- [L3401](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3401) `# define ACC_FN_PATH_MAX 1023`
+- [L3402](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3402) `#endif`
+- [L3403](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3403) `#if !defined(ACC_FN_NAME_MAX)`
+- [L3404](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3404) `#if (ACC_OS_DOS16 \|\| ACC_OS_WIN16)`
+- [L3405](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3405) `# define ACC_FN_NAME_MAX 12`
+- [L3406](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3406) `#elif (ACC_OS_TOS && (ACC_CC_PUREC \|\| ACC_CC_TURBOC))`
+- [L3407](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3407) `# define ACC_FN_NAME_MAX 12`
+- [L3408](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3408) `#elif (ACC_OS_DOS32 && ACC_CC_GNUC) && defined(__DJGPP__)`
+- [L3409](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3409) `#elif (ACC_OS_DOS32)`
+- [L3410](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3410) `# define ACC_FN_NAME_MAX 12`
+- [L3411](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3411) `#endif`
+- [L3412](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3412) `#endif`
+- [L3413](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3413) `#if !defined(ACC_FN_NAME_MAX)`
+- [L3414](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3414) `# define ACC_FN_NAME_MAX ACC_FN_PATH_MAX`
+- [L3415](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3415) `#endif`
+- [L3416](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3416) `#define ACC_FNMATCH_NOESCAPE 1`
+- [L3417](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3417) `#define ACC_FNMATCH_PATHNAME 2`
+- [L3418](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3418) `#define ACC_FNMATCH_PATHSTAR 4`
+- [L3419](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3419) `#define ACC_FNMATCH_PERIOD 8`
+- [L3420](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3420) `#define ACC_FNMATCH_ASCII_CASEFOLD 16`
+- [L3422](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3422) `#undef __ACCLIB_USE_OPENDIR`
+- [L3423](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3423) `#if (HAVE_DIRENT_H \|\| ACC_CC_WATCOMC)`
+- [L3424](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3424) `# define __ACCLIB_USE_OPENDIR 1`
+- [L3425](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3425) `# if (ACC_OS_DOS32 && defined(__BORLANDC__))`
+- [L3426](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3426) `# elif (ACC_OS_DOS32 && ACC_CC_GNUC) && defined(__DJGPP__)`
+- [L3427](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3427) `# elif (ACC_OS_OS2 \|\| ACC_OS_OS216)`
+- [L3428](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3428) `# elif (ACC_OS_TOS && ACC_CC_GNUC)`
+- [L3429](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3429) `# elif (ACC_OS_WIN32 && !defined(ACC_HAVE_WINDOWS_H))`
+- [L3430](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3430) `# elif (ACC_OS_DOS16 \|\| ACC_OS_DOS32 \|\| ACC_OS_OS2 \|\| ACC_OS_OS216 \|\| ACC_OS_TOS \|\| ACC_OS_WIN16 \|\| ACC_OS_WIN32 \|\| ACC_OS_WIN64)`
+- [L3431](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3431) `# undef __ACCLIB_USE_OPENDIR`
+- [L3432](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3432) `# endif`
+- [L3433](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3433) `#endif`
+- [L3436](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3436) `#if defined(__ACCLIB_USE_OPENDIR)`
+- [L3438](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3438) `# if (ACC_CC_WATCOMC)`
+- [L3442](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3442) `# endif`
+- [L3444](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3444) `#elif (ACC_OS_WIN32 \|\| ACC_OS_WIN64)`
+- [L3450](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3450) `#elif (ACC_OS_DOS16 \|\| ACC_OS_DOS32 \|\| ACC_OS_TOS \|\| ACC_OS_WIN16)`
+- [L3459](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3459) `#else`
+- [L3462](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3462) `#endif`
+- [L3464](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3464) `#ifndef acc_dir_p`
+- [L3465](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3465) `#define acc_dir_p acc_dir_t *`
+- [L3466](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3466) `#endif`
+- [L3470](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3470) `#if (ACC_CC_GNUC) && (defined(__CYGWIN__) \|\| defined(__MINGW32__))`
+- [L3471](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3471) `# define acc_alloca(x) __builtin_alloca((x))`
+- [L3472](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3472) `#elif (ACC_CC_GNUC) && (ACC_OS_CONSOLE_PS2)`
+- [L3473](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3473) `# define acc_alloca(x) __builtin_alloca((x))`
+- [L3474](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3474) `#elif (ACC_CC_BORLANDC \|\| ACC_CC_LCC) && defined(__linux__)`
+- [L3475](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3475) `#elif (HAVE_ALLOCA)`
+- [L3476](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3476) `# define acc_alloca(x) ((void *) (alloca((x))))`
+- [L3477](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3477) `#endif`
+- [L3478](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3478) `#if (ACC_OS_DOS32 && ACC_CC_GNUC) && defined(__DJGPP__)`
+- [L3479](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3479) `# define acc_stackavail() stackavail()`
+- [L3480](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3480) `#elif (ACC_ARCH_I086 && ACC_CC_BORLANDC && (__BORLANDC__ >= 0x0410))`
+- [L3481](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3481) `# define acc_stackavail() stackavail()`
+- [L3482](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3482) `#elif (ACC_ARCH_I086 && ACC_CC_BORLANDC && (__BORLANDC__ >= 0x0400))`
+- [L3483](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3483) `# if (ACC_OS_WIN16) && (ACC_MM_TINY \|\| ACC_MM_SMALL \|\| ACC_MM_MEDIUM)`
+- [L3484](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3484) `# else`
+- [L3485](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3485) `# define acc_stackavail() stackavail()`
+- [L3486](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3486) `# endif`
+- [L3487](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3487) `#elif ((ACC_ARCH_I086 \|\| ACC_ARCH_I386) && (ACC_CC_DMC \|\| ACC_CC_SYMANTECC))`
+- [L3488](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3488) `# define acc_stackavail() stackavail()`
+- [L3489](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3489) `#elif ((ACC_ARCH_I086) && ACC_CC_MSC && (_MSC_VER >= 700))`
+- [L3490](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3490) `# define acc_stackavail() _stackavail()`
+- [L3491](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3491) `#elif ((ACC_ARCH_I086) && ACC_CC_MSC)`
+- [L3492](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3492) `# define acc_stackavail() stackavail()`
+- [L3493](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3493) `#elif ((ACC_ARCH_I086 \|\| ACC_ARCH_I386) && ACC_CC_TURBOC && (__TURBOC__ >= 0x0450))`
+- [L3494](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3494) `# define acc_stackavail() stackavail()`
+- [L3495](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3495) `#elif (ACC_ARCH_I086 && ACC_CC_TURBOC && (__TURBOC__ >= 0x0400))`
+- [L3497](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3497) `# define acc_stackavail() stackavail()`
+- [L3498](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3498) `#elif ((ACC_ARCH_I086 \|\| ACC_ARCH_I386) && (ACC_CC_WATCOMC))`
+- [L3499](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3499) `# define acc_stackavail() stackavail()`
+- [L3500](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3500) `#elif (ACC_ARCH_I086 && ACC_CC_ZORTECHC)`
+- [L3501](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3501) `# define acc_stackavail() _chkstack()`
+- [L3502](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3502) `#endif`
+- [L3516](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3516) `#if !defined(acc_int64l_t) \|\| defined(ACC_CFG_NO_DOUBLE)`
+- [L3517](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3517) `# undef __ACCLIB_UCLOCK_USE_RDTSC`
+- [L3518](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3518) `# undef __ACCLIB_UCLOCK_USE_PERFCTR`
+- [L3519](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3519) `#else`
+- [L3529](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3529) `#if (ACC_OS_POSIX_LINUX)`
+- [L3531](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3531) `#else`
+- [L3533](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3533) `#endif`
+- [L3535](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3535) `#ifndef acc_perfctr_handle_p`
+- [L3536](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3536) `#define acc_perfctr_handle_p acc_perfctr_handle_t *`
+- [L3537](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3537) `#endif`
+- [L3538](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3538) `#ifndef acc_perfctr_clock_p`
+- [L3539](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3539) `#define acc_perfctr_clock_p acc_perfctr_clock_t *`
+- [L3540](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3540) `#endif`
+- [L3544](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3544) `#if !defined(ACC_CFG_NO_DOUBLE)`
+- [L3547](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3547) `#endif`
+- [L3549](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3549) `#endif`
+- [L3550](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3550) `#if defined(acc_int32e_t)`
+- [L3552](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3552) `#else`
+- [L3553](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3553) `# undef __ACCLIB_UCLOCK_USE_RDTSC`
+- [L3554](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3554) `#endif`
+- [L3555](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3555) `#if !defined(acc_int64l_t) \|\| defined(ACC_CFG_NO_DOUBLE)`
+- [L3556](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3556) `# undef __ACCLIB_UCLOCK_USE_QPC`
+- [L3557](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3557) `#elif (ACC_OS_CYGWIN \|\| ACC_OS_EMX \|\| ACC_OS_WIN32 \|\| ACC_OS_WIN64) && (ACC_HAVE_WINDOWS_H)`
+- [L3558](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3558) `# define __ACCLIB_UCLOCK_USE_QPC 1`
+- [L3559](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3559) `#else`
+- [L3560](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3560) `# undef __ACCLIB_UCLOCK_USE_QPC`
+- [L3561](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3561) `#endif`
+- [L3565](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3565) `#if defined(__ACCLIB_UCLOCK_USE_PERFCTR)`
+- [L3567](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3567) `#endif`
+- [L3568](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3568) `#if defined(__ACCLIB_UCLOCK_USE_QPC)`
+- [L3570](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3570) `#endif`
+- [L3575](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3575) `#if !(ACC_OS_DOS16 \|\| ACC_OS_WIN16)`
+- [L3576](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3576) `# if !defined(ACC_CFG_NO_DOUBLE)`
+- [L3578](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3578) `# endif`
+- [L3579](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3579) `# if defined(acc_int64l_t)`
+- [L3581](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3581) `# endif`
+- [L3582](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3582) `#endif`
+- [L3584](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3584) `#if defined(__ACCLIB_UCLOCK_USE_RDTSC)`
+- [L3586](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3586) `#endif`
+- [L3587](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3587) `#if defined(__ACCLIB_UCLOCK_USE_PERFCTR)`
+- [L3589](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3589) `#endif`
+- [L3590](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3590) `#if defined(__ACCLIB_UCLOCK_USE_QPC)`
+- [L3592](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3592) `#endif`
+- [L3594](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3594) `#ifndef acc_uclock_handle_p`
+- [L3595](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3595) `#define acc_uclock_handle_p acc_uclock_handle_t *`
+- [L3596](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3596) `#endif`
+- [L3597](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3597) `#ifndef acc_uclock_p`
+- [L3598](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3598) `#define acc_uclock_p acc_uclock_t *`
+- [L3599](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3599) `#endif`
+- [L3603](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3603) `#if !defined(ACC_CFG_NO_DOUBLE)`
+- [L3605](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3605) `#endif`
+- [L3613](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3613) `#ifndef acc_getopt_longopt_p`
+- [L3614](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3614) `#define acc_getopt_longopt_p acc_getopt_longopt_t *`
+- [L3615](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3615) `#endif`
+- [L3621](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3621) `#if (ACC_BROKEN_CDECL_ALT_SYNTAX)`
+- [L3623](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3623) `#else`
+- [L3625](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3625) `#endif`
+- [L3627](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3627) `#ifndef acc_getopt_p`
+- [L3628](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3628) `#define acc_getopt_p acc_getopt_t *`
+- [L3629](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3629) `#endif`
+- [L3636](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3636) `#ifndef acc_rand31_p`
+- [L3637](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3637) `#define acc_rand31_p acc_rand31_t *`
+- [L3638](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3638) `#endif`
+- [L3641](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3641) `#if defined(acc_int64l_t)`
+- [L3645](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3645) `#ifndef acc_rand48_p`
+- [L3646](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3646) `#define acc_rand48_p acc_rand48_t *`
+- [L3647](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3647) `#endif`
+- [L3651](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3651) `#endif`
+- [L3652](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3652) `#if defined(acc_int64l_t)`
+- [L3656](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3656) `#ifndef acc_rand64_p`
+- [L3657](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3657) `#define acc_rand64_p acc_rand64_t *`
+- [L3658](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3658) `#endif`
+- [L3662](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3662) `#endif`
+- [L3667](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3667) `#ifndef acc_randmt_p`
+- [L3668](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3668) `#define acc_randmt_p acc_randmt_t *`
+- [L3669](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3669) `#endif`
+- [L3673](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3673) `#if defined(acc_int64l_t)`
+- [L3678](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3678) `#ifndef acc_randmt64_p`
+- [L3679](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3679) `#define acc_randmt64_p acc_randmt64_t *`
+- [L3680](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3680) `#endif`
+- [L3683](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3683) `#endif`
+- [L3684](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3684) `#define ACC_SPAWN_P_WAIT 0`
+- [L3685](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3685) `#define ACC_SPAWN_P_NOWAIT 1`
+- [L3689](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3689) `#endif`
+- [L3690](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3690) `#endif`
+- [L3691](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3691) `#if defined(ACC_WANT_ACC_CXX_H)`
+- [L3692](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3692) `# undef ACC_WANT_ACC_CXX_H`
+- [L3693](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3693) `#ifndef __ACC_CXX_H_INCLUDED`
+- [L3694](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3694) `#define __ACC_CXX_H_INCLUDED 1`
+- [L3695](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3695) `#if defined(__cplusplus)`
+- [L3696](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3696) `#if defined(ACC_CXX_NOTHROW)`
+- [L3697](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3697) `#elif (ACC_CC_GNUC && (ACC_CC_GNUC < 0x020800ul))`
+- [L3698](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3698) `#elif (ACC_CC_BORLANDC && (__BORLANDC__ < 0x0450))`
+- [L3699](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3699) `#elif (ACC_CC_HIGHC)`
+- [L3700](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3700) `#elif (ACC_CC_MSC && (_MSC_VER < 1100))`
+- [L3701](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3701) `#elif (ACC_CC_NDPC)`
+- [L3702](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3702) `#elif (ACC_CC_TURBOC)`
+- [L3703](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3703) `#elif (ACC_CC_WATCOMC && !defined(_CPPUNWIND))`
+- [L3704](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3704) `#elif (ACC_CC_ZORTECHC)`
+- [L3705](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3705) `#else`
+- [L3706](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3706) `# define ACC_CXX_NOTHROW throw()`
+- [L3707](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3707) `#endif`
+- [L3708](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3708) `#if !defined(ACC_CXX_NOTHROW)`
+- [L3709](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3709) `# define ACC_CXX_NOTHROW`
+- [L3710](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3710) `#endif`
+- [L3711](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3711) `#if defined(__ACC_CXX_DO_NEW)`
+- [L3712](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3712) `#elif (ACC_CC_NDPC \|\| ACC_CC_PGI)`
+- [L3713](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3713) `# define __ACC_CXX_DO_NEW { return 0; }`
+- [L3714](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3714) `#elif ((ACC_CC_BORLANDC \|\| ACC_CC_TURBOC) && ACC_ARCH_I086)`
+- [L3715](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3715) `# define __ACC_CXX_DO_NEW { return 0; }`
+- [L3716](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3716) `#else`
+- [L3717](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3717) `# define __ACC_CXX_DO_NEW ;`
+- [L3718](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3718) `#endif`
+- [L3719](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3719) `#if defined(__ACC_CXX_DO_DELETE)`
+- [L3720](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3720) `#elif (ACC_CC_BORLANDC \|\| ACC_CC_TURBOC)`
+- [L3721](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3721) `# define __ACC_CXX_DO_DELETE { }`
+- [L3722](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3722) `#else`
+- [L3723](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3723) `# define __ACC_CXX_DO_DELETE ACC_CXX_NOTHROW { }`
+- [L3724](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3724) `#endif`
+- [L3725](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3725) `#if (ACC_CC_BORLANDC && (__BORLANDC__ < 0x0450))`
+- [L3726](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3726) `#elif (ACC_CC_MSC && ACC_MM_HUGE)`
+- [L3727](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3727) `# define ACC_CXX_DISABLE_NEW_DELETE private:`
+- [L3728](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3728) `#elif (ACC_CC_MSC && (_MSC_VER < 1100))`
+- [L3729](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3729) `#elif (ACC_CC_NDPC)`
+- [L3730](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3730) `#elif (ACC_CC_SYMANTECC \|\| ACC_CC_ZORTECHC)`
+- [L3731](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3731) `#elif (ACC_CC_TURBOC)`
+- [L3732](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3732) `#elif (ACC_CC_WATCOMC && (__WATCOMC__ < 1100))`
+- [L3733](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3733) `#else`
+- [L3734](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3734) `# define __ACC_CXX_HAVE_ARRAY_NEW 1`
+- [L3735](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3735) `#endif`
+- [L3736](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3736) `#if (__ACC_CXX_HAVE_ARRAY_NEW)`
+- [L3737](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3737) `# define __ACC_CXX_HAVE_PLACEMENT_NEW 1`
+- [L3738](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3738) `#endif`
+- [L3739](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3739) `#if (__ACC_CXX_HAVE_PLACEMENT_NEW)`
+- [L3740](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3740) `# if (ACC_CC_GNUC >= 0x030000ul)`
+- [L3741](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3741) `# define __ACC_CXX_HAVE_PLACEMENT_DELETE 1`
+- [L3742](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3742) `# elif (ACC_CC_INTELC)`
+- [L3743](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3743) `# define __ACC_CXX_HAVE_PLACEMENT_DELETE 1`
+- [L3744](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3744) `# elif (ACC_CC_MSC && (_MSC_VER >= 1200))`
+- [L3745](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3745) `# define __ACC_CXX_HAVE_PLACEMENT_DELETE 1`
+- [L3746](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3746) `# elif (ACC_CC_LLVM \|\| ACC_CC_PATHSCALE)`
+- [L3747](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3747) `# define __ACC_CXX_HAVE_PLACEMENT_DELETE 1`
+- [L3748](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3748) `# elif (ACC_CC_PGI)`
+- [L3749](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3749) `# define __ACC_CXX_HAVE_PLACEMENT_DELETE 1`
+- [L3750](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3750) `# endif`
+- [L3751](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3751) `#endif`
+- [L3752](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3752) `#if defined(ACC_CXX_DISABLE_NEW_DELETE)`
+- [L3753](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3753) `#elif defined(new) \|\| defined(delete)`
+- [L3754](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3754) `# define ACC_CXX_DISABLE_NEW_DELETE private:`
+- [L3755](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3755) `#elif (ACC_CC_GNUC && (ACC_CC_GNUC < 0x025b00ul))`
+- [L3756](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3756) `# define ACC_CXX_DISABLE_NEW_DELETE private:`
+- [L3757](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3757) `#elif (ACC_CC_HIGHC)`
+- [L3758](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3758) `# define ACC_CXX_DISABLE_NEW_DELETE private:`
+- [L3759](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3759) `#elif !defined(__ACC_CXX_HAVE_ARRAY_NEW)`
+- [L3760](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3760) `# define ACC_CXX_DISABLE_NEW_DELETE \`
+- [L3764](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3764) `#else`
+- [L3765](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3765) `# define ACC_CXX_DISABLE_NEW_DELETE \`
+- [L3770](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3770) `#endif`
+- [L3771](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3771) `#if defined(ACC_CXX_TRIGGER_FUNCTION)`
+- [L3772](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3772) `#else`
+- [L3773](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3773) `# define ACC_CXX_TRIGGER_FUNCTION \`
+- [L3776](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3776) `#endif`
+- [L3777](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3777) `#if defined(ACC_CXX_TRIGGER_FUNCTION_IMPL)`
+- [L3778](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3778) `#else`
+- [L3779](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3779) `# define ACC_CXX_TRIGGER_FUNCTION_IMPL(klass) \`
+- [L3781](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3781) `#endif`
+- [L3782](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3782) `#endif`
+- [L3783](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3783) `#endif`
+- [L3784](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3784) `#endif`
+- [L3785](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3785) `#if defined(ACC_WANT_ACC_CHK_CH)`
+- [L3786](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3786) `# undef ACC_WANT_ACC_CHK_CH`
+- [L3787](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3787) `#if !defined(ACCCHK_ASSERT)`
+- [L3788](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3788) `# define ACCCHK_ASSERT(expr) ACC_COMPILE_TIME_ASSERT_HEADER(expr)`
+- [L3789](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3789) `#endif`
+- [L3790](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3790) `#if !defined(ACCCHK_ASSERT_SIGN_T)`
+- [L3791](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3791) `# define ACCCHK_ASSERT_SIGN_T(type,relop) \`
+- [L3795](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3795) `#endif`
+- [L3796](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3796) `#if !defined(ACCCHK_ASSERT_IS_SIGNED_T)`
+- [L3797](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3797) `# define ACCCHK_ASSERT_IS_SIGNED_T(type) ACCCHK_ASSERT_SIGN_T(type,<)`
+- [L3798](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3798) `#endif`
+- [L3799](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3799) `#if !defined(ACCCHK_ASSERT_IS_UNSIGNED_T)`
+- [L3800](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3800) `# if (ACC_BROKEN_INTEGRAL_PROMOTION)`
+- [L3801](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3801) `# define ACCCHK_ASSERT_IS_UNSIGNED_T(type) \`
+- [L3803](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3803) `# else`
+- [L3804](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3804) `# define ACCCHK_ASSERT_IS_UNSIGNED_T(type) ACCCHK_ASSERT_SIGN_T(type,>)`
+- [L3805](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3805) `# endif`
+- [L3806](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3806) `#endif`
+- [L3807](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/miniacc.h#L3807) `#if (ACC_CC_BORLANDC && (__BORLANDC__ >= 0x0550) && (__BORLANDC__ < 0x0560))`

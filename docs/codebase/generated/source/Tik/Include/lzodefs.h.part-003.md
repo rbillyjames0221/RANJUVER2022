@@ -1,0 +1,903 @@
+# RanSource/Tik/Include/lzodefs.h — part 3
+
+[Back to file index](lzodefs.h.md)
+
+- [L1368](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1368) `# endif`
+- [L1369](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1369) `# if (LZO_CC_GNUC \|\| LZO_CC_HIGHC \|\| LZO_CC_NDPC \|\| LZO_CC_PACIFICC \|\| LZO_CC_WATCOMC)`
+- [L1370](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1370) `# elif (LZO_OS_OS2 && (LZO_CC_DMC \|\| LZO_CC_SYMANTECC))`
+- [L1371](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1371) `# define __lzo_cdecl_sighandler __pascal`
+- [L1372](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1372) `# elif (LZO_OS_OS2 && (LZO_CC_ZORTECHC))`
+- [L1373](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1373) `# define __lzo_cdecl_sighandler _stdcall`
+- [L1374](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1374) `# elif (LZO_CC_MSC && (_MSC_VER >= 1400)) && defined(_M_CEE_PURE)`
+- [L1375](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1375) `# define __lzo_cdecl_sighandler __clrcall`
+- [L1376](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1376) `# elif (LZO_CC_MSC && (_MSC_VER >= 600 && _MSC_VER < 700))`
+- [L1377](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1377) `# if defined(_DLL)`
+- [L1378](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1378) `# define __lzo_cdecl_sighandler _far _cdecl _loadds`
+- [L1379](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1379) `# elif defined(_MT)`
+- [L1380](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1380) `# define __lzo_cdecl_sighandler _far _cdecl`
+- [L1381](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1381) `# else`
+- [L1382](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1382) `# define __lzo_cdecl_sighandler _cdecl`
+- [L1383](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1383) `# endif`
+- [L1384](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1384) `# else`
+- [L1385](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1385) `# define __lzo_cdecl_sighandler __cdecl`
+- [L1386](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1386) `# endif`
+- [L1387](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1387) `#elif (LZO_ARCH_M68K && LZO_OS_TOS && (LZO_CC_PUREC \|\| LZO_CC_TURBOC))`
+- [L1388](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1388) `# define __lzo_cdecl cdecl`
+- [L1389](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1389) `#endif`
+- [L1390](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1390) `#if !defined(__lzo_cdecl)`
+- [L1391](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1391) `# define __lzo_cdecl`
+- [L1392](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1392) `#endif`
+- [L1393](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1393) `#if !defined(__lzo_cdecl_atexit)`
+- [L1394](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1394) `# define __lzo_cdecl_atexit`
+- [L1395](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1395) `#endif`
+- [L1396](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1396) `#if !defined(__lzo_cdecl_main)`
+- [L1397](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1397) `# define __lzo_cdecl_main`
+- [L1398](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1398) `#endif`
+- [L1399](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1399) `#if !defined(__lzo_cdecl_qsort)`
+- [L1400](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1400) `# define __lzo_cdecl_qsort`
+- [L1401](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1401) `#endif`
+- [L1402](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1402) `#if !defined(__lzo_cdecl_sighandler)`
+- [L1403](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1403) `# define __lzo_cdecl_sighandler`
+- [L1404](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1404) `#endif`
+- [L1405](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1405) `#if !defined(__lzo_cdecl_va)`
+- [L1406](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1406) `# define __lzo_cdecl_va __lzo_cdecl`
+- [L1407](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1407) `#endif`
+- [L1408](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1408) `#if (LZO_OS_CYGWIN \|\| (LZO_OS_EMX && defined(__RSXNT__)) \|\| LZO_OS_WIN32 \|\| LZO_OS_WIN64)`
+- [L1409](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1409) `# if (LZO_CC_WATCOMC && (__WATCOMC__ < 1000))`
+- [L1410](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1410) `# elif (LZO_OS_WIN32 && LZO_CC_GNUC) && defined(__PW32__)`
+- [L1411](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1411) `# elif ((LZO_OS_CYGWIN \|\| defined(__MINGW32__)) && (LZO_CC_GNUC && (LZO_CC_GNUC < 0x025f00ul)))`
+- [L1412](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1412) `# else`
+- [L1413](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1413) `# define LZO_HAVE_WINDOWS_H 1`
+- [L1414](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1414) `# endif`
+- [L1415](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1415) `#endif`
+- [L1416](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1416) `#if (LZO_ARCH_ALPHA)`
+- [L1417](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1417) `# define LZO_OPT_AVOID_UINT_INDEX 1`
+- [L1418](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1418) `# define LZO_OPT_AVOID_SHORT 1`
+- [L1419](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1419) `# define LZO_OPT_AVOID_USHORT 1`
+- [L1420](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1420) `#elif (LZO_ARCH_AMD64)`
+- [L1421](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1421) `# define LZO_OPT_AVOID_INT_INDEX 1`
+- [L1422](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1422) `# define LZO_OPT_AVOID_UINT_INDEX 1`
+- [L1423](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1423) `# define LZO_OPT_UNALIGNED16 1`
+- [L1424](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1424) `# define LZO_OPT_UNALIGNED32 1`
+- [L1425](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1425) `# define LZO_OPT_UNALIGNED64 1`
+- [L1426](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1426) `#elif (LZO_ARCH_ARM && LZO_ARCH_ARM_THUMB)`
+- [L1427](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1427) `#elif (LZO_ARCH_ARM)`
+- [L1428](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1428) `# define LZO_OPT_AVOID_SHORT 1`
+- [L1429](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1429) `# define LZO_OPT_AVOID_USHORT 1`
+- [L1430](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1430) `#elif (LZO_ARCH_CRIS)`
+- [L1431](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1431) `# define LZO_OPT_UNALIGNED16 1`
+- [L1432](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1432) `# define LZO_OPT_UNALIGNED32 1`
+- [L1433](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1433) `#elif (LZO_ARCH_I386)`
+- [L1434](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1434) `# define LZO_OPT_UNALIGNED16 1`
+- [L1435](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1435) `# define LZO_OPT_UNALIGNED32 1`
+- [L1436](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1436) `#elif (LZO_ARCH_IA64)`
+- [L1437](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1437) `# define LZO_OPT_AVOID_INT_INDEX 1`
+- [L1438](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1438) `# define LZO_OPT_AVOID_UINT_INDEX 1`
+- [L1439](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1439) `# define LZO_OPT_PREFER_POSTINC 1`
+- [L1440](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1440) `#elif (LZO_ARCH_M68K)`
+- [L1441](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1441) `# define LZO_OPT_PREFER_POSTINC 1`
+- [L1442](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1442) `# define LZO_OPT_PREFER_PREDEC 1`
+- [L1443](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1443) `# if defined(__mc68020__) && !defined(__mcoldfire__)`
+- [L1444](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1444) `# define LZO_OPT_UNALIGNED16 1`
+- [L1445](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1445) `# define LZO_OPT_UNALIGNED32 1`
+- [L1446](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1446) `# endif`
+- [L1447](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1447) `#elif (LZO_ARCH_MIPS)`
+- [L1448](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1448) `# define LZO_OPT_AVOID_UINT_INDEX 1`
+- [L1449](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1449) `#elif (LZO_ARCH_POWERPC)`
+- [L1450](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1450) `# define LZO_OPT_PREFER_PREINC 1`
+- [L1451](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1451) `# define LZO_OPT_PREFER_PREDEC 1`
+- [L1452](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1452) `# if defined(LZO_ABI_BIG_ENDIAN)`
+- [L1453](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1453) `# define LZO_OPT_UNALIGNED16 1`
+- [L1454](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1454) `# define LZO_OPT_UNALIGNED32 1`
+- [L1455](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1455) `# endif`
+- [L1456](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1456) `#elif (LZO_ARCH_S390)`
+- [L1457](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1457) `# define LZO_OPT_UNALIGNED16 1`
+- [L1458](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1458) `# define LZO_OPT_UNALIGNED32 1`
+- [L1459](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1459) `# if (LZO_SIZEOF_SIZE_T == 8)`
+- [L1460](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1460) `# define LZO_OPT_UNALIGNED64 1`
+- [L1461](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1461) `# endif`
+- [L1462](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1462) `#elif (LZO_ARCH_SH)`
+- [L1463](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1463) `# define LZO_OPT_PREFER_POSTINC 1`
+- [L1464](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1464) `# define LZO_OPT_PREFER_PREDEC 1`
+- [L1465](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1465) `#endif`
+- [L1466](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1466) `#if !defined(LZO_CFG_NO_INLINE_ASM)`
+- [L1467](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1467) `#if defined(LZO_CC_LLVM)`
+- [L1468](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1468) `# define LZO_CFG_NO_INLINE_ASM 1`
+- [L1469](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1469) `#endif`
+- [L1470](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1470) `#endif`
+- [L1471](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1471) `#if !defined(LZO_CFG_NO_UNALIGNED)`
+- [L1472](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1472) `#if defined(LZO_ABI_NEUTRAL_ENDIAN) \|\| defined(LZO_ARCH_GENERIC)`
+- [L1473](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1473) `# define LZO_CFG_NO_UNALIGNED 1`
+- [L1474](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1474) `#endif`
+- [L1475](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1475) `#endif`
+- [L1476](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1476) `#if defined(LZO_CFG_NO_UNALIGNED)`
+- [L1477](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1477) `# undef LZO_OPT_UNALIGNED16`
+- [L1478](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1478) `# undef LZO_OPT_UNALIGNED32`
+- [L1479](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1479) `# undef LZO_OPT_UNALIGNED64`
+- [L1480](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1480) `#endif`
+- [L1481](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1481) `#if defined(LZO_CFG_NO_INLINE_ASM)`
+- [L1482](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1482) `#elif (LZO_ARCH_I386 && (LZO_OS_DOS32 \|\| LZO_OS_WIN32) && (LZO_CC_DMC \|\| LZO_CC_INTELC \|\| LZO_CC_MSC \|\| LZO_CC_PELLESC))`
+- [L1483](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1483) `# define LZO_ASM_SYNTAX_MSC 1`
+- [L1484](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1484) `#elif (LZO_OS_WIN64 && (LZO_CC_DMC \|\| LZO_CC_INTELC \|\| LZO_CC_MSC \|\| LZO_CC_PELLESC))`
+- [L1485](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1485) `#elif (LZO_ARCH_I386 && (LZO_CC_GNUC \|\| LZO_CC_INTELC \|\| LZO_CC_PATHSCALE))`
+- [L1486](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1486) `# define LZO_ASM_SYNTAX_GNUC 1`
+- [L1487](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1487) `#elif (LZO_ARCH_AMD64 && (LZO_CC_GNUC \|\| LZO_CC_INTELC \|\| LZO_CC_PATHSCALE))`
+- [L1488](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1488) `# define LZO_ASM_SYNTAX_GNUC 1`
+- [L1489](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1489) `#endif`
+- [L1490](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1490) `#if (LZO_ASM_SYNTAX_GNUC)`
+- [L1491](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1491) `#if (LZO_ARCH_I386 && LZO_CC_GNUC && (LZO_CC_GNUC < 0x020000ul))`
+- [L1492](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1492) `# define __LZO_ASM_CLOBBER "<string>"`
+- [L1493](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1493) `#elif (LZO_CC_INTELC)`
+- [L1494](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1494) `# define __LZO_ASM_CLOBBER "<string>"`
+- [L1495](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1495) `#else`
+- [L1496](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1496) `# define __LZO_ASM_CLOBBER "<string>", "<string>"`
+- [L1497](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1497) `#endif`
+- [L1498](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1498) `#endif`
+- [L1499](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1499) `#if defined(__LZO_INFOSTR_MM)`
+- [L1500](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1500) `#elif (LZO_MM_FLAT) && (defined(__LZO_INFOSTR_PM) \|\| defined(LZO_INFO_ABI_PM))`
+- [L1501](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1501) `# define __LZO_INFOSTR_MM "<string>"`
+- [L1502](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1502) `#elif defined(LZO_INFO_MM)`
+- [L1503](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1503) `# define __LZO_INFOSTR_MM "<string>" LZO_INFO_MM`
+- [L1504](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1504) `#else`
+- [L1505](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1505) `# define __LZO_INFOSTR_MM "<string>"`
+- [L1506](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1506) `#endif`
+- [L1507](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1507) `#if defined(__LZO_INFOSTR_PM)`
+- [L1508](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1508) `#elif defined(LZO_INFO_ABI_PM)`
+- [L1509](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1509) `# define __LZO_INFOSTR_PM "<string>" LZO_INFO_ABI_PM`
+- [L1510](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1510) `#else`
+- [L1511](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1511) `# define __LZO_INFOSTR_PM "<string>"`
+- [L1512](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1512) `#endif`
+- [L1513](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1513) `#if defined(__LZO_INFOSTR_ENDIAN)`
+- [L1514](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1514) `#elif defined(LZO_INFO_ABI_ENDIAN)`
+- [L1515](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1515) `# define __LZO_INFOSTR_ENDIAN "<string>" LZO_INFO_ABI_ENDIAN`
+- [L1516](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1516) `#else`
+- [L1517](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1517) `# define __LZO_INFOSTR_ENDIAN "<string>"`
+- [L1518](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1518) `#endif`
+- [L1519](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1519) `#if defined(__LZO_INFOSTR_OSNAME)`
+- [L1520](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1520) `#elif defined(LZO_INFO_OS_CONSOLE)`
+- [L1521](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1521) `# define __LZO_INFOSTR_OSNAME LZO_INFO_OS "<string>" LZO_INFO_OS_CONSOLE`
+- [L1522](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1522) `#elif defined(LZO_INFO_OS_POSIX)`
+- [L1523](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1523) `# define __LZO_INFOSTR_OSNAME LZO_INFO_OS "<string>" LZO_INFO_OS_POSIX`
+- [L1524](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1524) `#else`
+- [L1525](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1525) `# define __LZO_INFOSTR_OSNAME LZO_INFO_OS`
+- [L1526](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1526) `#endif`
+- [L1527](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1527) `#if defined(__LZO_INFOSTR_LIBC)`
+- [L1528](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1528) `#elif defined(LZO_INFO_LIBC)`
+- [L1529](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1529) `# define __LZO_INFOSTR_LIBC "<string>" LZO_INFO_LIBC`
+- [L1530](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1530) `#else`
+- [L1531](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1531) `# define __LZO_INFOSTR_LIBC "<string>"`
+- [L1532](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1532) `#endif`
+- [L1533](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1533) `#if defined(__LZO_INFOSTR_CCVER)`
+- [L1534](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1534) `#elif defined(LZO_INFO_CCVER)`
+- [L1535](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1535) `# define __LZO_INFOSTR_CCVER "<string>" LZO_INFO_CCVER`
+- [L1536](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1536) `#else`
+- [L1537](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1537) `# define __LZO_INFOSTR_CCVER "<string>"`
+- [L1538](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1538) `#endif`
+- [L1539](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1539) `#define LZO_INFO_STRING \`
+- [L1543](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1543) `#endif`
+
+
+## Global, member initializer and inline expression evidence
+- [L40](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L40) **binary_expression** `defined(__CYGWIN32__) && !defined(__CYGWIN__)`
+- [L40](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L40) **unary_expression** `!defined(__CYGWIN__)`
+- [L43](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L43) **binary_expression** `defined(__IBMCPP__) && !defined(__IBMC__)`
+- [L43](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L43) **unary_expression** `!defined(__IBMC__)`
+- [L46](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L46) **binary_expression** `defined(__ICL) && defined(_WIN32)`
+- [L46](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L46) **binary_expression** `defined(__ICL) && defined(_WIN32) && !defined(__INTEL_COMPILER)`
+- [L46](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L46) **unary_expression** `!defined(__INTEL_COMPILER)`
+- [L49](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L49) **binary_expression** `1 && defined(__INTERIX)`
+- [L49](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L49) **binary_expression** `1 && defined(__INTERIX) && defined(__GNUC__)`
+- [L49](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L49) **binary_expression** `1 && defined(__INTERIX) && defined(__GNUC__) && !defined(_ALL_SOURCE)`
+- [L49](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L49) **unary_expression** `!defined(_ALL_SOURCE)`
+- [L52](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L52) **binary_expression** `defined(__mips__) && defined(__R5900__)`
+- [L53](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L53) **unary_expression** `!defined(__LONG_MAX__)`
+- [L57](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L57) **binary_expression** `defined(__INTEL_COMPILER) && defined(__linux__)`
+- [L60](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L60) **binary_expression** `defined(__KEIL__) && defined(__C166__)`
+- [L62](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L62) **binary_expression** `0 && defined(__C251__)`
+- [L65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L65) **binary_expression** `defined(_MSC_VER) && !defined(__INTEL_COMPILER)`
+- [L65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L65) **binary_expression** `defined(_MSC_VER) && !defined(__INTEL_COMPILER) && !defined(__MWERKS__)`
+- [L65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L65) **unary_expression** `!defined(__INTEL_COMPILER)`
+- [L65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L65) **unary_expression** `!defined(__MWERKS__)`
+- [L66](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L66) **binary_expression** `_MSC_VER >= 1300`
+- [L70](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L70) **binary_expression** `0 && defined(__WATCOMC__)`
+- [L71](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L71) **binary_expression** `(__WATCOMC__ >= 1050) && (__WATCOMC__ < 1060)`
+- [L71](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L71) **binary_expression** `__WATCOMC__ < 1060`
+- [L71](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L71) **binary_expression** `__WATCOMC__ >= 1050`
+- [L75](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L75) **binary_expression** `defined(__BORLANDC__) && defined(__MSDOS__)`
+- [L75](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L75) **binary_expression** `defined(__BORLANDC__) && defined(__MSDOS__) && !defined(__FLAT__)`
+- [L75](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L75) **unary_expression** `!defined(__FLAT__)`
+- [L85](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L85) **binary_expression** `LZO_0xffffL == LZO_0xffffffffL`
+- [L88](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L88) **binary_expression** `16ul * 16384ul`
+- [L88](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L88) **binary_expression** `16ul * 16384ul != 262144ul`
+- [L92](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L92) **binary_expression** `32767 >= 4294967295ul`
+- [L95](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L95) **binary_expression** `65535u >= 4294967295ul`
+- [L99](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L99) **binary_expression** `UINT_MAX == LZO_0xffffL`
+- [L100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L100) **binary_expression** `defined(__ZTC__) && defined(__I86__)`
+- [L100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L100) **binary_expression** `defined(__ZTC__) && defined(__I86__) && !defined(__OS2__)`
+- [L100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L100) **unary_expression** `!defined(__OS2__)`
+- [L101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L101) **unary_expression** `!defined(MSDOS)`
+- [L104](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L104) **unary_expression** `!defined(_MSDOS)`
+- [L107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L107) **binary_expression** `0 && defined(__VERSION)`
+- [L107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L107) **binary_expression** `0 && defined(__VERSION) && defined(MB_LEN_MAX)`
+- [L108](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L108) **binary_expression** `(__VERSION == 520) && (MB_LEN_MAX == 1)`
+- [L108](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L108) **binary_expression** `MB_LEN_MAX == 1`
+- [L108](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L108) **binary_expression** `__VERSION == 520`
+- [L109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L109) **unary_expression** `!defined(__AZTEC_C__)`
+- [L112](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L112) **unary_expression** `!defined(__DOS__)`
+- [L118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L118) **binary_expression** `UINT_MAX == LZO_0xffffL`
+- [L118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L118) **binary_expression** `defined(_MSC_VER) && defined(M_I86HM)`
+- [L118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L118) **binary_expression** `defined(_MSC_VER) && defined(M_I86HM) && (UINT_MAX == LZO_0xffffL)`
+- [L122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L122) **binary_expression** `UINT_MAX == LZO_0xffffL`
+- [L125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L125) **binary_expression** `defined(__AZTEC_C__) && defined(__DOS__)`
+- [L127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L127) **binary_expression** `defined(_MSC_VER) && defined(MSDOS)`
+- [L128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L128) **binary_expression** `_MSC_VER < 600`
+- [L130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L130) **binary_expression** `_MSC_VER < 700`
+- [L133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L133) **binary_expression** `defined(__TSC__) && defined(__OS2__)`
+- [L135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L135) **binary_expression** `__TURBOC__ < 0x0410`
+- [L135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L135) **binary_expression** `defined(__MSDOS__) && defined(__TURBOC__)`
+- [L135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L135) **binary_expression** `defined(__MSDOS__) && defined(__TURBOC__) && (__TURBOC__ < 0x0410)`
+- [L137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L137) **binary_expression** `defined(__PACIFIC__) && defined(DOS)`
+- [L138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L138) **unary_expression** `!defined(__far)`
+- [L141](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L141) **unary_expression** `!defined(__near)`
+- [L146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L146) **unary_expression** `!defined(__cdecl)`
+- [L149](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L149) **unary_expression** `!defined(__far)`
+- [L152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L152) **unary_expression** `!defined(__huge)`
+- [L155](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L155) **unary_expression** `!defined(__near)`
+- [L158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L158) **unary_expression** `!defined(__pascal)`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L161) **unary_expression** `!defined(__huge)`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L165) **unary_expression** `!defined(__cdecl)`
+- [L168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L168) **unary_expression** `!defined(__far)`
+- [L171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L171) **unary_expression** `!defined(__huge)`
+- [L174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L174) **unary_expression** `!defined(__near)`
+- [L177](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L177) **unary_expression** `!defined(__pascal)`
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L180) **binary_expression** `(defined(__PUREC__) \|\| defined(__TURBOC__)) && defined(__TOS__)`
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L180) **binary_expression** `defined(__PUREC__) \|\| defined(__TURBOC__)`
+- [L181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L181) **unary_expression** `!defined(__cdecl)`
+- [L184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L184) **unary_expression** `!defined(__pascal)`
+- [L191](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L191) **binary_expression** `UINT_MAX == LZO_0xffffL`
+- [L192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L192) **binary_expression** `defined(__AZTEC_C__) && defined(__DOS__)`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L194) **binary_expression** `defined(_MSC_VER) && defined(MSDOS)`
+- [L195](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L195) **binary_expression** `_MSC_VER < 600`
+- [L198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L198) **binary_expression** `_MSC_VER < 700`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L202) **binary_expression** `defined(__PACIFIC__) && defined(DOS)`
+- [L204](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L204) **binary_expression** `defined(__TURBOC__) && defined(__MSDOS__)`
+- [L205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L205) **binary_expression** `__TURBOC__ < 0x0150`
+- [L210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L210) **binary_expression** `__TURBOC__ < 0x0200`
+- [L213](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L213) **binary_expression** `(__TURBOC__ < 0x0400) && defined(__cplusplus)`
+- [L213](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L213) **binary_expression** `__TURBOC__ < 0x0400`
+- [L216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L216) **binary_expression** `(defined(__PUREC__) \|\| defined(__TURBOC__)) && defined(__TOS__)`
+- [L216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L216) **binary_expression** `defined(__PUREC__) \|\| defined(__TURBOC__)`
+- [L221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L221) **binary_expression** `__WATCOMC__ < 900`
+- [L221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L221) **binary_expression** `defined(__WATCOMC__) && (__WATCOMC__ < 900)`
+- [L235](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L235) **binary_expression** `1 && defined(__cplusplus)`
+- [L236](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L236) **unary_expression** `!defined(__STDC_CONSTANT_MACROS)`
+- [L239](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L239) **unary_expression** `!defined(__STDC_LIMIT_MACROS)`
+- [L248](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L248) **unary_expression** `!defined(__LZO_OS_OVERRIDE)`
+- [L253](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L253) **binary_expression** `defined(__CYGWIN__) && defined(__GNUC__)`
+- [L256](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L256) **binary_expression** `defined(__EMX__) && defined(__GNUC__)`
+- [L271](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L271) **binary_expression** `__BORLANDC__ >= 0x0460`
+- [L271](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L271) **binary_expression** `defined(__BORLANDC__) && defined(__DPMI32__)`
+- [L271](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L271) **binary_expression** `defined(__BORLANDC__) && defined(__DPMI32__) && (__BORLANDC__ >= 0x0460)`
+- [L274](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L274) **binary_expression** `defined(__BORLANDC__) && defined(__DPMI16__)`
+- [L277](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L277) **binary_expression** `defined(__ZTC__) && defined(DOS386)`
+- [L280](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L280) **binary_expression** `defined(__OS2__) \|\| defined(__OS2V2__)`
+- [L281](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L281) **binary_expression** `UINT_MAX == LZO_0xffffL`
+- [L284](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L284) **binary_expression** `UINT_MAX == LZO_0xffffffffL`
+- [L290](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L290) **binary_expression** `defined(__WIN64__) \|\| defined(_WIN64)`
+- [L290](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L290) **binary_expression** `defined(__WIN64__) \|\| defined(_WIN64) \|\| defined(WIN64)`
+- [L293](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L293) **binary_expression** `defined(__WIN32__) \|\| defined(_WIN32)`
+- [L293](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L293) **binary_expression** `defined(__WIN32__) \|\| defined(_WIN32) \|\| defined(WIN32)`
+- [L293](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L293) **binary_expression** `defined(__WIN32__) \|\| defined(_WIN32) \|\| defined(WIN32) \|\| defined(__WINDOWS_386__)`
+- [L296](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L296) **binary_expression** `defined(__MWERKS__) && defined(__INTEL__)`
+- [L299](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L299) **binary_expression** `defined(__WINDOWS__) \|\| defined(_WINDOWS)`
+- [L299](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L299) **binary_expression** `defined(__WINDOWS__) \|\| defined(_WINDOWS) \|\| defined(_Windows)`
+- [L300](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L300) **binary_expression** `UINT_MAX == LZO_0xffffL`
+- [L303](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L303) **binary_expression** `UINT_MAX == LZO_0xffffffffL`
+- [L309](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L309) **binary_expression** `defined(__DOS__) \|\| defined(__MSDOS__)`
+- [L309](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L309) **binary_expression** `defined(__DOS__) \|\| defined(__MSDOS__) \|\| defined(_MSDOS)`
+- [L309](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L309) **binary_expression** `defined(__DOS__) \|\| defined(__MSDOS__) \|\| defined(_MSDOS) \|\| defined(MSDOS)`
+- [L309](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L309) **binary_expression** `defined(__DOS__) \|\| defined(__MSDOS__) \|\| defined(_MSDOS) \|\| defined(MSDOS) \|\| (defined(__PACIFIC__) && defined(DOS))`
+- [L309](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L309) **binary_expression** `defined(__PACIFIC__) && defined(DOS)`
+- [L310](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L310) **binary_expression** `UINT_MAX == LZO_0xffffL`
+- [L313](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L313) **binary_expression** `UINT_MAX == LZO_0xffffffffL`
+- [L320](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L320) **binary_expression** `UINT_MAX == LZO_0xffffL`
+- [L320](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L320) **binary_expression** `defined(__NT__) && (UINT_MAX == LZO_0xffffL)`
+- [L323](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L323) **binary_expression** `__WATCOMC__ < 1100`
+- [L323](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L323) **binary_expression** `defined(__NT__) && (__WATCOMC__ < 1100)`
+- [L332](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L332) **binary_expression** `defined(__TOS__) \|\| defined(__atarist__)`
+- [L335](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L335) **binary_expression** `defined(macintosh) && !defined(__ppc__)`
+- [L335](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L335) **unary_expression** `!defined(__ppc__)`
+- [L341](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L341) **binary_expression** `(defined(__mips__) && defined(__R5900__)) \|\| defined(__MIPS_PSX2__)`
+- [L341](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L341) **binary_expression** `defined(__mips__) && defined(__R5900__)`
+- [L346](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L346) **binary_expression** `defined(__mips__) && defined(__psp__)`
+- [L356](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L356) **binary_expression** `defined(_AIX) \|\| defined(__AIX__)`
+- [L356](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L356) **binary_expression** `defined(_AIX) \|\| defined(__AIX__) \|\| defined(__aix__)`
+- [L362](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L362) **binary_expression** `defined(__hpux__) \|\| defined(__hpux)`
+- [L368](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L368) **binary_expression** `defined(__IRIX__) \|\| defined(__irix__)`
+- [L371](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L371) **binary_expression** `defined(__linux__) \|\| defined(__linux)`
+- [L374](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L374) **binary_expression** `defined(__APPLE__) \|\| defined(__MACOS__)`
+- [L386](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L386) **binary_expression** `defined(__solaris__) \|\| defined(__sun)`
+- [L387](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L387) **binary_expression** `defined(__SVR4) \|\| defined(__svr4__)`
+- [L394](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L394) **binary_expression** `defined(__ultrix__) \|\| defined(__ultrix)`
+- [L403](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L403) **binary_expression** `LZO_OS_DOS16 \|\| LZO_OS_OS216`
+- [L403](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L403) **binary_expression** `LZO_OS_DOS16 \|\| LZO_OS_OS216 \|\| LZO_OS_WIN16`
+- [L404](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L404) **binary_expression** `UINT_MAX != LZO_0xffffL`
+- [L407](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L407) **binary_expression** `ULONG_MAX != LZO_0xffffffffL`
+- [L411](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L411) **binary_expression** `LZO_OS_DOS32 \|\| LZO_OS_OS2`
+- [L411](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L411) **binary_expression** `LZO_OS_DOS32 \|\| LZO_OS_OS2 \|\| LZO_OS_WIN32`
+- [L411](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L411) **binary_expression** `LZO_OS_DOS32 \|\| LZO_OS_OS2 \|\| LZO_OS_WIN32 \|\| LZO_OS_WIN64`
+- [L412](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L412) **binary_expression** `UINT_MAX != LZO_0xffffffffL`
+- [L415](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L415) **binary_expression** `ULONG_MAX != LZO_0xffffffffL`
+- [L419](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L419) **binary_expression** `defined(CIL) && defined(_GNUCC)`
+- [L419](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L419) **binary_expression** `defined(CIL) && defined(_GNUCC) && defined(__GNUC__)`
+- [L427](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L427) **binary_expression** `0 && defined(SDCC)`
+- [L427](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L427) **binary_expression** `0 && defined(SDCC) && defined(__VERSION__)`
+- [L427](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L427) **binary_expression** `0 && defined(SDCC) && defined(__VERSION__) && !defined(__GNUC__)`
+- [L427](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L427) **unary_expression** `!defined(__GNUC__)`
+- [L431](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L431) **binary_expression** `defined(__PATHSCALE__) && defined(__PATHCC_PATCHLEVEL__)`
+- [L439](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L439) **binary_expression** `defined(__POCC__) && defined(_WIN32)`
+- [L443](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L443) **binary_expression** `defined(__llvm__) && defined(__GNUC__)`
+- [L443](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L443) **binary_expression** `defined(__llvm__) && defined(__GNUC__) && defined(__VERSION__)`
+- [L447](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L447) **binary_expression** `defined(__GNUC__) && defined(__VERSION__)`
+- [L448](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L448) **binary_expression** `defined(__GNUC_MINOR__) && defined(__GNUC_PATCHLEVEL__)`
+- [L465](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L465) **binary_expression** `defined(__DMC__) && defined(__SC__)`
+- [L481](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L481) **binary_expression** `defined(__KEIL__) && defined(__C166__)`
+- [L485](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L485) **binary_expression** `defined(__LCC__) && defined(_WIN32)`
+- [L485](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L485) **binary_expression** `defined(__LCC__) && defined(_WIN32) && defined(__LCCOPTIMLEVEL)`
+- [L509](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L509) **binary_expression** `(defined(__NDPC__) \|\| defined(__NDPX__)) && defined(__i386)`
+- [L509](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L509) **binary_expression** `defined(__NDPC__) \|\| defined(__NDPX__)`
+- [L517](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L517) **binary_expression** `defined(__PGI) && (defined(__linux__) \|\| defined(__WIN32__))`
+- [L517](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L517) **binary_expression** `defined(__linux__) \|\| defined(__WIN32__)`
+- [L521](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L521) **binary_expression** `defined(__PUREC__) && defined(__TOS__)`
+- [L525](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L525) **binary_expression** `defined(__SC__) && defined(__ZTC__)`
+- [L552](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L552) **binary_expression** `__ZTC__ == 0x310`
+- [L562](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L562) **binary_expression** `0 && (LZO_CC_MSC && (_MSC_VER >= 1200))`
+- [L562](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L562) **binary_expression** `0 && (LZO_CC_MSC && (_MSC_VER >= 1200)) && !defined(_MSC_FULL_VER)`
+- [L562](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L562) **binary_expression** `LZO_CC_MSC && (_MSC_VER >= 1200)`
+- [L562](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L562) **binary_expression** `_MSC_VER >= 1200`
+- [L562](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L562) **unary_expression** `!defined(_MSC_FULL_VER)`
+- [L565](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L565) **unary_expression** `!defined(__LZO_ARCH_OVERRIDE)`
+- [L568](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L568) **binary_expression** `LZO_OS_DOS16 \|\| LZO_OS_OS216`
+- [L568](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L568) **binary_expression** `LZO_OS_DOS16 \|\| LZO_OS_OS216 \|\| LZO_OS_WIN16`
+- [L572](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L572) **binary_expression** `defined(__alpha__) \|\| defined(__alpha)`
+- [L572](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L572) **binary_expression** `defined(__alpha__) \|\| defined(__alpha) \|\| defined(_M_ALPHA)`
+- [L575](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L575) **binary_expression** `defined(__amd64__) \|\| defined(__x86_64__)`
+- [L575](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L575) **binary_expression** `defined(__amd64__) \|\| defined(__x86_64__) \|\| defined(_M_AMD64)`
+- [L578](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L578) **binary_expression** `defined(_M_ARM) && defined(_M_THUMB)`
+- [L578](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L578) **binary_expression** `defined(__thumb__) \|\| (defined(_M_ARM) && defined(_M_THUMB))`
+- [L582](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L582) **binary_expression** `defined(__arm__) \|\| defined(_M_ARM)`
+- [L585](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L585) **binary_expression** `(UINT_MAX <= LZO_0xffffL) && defined(__AVR__)`
+- [L585](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L585) **binary_expression** `UINT_MAX <= LZO_0xffffL`
+- [L591](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L591) **binary_expression** `(UINT_MAX == LZO_0xffffL) && defined(__C166__)`
+- [L591](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L591) **binary_expression** `UINT_MAX == LZO_0xffffL`
+- [L597](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L597) **binary_expression** `defined(__H8300__) \|\| defined(__H8300H__)`
+- [L597](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L597) **binary_expression** `defined(__H8300__) \|\| defined(__H8300H__) \|\| defined(__H8300S__)`
+- [L597](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L597) **binary_expression** `defined(__H8300__) \|\| defined(__H8300H__) \|\| defined(__H8300S__) \|\| defined(__H8300SX__)`
+- [L600](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L600) **binary_expression** `defined(__hppa__) \|\| defined(__hppa)`
+- [L603](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L603) **binary_expression** `defined(__386__) \|\| defined(__i386__)`
+- [L603](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L603) **binary_expression** `defined(__386__) \|\| defined(__i386__) \|\| defined(__i386)`
+- [L603](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L603) **binary_expression** `defined(__386__) \|\| defined(__i386__) \|\| defined(__i386) \|\| defined(_M_IX86)`
+- [L603](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L603) **binary_expression** `defined(__386__) \|\| defined(__i386__) \|\| defined(__i386) \|\| defined(_M_IX86) \|\| defined(_M_I386)`
+- [L607](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L607) **binary_expression** `LZO_CC_ZORTECHC && defined(__I86__)`
+- [L611](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L611) **binary_expression** `(LZO_OS_DOS32 && LZO_CC_HIGHC) && defined(_I386)`
+- [L611](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L611) **binary_expression** `LZO_OS_DOS32 && LZO_CC_HIGHC`
+- [L615](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L615) **binary_expression** `defined(__ia64__) \|\| defined(__ia64)`
+- [L615](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L615) **binary_expression** `defined(__ia64__) \|\| defined(__ia64) \|\| defined(_M_IA64)`
+- [L618](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L618) **binary_expression** `(UINT_MAX == LZO_0xffffL) && defined(__m32c__)`
+- [L618](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L618) **binary_expression** `UINT_MAX == LZO_0xffffL`
+- [L624](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L624) **binary_expression** `(LZO_OS_TOS) \|\| defined(__m68k__)`
+- [L624](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L624) **binary_expression** `(LZO_OS_TOS) \|\| defined(__m68k__) \|\| defined(__m68000__)`
+- [L624](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L624) **binary_expression** `(LZO_OS_TOS) \|\| defined(__m68k__) \|\| defined(__m68000__) \|\| defined(__mc68000__)`
+- [L624](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L624) **binary_expression** `(LZO_OS_TOS) \|\| defined(__m68k__) \|\| defined(__m68000__) \|\| defined(__mc68000__) \|\| defined(_M_M68K)`
+- [L627](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L627) **binary_expression** `(UINT_MAX == LZO_0xffffL) && defined(__C251__)`
+- [L627](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L627) **binary_expression** `UINT_MAX == LZO_0xffffL`
+- [L630](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L630) **binary_expression** `(UINT_MAX == LZO_0xffffL) && defined(__C51__)`
+- [L630](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L630) **binary_expression** `UINT_MAX == LZO_0xffffL`
+- [L633](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L633) **binary_expression** `defined(__mips__) \|\| defined(__mips)`
+- [L633](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L633) **binary_expression** `defined(__mips__) \|\| defined(__mips) \|\| defined(_MIPS_ARCH)`
+- [L633](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L633) **binary_expression** `defined(__mips__) \|\| defined(__mips) \|\| defined(_MIPS_ARCH) \|\| defined(_M_MRX000)`
+- [L636](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L636) **binary_expression** `(UINT_MAX == LZO_0xffffL) && defined(__MSP430__)`
+- [L636](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L636) **binary_expression** `UINT_MAX == LZO_0xffffL`
+- [L639](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L639) **binary_expression** `defined(__powerpc__) \|\| defined(__powerpc)`
+- [L639](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L639) **binary_expression** `defined(__powerpc__) \|\| defined(__powerpc) \|\| defined(__ppc__)`
+- [L639](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L639) **binary_expression** `defined(__powerpc__) \|\| defined(__powerpc) \|\| defined(__ppc__) \|\| defined(__PPC__)`
+- [L639](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L639) **binary_expression** `defined(__powerpc__) \|\| defined(__powerpc) \|\| defined(__ppc__) \|\| defined(__PPC__) \|\| defined(_M_PPC)`
+- [L642](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L642) **binary_expression** `defined(__s390__) \|\| defined(__s390)`
+- [L642](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L642) **binary_expression** `defined(__s390__) \|\| defined(__s390) \|\| defined(__s390x__)`
+- [L642](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L642) **binary_expression** `defined(__s390__) \|\| defined(__s390) \|\| defined(__s390x__) \|\| defined(__s390x)`
+- [L645](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L645) **binary_expression** `defined(__sh__) \|\| defined(_M_SH)`
+- [L648](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L648) **binary_expression** `defined(__sparc__) \|\| defined(__sparc)`
+- [L648](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L648) **binary_expression** `defined(__sparc__) \|\| defined(__sparc) \|\| defined(__sparcv8)`
+- [L651](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L651) **binary_expression** `(UINT_MAX == LZO_0xffffL) && defined(__z80)`
+- [L651](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L651) **binary_expression** `UINT_MAX == LZO_0xffffL`
+- [L659](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L659) **binary_expression** `1 && (LZO_ARCH_UNKNOWN)`
+- [L659](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L659) **binary_expression** `1 && (LZO_ARCH_UNKNOWN) && (LZO_OS_DOS32 \|\| LZO_OS_OS2)`
+- [L659](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L659) **binary_expression** `LZO_OS_DOS32 \|\| LZO_OS_OS2`
+- [L662](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L662) **binary_expression** `1 && (LZO_ARCH_UNKNOWN)`
+- [L662](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L662) **binary_expression** `1 && (LZO_ARCH_UNKNOWN) && (LZO_OS_WIN32)`
+- [L665](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L665) **binary_expression** `1 && (LZO_ARCH_UNKNOWN)`
+- [L665](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L665) **binary_expression** `1 && (LZO_ARCH_UNKNOWN) && (LZO_OS_WIN64)`
+- [L668](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L668) **binary_expression** `LZO_OS_OS216 \|\| LZO_OS_WIN16`
+- [L671](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L671) **binary_expression** `1 && (LZO_OS_DOS16 && defined(BLX286))`
+- [L671](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L671) **binary_expression** `LZO_OS_DOS16 && defined(BLX286)`
+- [L674](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L674) **binary_expression** `1 && (LZO_OS_DOS16 && defined(DOSX286))`
+- [L674](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L674) **binary_expression** `LZO_OS_DOS16 && defined(DOSX286)`
+- [L677](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L677) **binary_expression** `1 && (LZO_OS_DOS16 && LZO_CC_BORLANDC && defined(__DPMI16__))`
+- [L677](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L677) **binary_expression** `LZO_OS_DOS16 && LZO_CC_BORLANDC`
+- [L677](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L677) **binary_expression** `LZO_OS_DOS16 && LZO_CC_BORLANDC && defined(__DPMI16__)`
+- [L681](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L681) **binary_expression** `defined(LZO_ARCH_ARM_THUMB) && !defined(LZO_ARCH_ARM)`
+- [L681](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L681) **unary_expression** `!defined(LZO_ARCH_ARM)`
+- [L684](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L684) **binary_expression** `defined(LZO_ARCH_I086PM) && !defined(LZO_ARCH_I086)`
+- [L684](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L684) **unary_expression** `!defined(LZO_ARCH_I086)`
+- [L688](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L688) **binary_expression** `UINT_MAX != LZO_0xffffL`
+- [L691](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L691) **binary_expression** `ULONG_MAX != LZO_0xffffffffL`
+- [L696](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L696) **binary_expression** `(UINT_MAX != LZO_0xffffL) && defined(__i386_int16__)`
+- [L696](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L696) **binary_expression** `UINT_MAX != LZO_0xffffL`
+- [L699](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L699) **binary_expression** `(UINT_MAX != LZO_0xffffffffL) && !defined(__i386_int16__)`
+- [L699](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L699) **binary_expression** `UINT_MAX != LZO_0xffffffffL`
+- [L699](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L699) **unary_expression** `!defined(__i386_int16__)`
+- [L702](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L702) **binary_expression** `ULONG_MAX != LZO_0xffffffffL`
+- [L706](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L706) **unary_expression** `!defined(__LZO_MM_OVERRIDE)`
+- [L707](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L707) **binary_expression** `LZO_OS_DOS16 \|\| LZO_OS_OS216`
+- [L707](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L707) **binary_expression** `LZO_OS_DOS16 \|\| LZO_OS_OS216 \|\| LZO_OS_WIN16`
+- [L708](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L708) **binary_expression** `UINT_MAX != LZO_0xffffL`
+- [L711](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L711) **binary_expression** `defined(__TINY__) \|\| defined(M_I86TM)`
+- [L711](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L711) **binary_expression** `defined(__TINY__) \|\| defined(M_I86TM) \|\| defined(_M_I86TM)`
+- [L713](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L713) **binary_expression** `defined(__HUGE__) \|\| defined(_HUGE_)`
+- [L713](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L713) **binary_expression** `defined(__HUGE__) \|\| defined(_HUGE_) \|\| defined(M_I86HM)`
+- [L713](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L713) **binary_expression** `defined(__HUGE__) \|\| defined(_HUGE_) \|\| defined(M_I86HM) \|\| defined(_M_I86HM)`
+- [L715](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L715) **binary_expression** `defined(__SMALL__) \|\| defined(M_I86SM)`
+- [L715](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L715) **binary_expression** `defined(__SMALL__) \|\| defined(M_I86SM) \|\| defined(_M_I86SM)`
+- [L715](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L715) **binary_expression** `defined(__SMALL__) \|\| defined(M_I86SM) \|\| defined(_M_I86SM) \|\| defined(SMALL_MODEL)`
+- [L717](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L717) **binary_expression** `defined(__MEDIUM__) \|\| defined(M_I86MM)`
+- [L717](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L717) **binary_expression** `defined(__MEDIUM__) \|\| defined(M_I86MM) \|\| defined(_M_I86MM)`
+- [L719](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L719) **binary_expression** `defined(__COMPACT__) \|\| defined(M_I86CM)`
+- [L719](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L719) **binary_expression** `defined(__COMPACT__) \|\| defined(M_I86CM) \|\| defined(_M_I86CM)`
+- [L721](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L721) **binary_expression** `defined(__LARGE__) \|\| defined(M_I86LM)`
+- [L721](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L721) **binary_expression** `defined(__LARGE__) \|\| defined(M_I86LM) \|\| defined(_M_I86LM)`
+- [L721](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L721) **binary_expression** `defined(__LARGE__) \|\| defined(M_I86LM) \|\| defined(_M_I86LM) \|\| defined(LARGE_MODEL)`
+- [L724](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L724) **binary_expression** `defined(_LARGE_CODE) && defined(_LARGE_DATA)`
+- [L733](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L733) **binary_expression** `LZO_CC_ZORTECHC && defined(__VCM__)`
+- [L743](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L743) **binary_expression** `LZO_CC_AZTECC \|\| LZO_CC_PACIFICC`
+- [L743](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L743) **binary_expression** `LZO_CC_AZTECC \|\| LZO_CC_PACIFICC \|\| LZO_CC_ZORTECHC`
+- [L746](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L746) **binary_expression** `LZO_CC_DMC \|\| LZO_CC_SYMANTECC`
+- [L748](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L748) **binary_expression** `LZO_CC_MSC && defined(_QC)`
+- [L750](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L750) **binary_expression** `_MSC_VER < 600`
+- [L753](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L753) **binary_expression** `LZO_CC_TURBOC && (__TURBOC__ < 0x0295)`
+- [L753](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L753) **binary_expression** `__TURBOC__ < 0x0295`
+- [L756](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L756) **binary_expression** `(LZO_ARCH_I086PM) && !defined(LZO_HAVE_MM_HUGE_PTR)`
+- [L756](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L756) **unary_expression** `!defined(LZO_HAVE_MM_HUGE_PTR)`
+- [L767](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L767) **binary_expression** `LZO_CC_BORLANDC && (__BORLANDC__ >= 0x0200)`
+- [L767](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L767) **binary_expression** `__BORLANDC__ >= 0x0200`
+- [L770](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L770) **binary_expression** `LZO_CC_DMC \|\| LZO_CC_SYMANTECC`
+- [L770](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L770) **binary_expression** `LZO_CC_DMC \|\| LZO_CC_SYMANTECC \|\| LZO_CC_ZORTECHC`
+- [L773](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L773) **binary_expression** `LZO_CC_MSC \|\| LZO_CC_TOPSPEEDC`
+- [L776](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L776) **binary_expression** `LZO_CC_TURBOC && (__TURBOC__ >= 0x0295)`
+- [L776](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L776) **binary_expression** `__TURBOC__ >= 0x0295`
+- [L779](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L779) **binary_expression** `(LZO_CC_AZTECC \|\| LZO_CC_PACIFICC \|\| LZO_CC_TURBOC) && LZO_OS_DOS16`
+- [L779](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L779) **binary_expression** `LZO_CC_AZTECC \|\| LZO_CC_PACIFICC`
+- [L779](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L779) **binary_expression** `LZO_CC_AZTECC \|\| LZO_CC_PACIFICC \|\| LZO_CC_TURBOC`
+- [L791](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L791) **unary_expression** `!defined(__MODEL__)`
+- [L793](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L793) **binary_expression** `(__MODEL__) == 0`
+- [L795](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L795) **binary_expression** `(__MODEL__) == 1`
+- [L797](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L797) **binary_expression** `(__MODEL__) == 2`
+- [L799](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L799) **binary_expression** `(__MODEL__) == 3`
+- [L801](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L801) **binary_expression** `(__MODEL__) == 4`
+- [L803](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L803) **binary_expression** `(__MODEL__) == 5`
+- [L809](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L809) **unary_expression** `!defined(__MODEL__)`
+- [L811](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L811) **binary_expression** `(__MODEL__) == 0`
+- [L813](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L813) **binary_expression** `(__MODEL__) == 2`
+- [L815](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L815) **binary_expression** `(__MODEL__) == 3`
+- [L817](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L817) **binary_expression** `(__MODEL__) == 4`
+- [L819](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L819) **binary_expression** `(__MODEL__) == 5`
+- [L825](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L825) **unary_expression** `!defined(__MODEL__)`
+- [L827](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L827) **binary_expression** `(__MODEL__) == 1`
+- [L829](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L829) **binary_expression** `(__MODEL__) == 2`
+- [L831](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L831) **binary_expression** `(__MODEL__) == 3`
+- [L833](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L833) **binary_expression** `(__MODEL__) == 4`
+- [L835](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L835) **binary_expression** `(__MODEL__) == 5`
+- [L892](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L892) **unary_expression** `!defined(LZO_SIZEOF_SHORT)`
+- [L893](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L893) **binary_expression** `USHRT_MAX == LZO_0xffffL`
+- [L895](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L895) **binary_expression** `__LZO_LSR(USHRT_MAX,7) == 1`
+- [L895](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L895) **call_expression** `__LZO_LSR(USHRT_MAX,7)`
+- [L897](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L897) **binary_expression** `__LZO_LSR(USHRT_MAX,15) == 1`
+- [L897](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L897) **call_expression** `__LZO_LSR(USHRT_MAX,15)`
+- [L899](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L899) **binary_expression** `__LZO_LSR(USHRT_MAX,31) == 1`
+- [L899](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L899) **call_expression** `__LZO_LSR(USHRT_MAX,31)`
+- [L901](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L901) **binary_expression** `__LZO_LSR(USHRT_MAX,63) == 1`
+- [L901](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L901) **call_expression** `__LZO_LSR(USHRT_MAX,63)`
+- [L903](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L903) **binary_expression** `__LZO_LSR(USHRT_MAX,127) == 1`
+- [L903](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L903) **call_expression** `__LZO_LSR(USHRT_MAX,127)`
+- [L909](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L909) **unary_expression** `!defined(LZO_SIZEOF_INT)`
+- [L910](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L910) **binary_expression** `UINT_MAX == LZO_0xffffL`
+- [L912](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L912) **binary_expression** `UINT_MAX == LZO_0xffffffffL`
+- [L914](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L914) **binary_expression** `__LZO_LSR(UINT_MAX,7) == 1`
+- [L914](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L914) **call_expression** `__LZO_LSR(UINT_MAX,7)`
+- [L916](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L916) **binary_expression** `__LZO_LSR(UINT_MAX,15) == 1`
+- [L916](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L916) **call_expression** `__LZO_LSR(UINT_MAX,15)`
+- [L918](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L918) **binary_expression** `__LZO_LSR(UINT_MAX,31) == 1`
+- [L918](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L918) **call_expression** `__LZO_LSR(UINT_MAX,31)`
+- [L920](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L920) **binary_expression** `__LZO_LSR(UINT_MAX,63) == 1`
+- [L920](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L920) **call_expression** `__LZO_LSR(UINT_MAX,63)`
+- [L922](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L922) **binary_expression** `__LZO_LSR(UINT_MAX,127) == 1`
+- [L922](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L922) **call_expression** `__LZO_LSR(UINT_MAX,127)`
+- [L928](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L928) **unary_expression** `!defined(LZO_SIZEOF_LONG)`
+- [L929](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L929) **binary_expression** `ULONG_MAX == LZO_0xffffffffL`
+- [L931](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L931) **binary_expression** `__LZO_LSR(ULONG_MAX,7) == 1`
+- [L931](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L931) **call_expression** `__LZO_LSR(ULONG_MAX,7)`
+- [L933](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L933) **binary_expression** `__LZO_LSR(ULONG_MAX,15) == 1`
+- [L933](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L933) **call_expression** `__LZO_LSR(ULONG_MAX,15)`
+- [L935](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L935) **binary_expression** `__LZO_LSR(ULONG_MAX,31) == 1`
+- [L935](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L935) **call_expression** `__LZO_LSR(ULONG_MAX,31)`
+- [L937](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L937) **binary_expression** `__LZO_LSR(ULONG_MAX,63) == 1`
+- [L937](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L937) **call_expression** `__LZO_LSR(ULONG_MAX,63)`
+- [L939](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L939) **binary_expression** `__LZO_LSR(ULONG_MAX,127) == 1`
+- [L939](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L939) **call_expression** `__LZO_LSR(ULONG_MAX,127)`
+- [L945](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L945) **binary_expression** `!defined(LZO_SIZEOF_LONG_LONG) && !defined(LZO_SIZEOF___INT64)`
+- [L945](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L945) **unary_expression** `!defined(LZO_SIZEOF_LONG_LONG)`
+- [L945](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L945) **unary_expression** `!defined(LZO_SIZEOF___INT64)`
+- [L946](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L946) **binary_expression** `LZO_SIZEOF_LONG < 8`
+- [L946](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L946) **binary_expression** `LZO_SIZEOF_LONG > 0`
+- [L946](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L946) **binary_expression** `LZO_SIZEOF_LONG > 0 && LZO_SIZEOF_LONG < 8`
+- [L947](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L947) **binary_expression** `defined(__LONG_MAX__) && defined(__LONG_LONG_MAX__)`
+- [L948](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L948) **binary_expression** `LZO_CC_GNUC >= 0x030300ul`
+- [L949](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L949) **binary_expression** `(__LONG_LONG_MAX__)+0`
+- [L949](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L949) **binary_expression** `(__LONG_MAX__)+0`
+- [L949](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L949) **binary_expression** `(__LONG_MAX__)+0 == (__LONG_LONG_MAX__)+0`
+- [L956](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L956) **binary_expression** `!defined(LZO_SIZEOF_LONG_LONG) && !defined(LZO_SIZEOF___INT64)`
+- [L956](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L956) **unary_expression** `!defined(LZO_SIZEOF_LONG_LONG)`
+- [L956](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L956) **unary_expression** `!defined(LZO_SIZEOF___INT64)`
+- [L957](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L957) **binary_expression** `LZO_SIZEOF_LONG < 8`
+- [L957](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L957) **binary_expression** `LZO_SIZEOF_LONG > 0`
+- [L957](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L957) **binary_expression** `LZO_SIZEOF_LONG > 0 && LZO_SIZEOF_LONG < 8`
+- [L958](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L958) **binary_expression** `LZO_ARCH_I086 && LZO_CC_DMC`
+- [L959](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L959) **binary_expression** `(LZO_CC_CILLY) && defined(__GNUC__)`
+- [L961](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L961) **binary_expression** `LZO_CC_GNUC \|\| LZO_CC_LLVM`
+- [L961](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L961) **binary_expression** `LZO_CC_GNUC \|\| LZO_CC_LLVM \|\| LZO_CC_PATHSCALE`
+- [L963](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L963) **binary_expression** `(LZO_OS_WIN32 \|\| LZO_OS_WIN64) && LZO_CC_MSC`
+- [L963](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L963) **binary_expression** `(LZO_OS_WIN32 \|\| LZO_OS_WIN64) && LZO_CC_MSC && (_MSC_VER >= 1400)`
+- [L963](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L963) **binary_expression** `LZO_OS_WIN32 \|\| LZO_OS_WIN64`
+- [L963](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L963) **binary_expression** `_MSC_VER >= 1400`
+- [L967](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L967) **binary_expression** `LZO_ARCH_I386 && (LZO_CC_DMC)`
+- [L969](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L969) **binary_expression** `LZO_ARCH_I386 && (LZO_CC_SYMANTECC && (__SC__ >= 0x700))`
+- [L969](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L969) **binary_expression** `LZO_CC_SYMANTECC && (__SC__ >= 0x700)`
+- [L969](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L969) **binary_expression** `__SC__ >= 0x700`
+- [L971](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L971) **binary_expression** `LZO_ARCH_I386 && (LZO_CC_INTELC && defined(__linux__))`
+- [L971](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L971) **binary_expression** `LZO_CC_INTELC && defined(__linux__)`
+- [L973](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L973) **binary_expression** `LZO_ARCH_I386 && (LZO_CC_MWERKS \|\| LZO_CC_PELLESC \|\| LZO_CC_PGI)`
+- [L973](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L973) **binary_expression** `LZO_CC_MWERKS \|\| LZO_CC_PELLESC`
+- [L973](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L973) **binary_expression** `LZO_CC_MWERKS \|\| LZO_CC_PELLESC \|\| LZO_CC_PGI`
+- [L975](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L975) **binary_expression** `LZO_ARCH_I386 && (LZO_CC_INTELC \|\| LZO_CC_MSC)`
+- [L975](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L975) **binary_expression** `LZO_CC_INTELC \|\| LZO_CC_MSC`
+- [L977](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L977) **binary_expression** `LZO_OS_WIN32 && (LZO_CC_MSC)`
+- [L979](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L979) **binary_expression** `LZO_ARCH_I386 && (LZO_CC_BORLANDC && (__BORLANDC__ >= 0x0520))`
+- [L979](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L979) **binary_expression** `LZO_CC_BORLANDC && (__BORLANDC__ >= 0x0520)`
+- [L979](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L979) **binary_expression** `__BORLANDC__ >= 0x0520`
+- [L981](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L981) **binary_expression** `LZO_ARCH_I386 && (LZO_CC_WATCOMC && (__WATCOMC__ >= 1100))`
+- [L981](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L981) **binary_expression** `LZO_CC_WATCOMC && (__WATCOMC__ >= 1100)`
+- [L981](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L981) **binary_expression** `__WATCOMC__ >= 1100`
+- [L983](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L983) **binary_expression** `LZO_CC_WATCOMC && defined(_INTEGRAL_MAX_BITS)`
+- [L983](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L983) **binary_expression** `LZO_CC_WATCOMC && defined(_INTEGRAL_MAX_BITS) && (_INTEGRAL_MAX_BITS == 64)`
+- [L983](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L983) **binary_expression** `_INTEGRAL_MAX_BITS == 64`
+- [L985](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L985) **binary_expression** `(LZO_OS_OS400) && defined(__LLP64_IFC__)`
+- [L987](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L987) **binary_expression** `(defined(__vms) \|\| defined(__VMS)) && (__INITIAL_POINTER_SIZE+0 == 64)`
+- [L987](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L987) **binary_expression** `__INITIAL_POINTER_SIZE+0`
+- [L987](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L987) **binary_expression** `__INITIAL_POINTER_SIZE+0 == 64`
+- [L987](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L987) **binary_expression** `defined(__vms) \|\| defined(__VMS)`
+- [L989](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L989) **binary_expression** `(LZO_CC_SDCC) && (LZO_SIZEOF_INT == 2)`
+- [L989](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L989) **binary_expression** `LZO_SIZEOF_INT == 2`
+- [L990](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L990) **binary_expression** `1 && defined(__STDC_VERSION__)`
+- [L990](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L990) **binary_expression** `1 && defined(__STDC_VERSION__) && (__STDC_VERSION__ >= 199901L)`
+- [L990](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L990) **binary_expression** `__STDC_VERSION__ >= 199901L`
+- [L995](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L995) **binary_expression** `defined(__cplusplus) && defined(LZO_CC_GNUC)`
+- [L996](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L996) **binary_expression** `LZO_CC_GNUC < 0x020800ul`
+- [L1000](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1000) **binary_expression** `defined(LZO_CFG_NO_LONG_LONG) \|\| defined(__NO_LONG_LONG)`
+- [L1003](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1003) **unary_expression** `!defined(LZO_SIZEOF_VOID_P)`
+- [L1006](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1006) **binary_expression** `LZO_MM_TINY \|\| LZO_MM_SMALL`
+- [L1006](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1006) **binary_expression** `LZO_MM_TINY \|\| LZO_MM_SMALL \|\| LZO_MM_MEDIUM`
+- [L1008](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1008) **binary_expression** `LZO_MM_COMPACT \|\| LZO_MM_LARGE`
+- [L1008](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1008) **binary_expression** `LZO_MM_COMPACT \|\| LZO_MM_LARGE \|\| LZO_MM_HUGE`
+- [L1013](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1013) **binary_expression** `LZO_ARCH_AVR \|\| LZO_ARCH_Z80`
+- [L1016](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1016) **binary_expression** `LZO_ARCH_C166 \|\| LZO_ARCH_MCS51`
+- [L1016](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1016) **binary_expression** `LZO_ARCH_C166 \|\| LZO_ARCH_MCS51 \|\| LZO_ARCH_MCS251`
+- [L1016](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1016) **binary_expression** `LZO_ARCH_C166 \|\| LZO_ARCH_MCS51 \|\| LZO_ARCH_MCS251 \|\| LZO_ARCH_MSP430`
+- [L1022](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1022) **binary_expression** `defined(__H8300H__) \|\| defined(__H8300S__)`
+- [L1022](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1022) **binary_expression** `defined(__H8300H__) \|\| defined(__H8300S__) \|\| defined(__H8300SX__)`
+- [L1029](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1029) **binary_expression** `(LZO_CC_GNUC && (LZO_CC_GNUC < 0x040000ul)) && (LZO_SIZEOF_INT == 4)`
+- [L1029](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1029) **binary_expression** `LZO_CC_GNUC && (LZO_CC_GNUC < 0x040000ul)`
+- [L1029](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1029) **binary_expression** `LZO_CC_GNUC < 0x040000ul`
+- [L1029](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1029) **binary_expression** `LZO_SIZEOF_INT == 4`
+- [L1035](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1035) **binary_expression** `defined(__m32c_cpu__) \|\| defined(__m32cm_cpu__)`
+- [L1040](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1040) **binary_expression** `(LZO_SIZEOF_LONG == 8) && ((defined(__mips__) && defined(__R5900__)) \|\| defined(__MIPS_PSX2__))`
+- [L1040](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1040) **binary_expression** `(defined(__mips__) && defined(__R5900__)) \|\| defined(__MIPS_PSX2__)`
+- [L1040](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1040) **binary_expression** `LZO_SIZEOF_LONG == 8`
+- [L1040](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1040) **binary_expression** `defined(__mips__) && defined(__R5900__)`
+- [L1043](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1043) **binary_expression** `defined(__LLP64__) \|\| defined(__LLP64)`
+- [L1043](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1043) **binary_expression** `defined(__LLP64__) \|\| defined(__LLP64) \|\| defined(_LLP64)`
+- [L1043](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1043) **binary_expression** `defined(__LLP64__) \|\| defined(__LLP64) \|\| defined(_LLP64) \|\| defined(_WIN64)`
+- [L1046](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1046) **binary_expression** `(LZO_OS_OS400) && defined(__LLP64_IFC__)`
+- [L1055](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1055) **binary_expression** `(defined(__vms) \|\| defined(__VMS)) && (__INITIAL_POINTER_SIZE+0 == 64)`
+- [L1055](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1055) **binary_expression** `__INITIAL_POINTER_SIZE+0`
+- [L1055](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1055) **binary_expression** `__INITIAL_POINTER_SIZE+0 == 64`
+- [L1055](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1055) **binary_expression** `defined(__vms) \|\| defined(__VMS)`
+- [L1063](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1063) **unary_expression** `!defined(LZO_WORDSIZE)`
+- [L1070](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1070) **unary_expression** `!defined(LZO_SIZEOF_SIZE_T)`
+- [L1071](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1071) **binary_expression** `LZO_ARCH_I086 \|\| LZO_ARCH_M16C`
+- [L1077](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1077) **unary_expression** `!defined(LZO_SIZEOF_PTRDIFF_T)`
+- [L1079](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1079) **binary_expression** `LZO_MM_TINY \|\| LZO_MM_SMALL`
+- [L1079](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1079) **binary_expression** `LZO_MM_TINY \|\| LZO_MM_SMALL \|\| LZO_MM_MEDIUM`
+- [L1079](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1079) **binary_expression** `LZO_MM_TINY \|\| LZO_MM_SMALL \|\| LZO_MM_MEDIUM \|\| LZO_MM_HUGE`
+- [L1081](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1081) **binary_expression** `LZO_MM_COMPACT \|\| LZO_MM_LARGE`
+- [L1082](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1082) **binary_expression** `LZO_CC_BORLANDC \|\| LZO_CC_TURBOC`
+- [L1094](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1094) **binary_expression** `!defined(LZO_ABI_BIG_ENDIAN) && !defined(LZO_ABI_LITTLE_ENDIAN)`
+- [L1094](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1094) **binary_expression** `!defined(LZO_ABI_BIG_ENDIAN) && !defined(LZO_ABI_LITTLE_ENDIAN) && !defined(LZO_ABI_NEUTRAL_ENDIAN)`
+- [L1094](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1094) **unary_expression** `!defined(LZO_ABI_BIG_ENDIAN)`
+- [L1094](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1094) **unary_expression** `!defined(LZO_ABI_LITTLE_ENDIAN)`
+- [L1094](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1094) **unary_expression** `!defined(LZO_ABI_NEUTRAL_ENDIAN)`
+- [L1095](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1095) **binary_expression** `LZO_ARCH_AMD64 \|\| LZO_ARCH_CRIS`
+- [L1095](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1095) **binary_expression** `LZO_ARCH_AMD64 \|\| LZO_ARCH_CRIS \|\| LZO_ARCH_I086`
+- [L1095](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1095) **binary_expression** `LZO_ARCH_AMD64 \|\| LZO_ARCH_CRIS \|\| LZO_ARCH_I086 \|\| LZO_ARCH_I386`
+- [L1095](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1095) **binary_expression** `LZO_ARCH_AMD64 \|\| LZO_ARCH_CRIS \|\| LZO_ARCH_I086 \|\| LZO_ARCH_I386 \|\| LZO_ARCH_MSP430`
+- [L1097](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1097) **binary_expression** `LZO_ARCH_M68K \|\| LZO_ARCH_S390`
+- [L1099](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1099) **binary_expression** `1 && defined(__BIG_ENDIAN__)`
+- [L1099](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1099) **binary_expression** `1 && defined(__BIG_ENDIAN__) && !defined(__LITTLE_ENDIAN__)`
+- [L1099](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1099) **unary_expression** `!defined(__LITTLE_ENDIAN__)`
+- [L1101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1101) **binary_expression** `1 && defined(__LITTLE_ENDIAN__)`
+- [L1101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1101) **binary_expression** `1 && defined(__LITTLE_ENDIAN__) && !defined(__BIG_ENDIAN__)`
+- [L1101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1101) **unary_expression** `!defined(__BIG_ENDIAN__)`
+- [L1103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1103) **binary_expression** `1 && (LZO_ARCH_MIPS)`
+- [L1103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1103) **binary_expression** `1 && (LZO_ARCH_MIPS) && defined(__MIPSEB__)`
+- [L1103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1103) **binary_expression** `1 && (LZO_ARCH_MIPS) && defined(__MIPSEB__) && !defined(__MIPSEL__)`
+- [L1103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1103) **unary_expression** `!defined(__MIPSEL__)`
+- [L1105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1105) **binary_expression** `1 && (LZO_ARCH_MIPS)`
+- [L1105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1105) **binary_expression** `1 && (LZO_ARCH_MIPS) && defined(__MIPSEL__)`
+- [L1105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1105) **binary_expression** `1 && (LZO_ARCH_MIPS) && defined(__MIPSEL__) && !defined(__MIPSEB__)`
+- [L1105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1105) **unary_expression** `!defined(__MIPSEB__)`
+- [L1109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1109) **binary_expression** `defined(LZO_ABI_BIG_ENDIAN) && defined(LZO_ABI_LITTLE_ENDIAN)`
+- [L1119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1119) **binary_expression** `LZO_SIZEOF_INT == 1`
+- [L1119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1119) **binary_expression** `LZO_SIZEOF_INT == 1 && LZO_SIZEOF_LONG == 2`
+- [L1119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1119) **binary_expression** `LZO_SIZEOF_INT == 1 && LZO_SIZEOF_LONG == 2 && LZO_SIZEOF_VOID_P == 2`
+- [L1119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1119) **binary_expression** `LZO_SIZEOF_LONG == 2`
+- [L1119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1119) **binary_expression** `LZO_SIZEOF_VOID_P == 2`
+- [L1122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1122) **binary_expression** `LZO_SIZEOF_INT == 2`
+- [L1122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1122) **binary_expression** `LZO_SIZEOF_INT == 2 && LZO_SIZEOF_LONG == 2`
+- [L1122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1122) **binary_expression** `LZO_SIZEOF_INT == 2 && LZO_SIZEOF_LONG == 2 && LZO_SIZEOF_VOID_P == 2`
+- [L1122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1122) **binary_expression** `LZO_SIZEOF_LONG == 2`
+- [L1122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1122) **binary_expression** `LZO_SIZEOF_VOID_P == 2`
+- [L1125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1125) **binary_expression** `LZO_SIZEOF_INT == 4`
+- [L1125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1125) **binary_expression** `LZO_SIZEOF_INT == 4 && LZO_SIZEOF_LONG == 4`
+- [L1125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1125) **binary_expression** `LZO_SIZEOF_INT == 4 && LZO_SIZEOF_LONG == 4 && LZO_SIZEOF_VOID_P == 4`
+- [L1125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1125) **binary_expression** `LZO_SIZEOF_LONG == 4`
+- [L1125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1125) **binary_expression** `LZO_SIZEOF_VOID_P == 4`
+- [L1128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1128) **binary_expression** `LZO_SIZEOF_INT == 4`
+- [L1128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1128) **binary_expression** `LZO_SIZEOF_INT == 4 && LZO_SIZEOF_LONG == 4`
+- [L1128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1128) **binary_expression** `LZO_SIZEOF_INT == 4 && LZO_SIZEOF_LONG == 4 && LZO_SIZEOF_VOID_P == 8`
+- [L1128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1128) **binary_expression** `LZO_SIZEOF_INT == 4 && LZO_SIZEOF_LONG == 4 && LZO_SIZEOF_VOID_P == 8 && LZO_SIZEOF_SIZE_T == 8`
+- [L1128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1128) **binary_expression** `LZO_SIZEOF_LONG == 4`
+- [L1128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1128) **binary_expression** `LZO_SIZEOF_SIZE_T == 8`
+- [L1128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1128) **binary_expression** `LZO_SIZEOF_VOID_P == 8`
+- [L1131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1131) **binary_expression** `LZO_SIZEOF_INT == 4`
+- [L1131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1131) **binary_expression** `LZO_SIZEOF_INT == 4 && LZO_SIZEOF_LONG == 8`
+- [L1131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1131) **binary_expression** `LZO_SIZEOF_INT == 4 && LZO_SIZEOF_LONG == 8 && LZO_SIZEOF_VOID_P == 8`
+- [L1131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1131) **binary_expression** `LZO_SIZEOF_LONG == 8`
+- [L1131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1131) **binary_expression** `LZO_SIZEOF_VOID_P == 8`
+- [L1134](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1134) **binary_expression** `LZO_SIZEOF_INT == 8`
+- [L1134](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1134) **binary_expression** `LZO_SIZEOF_INT == 8 && LZO_SIZEOF_LONG == 8`
+- [L1134](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1134) **binary_expression** `LZO_SIZEOF_INT == 8 && LZO_SIZEOF_LONG == 8 && LZO_SIZEOF_VOID_P == 8`
+- [L1134](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1134) **binary_expression** `LZO_SIZEOF_LONG == 8`
+- [L1134](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1134) **binary_expression** `LZO_SIZEOF_VOID_P == 8`
+- [L1137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1137) **binary_expression** `LZO_SIZEOF_INT == 4`
+- [L1137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1137) **binary_expression** `LZO_SIZEOF_INT == 4 && LZO_SIZEOF_LONG == 8`
+- [L1137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1137) **binary_expression** `LZO_SIZEOF_INT == 4 && LZO_SIZEOF_LONG == 8 && LZO_SIZEOF_VOID_P == 4`
+- [L1137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1137) **binary_expression** `LZO_SIZEOF_LONG == 8`
+- [L1137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1137) **binary_expression** `LZO_SIZEOF_VOID_P == 4`
+- [L1141](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1141) **unary_expression** `!defined(__LZO_LIBC_OVERRIDE)`
+- [L1158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1158) **binary_expression** `defined(__UCLIBC__) && defined(__UCLIBC_MAJOR__)`
+- [L1158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1158) **binary_expression** `defined(__UCLIBC__) && defined(__UCLIBC_MAJOR__) && defined(__UCLIBC_MINOR__)`
+- [L1165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1165) **binary_expression** `defined(__GLIBC__) && defined(__GLIBC_MINOR__)`
+- [L1168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1168) **binary_expression** `(LZO_CC_MWERKS) && defined(__MSL__)`
+- [L1176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1176) **binary_expression** `LZO_CC_GNUC >= 0x020800ul`
+- [L1178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1178) **binary_expression** `LZO_CC_LLVM \|\| LZO_CC_PATHSCALE`
+- [L1183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1183) **binary_expression** `LZO_CC_CILLY \|\| LZO_CC_GNUC`
+- [L1183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1183) **binary_expression** `LZO_CC_CILLY \|\| LZO_CC_GNUC \|\| LZO_CC_LLVM`
+- [L1183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1183) **binary_expression** `LZO_CC_CILLY \|\| LZO_CC_GNUC \|\| LZO_CC_LLVM \|\| LZO_CC_PATHSCALE`
+- [L1183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1183) **binary_expression** `LZO_CC_CILLY \|\| LZO_CC_GNUC \|\| LZO_CC_LLVM \|\| LZO_CC_PATHSCALE \|\| LZO_CC_PGI`
+- [L1185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1185) **binary_expression** `LZO_CC_INTELC && (__INTEL_COMPILER >= 700)`
+- [L1185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1185) **binary_expression** `__INTEL_COMPILER >= 700`
+- [L1187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1187) **binary_expression** `LZO_CC_MSC && (_MSC_VER >= 1300)`
+- [L1187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1187) **binary_expression** `_MSC_VER >= 1300`
+- [L1190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1190) **binary_expression** `LZO_CC_TURBOC && (__TURBOC__ <= 0x0295)`
+- [L1190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1190) **binary_expression** `__TURBOC__ <= 0x0295`
+- [L1193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1193) **binary_expression** `LZO_CC_BORLANDC && (__BORLANDC__ >= 0x0550)`
+- [L1193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1193) **binary_expression** `__BORLANDC__ >= 0x0550`
+- [L1195](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1195) **binary_expression** `LZO_CC_CILLY \|\| LZO_CC_GNUC`
+- [L1195](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1195) **binary_expression** `LZO_CC_CILLY \|\| LZO_CC_GNUC \|\| LZO_CC_LLVM`
+- [L1195](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1195) **binary_expression** `LZO_CC_CILLY \|\| LZO_CC_GNUC \|\| LZO_CC_LLVM \|\| LZO_CC_PATHSCALE`
+- [L1195](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1195) **binary_expression** `LZO_CC_CILLY \|\| LZO_CC_GNUC \|\| LZO_CC_LLVM \|\| LZO_CC_PATHSCALE \|\| LZO_CC_PGI`
+- [L1201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1201) **binary_expression** `LZO_CC_MWERKS && (__MWERKS__ >= 0x2405)`
+- [L1201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1201) **binary_expression** `__MWERKS__ >= 0x2405`
+- [L1203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1203) **binary_expression** `LZO_CC_MSC && (_MSC_VER >= 900)`
+- [L1203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1203) **binary_expression** `_MSC_VER >= 900`
+- [L1205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1205) **binary_expression** `__STDC_VERSION__ >= 199901L`
+- [L1205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1205) **binary_expression** `defined(__STDC_VERSION__) && (__STDC_VERSION__ >= 199901L)`
+- [L1208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1208) **binary_expression** `LZO_CC_GNUC >= 0x030200ul`
+- [L1210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1210) **binary_expression** `LZO_CC_INTELC && (__INTEL_COMPILER >= 450)`
+- [L1210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1210) **binary_expression** `LZO_CC_INTELC && (__INTEL_COMPILER >= 450) && (LZO_OS_WIN32 \|\| LZO_OS_WIN64)`
+- [L1210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1210) **binary_expression** `LZO_OS_WIN32 \|\| LZO_OS_WIN64`
+- [L1210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1210) **binary_expression** `__INTEL_COMPILER >= 450`
+- [L1212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1212) **binary_expression** `LZO_CC_INTELC && (__INTEL_COMPILER >= 800)`
+- [L1212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1212) **binary_expression** `__INTEL_COMPILER >= 800`
+- [L1214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1214) **binary_expression** `LZO_CC_LLVM \|\| LZO_CC_PATHSCALE`
+- [L1216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1216) **binary_expression** `LZO_CC_MSC && (_MSC_VER >= 1200)`
+- [L1216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1216) **binary_expression** `_MSC_VER >= 1200`
+- [L1219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1219) **binary_expression** `LZO_CC_GNUC >= 0x030200ul`
+- [L1221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1221) **binary_expression** `LZO_CC_INTELC && (__INTEL_COMPILER >= 600)`
+- [L1221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1221) **binary_expression** `LZO_CC_INTELC && (__INTEL_COMPILER >= 600) && (LZO_OS_WIN32 \|\| LZO_OS_WIN64)`
+- [L1221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1221) **binary_expression** `LZO_OS_WIN32 \|\| LZO_OS_WIN64`
+- [L1221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1221) **binary_expression** `__INTEL_COMPILER >= 600`
+- [L1223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1223) **binary_expression** `LZO_CC_INTELC && (__INTEL_COMPILER >= 800)`
+- [L1223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1223) **binary_expression** `__INTEL_COMPILER >= 800`
+- [L1225](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1225) **binary_expression** `LZO_CC_LLVM \|\| LZO_CC_PATHSCALE`
+- [L1227](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1227) **binary_expression** `LZO_CC_MSC && (_MSC_VER >= 1300)`
+- [L1227](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1227) **binary_expression** `_MSC_VER >= 1300`
+- [L1229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1229) **binary_expression** `LZO_CC_MWERKS && (__MWERKS__ >= 0x3200)`
+- [L1229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1229) **binary_expression** `LZO_CC_MWERKS && (__MWERKS__ >= 0x3200) && (LZO_OS_WIN32 \|\| LZO_OS_WIN64)`
+- [L1229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1229) **binary_expression** `LZO_OS_WIN32 \|\| LZO_OS_WIN64`
+- [L1229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1229) **binary_expression** `__MWERKS__ >= 0x3200`
+- [L1235](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1235) **binary_expression** `(defined(__lzo_forceinline) \|\| defined(__lzo_noinline)) && !defined(__lzo_inline)`
+- [L1235](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1235) **binary_expression** `defined(__lzo_forceinline) \|\| defined(__lzo_noinline)`
+- [L1235](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1235) **unary_expression** `!defined(__lzo_inline)`
+- [L1238](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1238) **binary_expression** `LZO_CC_GNUC >= 0x020700ul`
+- [L1240](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1240) **binary_expression** `LZO_CC_INTELC && (__INTEL_COMPILER >= 450)`
+- [L1240](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1240) **binary_expression** `LZO_CC_INTELC && (__INTEL_COMPILER >= 450) && (LZO_OS_WIN32 \|\| LZO_OS_WIN64)`
+- [L1240](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1240) **binary_expression** `LZO_OS_WIN32 \|\| LZO_OS_WIN64`
+- [L1240](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1240) **binary_expression** `__INTEL_COMPILER >= 450`
+- [L1242](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1242) **binary_expression** `LZO_CC_INTELC && (__INTEL_COMPILER >= 600)`
+- [L1242](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1242) **binary_expression** `LZO_CC_INTELC && (__INTEL_COMPILER >= 600) && (LZO_OS_POSIX)`
+- [L1242](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1242) **binary_expression** `__INTEL_COMPILER >= 600`
+- [L1244](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1244) **binary_expression** `LZO_CC_LLVM \|\| LZO_CC_PATHSCALE`
+- [L1246](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1246) **binary_expression** `LZO_CC_MSC && (_MSC_VER >= 1200)`
+- [L1246](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1246) **binary_expression** `_MSC_VER >= 1200`
+- [L1249](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1249) **binary_expression** `LZO_CC_GNUC >= 0x030400ul`
+- [L1251](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1251) **binary_expression** `LZO_CC_GNUC >= 0x020700ul`
+- [L1253](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1253) **binary_expression** `LZO_CC_LLVM \|\| LZO_CC_PATHSCALE`
+- [L1256](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1256) **binary_expression** `LZO_CC_GNUC >= 0x030400ul`
+- [L1258](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1258) **binary_expression** `LZO_CC_GNUC >= 0x020700ul`
+- [L1260](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1260) **binary_expression** `LZO_CC_LLVM \|\| LZO_CC_PATHSCALE`
+- [L1263](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1263) **binary_expression** `defined(__lzo_destructor) && !defined(__lzo_constructor)`
+- [L1263](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1263) **unary_expression** `!defined(__lzo_constructor)`
+- [L1266](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1266) **binary_expression** `LZO_CC_GNUC >= 0x030200ul`
+- [L1269](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1269) **binary_expression** `LZO_CC_INTELC && (__INTEL_COMPILER >= 800)`
+- [L1269](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1269) **binary_expression** `__INTEL_COMPILER >= 800`
+- [L1272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1272) **binary_expression** `LZO_CC_LLVM \|\| LZO_CC_PATHSCALE`
+- [L1279](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1279) **unary_expression** `!defined(LZO_UNUSED)`
+- [L1280](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1280) **binary_expression** `LZO_CC_BORLANDC && (__BORLANDC__ >= 0x0600)`
+- [L1280](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1280) **binary_expression** `__BORLANDC__ >= 0x0600`
+- [L1282](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1282) **binary_expression** `LZO_CC_BORLANDC \|\| LZO_CC_HIGHC`
+- [L1282](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1282) **binary_expression** `LZO_CC_BORLANDC \|\| LZO_CC_HIGHC \|\| LZO_CC_NDPC`
+- [L1282](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1282) **binary_expression** `LZO_CC_BORLANDC \|\| LZO_CC_HIGHC \|\| LZO_CC_NDPC \|\| LZO_CC_PELLESC`
+- [L1282](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1282) **binary_expression** `LZO_CC_BORLANDC \|\| LZO_CC_HIGHC \|\| LZO_CC_NDPC \|\| LZO_CC_PELLESC \|\| LZO_CC_TURBOC`
+- [L1284](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1284) **binary_expression** `LZO_CC_GNUC \|\| LZO_CC_LLVM`
+- [L1284](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1284) **binary_expression** `LZO_CC_GNUC \|\| LZO_CC_LLVM \|\| LZO_CC_PATHSCALE`
+- [L1286](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1286) **binary_expression** `LZO_CC_MSC && (_MSC_VER < 900)`
+- [L1286](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1286) **binary_expression** `_MSC_VER < 900`
+- [L1292](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1292) **binary_expression** `(LZO_CC_WATCOMC) && defined(__cplusplus)`
+- [L1298](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1298) **unary_expression** `!defined(LZO_UNUSED_FUNC)`
+- [L1299](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1299) **binary_expression** `LZO_CC_BORLANDC && (__BORLANDC__ >= 0x0600)`
+- [L1299](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1299) **binary_expression** `__BORLANDC__ >= 0x0600`
+- [L1301](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1301) **binary_expression** `LZO_CC_BORLANDC \|\| LZO_CC_NDPC`
+- [L1301](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1301) **binary_expression** `LZO_CC_BORLANDC \|\| LZO_CC_NDPC \|\| LZO_CC_TURBOC`
+- [L1305](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1305) **binary_expression** `LZO_CC_MSC && (_MSC_VER < 900)`
+- [L1305](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1305) **binary_expression** `_MSC_VER < 900`
+- [L1309](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1309) **binary_expression** `LZO_CC_KEILC \|\| LZO_CC_PELLESC`
+- [L1315](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1315) **unary_expression** `!defined(LZO_UNUSED_LABEL)`
+- [L1316](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1316) **binary_expression** `(LZO_CC_WATCOMC) && defined(__cplusplus)`
+- [L1318](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1318) **binary_expression** `LZO_CC_INTELC \|\| LZO_CC_WATCOMC`
+- [L1324](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1324) **unary_expression** `!defined(LZO_COMPILE_TIME_ASSERT_HEADER)`
+- [L1325](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1325) **binary_expression** `LZO_CC_AZTECC \|\| LZO_CC_ZORTECHC`
+- [L1327](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1327) **binary_expression** `LZO_CC_DMC \|\| LZO_CC_SYMANTECC`
+- [L1329](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1329) **binary_expression** `LZO_CC_TURBOC && (__TURBOC__ == 0x0295)`
+- [L1329](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1329) **binary_expression** `__TURBOC__ == 0x0295`
+- [L1335](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1335) **unary_expression** `!defined(LZO_COMPILE_TIME_ASSERT)`
+- [L1338](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1338) **binary_expression** `LZO_CC_DMC \|\| LZO_CC_PACIFICC`
+- [L1338](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1338) **binary_expression** `LZO_CC_DMC \|\| LZO_CC_PACIFICC \|\| LZO_CC_SYMANTECC`
+- [L1338](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1338) **binary_expression** `LZO_CC_DMC \|\| LZO_CC_PACIFICC \|\| LZO_CC_SYMANTECC \|\| LZO_CC_ZORTECHC`
+- [L1340](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1340) **binary_expression** `LZO_CC_MSC && (_MSC_VER < 900)`
+- [L1340](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1340) **binary_expression** `_MSC_VER < 900`
+- [L1342](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1342) **binary_expression** `LZO_CC_TURBOC && (__TURBOC__ == 0x0295)`
+- [L1342](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1342) **binary_expression** `__TURBOC__ == 0x0295`
+- [L1348](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1348) **binary_expression** `(LZO_ARCH_I086 \|\| LZO_ARCH_I386) && (LZO_OS_DOS16 \|\| LZO_OS_DOS32 \|\| LZO_OS_OS2 \|\| LZO_OS_OS216 \|\| LZO_OS_WIN16 \|\| LZO_OS_WIN32 \|\| LZO_OS_WIN64)`
+- [L1348](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1348) **binary_expression** `LZO_ARCH_I086 \|\| LZO_ARCH_I386`
+- [L1348](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1348) **binary_expression** `LZO_OS_DOS16 \|\| LZO_OS_DOS32`
+- [L1348](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1348) **binary_expression** `LZO_OS_DOS16 \|\| LZO_OS_DOS32 \|\| LZO_OS_OS2`
+- [L1348](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1348) **binary_expression** `LZO_OS_DOS16 \|\| LZO_OS_DOS32 \|\| LZO_OS_OS2 \|\| LZO_OS_OS216`
+- [L1348](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1348) **binary_expression** `LZO_OS_DOS16 \|\| LZO_OS_DOS32 \|\| LZO_OS_OS2 \|\| LZO_OS_OS216 \|\| LZO_OS_WIN16`
+- [L1348](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1348) **binary_expression** `LZO_OS_DOS16 \|\| LZO_OS_DOS32 \|\| LZO_OS_OS2 \|\| LZO_OS_OS216 \|\| LZO_OS_WIN16 \|\| LZO_OS_WIN32`
+- [L1348](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1348) **binary_expression** `LZO_OS_DOS16 \|\| LZO_OS_DOS32 \|\| LZO_OS_OS2 \|\| LZO_OS_OS216 \|\| LZO_OS_WIN16 \|\| LZO_OS_WIN32 \|\| LZO_OS_WIN64`
+- [L1349](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1349) **binary_expression** `LZO_CC_GNUC \|\| LZO_CC_HIGHC`
+- [L1349](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1349) **binary_expression** `LZO_CC_GNUC \|\| LZO_CC_HIGHC \|\| LZO_CC_NDPC`
+- [L1349](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1349) **binary_expression** `LZO_CC_GNUC \|\| LZO_CC_HIGHC \|\| LZO_CC_NDPC \|\| LZO_CC_PACIFICC`
+- [L1350](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1350) **binary_expression** `LZO_CC_DMC \|\| LZO_CC_SYMANTECC`
+- [L1350](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1350) **binary_expression** `LZO_CC_DMC \|\| LZO_CC_SYMANTECC \|\| LZO_CC_ZORTECHC`
+- [L1354](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1354) **binary_expression** `LZO_CC_DMC \|\| LZO_CC_SYMANTECC`
+- [L1354](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1354) **binary_expression** `LZO_OS_OS2 && (LZO_CC_DMC \|\| LZO_CC_SYMANTECC)`
+- [L1356](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1356) **binary_expression** `LZO_OS_OS2 && (LZO_CC_ZORTECHC)`
+- [L1369](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1369) **binary_expression** `LZO_CC_GNUC \|\| LZO_CC_HIGHC`
+- [L1369](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1369) **binary_expression** `LZO_CC_GNUC \|\| LZO_CC_HIGHC \|\| LZO_CC_NDPC`
+- [L1369](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1369) **binary_expression** `LZO_CC_GNUC \|\| LZO_CC_HIGHC \|\| LZO_CC_NDPC \|\| LZO_CC_PACIFICC`
+- [L1369](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1369) **binary_expression** `LZO_CC_GNUC \|\| LZO_CC_HIGHC \|\| LZO_CC_NDPC \|\| LZO_CC_PACIFICC \|\| LZO_CC_WATCOMC`
+- [L1370](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1370) **binary_expression** `LZO_CC_DMC \|\| LZO_CC_SYMANTECC`
+- [L1370](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1370) **binary_expression** `LZO_OS_OS2 && (LZO_CC_DMC \|\| LZO_CC_SYMANTECC)`
+- [L1372](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1372) **binary_expression** `LZO_OS_OS2 && (LZO_CC_ZORTECHC)`
+- [L1374](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1374) **binary_expression** `(LZO_CC_MSC && (_MSC_VER >= 1400)) && defined(_M_CEE_PURE)`
+- [L1374](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1374) **binary_expression** `LZO_CC_MSC && (_MSC_VER >= 1400)`
+- [L1374](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1374) **binary_expression** `_MSC_VER >= 1400`
+- [L1376](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1376) **binary_expression** `LZO_CC_MSC && (_MSC_VER >= 600 && _MSC_VER < 700)`
+- [L1376](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1376) **binary_expression** `_MSC_VER < 700`
+- [L1376](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1376) **binary_expression** `_MSC_VER >= 600`
+- [L1376](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1376) **binary_expression** `_MSC_VER >= 600 && _MSC_VER < 700`
+- [L1387](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1387) **binary_expression** `LZO_ARCH_M68K && LZO_OS_TOS`
+- [L1387](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1387) **binary_expression** `LZO_ARCH_M68K && LZO_OS_TOS && (LZO_CC_PUREC \|\| LZO_CC_TURBOC)`
+- [L1387](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1387) **binary_expression** `LZO_CC_PUREC \|\| LZO_CC_TURBOC`
+- [L1390](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1390) **unary_expression** `!defined(__lzo_cdecl)`
+- [L1393](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1393) **unary_expression** `!defined(__lzo_cdecl_atexit)`
+- [L1396](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1396) **unary_expression** `!defined(__lzo_cdecl_main)`
+- [L1399](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1399) **unary_expression** `!defined(__lzo_cdecl_qsort)`
+- [L1402](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1402) **unary_expression** `!defined(__lzo_cdecl_sighandler)`
+- [L1405](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1405) **unary_expression** `!defined(__lzo_cdecl_va)`
+- [L1408](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1408) **binary_expression** `LZO_OS_CYGWIN \|\| (LZO_OS_EMX && defined(__RSXNT__))`
+- [L1408](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1408) **binary_expression** `LZO_OS_CYGWIN \|\| (LZO_OS_EMX && defined(__RSXNT__)) \|\| LZO_OS_WIN32`
+- [L1408](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1408) **binary_expression** `LZO_OS_CYGWIN \|\| (LZO_OS_EMX && defined(__RSXNT__)) \|\| LZO_OS_WIN32 \|\| LZO_OS_WIN64`
+- [L1408](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1408) **binary_expression** `LZO_OS_EMX && defined(__RSXNT__)`
+- [L1409](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1409) **binary_expression** `LZO_CC_WATCOMC && (__WATCOMC__ < 1000)`
+- [L1409](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1409) **binary_expression** `__WATCOMC__ < 1000`
+- [L1410](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1410) **binary_expression** `(LZO_OS_WIN32 && LZO_CC_GNUC) && defined(__PW32__)`
+- [L1410](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1410) **binary_expression** `LZO_OS_WIN32 && LZO_CC_GNUC`
+- [L1411](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1411) **binary_expression** `(LZO_OS_CYGWIN \|\| defined(__MINGW32__)) && (LZO_CC_GNUC && (LZO_CC_GNUC < 0x025f00ul))`
+- [L1411](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1411) **binary_expression** `LZO_CC_GNUC && (LZO_CC_GNUC < 0x025f00ul)`
+- [L1411](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1411) **binary_expression** `LZO_CC_GNUC < 0x025f00ul`
+- [L1411](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1411) **binary_expression** `LZO_OS_CYGWIN \|\| defined(__MINGW32__)`
+- [L1426](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1426) **binary_expression** `LZO_ARCH_ARM && LZO_ARCH_ARM_THUMB`
+- [L1443](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1443) **binary_expression** `defined(__mc68020__) && !defined(__mcoldfire__)`
+- [L1443](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1443) **unary_expression** `!defined(__mcoldfire__)`
+- [L1459](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1459) **binary_expression** `LZO_SIZEOF_SIZE_T == 8`
+- [L1466](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1466) **unary_expression** `!defined(LZO_CFG_NO_INLINE_ASM)`
+- [L1471](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1471) **unary_expression** `!defined(LZO_CFG_NO_UNALIGNED)`
+- [L1472](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1472) **binary_expression** `defined(LZO_ABI_NEUTRAL_ENDIAN) \|\| defined(LZO_ARCH_GENERIC)`
+- [L1482](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1482) **binary_expression** `LZO_ARCH_I386 && (LZO_OS_DOS32 \|\| LZO_OS_WIN32)`
+- [L1482](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1482) **binary_expression** `LZO_ARCH_I386 && (LZO_OS_DOS32 \|\| LZO_OS_WIN32) && (LZO_CC_DMC \|\| LZO_CC_INTELC \|\| LZO_CC_MSC \|\| LZO_CC_PELLESC)`
+- [L1482](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1482) **binary_expression** `LZO_CC_DMC \|\| LZO_CC_INTELC`
+- [L1482](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1482) **binary_expression** `LZO_CC_DMC \|\| LZO_CC_INTELC \|\| LZO_CC_MSC`
+- [L1482](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1482) **binary_expression** `LZO_CC_DMC \|\| LZO_CC_INTELC \|\| LZO_CC_MSC \|\| LZO_CC_PELLESC`
+- [L1482](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1482) **binary_expression** `LZO_OS_DOS32 \|\| LZO_OS_WIN32`
+- [L1484](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1484) **binary_expression** `LZO_CC_DMC \|\| LZO_CC_INTELC`
+- [L1484](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1484) **binary_expression** `LZO_CC_DMC \|\| LZO_CC_INTELC \|\| LZO_CC_MSC`
+- [L1484](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1484) **binary_expression** `LZO_CC_DMC \|\| LZO_CC_INTELC \|\| LZO_CC_MSC \|\| LZO_CC_PELLESC`
+- [L1484](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1484) **binary_expression** `LZO_OS_WIN64 && (LZO_CC_DMC \|\| LZO_CC_INTELC \|\| LZO_CC_MSC \|\| LZO_CC_PELLESC)`
+- [L1485](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1485) **binary_expression** `LZO_ARCH_I386 && (LZO_CC_GNUC \|\| LZO_CC_INTELC \|\| LZO_CC_PATHSCALE)`
+- [L1485](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1485) **binary_expression** `LZO_CC_GNUC \|\| LZO_CC_INTELC`
+- [L1485](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1485) **binary_expression** `LZO_CC_GNUC \|\| LZO_CC_INTELC \|\| LZO_CC_PATHSCALE`
+- [L1487](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1487) **binary_expression** `LZO_ARCH_AMD64 && (LZO_CC_GNUC \|\| LZO_CC_INTELC \|\| LZO_CC_PATHSCALE)`
+- [L1487](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1487) **binary_expression** `LZO_CC_GNUC \|\| LZO_CC_INTELC`
+- [L1487](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1487) **binary_expression** `LZO_CC_GNUC \|\| LZO_CC_INTELC \|\| LZO_CC_PATHSCALE`
+- [L1491](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1491) **binary_expression** `LZO_ARCH_I386 && LZO_CC_GNUC`
+- [L1491](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1491) **binary_expression** `LZO_ARCH_I386 && LZO_CC_GNUC && (LZO_CC_GNUC < 0x020000ul)`
+- [L1491](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1491) **binary_expression** `LZO_CC_GNUC < 0x020000ul`
+- [L1500](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1500) **binary_expression** `(LZO_MM_FLAT) && (defined(__LZO_INFOSTR_PM) \|\| defined(LZO_INFO_ABI_PM))`
+- [L1500](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1500) **binary_expression** `defined(__LZO_INFOSTR_PM) \|\| defined(LZO_INFO_ABI_PM)`
+
+
+## Call-name cross-reference candidates
+- [`__LZO_LSR`](../../../symbols/b7.md#sym-b78f7622600356e72021da209ba60e22880ab2e6): [L895](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L895), [L897](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L897), [L899](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L899), [L901](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L901), [L903](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L903), [L914](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L914), [L916](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L916), [L918](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L918), [L920](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L920), [L922](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L922), [L931](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L931), [L933](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L933), [L935](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L935), [L937](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L937), [L939](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L939)
+
+
+## Lexical fallback (review macro or parser coverage)
+- [L61](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L61) `# pragma warning disable = 322`
+- [L63](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L63) `# pragma warning disable = 322`
+- [L76](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L76) `# pragma option -h`
+
+
+## Parser issue locations
+- [L1–1546](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L1-L1546) ERROR
+- [L768](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L768) ERROR
+- [L771](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Tik/Include/lzodefs.h#L771) ERROR

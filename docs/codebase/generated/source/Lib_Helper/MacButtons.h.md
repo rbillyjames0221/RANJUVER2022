@@ -1,0 +1,184 @@
+# RanSource/Lib_Helper/MacButtons.h
+
+Source: [RanSource/Lib_Helper/MacButtons.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h)
+
+- Encoding: `utf-8-sig`; lines: 347
+- Parsed function definitions: 0; syntax errors: 20
+- Project membership: [RanSource/Lib_Helper/Lib_Helper.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/Lib_Helper.vcxproj)
+- Purpose evidence: implementation signatures, declarations, control flow, exact static expressions and calls below; the [directory inventory](../../../DIRECTORY_INDEX.md) supplies subsystem context.
+
+Generated static syntax evidence. Expressions retain casts, operators and numeric literals, with string/sensitive values redacted. A call/name link is a candidate, not an executed or compiler-resolved edge. Preprocessor alternatives may be inactive.
+
+## Types, fields, declarations, enumerators and macros
+- [L2–3](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L2-L3) **preproc_def** `#define AFX_MACBUTTONS_H__B9D2AA55_ABF4_11D3_90F4_0020AFBC499D__INCLUDED_`
+- [L23–24](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L23-L24) **preproc_def** `#define CHECKBOX_HEIGHT 12`
+- [L25–26](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L25-L26) **preproc_def** `#define TYPE_STANDARD 0`
+- [L26–27](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L26-L27) **preproc_def** `#define TYPE_CHECKBOX 1`
+- [L27–28](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L27-L28) **preproc_def** `#define TYPE_RADIO 2`
+- [L28–29](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L28-L29) **preproc_def** `#define TYPE_MORE 3`
+- [L30–31](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L30-L31) **preproc_def** `#define IMAGE_EFFECT_NONE 0`
+- [L31–32](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L31-L32) **preproc_def** `#define IMAGE_EFFECT_RAISED 1`
+- [L32–33](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L32-L33) **preproc_def** `#define IMAGE_EFFECT_SUNKEN 2`
+- [L34–35](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L34-L35) **preproc_def** `#define CHECK_STYLE_CHECK 0`
+- [L35–36](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L35-L36) **preproc_def** `#define CHECK_STYLE_CROSS 1`
+- [L50–144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L50-L144) **class_specifier** `CMacButton`
+- [L55](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L55) **declaration** `CMacButton();`
+- [L62](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L62) **field_declaration** `void SetCheck(int nCheck);`
+- [L63](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L63) **field_declaration** `int GetCheck() const;`
+- [L64](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L64) **field_declaration** `void SetBold(BOOL bBold = TRUE);`
+- [L65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L65) **field_declaration** `BOOL GetBold() const;`
+- [L71](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L71) **field_declaration** `virtual void DrawItem(LPDRAWITEMSTRUCT lpDrawItemStruct);`
+- [L73](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L73) **field_declaration** `virtual void PreSubclassWindow();`
+- [L78](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L78) **field_declaration** `void SetImageEffect(int nEffect);`
+- [L79](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L79) **field_declaration** `HICON SetIcon(HICON hIcon);`
+- [L80](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L80) **field_declaration** `HBITMAP SetBitmap(HBITMAP hBitmap);`
+- [L81](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L81) **declaration** `virtual ~CMacButton();`
+- [L86](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L86) **field_declaration** `afx_msg void OnSysColorChange();`
+- [L87](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L87) **field_declaration** `afx_msg void OnLButtonDblClk(UINT nFlags, CPoint point);`
+- [L90](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L90) **declaration** `DECLARE_MESSAGE_MAP()`
+- [L92](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L92) **field_declaration** `BOOL m_bBold;`
+- [L93](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L93) **field_declaration** `int m_nCheckStyle;`
+- [L94](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L94) **field_declaration** `int m_nImageEffect;`
+- [L95](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L95) **field_declaration** `int m_nType;`
+- [L97](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L97) **field_declaration** `void DrawButton(LPDRAWITEMSTRUCT lpDIS);`
+- [L98](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L98) **field_declaration** `void DrawCheckBox(CDC *pDC, CRect rect, UINT nStyle, UINT nState);`
+- [L99](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L99) **field_declaration** `void DrawRadioButton(CDC *pDC, CRect rect, UINT nStyle, UINT nState);`
+- [L101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L101) **field_declaration** `void DrawPushLikeButton(CDC *pDC, const CRect &rect, UINT nStyle, UINT nState);`
+- [L102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L102) **field_declaration** `void DrawPressedPushButton(CDC *pDC, const CRect &rect);`
+- [L103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L103) **field_declaration** `void DrawUnpressedPushButton(CDC *pDC, const CRect &rect);`
+- [L104](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L104) **field_declaration** `void DrawCornerShadows(CDC *pDC, const CRect &rect);`
+- [L106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L106) **field_declaration** `void DrawImage(CDC *pDC, CRect &rect, UINT nStyle, UINT nState);`
+- [L107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L107) **field_declaration** `void DrawButtonText(CDC *pDC, CRect &rect, const CString &sText, UINT nStyle, UINT nState);`
+- [L109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L109) **field_declaration** `HBITMAP GetDitherBitmap(CDC *pDC, COLORREF crColor1, COLORREF crColo2);`
+- [L110](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L110) **field_declaration** `CRect GetCheckRect(const CRect &rect, UINT nStyle);`
+- [L111](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L111) **field_declaration** `void RedrawCheck();`
+- [L113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L113) **field_declaration** `COLORREF LightenColor(COLORREF crColor, BYTE byIncreaseVal);`
+- [L114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L114) **field_declaration** `COLORREF DarkenColor(COLORREF crColor, BYTE byReduceVal);`
+- [L116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L116) **field_declaration** `CSize m_sizeImage;`
+- [L117](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L117) **field_declaration** `HICON m_hIcon;`
+- [L118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L118) **field_declaration** `HBITMAP m_hBitmap;`
+- [L120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L120) **field_declaration** `BOOL m_bMouseDown;`
+- [L121](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L121) **field_declaration** `int m_nCheck;`
+- [L123](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L123) **field_declaration** `void CreatePens();`
+- [L124](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L124) **field_declaration** `void DeletePens();`
+- [L125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L125) **field_declaration** `CPen m_penHilight;`
+- [L126](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L126) **field_declaration** `CPen m_penFace;`
+- [L127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L127) **field_declaration** `CPen m_penLiteFace;`
+- [L128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L128) **field_declaration** `CPen m_penLiteShadow;`
+- [L129](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L129) **field_declaration** `CPen m_penShadow;`
+- [L130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L130) **field_declaration** `CPen m_penDkShadow;`
+- [L131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L131) **field_declaration** `CPen m_penDarkDkShadow;`
+- [L133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L133) **field_declaration** `void GetColors();`
+- [L134](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L134) **field_declaration** `COLORREF m_crHilight;`
+- [L135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L135) **field_declaration** `COLORREF m_crLiteFace;`
+- [L136](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L136) **field_declaration** `COLORREF m_crFace;`
+- [L137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L137) **field_declaration** `COLORREF m_crLiteShadow;`
+- [L138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L138) **field_declaration** `COLORREF m_crShadow;`
+- [L139](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L139) **field_declaration** `COLORREF m_crDkShadow;`
+- [L140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L140) **field_declaration** `COLORREF m_crDarkDkShadow;`
+- [L143](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L143) **field_declaration** `void DrawStandardButton(CDC *pDC, const CRect &rect, UINT nStyle, UINT nState);`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L176) **declaration** `CMacCheckBox();`
+- [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L188) **field_declaration** `virtual void DrawItem(LPDRAWITEMSTRUCT lpDrawItemStruct);`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L194) **field_declaration** `void SetCheckStyle(int nStyle = CHECK_STYLE_CHECK);`
+- [L195](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L195) **field_declaration** `int GetCheckStyle() const;`
+- [L196](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L196) **declaration** `virtual ~CMacCheckBox();`
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L201) **field_declaration** `afx_msg void OnLButtonDown(UINT nFlags, CPoint point);`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L202) **field_declaration** `afx_msg void OnLButtonUp(UINT nFlags, CPoint point);`
+- [L203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L203) **field_declaration** `afx_msg void OnKeyUp(UINT nChar, UINT nRepCnt, UINT nFlags);`
+- [L204](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L204) **field_declaration** `afx_msg void OnMouseMove(UINT nFlags, CPoint point);`
+- [L205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L205) **field_declaration** `afx_msg void OnLButtonDblClk(UINT nFlags, CPoint point);`
+- [L206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L206) **field_declaration** `afx_msg void OnKeyDown(UINT nChar, UINT nRepCnt, UINT nFlags);`
+- [L209–210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L209-L210) **declaration** `DECLARE_MESSAGE_MAP() };`
+- [L239–281](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L239-L281) **class_specifier** `CMacRadioButton`
+- [L244](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L244) **declaration** `CMacRadioButton();`
+- [L256](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L256) **field_declaration** `virtual void DrawItem(LPDRAWITEMSTRUCT lpDrawItemStruct);`
+- [L257](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L257) **field_declaration** `virtual BOOL PreTranslateMessage(MSG* pMsg);`
+- [L263](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L263) **declaration** `virtual ~CMacRadioButton();`
+- [L268](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L268) **field_declaration** `afx_msg void OnLButtonUp(UINT nFlags, CPoint point);`
+- [L269](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L269) **field_declaration** `afx_msg void OnLButtonDown(UINT nFlags, CPoint point);`
+- [L270](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L270) **field_declaration** `afx_msg void OnMouseMove(UINT nFlags, CPoint point);`
+- [L271](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L271) **field_declaration** `afx_msg void OnLButtonDblClk(UINT nFlags, CPoint point);`
+- [L272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L272) **field_declaration** `afx_msg void OnSysColorChange();`
+- [L273](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L273) **field_declaration** `afx_msg void OnKeyDown(UINT nChar, UINT nRepCnt, UINT nFlags);`
+- [L274](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L274) **field_declaration** `afx_msg void OnKeyUp(UINT nChar, UINT nRepCnt, UINT nFlags);`
+- [L275](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L275) **field_declaration** `afx_msg void OnSetFocus(CWnd* pOldWnd);`
+- [L278](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L278) **declaration** `DECLARE_MESSAGE_MAP()`
+- [L280](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L280) **field_declaration** `void UncheckOtherRadios();`
+- [L295–296](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L295-L296) **preproc_def** `#define ALIGN_TEXT_LEFT 0`
+- [L296–297](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L296-L297) **preproc_def** `#define ALIGN_TEXT_RIGHT 1`
+- [L298–339](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L298-L339) **class_specifier** `CMacMoreButton`
+- [L302](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L302) **declaration** `CMacMoreButton();`
+- [L314](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L314) **field_declaration** `virtual void DrawItem(LPDRAWITEMSTRUCT lpDrawItemStruct);`
+- [L316](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L316) **field_declaration** `virtual void PreSubclassWindow();`
+- [L321](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L321) **field_declaration** `void SetTextAlign(int nAlign);`
+- [L322](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L322) **field_declaration** `BOOL GetMoreShown() const;`
+- [L323](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L323) **field_declaration** `void SetColor(COLORREF crColor);`
+- [L324](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L324) **declaration** `virtual ~CMacMoreButton();`
+- [L328](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L328) **field_declaration** `BOOL m_bDoEffect;`
+- [L330](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L330) **field_declaration** `afx_msg void OnLButtonUp(UINT nFlags, CPoint point);`
+- [L331](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L331) **field_declaration** `afx_msg void OnLButtonDown(UINT nFlags, CPoint point);`
+- [L334](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L334) **declaration** `DECLARE_MESSAGE_MAP()`
+- [L336](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L336) **field_declaration** `int m_nAlignText;`
+- [L337](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L337) **field_declaration** `BOOL m_bMoreShown;`
+- [L338](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L338) **field_declaration** `BOOL m_bMouseDown;`
+
+## Conditional compilation and directives
+- [L1](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L1) `#if !defined(AFX_MACBUTTONS_H__B9D2AA55_ABF4_11D3_90F4_0020AFBC499D__INCLUDED_)`
+- [L2](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L2) `#define AFX_MACBUTTONS_H__B9D2AA55_ABF4_11D3_90F4_0020AFBC499D__INCLUDED_`
+- [L4](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L4) `#if _MSC_VER > 1000`
+- [L6](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L6) `#endif`
+- [L23](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L23) `#define CHECKBOX_HEIGHT 12`
+- [L25](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L25) `#define TYPE_STANDARD 0`
+- [L26](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L26) `#define TYPE_CHECKBOX 1`
+- [L27](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L27) `#define TYPE_RADIO 2`
+- [L28](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L28) `#define TYPE_MORE 3`
+- [L30](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L30) `#define IMAGE_EFFECT_NONE 0`
+- [L31](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L31) `#define IMAGE_EFFECT_RAISED 1`
+- [L32](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L32) `#define IMAGE_EFFECT_SUNKEN 2`
+- [L34](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L34) `#define CHECK_STYLE_CHECK 0`
+- [L35](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L35) `#define CHECK_STYLE_CROSS 1`
+- [L295](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L295) `#define ALIGN_TEXT_LEFT 0`
+- [L296](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L296) `#define ALIGN_TEXT_RIGHT 1`
+- [L347](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L347) `#endif`
+
+## Global, member initializer and inline expression evidence
+- [L1](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L1) **unary_expression** `!defined(AFX_MACBUTTONS_H__B9D2AA55_ABF4_11D3_90F4_0020AFBC499D__INCLUDED_)`
+- [L4](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L4) **binary_expression** `_MSC_VER > 1000`
+
+## Lexical fallback (review macro or parser coverage)
+- [L64](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L64) `void SetBold(BOOL bBold = TRUE);`
+- [L98](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L98) `void DrawCheckBox(CDC *pDC, CRect rect, UINT nStyle, UINT nState);`
+- [L99](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L99) `void DrawRadioButton(CDC *pDC, CRect rect, UINT nStyle, UINT nState);`
+- [L101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L101) `void DrawPushLikeButton(CDC *pDC, const CRect &rect, UINT nStyle, UINT nState);`
+- [L102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L102) `void DrawPressedPushButton(CDC *pDC, const CRect &rect);`
+- [L103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L103) `void DrawUnpressedPushButton(CDC *pDC, const CRect &rect);`
+- [L104](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L104) `void DrawCornerShadows(CDC *pDC, const CRect &rect);`
+- [L106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L106) `void DrawImage(CDC *pDC, CRect &rect, UINT nStyle, UINT nState);`
+- [L107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L107) `void DrawButtonText(CDC *pDC, CRect &rect, const CString &sText, UINT nStyle, UINT nState);`
+- [L109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L109) `HBITMAP GetDitherBitmap(CDC *pDC, COLORREF crColor1, COLORREF crColo2);`
+- [L143](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L143) `void DrawStandardButton(CDC *pDC, const CRect &rect, UINT nStyle, UINT nState);`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L194) `void SetCheckStyle(int nStyle = CHECK_STYLE_CHECK);`
+- [L257](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L257) `virtual BOOL PreTranslateMessage(MSG* pMsg);`
+- [L275](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L275) `afx_msg void OnSetFocus(CWnd* pOldWnd);`
+
+## Parser issue locations
+- [L1–348](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L1-L348) ERROR
+- [L86](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L86) ERROR
+- [L87](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L87) ERROR
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L201) ERROR
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L202) ERROR
+- [L203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L203) ERROR
+- [L204](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L204) ERROR
+- [L205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L205) ERROR
+- [L206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L206) ERROR
+- [L210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L210) ERROR
+- [L268](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L268) ERROR
+- [L269](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L269) ERROR
+- [L270](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L270) ERROR
+- [L271](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L271) ERROR
+- [L272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L272) ERROR
+- [L273](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L273) ERROR
+- [L274](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L274) ERROR
+- [L275](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L275) ERROR
+- [L330](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L330) ERROR
+- [L331](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/MacButtons.h#L331) ERROR

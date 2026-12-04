@@ -1,0 +1,178 @@
+# RanSource/EditorItemMix/resource.h
+
+Source: [RanSource/EditorItemMix/resource.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h)
+
+- Encoding: `utf-8-sig`; lines: 91
+- Parsed function definitions: 0; syntax errors: 0
+- Project membership: [RanSource/EditorItemMix/EditorItemMix.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/EditorItemMix.vcxproj)
+- Purpose evidence: implementation signatures, declarations, control flow, exact static expressions and calls below; the [directory inventory](../../../DIRECTORY_INDEX.md) supplies subsystem context.
+
+Generated static syntax evidence. Expressions retain casts, operators and numeric literals, with string/sensitive values redacted. A call/name link is a candidate, not an executed or compiler-resolved edge. Preprocessor alternatives may be inactive.
+
+## Types, fields, declarations, enumerators and macros
+- [L5–6](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L5-L6) **preproc_def** `#define IDD_EDITORITEMMIX_DIALOG 102`
+- [L6–7](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L6-L7) **preproc_def** `#define IDR_MAINFRAME 128`
+- [L7–8](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L7-L8) **preproc_def** `#define IDD_DLG_FIND_ITEM 169`
+- [L8–9](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L8-L9) **preproc_def** `#define IDC_BUTTON_FILE_LOAD 1000`
+- [L9–10](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L9-L10) **preproc_def** `#define IDC_BUTTON_FILE_SAVE 1001`
+- [L10–11](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L10-L11) **preproc_def** `#define IDC_BUTTON_FILE_IMPORT 1002`
+- [L11–12](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L11-L12) **preproc_def** `#define IDC_BUTTON_ITEMMIX_ADD 1003`
+- [L12–13](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L12-L13) **preproc_def** `#define IDC_BUTTON_ITEMMIX_EDIT 1004`
+- [L13–14](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L13-L14) **preproc_def** `#define IDC_BUTTON_ITEMMIX_DELETE 1005`
+- [L14–15](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L14-L15) **preproc_def** `#define IDC_BUTTON_ITEMMIX_CLEAR 1006`
+- [L15–16](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L15-L16) **preproc_def** `#define IDC_EDIT_ITEMMIX_ID 1009`
+- [L16–17](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L16-L17) **preproc_def** `#define IDC_EDIT_MID_RESULT 1010`
+- [L17–18](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L17-L18) **preproc_def** `#define IDC_EDIT_SID_RESULT 1011`
+- [L18–19](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L18-L19) **preproc_def** `#define IDC_EDIT_ITEMMIX_RATE 1012`
+- [L19–20](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L19-L20) **preproc_def** `#define IDC_EDIT_ITEMMIX_PRICE 1013`
+- [L20–21](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L20-L21) **preproc_def** `#define IDC_EDIT_NAME_RESULT 1014`
+- [L21–22](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L21-L22) **preproc_def** `#define IDC_LIST_ITEMMIX 1016`
+- [L22–23](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L22-L23) **preproc_def** `#define IDC_LIST 1016`
+- [L23–24](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L23-L24) **preproc_def** `#define IDC_BUTTON_ITEMMIX_RESULT 1019`
+- [L24–25](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L24-L25) **preproc_def** `#define IDC_EDIT_MID_ITEMMIX_0 1020`
+- [L25–26](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L25-L26) **preproc_def** `#define IDC_BUTTON_ITEMMIX_DEL_RESULT 1021`
+- [L26–27](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L26-L27) **preproc_def** `#define IDC_EDIT_SID_ITEMMIX_0 1022`
+- [L27–28](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L27-L28) **preproc_def** `#define IDC_EDIT_NAME_ITEMMIX_0 1023`
+- [L28–29](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L28-L29) **preproc_def** `#define IDC_BUTTON_ITEMMIX_0 1024`
+- [L29–30](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L29-L30) **preproc_def** `#define IDC_BUTTON_ITEMMIX_DEL_0 1025`
+- [L30–31](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L30-L31) **preproc_def** `#define IDC_EDIT_MID_ITEMMIX_1 1026`
+- [L31–32](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L31-L32) **preproc_def** `#define IDC_EDIT_SID_ITEMMIX_1 1027`
+- [L32–33](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L32-L33) **preproc_def** `#define IDC_EDIT_NAME_ITEMMIX_1 1028`
+- [L33–34](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L33-L34) **preproc_def** `#define IDC_BUTTON_ITEMMIX_1 1029`
+- [L34–35](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L34-L35) **preproc_def** `#define IDC_BUTTON_ITEMMIX_DEL_1 1030`
+- [L35–36](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L35-L36) **preproc_def** `#define IDC_EDIT_MID_ITEMMIX_2 1031`
+- [L36–37](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L36-L37) **preproc_def** `#define IDC_EDIT_SID_ITEMMIX_2 1032`
+- [L37–38](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L37-L38) **preproc_def** `#define IDC_EDIT_NAME_ITEMMIX_2 1033`
+- [L38–39](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L38-L39) **preproc_def** `#define IDC_BUTTON_ITEMMIX_2 1034`
+- [L39–40](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L39-L40) **preproc_def** `#define IDC_BUTTON_ITEMMIX_DEL_2 1035`
+- [L40–41](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L40-L41) **preproc_def** `#define IDC_EDIT_MID_ITEMMIX_3 1036`
+- [L41–42](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L41-L42) **preproc_def** `#define IDC_EDIT_SID_ITEMMIX_3 1037`
+- [L42–43](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L42-L43) **preproc_def** `#define IDC_EDIT_NAME_ITEMMIX_3 1038`
+- [L43–44](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L43-L44) **preproc_def** `#define IDC_BUTTON_ITEMMIX_3 1039`
+- [L44–45](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L44-L45) **preproc_def** `#define IDC_BUTTON_ITEMMIX_DEL_3 1040`
+- [L45–46](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L45-L46) **preproc_def** `#define IDC_EDIT_MID_ITEMMIX_4 1041`
+- [L46–47](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L46-L47) **preproc_def** `#define IDC_EDIT_SID_ITEMMIX_4 1042`
+- [L47–48](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L47-L48) **preproc_def** `#define IDC_EDIT_NAME_ITEMMIX_4 1043`
+- [L48–49](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L48-L49) **preproc_def** `#define IDC_BUTTON_ITEMMIX_4 1044`
+- [L49–50](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L49-L50) **preproc_def** `#define IDC_BUTTON_ITEMMIX_DEL_4 1045`
+- [L50–51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L50-L51) **preproc_def** `#define IDC_BUTTON_ITEMMIX_SAVE 1046`
+- [L51–52](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L51-L52) **preproc_def** `#define IDC_EDIT_NUM_RESULT 1047`
+- [L52–53](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L52-L53) **preproc_def** `#define IDC_BUTTON_OK 1047`
+- [L53–54](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L53-L54) **preproc_def** `#define IDC_EDIT_NUM_ITEMMIX_0 1048`
+- [L54–55](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L54-L55) **preproc_def** `#define IDC_EDIT_NUM_ITEMMIX_1 1049`
+- [L55–56](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L55-L56) **preproc_def** `#define IDC_EDIT_NUM_ITEMMIX_2 1050`
+- [L56–57](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L56-L57) **preproc_def** `#define IDC_EDIT_NUM_ITEMMIX_3 1051`
+- [L57–58](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L57-L58) **preproc_def** `#define IDC_EDIT_NUM_ITEMMIX_4 1052`
+- [L58–59](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L58-L59) **preproc_def** `#define IDC_EDIT_DATA_TIME 1053`
+- [L59–60](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L59-L60) **preproc_def** `#define IDC_CHECK1 1054`
+- [L60–61](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L60-L61) **preproc_def** `#define IDC_CHECK_GENERATE_RANDOM_OPTION 1054`
+- [L61–62](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L61-L62) **preproc_def** `#define IDC_EDIT_DATA_3 1057`
+- [L62–63](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L62-L63) **preproc_def** `#define IDC_EDIT_DATA_4 1058`
+- [L63–64](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L63-L64) **preproc_def** `#define IDC_EDIT_DATA_5 1059`
+- [L64–65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L64-L65) **preproc_def** `#define IDC_EDIT_DATA_6 1060`
+- [L65–66](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L65-L66) **preproc_def** `#define IDC_EDIT_DATA_9 1063`
+- [L66–67](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L66-L67) **preproc_def** `#define IDC_EDIT_DATA_10 1064`
+- [L67–68](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L67-L68) **preproc_def** `#define IDC_EDIT_DATA_11 1065`
+- [L68–69](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L68-L69) **preproc_def** `#define IDC_EDIT_DATA_LEVEL 1066`
+- [L69–70](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L69-L70) **preproc_def** `#define IDC_EDIT_DATA_ITEM_ATT 1067`
+- [L70–71](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L70-L71) **preproc_def** `#define IDC_EDIT_DATA_ITEM_DEF 1068`
+- [L71–72](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L71-L72) **preproc_def** `#define IDC_EDIT_DATA_ITEM_RES_FIRE 1069`
+- [L72–73](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L72-L73) **preproc_def** `#define IDC_EDIT_DATA_ITEM_RES_ICE 1070`
+- [L73–74](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L73-L74) **preproc_def** `#define IDC_COMBO_ITEM_SEARCH 1071`
+- [L74–75](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L74-L75) **preproc_def** `#define IDC_EDIT_DATA_ITEM_RES_ELECT 1071`
+- [L75–76](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L75-L76) **preproc_def** `#define IDC_EDIT_ITEM_SEARCH 1072`
+- [L76–77](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L76-L77) **preproc_def** `#define IDC_EDIT_DATA_ITEM_RES_POISON 1072`
+- [L77–78](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L77-L78) **preproc_def** `#define IDC_EDIT_DATA_LEVEL8 1073`
+- [L78–79](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L78-L79) **preproc_def** `#define IDC_EDIT_DATA_ITEM_RES_SPIRIT 1073`
+- [L79–80](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L79-L80) **preproc_def** `#define IDC_COMBO_CATEGORY 1096`
+- [L80–81](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L80-L81) **preproc_def** `#define IDC_BUTTON_HELPER_SEARCH 1136`
+- [L86–87](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L86-L87) **preproc_def** `#define _APS_NEXT_RESOURCE_VALUE 129`
+- [L87–88](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L87-L88) **preproc_def** `#define _APS_NEXT_COMMAND_VALUE 32771`
+- [L88–89](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L88-L89) **preproc_def** `#define _APS_NEXT_CONTROL_VALUE 1055`
+- [L89–90](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L89-L90) **preproc_def** `#define _APS_NEXT_SYMED_VALUE 101`
+
+## Conditional compilation and directives
+- [L5](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L5) `#define IDD_EDITORITEMMIX_DIALOG 102`
+- [L6](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L6) `#define IDR_MAINFRAME 128`
+- [L7](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L7) `#define IDD_DLG_FIND_ITEM 169`
+- [L8](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L8) `#define IDC_BUTTON_FILE_LOAD 1000`
+- [L9](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L9) `#define IDC_BUTTON_FILE_SAVE 1001`
+- [L10](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L10) `#define IDC_BUTTON_FILE_IMPORT 1002`
+- [L11](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L11) `#define IDC_BUTTON_ITEMMIX_ADD 1003`
+- [L12](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L12) `#define IDC_BUTTON_ITEMMIX_EDIT 1004`
+- [L13](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L13) `#define IDC_BUTTON_ITEMMIX_DELETE 1005`
+- [L14](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L14) `#define IDC_BUTTON_ITEMMIX_CLEAR 1006`
+- [L15](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L15) `#define IDC_EDIT_ITEMMIX_ID 1009`
+- [L16](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L16) `#define IDC_EDIT_MID_RESULT 1010`
+- [L17](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L17) `#define IDC_EDIT_SID_RESULT 1011`
+- [L18](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L18) `#define IDC_EDIT_ITEMMIX_RATE 1012`
+- [L19](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L19) `#define IDC_EDIT_ITEMMIX_PRICE 1013`
+- [L20](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L20) `#define IDC_EDIT_NAME_RESULT 1014`
+- [L21](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L21) `#define IDC_LIST_ITEMMIX 1016`
+- [L22](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L22) `#define IDC_LIST 1016`
+- [L23](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L23) `#define IDC_BUTTON_ITEMMIX_RESULT 1019`
+- [L24](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L24) `#define IDC_EDIT_MID_ITEMMIX_0 1020`
+- [L25](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L25) `#define IDC_BUTTON_ITEMMIX_DEL_RESULT 1021`
+- [L26](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L26) `#define IDC_EDIT_SID_ITEMMIX_0 1022`
+- [L27](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L27) `#define IDC_EDIT_NAME_ITEMMIX_0 1023`
+- [L28](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L28) `#define IDC_BUTTON_ITEMMIX_0 1024`
+- [L29](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L29) `#define IDC_BUTTON_ITEMMIX_DEL_0 1025`
+- [L30](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L30) `#define IDC_EDIT_MID_ITEMMIX_1 1026`
+- [L31](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L31) `#define IDC_EDIT_SID_ITEMMIX_1 1027`
+- [L32](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L32) `#define IDC_EDIT_NAME_ITEMMIX_1 1028`
+- [L33](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L33) `#define IDC_BUTTON_ITEMMIX_1 1029`
+- [L34](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L34) `#define IDC_BUTTON_ITEMMIX_DEL_1 1030`
+- [L35](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L35) `#define IDC_EDIT_MID_ITEMMIX_2 1031`
+- [L36](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L36) `#define IDC_EDIT_SID_ITEMMIX_2 1032`
+- [L37](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L37) `#define IDC_EDIT_NAME_ITEMMIX_2 1033`
+- [L38](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L38) `#define IDC_BUTTON_ITEMMIX_2 1034`
+- [L39](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L39) `#define IDC_BUTTON_ITEMMIX_DEL_2 1035`
+- [L40](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L40) `#define IDC_EDIT_MID_ITEMMIX_3 1036`
+- [L41](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L41) `#define IDC_EDIT_SID_ITEMMIX_3 1037`
+- [L42](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L42) `#define IDC_EDIT_NAME_ITEMMIX_3 1038`
+- [L43](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L43) `#define IDC_BUTTON_ITEMMIX_3 1039`
+- [L44](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L44) `#define IDC_BUTTON_ITEMMIX_DEL_3 1040`
+- [L45](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L45) `#define IDC_EDIT_MID_ITEMMIX_4 1041`
+- [L46](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L46) `#define IDC_EDIT_SID_ITEMMIX_4 1042`
+- [L47](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L47) `#define IDC_EDIT_NAME_ITEMMIX_4 1043`
+- [L48](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L48) `#define IDC_BUTTON_ITEMMIX_4 1044`
+- [L49](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L49) `#define IDC_BUTTON_ITEMMIX_DEL_4 1045`
+- [L50](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L50) `#define IDC_BUTTON_ITEMMIX_SAVE 1046`
+- [L51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L51) `#define IDC_EDIT_NUM_RESULT 1047`
+- [L52](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L52) `#define IDC_BUTTON_OK 1047`
+- [L53](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L53) `#define IDC_EDIT_NUM_ITEMMIX_0 1048`
+- [L54](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L54) `#define IDC_EDIT_NUM_ITEMMIX_1 1049`
+- [L55](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L55) `#define IDC_EDIT_NUM_ITEMMIX_2 1050`
+- [L56](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L56) `#define IDC_EDIT_NUM_ITEMMIX_3 1051`
+- [L57](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L57) `#define IDC_EDIT_NUM_ITEMMIX_4 1052`
+- [L58](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L58) `#define IDC_EDIT_DATA_TIME 1053`
+- [L59](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L59) `#define IDC_CHECK1 1054`
+- [L60](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L60) `#define IDC_CHECK_GENERATE_RANDOM_OPTION 1054`
+- [L61](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L61) `#define IDC_EDIT_DATA_3 1057`
+- [L62](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L62) `#define IDC_EDIT_DATA_4 1058`
+- [L63](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L63) `#define IDC_EDIT_DATA_5 1059`
+- [L64](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L64) `#define IDC_EDIT_DATA_6 1060`
+- [L65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L65) `#define IDC_EDIT_DATA_9 1063`
+- [L66](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L66) `#define IDC_EDIT_DATA_10 1064`
+- [L67](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L67) `#define IDC_EDIT_DATA_11 1065`
+- [L68](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L68) `#define IDC_EDIT_DATA_LEVEL 1066`
+- [L69](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L69) `#define IDC_EDIT_DATA_ITEM_ATT 1067`
+- [L70](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L70) `#define IDC_EDIT_DATA_ITEM_DEF 1068`
+- [L71](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L71) `#define IDC_EDIT_DATA_ITEM_RES_FIRE 1069`
+- [L72](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L72) `#define IDC_EDIT_DATA_ITEM_RES_ICE 1070`
+- [L73](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L73) `#define IDC_COMBO_ITEM_SEARCH 1071`
+- [L74](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L74) `#define IDC_EDIT_DATA_ITEM_RES_ELECT 1071`
+- [L75](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L75) `#define IDC_EDIT_ITEM_SEARCH 1072`
+- [L76](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L76) `#define IDC_EDIT_DATA_ITEM_RES_POISON 1072`
+- [L77](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L77) `#define IDC_EDIT_DATA_LEVEL8 1073`
+- [L78](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L78) `#define IDC_EDIT_DATA_ITEM_RES_SPIRIT 1073`
+- [L79](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L79) `#define IDC_COMBO_CATEGORY 1096`
+- [L80](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L80) `#define IDC_BUTTON_HELPER_SEARCH 1136`
+- [L84](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L84) `#ifdef APSTUDIO_INVOKED`
+- [L85](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L85) `#ifndef APSTUDIO_READONLY_SYMBOLS`
+- [L86](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L86) `#define _APS_NEXT_RESOURCE_VALUE 129`
+- [L87](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L87) `#define _APS_NEXT_COMMAND_VALUE 32771`
+- [L88](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L88) `#define _APS_NEXT_CONTROL_VALUE 1055`
+- [L89](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L89) `#define _APS_NEXT_SYMED_VALUE 101`
+- [L90](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L90) `#endif`
+- [L91](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/resource.h#L91) `#endif`

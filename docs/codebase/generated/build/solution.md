@@ -1,0 +1,191 @@
+# Visual Studio solution
+
+Source: [RanSource/RanOnline.sln](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/RanOnline.sln)
+
+## Solution projects and folders
+
+- `Client` — `Client` (solution folder or unresolved)
+- `Lib` — `Lib` (solution folder or unresolved)
+- `Tools` — `Tools` (solution folder or unresolved)
+- `Lib_BugTrap` — `BugTrap\BugTrap.vcxproj` → [RanSource/BugTrap/BugTrap.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/BugTrap/BugTrap.vcxproj)
+- `Lib_ZLib` — `Lib_ZLib\Lib_ZLib.vcxproj` → [RanSource/Lib_ZLib/Lib_ZLib.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_ZLib/Lib_ZLib.vcxproj)
+- `Lib_Engine` — `Lib_Engine\Lib_Engine.vcxproj` → [RanSource/Lib_Engine/Lib_Engine.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Lib_Engine.vcxproj)
+- `Lib_Helper` — `Lib_Helper\Lib_Helper.vcxproj` → [RanSource/Lib_Helper/Lib_Helper.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/Lib_Helper.vcxproj)
+- `Lib_Network` — `Lib_Network\Lib_Network.vcxproj` → [RanSource/Lib_Network/Lib_Network.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Network/Lib_Network.vcxproj)
+- `Lib_Client` — `Lib_Client\Lib_Client.vcxproj` → [RanSource/Lib_Client/Lib_Client.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/Lib_Client.vcxproj)
+- `Lib_ClientUI` — `Lib_ClientUI\Lib_ClientUI.vcxproj` → [RanSource/Lib_ClientUI/Lib_ClientUI.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_ClientUI/Lib_ClientUI.vcxproj)
+- `Servers` — `Servers` (solution folder or unresolved)
+- `ServerSession` — `ServerSession\ServerSession.vcxproj` → [RanSource/ServerSession/ServerSession.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/ServerSession/ServerSession.vcxproj)
+- `ServerLogin` — `ServerLogin\ServerLogin.vcxproj` → [RanSource/ServerLogin/ServerLogin.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/ServerLogin/ServerLogin.vcxproj)
+- `ServerAgent` — `ServerAgent\ServerAgent.vcxproj` → [RanSource/ServerAgent/ServerAgent.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/ServerAgent/ServerAgent.vcxproj)
+- `Editor_Item` — `EditorItem\EditorItem.vcxproj` → [RanSource/EditorItem/EditorItem.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItem/EditorItem.vcxproj)
+- `Editor_MobNpc` — `EditorMobNpc\EditorMobNpc.vcxproj` → [RanSource/EditorMobNpc/EditorMobNpc.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorMobNpc/EditorMobNpc.vcxproj)
+- `Editor_NpcAction` — `EditorNpcAction\EditorNpcAction.vcxproj` → [RanSource/EditorNpcAction/EditorNpcAction.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorNpcAction/EditorNpcAction.vcxproj)
+- `Editor_Level` — `EditorLevel\EditorLevel.vcxproj` → [RanSource/EditorLevel/EditorLevel.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorLevel/EditorLevel.vcxproj)
+- `ServerField` — `ServerField\ServerField.vcxproj` → [RanSource/ServerField/ServerField.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/ServerField/ServerField.vcxproj)
+- `Editor_Skill` — `EditorSkill\EditorSkill.vcxproj` → [RanSource/EditorSkill/EditorSkill.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/EditorSkill.vcxproj)
+- `Emulator` — `GameEmulator\GameEmulator.vcxproj` → [RanSource/GameEmulator/GameEmulator.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameEmulator/GameEmulator.vcxproj)
+- `Editor_Text` — `EditorText\EditorText.vcxproj` → [RanSource/EditorText/EditorText.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorText/EditorText.vcxproj)
+- `Editor_Quest` — `EditorQuest\EditorQuest.vcxproj` → [RanSource/EditorQuest/EditorQuest.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorQuest/EditorQuest.vcxproj)
+- `Editor_ItemMix` — `EditorItemMix\EditorItemMix.vcxproj` → [RanSource/EditorItemMix/EditorItemMix.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorItemMix/EditorItemMix.vcxproj)
+- `Editor_GenItem` — `EditGenItem\EditGenItem.vcxproj` → [RanSource/EditGenItem/EditGenItem.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditGenItem/EditGenItem.vcxproj)
+- `Editor_Activity` — `EditorActivity\EditorActivity.vcxproj` → [RanSource/EditorActivity/EditorActivity.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorActivity/EditorActivity.vcxproj)
+- `Editor_MapsList` — `EditorMapsList\EditorMapsList.vcxproj` → [RanSource/EditorMapsList/EditorMapsList.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorMapsList/EditorMapsList.vcxproj)
+- `Editor_SkinChar` — `EditorSkinChar\EditorSkinChar.vcxproj` → [RanSource/EditorSkinChar/EditorSkinChar.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkinChar/EditorSkinChar.vcxproj)
+- `Editor_SkinPiece` — `EditorSkinPiece\EditorSkinPiece.vcxproj` → [RanSource/EditorSkinPiece/EditorSkinPiece.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkinPiece/EditorSkinPiece.vcxproj)
+- `Editor_Taxi` — `EditorTaxi\EditorTaxi.vcxproj` → [RanSource/EditorTaxi/EditorTaxi.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorTaxi/EditorTaxi.vcxproj)
+- `Editor_Viewer` — `GameViewer\GameViewer.vcxproj` → [RanSource/GameViewer/GameViewer.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameViewer/GameViewer.vcxproj)
+- `GM_Tool` — `GMTool\GMTool.vcxproj` → [RanSource/GMTool/GMTool.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/GMTool.vcxproj)
+- `Editor_Crypt` — `FileCrypt\FileCrypt.vcxproj` → [RanSource/FileCrypt/FileCrypt.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/FileCrypt/FileCrypt.vcxproj)
+- `Editor_RCC` — `CryptionRCC\CryptionRCC.vcxproj` → [RanSource/CryptionRCC/CryptionRCC.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/CryptionRCC/CryptionRCC.vcxproj)
+- `GameClient` — `GameClient\GameClient.vcxproj` → [RanSource/GameClient/GameClient.vcxproj](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GameClient/GameClient.vcxproj)
+
+## Explicit solution dependency sections
+
+- `Editor_ItemMix` → `Lib_Engine`
+- `Editor_ItemMix` → `Lib_Helper`
+- `Editor_ItemMix` → `Lib_Network`
+- `Editor_ItemMix` → `Lib_BugTrap`
+- `Editor_ItemMix` → `Lib_Client`
+- `Editor_ItemMix` → `Lib_ClientUI`
+- `Editor_GenItem` → `Lib_Engine`
+- `Editor_GenItem` → `Lib_Helper`
+- `Editor_GenItem` → `Lib_Network`
+- `Editor_GenItem` → `Lib_BugTrap`
+- `Editor_GenItem` → `Lib_Client`
+- `Editor_GenItem` → `Lib_ClientUI`
+- `Editor_Activity` → `Lib_Engine`
+- `Editor_Activity` → `Lib_Helper`
+- `Editor_Activity` → `Lib_Network`
+- `Editor_Activity` → `Lib_BugTrap`
+- `Editor_Activity` → `Lib_Client`
+- `Editor_Activity` → `Lib_ClientUI`
+
+## Solution configurations and project mappings
+
+- `Debug\|Win32 = Debug\|Win32`
+- `Release\|Win32 = Release\|Win32`
+- `{A50A8D67-547A-4479-B35E-B06ED398A7E8}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{A50A8D67-547A-4479-B35E-B06ED398A7E8}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{A50A8D67-547A-4479-B35E-B06ED398A7E8}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{A50A8D67-547A-4479-B35E-B06ED398A7E8}.Release\|Win32.Build.0 = Release\|Win32`
+- `{BE29FBDC-5BEE-4100-B9E7-A4ADE3C69880}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{BE29FBDC-5BEE-4100-B9E7-A4ADE3C69880}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{BE29FBDC-5BEE-4100-B9E7-A4ADE3C69880}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{BE29FBDC-5BEE-4100-B9E7-A4ADE3C69880}.Release\|Win32.Build.0 = Release\|Win32`
+- `{1F650903-75F6-43BB-93AD-7A67B2488B01}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{1F650903-75F6-43BB-93AD-7A67B2488B01}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{1F650903-75F6-43BB-93AD-7A67B2488B01}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{1F650903-75F6-43BB-93AD-7A67B2488B01}.Release\|Win32.Build.0 = Release\|Win32`
+- `{46D6A409-7896-4686-86C8-5BBC3518D882}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{46D6A409-7896-4686-86C8-5BBC3518D882}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{46D6A409-7896-4686-86C8-5BBC3518D882}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{46D6A409-7896-4686-86C8-5BBC3518D882}.Release\|Win32.Build.0 = Release\|Win32`
+- `{523C5638-06A5-4A16-A05E-60A47A0F7CF9}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{523C5638-06A5-4A16-A05E-60A47A0F7CF9}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{523C5638-06A5-4A16-A05E-60A47A0F7CF9}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{523C5638-06A5-4A16-A05E-60A47A0F7CF9}.Release\|Win32.Build.0 = Release\|Win32`
+- `{B70C5838-7961-45A0-91D0-4DFDD99B114D}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{B70C5838-7961-45A0-91D0-4DFDD99B114D}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{B70C5838-7961-45A0-91D0-4DFDD99B114D}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{B70C5838-7961-45A0-91D0-4DFDD99B114D}.Release\|Win32.Build.0 = Release\|Win32`
+- `{D5BAD558-A7BC-48E4-98DB-BF56188E04C7}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{D5BAD558-A7BC-48E4-98DB-BF56188E04C7}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{D5BAD558-A7BC-48E4-98DB-BF56188E04C7}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{D5BAD558-A7BC-48E4-98DB-BF56188E04C7}.Release\|Win32.Build.0 = Release\|Win32`
+- `{927DDA5E-DFAA-44FB-9357-2D91507262EE}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{927DDA5E-DFAA-44FB-9357-2D91507262EE}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{927DDA5E-DFAA-44FB-9357-2D91507262EE}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{927DDA5E-DFAA-44FB-9357-2D91507262EE}.Release\|Win32.Build.0 = Release\|Win32`
+- `{F4D7FC7D-D0CE-47BE-9622-06C53A6187D2}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{F4D7FC7D-D0CE-47BE-9622-06C53A6187D2}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{F4D7FC7D-D0CE-47BE-9622-06C53A6187D2}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{F4D7FC7D-D0CE-47BE-9622-06C53A6187D2}.Release\|Win32.Build.0 = Release\|Win32`
+- `{748976D8-2733-45B6-B1A8-FDD3A56C31FC}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{748976D8-2733-45B6-B1A8-FDD3A56C31FC}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{748976D8-2733-45B6-B1A8-FDD3A56C31FC}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{748976D8-2733-45B6-B1A8-FDD3A56C31FC}.Release\|Win32.Build.0 = Release\|Win32`
+- `{74F04D71-6A18-4D49-A5A3-CDC6854E30A5}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{74F04D71-6A18-4D49-A5A3-CDC6854E30A5}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{74F04D71-6A18-4D49-A5A3-CDC6854E30A5}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{74F04D71-6A18-4D49-A5A3-CDC6854E30A5}.Release\|Win32.Build.0 = Release\|Win32`
+- `{1301EB19-20FC-4040-A1BD-DCB612F2E7F8}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{1301EB19-20FC-4040-A1BD-DCB612F2E7F8}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{1301EB19-20FC-4040-A1BD-DCB612F2E7F8}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{1301EB19-20FC-4040-A1BD-DCB612F2E7F8}.Release\|Win32.Build.0 = Release\|Win32`
+- `{79B727A1-3EC4-46B9-B2ED-3739B6B843A6}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{79B727A1-3EC4-46B9-B2ED-3739B6B843A6}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{79B727A1-3EC4-46B9-B2ED-3739B6B843A6}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{79B727A1-3EC4-46B9-B2ED-3739B6B843A6}.Release\|Win32.Build.0 = Release\|Win32`
+- `{608AB3EC-B356-40DA-A99B-66098B0DC4D7}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{608AB3EC-B356-40DA-A99B-66098B0DC4D7}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{608AB3EC-B356-40DA-A99B-66098B0DC4D7}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{608AB3EC-B356-40DA-A99B-66098B0DC4D7}.Release\|Win32.Build.0 = Release\|Win32`
+- `{8907F02A-A766-4C0F-AB9E-585192AA4AA9}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{8907F02A-A766-4C0F-AB9E-585192AA4AA9}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{8907F02A-A766-4C0F-AB9E-585192AA4AA9}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{8907F02A-A766-4C0F-AB9E-585192AA4AA9}.Release\|Win32.Build.0 = Release\|Win32`
+- `{6AC08F12-789E-4C53-AFE6-A4F4ED48711D}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{6AC08F12-789E-4C53-AFE6-A4F4ED48711D}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{6AC08F12-789E-4C53-AFE6-A4F4ED48711D}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{6AC08F12-789E-4C53-AFE6-A4F4ED48711D}.Release\|Win32.Build.0 = Release\|Win32`
+- `{8F42C267-1E00-4462-B032-887105C85148}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{8F42C267-1E00-4462-B032-887105C85148}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{8F42C267-1E00-4462-B032-887105C85148}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{8F42C267-1E00-4462-B032-887105C85148}.Release\|Win32.Build.0 = Release\|Win32`
+- `{41D73EAA-3AF8-4902-A0ED-CAE8DDA1E71A}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{41D73EAA-3AF8-4902-A0ED-CAE8DDA1E71A}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{41D73EAA-3AF8-4902-A0ED-CAE8DDA1E71A}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{41D73EAA-3AF8-4902-A0ED-CAE8DDA1E71A}.Release\|Win32.Build.0 = Release\|Win32`
+- `{8E680B64-AE8F-47B2-812E-55CAC35EBDF6}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{8E680B64-AE8F-47B2-812E-55CAC35EBDF6}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{8E680B64-AE8F-47B2-812E-55CAC35EBDF6}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{8E680B64-AE8F-47B2-812E-55CAC35EBDF6}.Release\|Win32.Build.0 = Release\|Win32`
+- `{8A93E689-45ED-4B08-9024-CA9157CFC67C}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{8A93E689-45ED-4B08-9024-CA9157CFC67C}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{8A93E689-45ED-4B08-9024-CA9157CFC67C}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{8A93E689-45ED-4B08-9024-CA9157CFC67C}.Release\|Win32.Build.0 = Release\|Win32`
+- `{CAF28A80-6511-4DA5-A270-3E7AD1A20BEB}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{CAF28A80-6511-4DA5-A270-3E7AD1A20BEB}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{CAF28A80-6511-4DA5-A270-3E7AD1A20BEB}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{CAF28A80-6511-4DA5-A270-3E7AD1A20BEB}.Release\|Win32.Build.0 = Release\|Win32`
+- `{50A62056-ABD8-4E9E-AC61-FDE76E995274}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{50A62056-ABD8-4E9E-AC61-FDE76E995274}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{50A62056-ABD8-4E9E-AC61-FDE76E995274}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{50A62056-ABD8-4E9E-AC61-FDE76E995274}.Release\|Win32.Build.0 = Release\|Win32`
+- `{1D765394-6E1A-40F2-BB90-2EB08B84A7A1}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{1D765394-6E1A-40F2-BB90-2EB08B84A7A1}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{1D765394-6E1A-40F2-BB90-2EB08B84A7A1}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{1D765394-6E1A-40F2-BB90-2EB08B84A7A1}.Release\|Win32.Build.0 = Release\|Win32`
+- `{65BC0BF2-6656-45D1-855E-EB8F16458FB7}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{65BC0BF2-6656-45D1-855E-EB8F16458FB7}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{65BC0BF2-6656-45D1-855E-EB8F16458FB7}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{65BC0BF2-6656-45D1-855E-EB8F16458FB7}.Release\|Win32.Build.0 = Release\|Win32`
+- `{C3B88659-228D-4175-A446-1A2BC0898D49}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{C3B88659-228D-4175-A446-1A2BC0898D49}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{C3B88659-228D-4175-A446-1A2BC0898D49}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{C3B88659-228D-4175-A446-1A2BC0898D49}.Release\|Win32.Build.0 = Release\|Win32`
+- `{5B651568-0B00-46C7-BAD3-E6944D094B82}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{5B651568-0B00-46C7-BAD3-E6944D094B82}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{5B651568-0B00-46C7-BAD3-E6944D094B82}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{5B651568-0B00-46C7-BAD3-E6944D094B82}.Release\|Win32.Build.0 = Release\|Win32`
+- `{C784EF8A-2CC2-4F10-AA72-C86709AC3358}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{C784EF8A-2CC2-4F10-AA72-C86709AC3358}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{C784EF8A-2CC2-4F10-AA72-C86709AC3358}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{C784EF8A-2CC2-4F10-AA72-C86709AC3358}.Release\|Win32.Build.0 = Release\|Win32`
+- `{6C0CBB63-CBD7-4AB2-B372-D927998E3218}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{6C0CBB63-CBD7-4AB2-B372-D927998E3218}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{6C0CBB63-CBD7-4AB2-B372-D927998E3218}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{6C0CBB63-CBD7-4AB2-B372-D927998E3218}.Release\|Win32.Build.0 = Release\|Win32`
+- `{2E62027E-53E5-4ADA-8AFD-8E94F3081AA1}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{2E62027E-53E5-4ADA-8AFD-8E94F3081AA1}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{2E62027E-53E5-4ADA-8AFD-8E94F3081AA1}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{2E62027E-53E5-4ADA-8AFD-8E94F3081AA1}.Release\|Win32.Build.0 = Release\|Win32`
+- `{E6925A1C-53E2-423E-81C6-05C7769461D0}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{E6925A1C-53E2-423E-81C6-05C7769461D0}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{E6925A1C-53E2-423E-81C6-05C7769461D0}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{E6925A1C-53E2-423E-81C6-05C7769461D0}.Release\|Win32.Build.0 = Release\|Win32`
+- `{F6634E62-8E6E-44CA-8290-0F367EF4EF99}.Debug\|Win32.ActiveCfg = Debug\|Win32`
+- `{F6634E62-8E6E-44CA-8290-0F367EF4EF99}.Debug\|Win32.Build.0 = Debug\|Win32`
+- `{F6634E62-8E6E-44CA-8290-0F367EF4EF99}.Release\|Win32.ActiveCfg = Release\|Win32`
+- `{F6634E62-8E6E-44CA-8290-0F367EF4EF99}.Release\|Win32.Build.0 = Release\|Win32`

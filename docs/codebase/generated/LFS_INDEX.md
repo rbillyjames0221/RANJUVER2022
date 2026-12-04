@@ -1,0 +1,52 @@
+# Git LFS object manifest
+
+49126 pointers; 6760232910 declared original bytes (sum, not deduplicated storage). No LFS download or billing-triggering hydration performed.
+
+- [RanClient/Database](lfs/b867cfac921d.md) — 4 pointers, 11163648 original bytes
+- [RanClient/Database/Other](lfs/f8f7fc7fff77.md) — 19 pointers, 288777 original bytes
+- [RanClient/RAN EP7](lfs/7f9e6db0d9bb.md) — 21 pointers, 25332620 original bytes
+- [RanClient/RAN EP7/Hackshield](lfs/61b1a63dac95.md) — 22 pointers, 10577580 original bytes
+- [RanClient/RAN EP7/Hackshield/asc](lfs/9b8d352524f9.md) — 22 pointers, 4405583 original bytes
+- [RanClient/RAN EP7/data/animation](lfs/2d5cbc629d21.md) — 6229 pointers, 644485868 original bytes
+- [RanClient/RAN EP7/data/editor](lfs/c1354bf1fcb5.md) — 8 pointers, 179653 original bytes
+- [RanClient/RAN EP7/data/effect](lfs/0325e5f4e85b.md) — 3247 pointers, 20060220 original bytes
+- [RanClient/RAN EP7/data/effect/char](lfs/9c4839014d77.md) — 203 pointers, 230288 original bytes
+- [RanClient/RAN EP7/data/glogic](lfs/5c4e89ddd793.md) — 280 pointers, 25984852 original bytes
+- [RanClient/RAN EP7/data/glogic/level](lfs/cb639e36479a.md) — 210 pointers, 24825914 original bytes
+- [RanClient/RAN EP7/data/glogic/npctalk](lfs/6c18821ce4e5.md) — 314 pointers, 3766178 original bytes
+- [RanClient/RAN EP7/data/glogic/quest](lfs/cc65a65af32f.md) — 883 pointers, 1320903 original bytes
+- [RanClient/RAN EP7/data/glogicserver](lfs/7931e5840b95.md) — 609 pointers, 1186964 original bytes
+- [RanClient/RAN EP7/data/help](lfs/b6275dfff06a.md) — 6 pointers, 155746 original bytes
+- [RanClient/RAN EP7/data/map](lfs/007fcffeab9f.md) — 281 pointers, 1291384294 original bytes
+- [RanClient/RAN EP7/data/object](lfs/37d7bf955a2e.md) — 718 pointers, 48774796 original bytes
+- [RanClient/RAN EP7/data/piece](lfs/9d417cb28c54.md) — 604 pointers, 33915463 original bytes
+- [RanClient/RAN EP7/data/skeleton](lfs/30e923f2c647.md) — 742 pointers, 8666506 original bytes
+- [RanClient/RAN EP7/data/skin](lfs/eea1fa38c1c1.md) — 2686 pointers, 395883548 original bytes
+- [RanClient/RAN EP7/data/skinobject](lfs/af8615ae0e4b.md) — 14651 pointers, 33482012 original bytes
+- [RanClient/RAN EP7/data/textures/gui](lfs/e670988903da.md) — 2 pointers, 165059 original bytes
+- [RanClient/RAN EP7/sounds/bgm](lfs/54f345e8d86f.md) — 30 pointers, 101971562 original bytes
+- [RanClient/RAN EP7/sounds/sfx](lfs/1c187c67223c.md) — 838 pointers, 110614332 original bytes
+- [RanClient/RAN EP7/textures](lfs/ffa4e524865e.md) — 5 pointers, 1224072 original bytes
+- [RanClient/RAN EP7/textures/Costume/Money Heist](lfs/da064569ea8a.md) — 7 pointers, 629879 original bytes
+- [RanClient/RAN EP7/textures/bike](lfs/5f55136fe318.md) — 509 pointers, 115470652 original bytes
+- [RanClient/RAN EP7/textures/blackcatyb/Costume/Ashe](lfs/d7c95f4e77cc.md) — 1 pointers, 524416 original bytes
+- [RanClient/RAN EP7/textures/blackcatyb/Costume/Money Heist](lfs/438ddcbcea11.md) — 7 pointers, 629879 original bytes
+- [RanClient/RAN EP7/textures/bulletin](lfs/d8d12cc7ad1f.md) — 4 pointers, 2362749 original bytes
+- [RanClient/RAN EP7/textures/char](lfs/998da39fbbb5.md) — 5452 pointers, 823203633 original bytes
+- [RanClient/RAN EP7/textures/club](lfs/93213dfdb582.md) — 4 pointers, 263860 original bytes
+- [RanClient/RAN EP7/textures/costum](lfs/a1feeb328b8c.md) — 207 pointers, 43809257 original bytes
+- [RanClient/RAN EP7/textures/effect](lfs/2e7bd7262653.md) — 724 pointers, 138543120 original bytes
+- [RanClient/RAN EP7/textures/effect/skill](lfs/b1bb4ca0816e.md) — 153 pointers, 6472987 original bytes
+- [RanClient/RAN EP7/textures/effect/skill/magic](lfs/7977e8e52eda.md) — 17 pointers, 685264 original bytes
+- [RanClient/RAN EP7/textures/gui](lfs/69ff5649413f.md) — 493 pointers, 155731003 original bytes
+- [RanClient/RAN EP7/textures/gui/mini](lfs/f7c8aab748a1.md) — 465 pointers, 640729185 original bytes
+- [RanClient/RAN EP7/textures/item](lfs/3bea71c1a763.md) — 1302 pointers, 205953021 original bytes
+- [RanClient/RAN EP7/textures/lobby](lfs/067ba1d23f2e.md) — 68 pointers, 17859726 original bytes
+- [RanClient/RAN EP7/textures/log_in](lfs/47390a418b3b.md) — 39 pointers, 22053576 original bytes
+- [RanClient/RAN EP7/textures/madara](lfs/7829f7f71a74.md) — 15 pointers, 22510141 original bytes
+- [RanClient/RAN EP7/textures/map](lfs/7cff7bfd3607.md) — 4967 pointers, 773077209 original bytes
+- [RanClient/RAN EP7/textures/map/ldg](lfs/dcd6c4e329d1.md) — 120 pointers, 19295296 original bytes
+- [RanClient/RAN EP7/textures/minimap](lfs/e005093839e4.md) — 459 pointers, 637174875 original bytes
+- [RanClient/RAN EP7/textures/mob](lfs/509f32046c70.md) — 1340 pointers, 244229259 original bytes
+- [RanClient/RAN EP7/textures/shadow](lfs/959783ffd12b.md) — 137 pointers, 80588621 original bytes
+- [RanClient/RAN EP7/textures/worldbattle](lfs/c125569359b3.md) — 2 pointers, 8388864 original bytes

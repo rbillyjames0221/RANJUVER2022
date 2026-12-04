@@ -1,0 +1,919 @@
+# RanSource/GMTool/resource.h — part 1
+
+[Back to file index](resource.h.md)
+
+## Types, fields, declarations, enumerators and macros
+- [L5–6](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L5-L6) **preproc_def** `#define IDOK2 3`
+- [L6–7](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L6-L7) **preproc_def** `#define IDC_USERCHARACTERS_BUTTON_READ 3`
+- [L7–8](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L7-L8) **preproc_def** `#define ID_ADDCOLOUR 3`
+- [L8–9](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L8-L9) **preproc_def** `#define IDC_USER_ITEMBANK_BUTTON_DELETE 4`
+- [L9–10](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L9-L10) **preproc_def** `#define IDC_USER_ITEMBANK_BUTTON_CLEAR 5`
+- [L10–11](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L10-L11) **preproc_def** `#define IDC_USER_ITEMBANK_BUTTON_INSERTITEM 6`
+- [L11–12](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L11-L12) **preproc_def** `#define IDD_GMTOOL_DIALOG 102`
+- [L12–13](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L12-L13) **preproc_def** `#define IDP_SOCKETS_INIT_FAILED 103`
+- [L13–14](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L13-L14) **preproc_def** `#define IDR_MAINFRAME 128`
+- [L14–15](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L14-L15) **preproc_def** `#define IDD_DLG_LOGIN 129`
+- [L15–16](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L15-L16) **preproc_def** `#define IDD_DLG_CONFIG 130`
+- [L16–17](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L16-L17) **preproc_def** `#define IDD_DLG_PRESET_ITEM 131`
+- [L17–18](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L17-L18) **preproc_def** `#define IDD_MAINPAGE_MAIN 132`
+- [L18–19](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L18-L19) **preproc_def** `#define IDD_DLG_PRESET_ITEM_EDIT 134`
+- [L19–20](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L19-L20) **preproc_def** `#define IDD_MAINPAGE_USER 135`
+- [L20–21](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L20-L21) **preproc_def** `#define IDD_MAINPAGE_CHAR 136`
+- [L21–22](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L21-L22) **preproc_def** `#define IDD_DLG_USER_NEW 137`
+- [L22–23](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L22-L23) **preproc_def** `#define IDD_DLG_DATETIME 138`
+- [L23–24](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L23-L24) **preproc_def** `#define IDD_DLG_USER_EDIT 139`
+- [L24–25](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L24-L25) **preproc_def** `#define IDD_DLG_USER_LOGLOGIN 140`
+- [L25–26](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L25-L26) **preproc_def** `#define IDD_DLG_USER_CHARACTERS 141`
+- [L26–27](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L26-L27) **preproc_def** `#define IDD_DLG_CHAR_EDIT 142`
+- [L27–28](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L27-L28) **preproc_def** `#define IDD_CHAREDIT_PAGE_BASIC 143`
+- [L28–29](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L28-L29) **preproc_def** `#define IDD_CHAREDIT_PAGE_INVEN 144`
+- [L29–30](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L29-L30) **preproc_def** `#define IDD_CHAREDIT_PAGE_PUTON 145`
+- [L30–31](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L30-L31) **preproc_def** `#define IDD_CHAREDIT_PAGE_SKILLS 146`
+- [L31–32](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L31-L32) **preproc_def** `#define IDD_DLG_MAP 147`
+- [L32–33](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L32-L33) **preproc_def** `#define IDD_DLG_ITEM 148`
+- [L33–34](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L33-L34) **preproc_def** `#define IDD_DLG_SITEMCUSTOM_EDIT 149`
+- [L34–35](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L34-L35) **preproc_def** `#define IDD_DLG_SKILL_ADD 150`
+- [L35–36](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L35-L36) **preproc_def** `#define IDD_DLG_SKILLLEVEL_EDIT 151`
+- [L36–37](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L36-L37) **preproc_def** `#define IDD_DLG_PRESET_SKILL 152`
+- [L37–38](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L37-L38) **preproc_def** `#define IDD_DLG_PRESET_SKILL_EDIT 153`
+- [L38–39](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L38-L39) **preproc_def** `#define IDD_DLG_SKILL 154`
+- [L39–40](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L39-L40) **preproc_def** `#define IDD_CHAREDIT_PAGE_SLOT_ACTION 155`
+- [L40–41](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L40-L41) **preproc_def** `#define IDD_CHAREDIT_PAGE_SLOT_SKILL 156`
+- [L41–42](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L41-L42) **preproc_def** `#define IDD_DLG_LOCKER_EDIT_GOLD 157`
+- [L42–43](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L42-L43) **preproc_def** `#define IDD_DLG_SKILL_LIST 158`
+- [L43–44](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L43-L44) **preproc_def** `#define IDD_DLG_INVEN_LIST 159`
+- [L44–45](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L44-L45) **preproc_def** `#define IDD_CHAREDIT_PAGE_QUEST 160`
+- [L45–46](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L45-L46) **preproc_def** `#define IDD_DLG_QUEST 161`
+- [L46–47](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L46-L47) **preproc_def** `#define IDD_CHAREDIT_PAGE_COOLTIME 162`
+- [L47–48](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L47-L48) **preproc_def** `#define IDD_CHAREDIT_PAGE_LOCKER 163`
+- [L48–49](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L48-L49) **preproc_def** `#define IDD_LOCKER_PAGE_MAIN 164`
+- [L49–50](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L49-L50) **preproc_def** `#define IDD_LOCKER_PAGE_ITEM_1 165`
+- [L50–51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L50-L51) **preproc_def** `#define IDD_LOCKER_PAGE_ITEM_2 166`
+- [L51–52](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L51-L52) **preproc_def** `#define IDD_LOCKER_PAGE_ITEM_3 167`
+- [L52–53](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L52-L53) **preproc_def** `#define IDD_LOCKER_PAGE_ITEM_4 168`
+- [L53–54](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L53-L54) **preproc_def** `#define IDD_LOCKER_PAGE_ITEM_P 169`
+- [L54–55](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L54-L55) **preproc_def** `#define IDD_MAINPAGE_PET 170`
+- [L55–56](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L55-L56) **preproc_def** `#define IDD_MAINPAGE_VEHICLE 171`
+- [L56–57](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L56-L57) **preproc_def** `#define IDD_MAINPAGE_ITEMSHOP 172`
+- [L57–58](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L57-L58) **preproc_def** `#define IDD_DLG_USER_ITEMBANK 173`
+- [L58–59](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L58-L59) **preproc_def** `#define IDD_DLG_SHOP_ITEMLIST 174`
+- [L59–60](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L59-L60) **preproc_def** `#define IDD_DLG_CHAR_ACTIONLOGS 175`
+- [L60–61](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L60-L61) **preproc_def** `#define IDC_DRAGITEM 175`
+- [L61–62](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L61-L62) **preproc_def** `#define IDD_DLG_PET_EDIT 176`
+- [L62–63](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L62-L63) **preproc_def** `#define IDD_PETEDIT_PAGE_BASIC 177`
+- [L63–64](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L63-L64) **preproc_def** `#define IDD_DLG_COLOR 178`
+- [L64–65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L64-L65) **preproc_def** `#define IDD_DLG_VEHICLE_EDIT 179`
+- [L65–66](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L65-L66) **preproc_def** `#define IDD_VEHICLE_PAGE_BASIC 180`
+- [L66–67](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L66-L67) **preproc_def** `#define IDD_PETEDIT_PAGE_INVEN 181`
+- [L67–68](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L67-L68) **preproc_def** `#define IDD_PETEDIT_PAGE_SKILL 182`
+- [L68–69](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L68-L69) **preproc_def** `#define IDD_PETEDIT_PAGE_SKILLSLOT 183`
+- [L69–70](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L69-L70) **preproc_def** `#define IDD_VEHICLE_PAGE_INVEN 184`
+- [L70–71](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L70-L71) **preproc_def** `#define IDD_DLG_SHOPITEM_EDIT 185`
+- [L71–72](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L71-L72) **preproc_def** `#define IDD_DLG_CHARCOPY 186`
+- [L72–73](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L72-L73) **preproc_def** `#define IDD_DLG_CROW 187`
+- [L73–74](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L73-L74) **preproc_def** `#define IDD_DLG_PETSKILL_LIST 188`
+- [L74–75](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L74-L75) **preproc_def** `#define IDD_CHAREDIT_PAGE_ITEMFOOD 189`
+- [L75–76](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L75-L76) **preproc_def** `#define IDD_CHAREDIT_PAGE_ACTIVITY 190`
+- [L76–77](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L76-L77) **preproc_def** `#define IDD_DLG_ACTIVITY_LIST 191`
+- [L77–78](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L77-L78) **preproc_def** `#define IDD_DLG_ACTIVITY_EDIT 192`
+- [L78–79](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L78-L79) **preproc_def** `#define IDD_VEHICLE_PAGE_COLOR 193`
+- [L79–80](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L79-L80) **preproc_def** `#define IDD_MAINPAGE_EQUIPMENT_LOCK 194`
+- [L80–81](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L80-L81) **preproc_def** `#define IDD_DLG_EQUIPMENT_LOCK_EDIT 195`
+- [L81–82](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L81-L82) **preproc_def** `#define IDD_DLG_EQUIPMENT_LOCK_EDIT1 196`
+- [L82–83](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L82-L83) **preproc_def** `#define IDD_DLG_EQUIPMENT_LOCK_ADD 196`
+- [L83–84](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L83-L84) **preproc_def** `#define IDC_LOGIN_BUTTON_LOGIN 1000`
+- [L84–85](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L84-L85) **preproc_def** `#define IDC_STATIC_TOOL 1000`
+- [L85–86](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L85-L86) **preproc_def** `#define IDC_LOGIN_EDIT_USER 1001`
+- [L86–87](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L86-L87) **preproc_def** `#define IDC_EDITCONSOLE 1001`
+- [L87–88](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L87-L88) **preproc_def** `#define IDC_LOGIN_EDIT_PASS 1002`
+- [L88–89](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L88-L89) **preproc_def** `#define IDC_LOGIN_CHECK_MD5 1003`
+- [L89–90](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L89-L90) **preproc_def** `#define IDC_USEREDIT_EDIT_SERVERGROUP 1003`
+- [L90–91](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L90-L91) **preproc_def** `#define IDC_HUE 1003`
+- [L91–92](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L91-L92) **preproc_def** `#define IDC_SAT 1004`
+- [L92–93](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L92-L93) **preproc_def** `#define IDC_EDIT_CONFIG_USERDB_SERVER 1005`
+- [L93–94](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L93-L94) **preproc_def** `#define IDC_BUTTON_SEARCH 1005`
+- [L94–95](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L94-L95) **preproc_def** `#define IDC_CHAREDIT_INVEN_BUTTON_CLEAR 1005`
+- [L95–96](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L95-L96) **preproc_def** `#define IDC_CHAREDIT_PUTON_BUTTON_CLEAR 1005`
+- [L96–97](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L96-L97) **preproc_def** `#define IDC_CHAREDIT_SKILLS_BUTTON_CLEAR 1005`
+- [L97–98](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L97-L98) **preproc_def** `#define IDC_LUM 1005`
+- [L98–99](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L98-L99) **preproc_def** `#define IDC_EDIT_CONFIG_USERDB_USER 1006`
+- [L99–100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L99-L100) **preproc_def** `#define IDC_RED 1006`
+- [L100–101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L100-L101) **preproc_def** `#define IDC_EDIT_CONFIG_USERDB_DATABASE 1007`
+- [L101–102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L101-L102) **preproc_def** `#define IDC_GREEN 1007`
+- [L102–103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L102-L103) **preproc_def** `#define IDC_EDIT_CONFIG_USERDB_PORT 1008`
+- [L103–104](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L103-L104) **preproc_def** `#define IDC_BLUE 1008`
+- [L104–105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L104-L105) **preproc_def** `#define IDC_EDIT_CONFIG_LOGDB_SERVER 1009`
+- [L105–106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L105-L106) **preproc_def** `#define IDC_EDIT_CONFIG_LOGDB_USER 1010`
+- [L106–107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L106-L107) **preproc_def** `#define IDC_USEREDIT_EDIT_NUM 1010`
+- [L107–108](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L107-L108) **preproc_def** `#define IDC_USEREDIT_EDIT_NAME 1011`
+- [L108–109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L108-L109) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_USERNUM 1011`
+- [L109–110](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L109-L110) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_EDIT_DAMAGE 1011`
+- [L110–111](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L110-L111) **preproc_def** `#define IDC_EDIT_CONFIG_LOGDB_DATABASE 1011`
+- [L111–112](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L111-L112) **preproc_def** `#define IDC_PETEDITBASIC_EDIT_PETFOOD 1011`
+- [L112–113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L112-L113) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_CHANUM 1012`
+- [L113–114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L113-L114) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_EDIT_DEFENSE 1012`
+- [L114–115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L114-L115) **preproc_def** `#define IDC_EDIT_CONFIG_LOGDB_PORT 1012`
+- [L115–116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L115-L116) **preproc_def** `#define IDC_REF 1012`
+- [L116–117](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L116-L117) **preproc_def** `#define IDC_PETEDITBASIC_EDIT_PETSKINSCALE 1012`
+- [L117–118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L117-L118) **preproc_def** `#define IDC_EDIT_CONFIG_GAMEDB_SERVER 1013`
+- [L118–119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L118-L119) **preproc_def** `#define IDC_USEREDIT_EDIT_PASS 1013`
+- [L119–120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L119-L120) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_CHANAME 1013`
+- [L120–121](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L120-L121) **preproc_def** `#define IDC_EDIT_SEARCH 1013`
+- [L121–122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L121-L122) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_EDIT_RES_FIRE 1013`
+- [L122–123](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L122-L123) **preproc_def** `#define IDC_EDIT_CONFIG_GAMEDB_USER 1014`
+- [L123–124](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L123-L124) **preproc_def** `#define IDC_USEREDIT_EDIT_PASS2 1014`
+- [L124–125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L124-L125) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_CHAGUNAME 1014`
+- [L125–126](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L125-L126) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_EDIT_RES_ICE 1014`
+- [L126–127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L126-L127) **preproc_def** `#define IDC_USEREDIT_EDIT_EMAIL 1015`
+- [L127–128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L127-L128) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_CHAEXP 1015`
+- [L128–129](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L128-L129) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_EDIT_RES_ELECTRIC 1015`
+- [L129–130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L129-L130) **preproc_def** `#define IDC_EDIT_CONFIG_GAMEDB_DATABASE 1015`
+- [L130–131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L130-L131) **preproc_def** `#define IDC_LIST_PRESET_ITEM 1016`
+- [L131–132](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L131-L132) **preproc_def** `#define IDC_USEREDIT_BUTTON_MD5 1016`
+- [L132–133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L132-L133) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_CHAMONEY 1016`
+- [L133–134](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L133-L134) **preproc_def** `#define IDC_CHAREDIT_INVEN_LIST 1016`
+- [L134–135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L134-L135) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_EDIT_RES_POISON 1016`
+- [L135–136](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L135-L136) **preproc_def** `#define IDC_EDIT_CONFIG_GAMEDB_PORT 1016`
+- [L136–137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L136-L137) **preproc_def** `#define IDC_CHAREDIT_PUTON_LIST 1016`
+- [L137–138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L137-L138) **preproc_def** `#define IDC_CHAREDIT_SKILLS_LIST 1016`
+- [L138–139](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L138-L139) **preproc_def** `#define IDC_SKILLADD_LIST_SKILL 1016`
+- [L139–140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L139-L140) **preproc_def** `#define IDC_EDIT_CONFIG_SHOPDB_SERVER 1017`
+- [L140–141](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L140-L141) **preproc_def** `#define IDC_USEREDIT_BUTTON_MD52 1017`
+- [L141–142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L141-L142) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_CHABRIGHT 1017`
+- [L142–143](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L142-L143) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_EDIT_RES_SPIRIT 1017`
+- [L143–144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L143-L144) **preproc_def** `#define IDC_SKILLADD_LIST_SELECT 1017`
+- [L144–145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L144-L145) **preproc_def** `#define IDC_EDIT_CONFIG_SHOPDB_USER 1018`
+- [L145–146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L145-L146) **preproc_def** `#define IDC_USEREDIT_COMBO_USERTYPE 1018`
+- [L146–147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L146-L147) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_CHALIVING 1018`
+- [L147–148](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L147-L148) **preproc_def** `#define IDC_USEREDIT_COMBO_LOGINSTATE 1019`
+- [L148–149](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L148-L149) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_CHAHAIRCOLOR 1019`
+- [L149–150](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L149-L150) **preproc_def** `#define IDC_EDIT_CONFIG_SHOPDB_DATABASE 1019`
+- [L150–151](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L150-L151) **preproc_def** `#define IDC_USEREDIT_COMBO_AVAILABLE 1020`
+- [L151–152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L151-L152) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_CHAPK 1020`
+- [L152–153](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L152-L153) **preproc_def** `#define IDC_EDIT_CONFIG_LOG_SQLCODE 1021`
+- [L153–154](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L153-L154) **preproc_def** `#define IDC_USEREDIT_COMBO_USERBLOCK 1021`
+- [L154–155](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L154-L155) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_CHALEVEL 1021`
+- [L155–156](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L155-L156) **preproc_def** `#define IDC_EDIT_CONFIG_LOG_SQLERROR 1022`
+- [L156–157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L156-L157) **preproc_def** `#define IDC_USEREDIT_EDIT_USERBLOCK 1022`
+- [L157–158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L157-L158) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_CHAREEXP 1022`
+- [L158–159](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L158-L159) **preproc_def** `#define IDC_EDIT_CONFIG_LOG_DATAERROR 1023`
+- [L159–160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L159-L160) **preproc_def** `#define IDC_USEREDIT_EDIT_CHATBLOCK 1023`
+- [L160–161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L160-L161) **preproc_def** `#define IDC_EDIT_SEL_NAME 1023`
+- [L161–162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L161-L162) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_SCALERANGE 1023`
+- [L162–163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L162-L163) **preproc_def** `#define IDC_LOCKER_MAIN_RENTAL_EDIT_2 1023`
+- [L163–164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L163-L164) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_CHALEVEL2 1023`
+- [L164–165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L164-L165) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_CHASCALERANGE 1023`
+- [L165–166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L165-L166) **preproc_def** `#define IDC_EDIT_CONFIG_PRINT_SQLCODE 1024`
+- [L166–167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L166-L167) **preproc_def** `#define IDC_EDIT_GM_INFO 1024`
+- [L167–168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L167-L168) **preproc_def** `#define IDC_USEREDIT_EDIT_PREMIUMDATE 1024`
+- [L168–169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L168-L169) **preproc_def** `#define IDC_LOCKER_MAIN_RENTAL_EDIT_1 1024`
+- [L169–170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L169-L170) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_CHA_CONTRIBUTION 1024`
+- [L170–171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L170-L171) **preproc_def** `#define IDC_EDIT_CONFIG_PRINT_SQLERROR 1025`
+- [L171–172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L171-L172) **preproc_def** `#define IDC_MAINPAGE_BUTTON_SETTING 1025`
+- [L172–173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L172-L173) **preproc_def** `#define IDC_USEREDIT_EDIT_CREATEDATE 1025`
+- [L173–174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L173-L174) **preproc_def** `#define IDC_LIST_SELECT 1025`
+- [L174–175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L174-L175) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_CHASCALERANGE2 1025`
+- [L175–176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L175-L176) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_CHACP 1025`
+- [L176–177](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L176-L177) **preproc_def** `#define IDC_EDIT_CONFIG_PRINT_DATAERROR 1026`
+- [L177–178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L177-L178) **preproc_def** `#define IDC_MAINPAGE_COMBO_SETTING 1026`
+- [L178–179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L178-L179) **preproc_def** `#define IDC_USEREDIT_EDIT_LOGINDATE 1026`
+- [L179–180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L179-L180) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_STAT_POWER 1026`
+- [L180–181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L180-L181) **preproc_def** `#define IDC_EDIT_CONFIG_USERDB_PASS 1027`
+- [L181–182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L181-L182) **preproc_def** `#define IDC_MAIN_PAGE_BUTTON_CLEAR 1027`
+- [L182–183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L182-L183) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_STAT_DEX 1027`
+- [L183–184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L183-L184) **preproc_def** `#define IDC_GMTOOL_MAIN_STATIC 1028`
+- [L184–185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L184-L185) **preproc_def** `#define IDC_USEREDIT_BUTTON_USERBLOCK_SET 1028`
+- [L185–186](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L185-L186) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_STAT_SPIRIT 1028`
+- [L186–187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L186-L187) **preproc_def** `#define IDC_EDIT_CONFIG_LOGDB_PASS 1029`
+- [L187–188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L187-L188) **preproc_def** `#define IDC_USEREDIT_BUTTON_USERBLOCK_RESET 1029`
+- [L188–189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L188-L189) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_STAT_STRONG 1029`
+- [L189–190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L189-L190) **preproc_def** `#define IDC_USEREDIT_BUTTON_CHATBLOCK_SET 1030`
+- [L190–191](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L190-L191) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_STAT_STRENGTH 1030`
+- [L191–192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L191-L192) **preproc_def** `#define IDC_LOCKER_MAIN_RENTAL_BUTTON_SET_2 1030`
+- [L192–193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L192-L193) **preproc_def** `#define IDC_EDIT_CONFIG_GAMEDB_PASS 1031`
+- [L193–194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L193-L194) **preproc_def** `#define IDC_PRESET_ITEM_BUTTON_NEW 1031`
+- [L194–195](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L194-L195) **preproc_def** `#define IDC_USEREDIT_BUTTON_CHATBLOCK_RESET 1031`
+- [L195–196](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L195-L196) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_STAT_INTEL 1031`
+- [L196–197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L196-L197) **preproc_def** `#define IDC_LOCKER_MAIN_RENTAL_BUTTON_RESET_2 1031`
+- [L197–198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L197-L198) **preproc_def** `#define IDC_PRESET_ITEM_BUTTON_EDIT 1032`
+- [L198–199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L198-L199) **preproc_def** `#define IDC_PRESET_ITEM_EDIT_ID 1032`
+- [L199–200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L199-L200) **preproc_def** `#define IDC_USEREDIT_BUTTON_PREMIUMDATE_SET 1032`
+- [L200–201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L200-L201) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_CHASTREMAIN 1032`
+- [L201–202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L201-L202) **preproc_def** `#define IDC_LOCKER_MAIN_RENTAL_BUTTON_SET_1 1032`
+- [L202–203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L202-L203) **preproc_def** `#define IDC_EDIT_CONFIG_SHOPDB_PASS 1033`
+- [L203–204](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L203-L204) **preproc_def** `#define IDC_PRESET_ITEM_BUTTON_DELETE 1033`
+- [L204–205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L204-L205) **preproc_def** `#define IDC_PRESET_ITEM_EDIT_NAME 1033`
+- [L205–206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L205-L206) **preproc_def** `#define IDC_USEREDIT_BUTTON_PREMIUMDATE_RESET 1033`
+- [L206–207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L206-L207) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_CHASKILLPOINTS 1033`
+- [L207–208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L207-L208) **preproc_def** `#define IDC_LOCKER_MAIN_RENTAL_BUTTON_RESET_1 1033`
+- [L208–209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L208-L209) **preproc_def** `#define IDC_PRESET_ITEM_BUTTON_CLEAR 1034`
+- [L209–210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L209-L210) **preproc_def** `#define IDC_PRESET_ITEM_EDIT_DAMAGE 1034`
+- [L210–211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L210-L211) **preproc_def** `#define IDC_USEREDIT_EDIT_CHAREMAIN 1034`
+- [L211–212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L211-L212) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_MAPSTART_GATE 1034`
+- [L212–213](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L212-L213) **preproc_def** `#define IDC_EDIT_CONFIG_SHOPDB_PORT 1034`
+- [L213–214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L213-L214) **preproc_def** `#define IDC_PRESET_ITEM_EDIT_DEFENSE 1035`
+- [L214–215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L214-L215) **preproc_def** `#define IDC_USEREDIT_EDIT_USERPOINT 1035`
+- [L215–216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L215-L216) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_MAPSTART_NAME 1035`
+- [L216–217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L216-L217) **preproc_def** `#define IDC_PRESET_ITEM_EDIT_RES_FIRE 1036`
+- [L217–218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L217-L218) **preproc_def** `#define IDC_USEREDIT_EDIT_SERVERNUMBER 1036`
+- [L218–219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L218-L219) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_MAPSTART_POSX 1036`
+- [L219–220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L219-L220) **preproc_def** `#define IDC_PRESET_ITEM_EDIT_RES_ICE 1037`
+- [L220–221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L220-L221) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_MAPSTART_POSY 1037`
+- [L221–222](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L221-L222) **preproc_def** `#define IDC_PRESET_ITEM_EDIT_RES_ELECTRIC 1038`
+- [L222–223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L222-L223) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_MAPSTART_POSZ 1038`
+- [L223–224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L223-L224) **preproc_def** `#define IDC_PRESET_ITEM_EDIT_RES_POISON 1039`
+- [L224–225](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L224-L225) **preproc_def** `#define IDC_CHAREDIT_BASIC_BUTTON_CHANAME_CHECK 1039`
+- [L225–226](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L225-L226) **preproc_def** `#define IDC_CHAREDIT_INVEN_BUTTON_DELETE 1039`
+- [L226–227](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L226-L227) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_BUTTON_ITEMID 1039`
+- [L227–228](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L227-L228) **preproc_def** `#define IDC_CHAREDIT_PUTON_BUTTON_DELETE 1039`
+- [L228–229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L228-L229) **preproc_def** `#define IDC_CHAREDIT_SKILLS_BUTTON_DELETE 1039`
+- [L229–230](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L229-L230) **preproc_def** `#define IDC_SKILLADD_BUTTON_SELECTED_ADD 1039`
+- [L230–231](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L230-L231) **preproc_def** `#define IDC_PRESET_ITEM_EDIT_RES_SPIRIT 1040`
+- [L231–232](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L231-L232) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_MAPSAVE_POSX 1040`
+- [L232–233](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L232-L233) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_BUTTON_DIS_ID 1040`
+- [L233–234](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L233-L234) **preproc_def** `#define IDC_SKILLADD_BUTTON_SELECTED_ADDALL 1040`
+- [L234–235](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L234-L235) **preproc_def** `#define IDC_PRESET_ITEM_COMBO_RV_OPTION_1 1041`
+- [L235–236](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L235-L236) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_MAPSAVE_POSY 1041`
+- [L236–237](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L236-L237) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_BUTTON_DIS_DATE 1041`
+- [L237–238](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L237-L238) **preproc_def** `#define IDC_PRESET_ITEM_COMBO_RV_OPTION_2 1042`
+- [L238–239](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L238-L239) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_MAPSAVE_NAME 1042`
+- [L239–240](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L239-L240) **preproc_def** `#define IDC_PRESET_ITEM_COMBO_RV_OPTION_3 1043`
+- [L240–241](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L240-L241) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_MAPSAVE_POSZ 1043`
+- [L241–242](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L241-L242) **preproc_def** `#define IDC_CHAREDIT_QUEST_BUTTON_PROC_INSERT 1043`
+- [L242–243](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L242-L243) **preproc_def** `#define IDC_PRESET_ITEM_COMBO_RV_OPTION_4 1044`
+- [L243–244](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L243-L244) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_MAPCALL_POSX 1044`
+- [L244–245](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L244-L245) **preproc_def** `#define IDC_CHAREDIT_QUEST_BUTTON_PROC_COMPLETE 1044`
+- [L245–246](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L245-L246) **preproc_def** `#define IDC_PRESET_ITEM_CHECK_NONDROP 1045`
+- [L246–247](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L246-L247) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_MAPCALL_POSY 1045`
+- [L247–248](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L247-L248) **preproc_def** `#define IDC_SKILLADD_BUTTON_SELECTION_REMOVE 1045`
+- [L248–249](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L248-L249) **preproc_def** `#define IDC_CHAREDIT_QUEST_BUTTON_PROC_DELETE 1045`
+- [L249–250](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L249-L250) **preproc_def** `#define IDC_PRESET_ITEM_EDIT_RV_VALUE_1 1046`
+- [L250–251](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L250-L251) **preproc_def** `#define IDC_USER_PAGE_BUTTON_NEW 1046`
+- [L251–252](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L251-L252) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_MAPCALL_POSZ 1046`
+- [L252–253](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L252-L253) **preproc_def** `#define IDC_SKILLADD_BUTTON_SELECTION_REMOVEALL 1046`
+- [L253–254](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L253-L254) **preproc_def** `#define IDC_CHAREDIT_QUEST_BUTTON_PROC_CLEAR 1046`
+- [L254–255](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L254-L255) **preproc_def** `#define IDC_PRESET_ITEM_EDIT_RV_VALUE_2 1047`
+- [L255–256](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L255-L256) **preproc_def** `#define IDC_USER_PAGE_BUTTON_EDIT 1047`
+- [L256–257](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L256-L257) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_MAPSTART_MID 1047`
+- [L257–258](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L257-L258) **preproc_def** `#define IDC_CHAREDIT_QUEST_BUTTON_END_DELETE 1047`
+- [L258–259](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L258-L259) **preproc_def** `#define IDC_PRESET_ITEM_EDIT_RV_VALUE_3 1048`
+- [L259–260](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L259-L260) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_MAPCALL_NAME 1048`
+- [L260–261](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L260-L261) **preproc_def** `#define IDC_CHAREDIT_QUEST_BUTTON_END_CLEAR 1048`
+- [L261–262](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L261-L262) **preproc_def** `#define IDC_USER_PAGE_BUTTON_ITEMBANK 1048`
+- [L262–263](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L262-L263) **preproc_def** `#define IDC_PRESET_ITEM_EDIT_RV_VALUE_4 1049`
+- [L263–264](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L263-L264) **preproc_def** `#define IDC_USER_PAGE_BUTTON_BLOCK 1049`
+- [L264–265](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L264-L265) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_MAPSTART_SID 1049`
+- [L265–266](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L265-L266) **preproc_def** `#define IDC_USER_PAGE_BUTTON_UNBLOCK 1050`
+- [L266–267](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L266-L267) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_MAPSAVE_MID 1050`
+- [L267–268](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L267-L268) **preproc_def** `#define IDC_USER_PAGE_BUTTON_CHATUNBLOCK 1051`
+- [L268–269](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L268-L269) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_MAPSAVE_SID 1051`
+- [L269–270](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L269-L270) **preproc_def** `#define IDC_USER_PAGE_BUTTON_CHATBLOCK 1052`
+- [L270–271](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L270-L271) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_MAPCALL_MID 1052`
+- [L271–272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L271-L272) **preproc_def** `#define IDC_USER_PAGE_BUTTON_LOGLOGIN 1053`
+- [L272–273](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L272-L273) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_MAPCALL_SID 1053`
+- [L273–274](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L273-L274) **preproc_def** `#define IDC_CHAREDIT_BASIC_BUTTON_HAIRCOLOR 1054`
+- [L274–275](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L274-L275) **preproc_def** `#define IDC_USER_PAGE_COMBO_SEARCH 1055`
+- [L275–276](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L275-L276) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_EDIT_TOTAL 1055`
+- [L276–277](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L276-L277) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_CHA_ACTIVITY_EASY 1055`
+- [L277–278](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L277-L278) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_CHA_ACTIVITY 1055`
+- [L278–279](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L278-L279) **preproc_def** `#define IDC_USER_PAGE_EDIT_SEARCH 1056`
+- [L279–280](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L279-L280) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_CHA_ACTIVITY_NORMAL 1056`
+- [L280–281](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L280-L281) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_CHA_ACTIVITY2 1056`
+- [L281–282](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L281-L282) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_CHA_BADGE_ID 1056`
+- [L282–283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L282-L283) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_EDIT_COLOR_1 1056`
+- [L283–284](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L283-L284) **preproc_def** `#define IDC_USER_PAGE_BUTTON_SEARCH 1057`
+- [L284–285](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L284-L285) **preproc_def** `#define IDC_MONTHCALENDAR 1057`
+- [L285–286](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L285-L286) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_CHA_CONTRIBUTION4 1057`
+- [L286–287](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L286-L287) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_CHA_ACTIVITY_HARD 1057`
+- [L287–288](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L287-L288) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_CHA_PK_SCORE 1057`
+- [L288–289](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L288-L289) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_EDIT_COLOR_2 1057`
+- [L289–290](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L289-L290) **preproc_def** `#define IDC_CHAR_PAGE_COMBO_SEARCH 1058`
+- [L290–291](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L290-L291) **preproc_def** `#define IDC_USER_PAGE_BUTTON_CHARACTERS 1058`
+- [L291–292](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L291-L292) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_CHACP3 1058`
+- [L292–293](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L292-L293) **preproc_def** `#define IDC_CHAREDIT_BASIC_EDIT_CHA_PK_DEATH 1058`
+- [L293–294](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L293-L294) **preproc_def** `#define IDC_CHAR_PAGE_EDIT_SEARCH 1059`
+- [L294–295](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L294-L295) **preproc_def** `#define IDC_USER_PAGE_BUTTON_SETLOGOUT 1059`
+- [L295–296](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L295-L296) **preproc_def** `#define IDC_CHAREDIT_EDIT_CHANUM 1059`
+- [L296–297](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L296-L297) **preproc_def** `#define IDC_CHAR_PAGE_BUTTON_SEARCH 1060`
+- [L297–298](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L297-L298) **preproc_def** `#define IDC_CHAREDIT_EDIT_CHANAME 1060`
+- [L298–299](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L298-L299) **preproc_def** `#define IDC_LIST_USER 1061`
+- [L299–300](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L299-L300) **preproc_def** `#define IDC_DATETIMEPICKER 1061`
+- [L300–301](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L300-L301) **preproc_def** `#define IDC_CHAREDIT_EDIT_USERNUM 1061`
+- [L301–302](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L301-L302) **preproc_def** `#define IDC_CHAREDIT_INVEN_BUTTON_ADD 1061`
+- [L302–303](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L302-L303) **preproc_def** `#define IDC_CHAREDIT_SKILLS_BUTTON_ADD 1061`
+- [L303–304](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L303-L304) **preproc_def** `#define IDC_PETEDITSKILL_BUTTON_ADD 1061`
+- [L304–305](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L304-L305) **preproc_def** `#define IDC_USERNEW_EDIT_USERNAME 1062`
+- [L305–306](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L305-L306) **preproc_def** `#define IDC_CHAREDIT_INVEN_BUTTON_EDIT 1062`
+- [L306–307](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L306-L307) **preproc_def** `#define IDC_CHAREDIT_PUTON_BUTTON_EDIT 1062`
+- [L307–308](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L307-L308) **preproc_def** `#define IDC_CHAREDIT_SKILLS_BUTTON_EDIT 1062`
+- [L308–309](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L308-L309) **preproc_def** `#define IDC_SKILLADD_COMBO_SEARCH 1062`
+- [L309–310](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L309-L310) **preproc_def** `#define IDC_USERNEW_EDIT_USERPASS 1063`
+- [L310–311](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L310-L311) **preproc_def** `#define IDC_BUTTON_CURTIME 1063`
+- [L311–312](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L311-L312) **preproc_def** `#define IDC_SKILLADD_EDIT_SEARCH 1063`
+- [L312–313](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L312-L313) **preproc_def** `#define IDC_USERNEW_EDIT_USERPASS2 1064`
+- [L313–314](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L313-L314) **preproc_def** `#define IDC_USERNEW_EDIT_USEREMAIL 1065`
+- [L314–315](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L314-L315) **preproc_def** `#define IDC_USERNEW_EDIT_CHAREMAIN 1066`
+- [L315–316](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L315-L316) **preproc_def** `#define IDC_USERNEW_EDIT_USERPOINT 1067`
+- [L316–317](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L316-L317) **preproc_def** `#define IDC_USERNEW_BUTTON_MD5_1 1070`
+- [L317–318](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L317-L318) **preproc_def** `#define IDC_SKILLADD_COMBO_SKILLLEVEL 1070`
+- [L318–319](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L318-L319) **preproc_def** `#define IDC_USERNEW_BUTTON_MD5_2 1071`
+- [L319–320](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L319-L320) **preproc_def** `#define IDC_USERNEW_COMBO_USERTYPE 1072`
+- [L320–321](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L320-L321) **preproc_def** `#define IDC_USERNEW_BUTTON_USERCHECK 1073`
+- [L321–322](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L321-L322) **preproc_def** `#define IDC_USERLOGLOGIN_BUTTON_READ_ALL 1074`
+- [L322–323](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L322-L323) **preproc_def** `#define IDC_USERLOGLOGIN_BUTTON_READ_IP 1075`
+- [L323–324](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L323-L324) **preproc_def** `#define IDC_USERLOGLOGIN_BUTTON_CLEAR 1076`
+- [L324–325](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L324-L325) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_EDIT_ITEM_MID 1076`
+- [L325–326](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L325-L326) **preproc_def** `#define IDC_SHOPITEM_EDIT_ITEM_MID 1076`
+- [L326–327](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L326-L327) **preproc_def** `#define IDC_USERLOGLOGIN_EDIT_NUM 1077`
+- [L327–328](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L327-L328) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_EDIT_ITEM_SID 1077`
+- [L328–329](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L328-L329) **preproc_def** `#define IDC_SHOPITEM_EDIT_ITEM_SID 1077`
+- [L329–330](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L329-L330) **preproc_def** `#define IDC_USERLOGLOGIN_EDIT_NAME 1078`
+- [L330–331](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L330-L331) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_EDIT_ITEM_NAME 1078`
+- [L331–332](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L331-L332) **preproc_def** `#define IDC_SHOPITEM_EDIT_ITEM_NAME 1078`
+- [L332–333](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L332-L333) **preproc_def** `#define IDC_USERCHARACTERS_EDIT_NUM 1079`
+- [L333–334](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L333-L334) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_EDIT_DIS_MID 1079`
+- [L334–335](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L334-L335) **preproc_def** `#define IDC_SHOPITEM_EDIT_ITEM_DURATION 1079`
+- [L335–336](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L335-L336) **preproc_def** `#define IDC_USERCHARACTERS_EDIT_NAME 1080`
+- [L336–337](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L336-L337) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_EDIT_DIS_SID 1080`
+- [L337–338](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L337-L338) **preproc_def** `#define IDC_SHOPITEM_EDIT_ITEM_IMAGE 1080`
+- [L338–339](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L338-L339) **preproc_def** `#define IDC_LIST_LOGLOGIN 1081`
+- [L339–340](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L339-L340) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_EDIT_DIS_NAME 1081`
+- [L340–341](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L340-L341) **preproc_def** `#define IDC_SHOPITEM_EDIT_ITEM_COMMENT 1081`
+- [L341–342](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L341-L342) **preproc_def** `#define IDC_LIST_USER_CHARACTERS 1082`
+- [L342–343](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L342-L343) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_BUTTON_DIS_REMOVE 1082`
+- [L343–344](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L343-L344) **preproc_def** `#define IDC_LIST_CHAR 1083`
+- [L344–345](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L344-L345) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_BUTTON_DIS_DEFAULT 1083`
+- [L345–346](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L345-L346) **preproc_def** `#define IDC_CHAR_PAGE_BUTTON_EDIT 1084`
+- [L346–347](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L346-L347) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_EDIT_DIS_DATE 1084`
+- [L347–348](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L347-L348) **preproc_def** `#define IDC_CHAR_PAGE_BUTTON_DELETEDSET 1085`
+- [L348–349](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L348-L349) **preproc_def** `#define IDC_CHAREDIT_INVEN_EDIT_TOTAL 1085`
+- [L349–350](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L349-L350) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_BUTTON_COLOR_1 1085`
+- [L350–351](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L350-L351) **preproc_def** `#define IDC_CHAR_PAGE_BUTTON_DELETEDREMOVE 1086`
+- [L351–352](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L351-L352) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_COMBO_RV_1 1086`
+- [L352–353](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L352-L353) **preproc_def** `#define IDC_SKILLADD_BUTTON_SEARCH 1086`
+- [L353–354](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L353-L354) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_COMBO_RV_2 1087`
+- [L354–355](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L354-L355) **preproc_def** `#define IDC_SKILLLEVELEDIT_EDIT_SKILL 1087`
+- [L355–356](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L355-L356) **preproc_def** `#define IDC_CHAR_PAGE_BUTTON_ACTIONLOGS 1088`
+- [L356–357](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L356-L357) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_COMBO_RV_3 1088`
+- [L357–358](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L357-L358) **preproc_def** `#define IDC_SKILLLEVELEDIT_COMBO_SKILLLEVEL 1088`
+- [L358–359](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L358-L359) **preproc_def** `#define IDC_CHAR_PAGE_BUTTON_CHARCOPY 1089`
+- [L359–360](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L359-L360) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_COMBO_RV_4 1089`
+- [L360–361](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L360-L361) **preproc_def** `#define IDC_LIST_PRESET_SKILL 1089`
+- [L361–362](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L361-L362) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_EDIT_RV_1 1090`
+- [L362–363](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L362-L363) **preproc_def** `#define IDC_PRESET_SKILL_BUTTON_NEW 1090`
+- [L363–364](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L363-L364) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_EDIT_RV_2 1091`
+- [L364–365](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L364-L365) **preproc_def** `#define IDC_PRESET_SKILL_BUTTON_EDIT 1091`
+- [L365–366](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L365-L366) **preproc_def** `#define IDC_PRESET_SKILL_EDIT_BUTTON_DELETE 1091`
+- [L366–367](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L366-L367) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_EDIT_RV_3 1092`
+- [L367–368](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L367-L368) **preproc_def** `#define IDC_PRESET_SKILL_BUTTON_DELETE 1092`
+- [L368–369](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L368-L369) **preproc_def** `#define IDC_PRESET_SKILL_EDIT_BUTTON_CLEAR 1092`
+- [L369–370](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L369-L370) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_EDIT_RV_4 1093`
+- [L370–371](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L370-L371) **preproc_def** `#define IDC_PRESET_SKILL_BUTTON_CLEAR 1093`
+- [L371–372](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L371-L372) **preproc_def** `#define IDC_CHAR_PAGE_BUTTON_SETOFFLINE 1094`
+- [L372–373](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L372-L373) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_EDIT_GEN_TYPE 1094`
+- [L373–374](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L373-L374) **preproc_def** `#define IDC_PRESET_SKILL_EDIT_BUTTON_NEW 1094`
+- [L374–375](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L374-L375) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_EDIT_GEN_NUM 1095`
+- [L375–376](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L375-L376) **preproc_def** `#define IDC_LIST_PRESET_EDIT_SKILL 1095`
+- [L376–377](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L376-L377) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_EDIT_FIELD_NUM 1096`
+- [L377–378](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L377-L378) **preproc_def** `#define IDC_PRESET_SKILL_EDIT_EDIT_ID 1096`
+- [L378–379](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L378-L379) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_EDIT_CHANNEL_NUM 1097`
+- [L379–380](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L379-L380) **preproc_def** `#define IDC_PRESET_SKILL_EDIT_EDIT_NAME 1097`
+- [L380–381](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L380-L381) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_EDIT_PET_ID 1098`
+- [L381–382](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L381-L382) **preproc_def** `#define IDC_PRESET_SKILL_EDIT_EDIT_SKILL_MID 1098`
+- [L382–383](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L382-L383) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_EDIT_VEHICLE_ID 1099`
+- [L383–384](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L383-L384) **preproc_def** `#define IDC_PRESET_SKILL_EDIT_EDIT_SKILL_SID 1099`
+- [L384–385](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L384-L385) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_CHECK_NONDROP 1100`
+- [L385–386](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L385-L386) **preproc_def** `#define IDC_PRESET_SKILL_EDIT_EDIT_SKILL_NAME 1100`
+- [L386–387](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L386-L387) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_EDIT_BORN_DATE 1101`
+- [L387–388](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L387-L388) **preproc_def** `#define IDC_PRESET_SKILL_EDIT_BUTTON_SKILL 1101`
+- [L388–389](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L388-L389) **preproc_def** `#define IDC_PRESET_SKILL_EDIT_COMBO_SKILLLEVEL 1102`
+- [L389–390](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L389-L390) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_BUTTON_COLOR_2 1102`
+- [L390–391](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L390-L391) **preproc_def** `#define IDC_PRESET_SKILL_EDIT_BUTTON_SAVE 1103`
+- [L391–392](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L391-L392) **preproc_def** `#define IDC_CHAREDIT_SKILLS_COMBO_PRESET 1103`
+- [L392–393](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L392-L393) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_BUTTON_COLOR_DEFAULT 1103`
+- [L393–394](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L393-L394) **preproc_def** `#define IDC_PRESET_SKILL_EDIT_BUTTON_CLOSE 1104`
+- [L394–395](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L394-L395) **preproc_def** `#define IDC_CHAREDIT_SKILLS_BUTTON_PRESET 1104`
+- [L395–396](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L395-L396) **preproc_def** `#define IDC_PRESET_SKILL_EDIT_BUTTON_CANCEL 1105`
+- [L396–397](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L396-L397) **preproc_def** `#define IDC_CHAREDIT_SKILLSLOT_BUTTON_EDIT 1105`
+- [L397–398](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L397-L398) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_BUTTON_COLOR_DEFAULT_COSTUME 1105`
+- [L398–399](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L398-L399) **preproc_def** `#define IDC_CHAREDIT_BASIC_COMBO_CHACLASS 1106`
+- [L399–400](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L399-L400) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_COMBO_PRESET 1106`
+- [L400–401](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L400-L401) **preproc_def** `#define IDC_CHAREDIT_SKILLSLOT_BUTTON_DELETE 1106`
+- [L401–402](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L401-L402) **preproc_def** `#define IDC_PETEDITBASIC_COMBO_PETTYPE 1106`
+- [L402–403](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L402-L403) **preproc_def** `#define IDC_CHAREDIT_BASIC_COMBO_CHASCHOOL 1107`
+- [L403–404](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L403-L404) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_BUTTON_PRESET 1107`
+- [L404–405](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L404-L405) **preproc_def** `#define IDC_CHAREDIT_SKILLSLOT_BUTTON_CLEAR 1107`
+- [L405–406](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L405-L406) **preproc_def** `#define IDC_CHAREDIT_BASIC_COMBO_CHAHAIR 1108`
+- [L406–407](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L406-L407) **preproc_def** `#define IDC_CHAREDIT_ACTIONSLOT_BUTTON_EDIT 1108`
+- [L407–408](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L407-L408) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_BUTTON_COLOR_DEFAULT_COSTUME2 1108`
+- [L408–409](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L408-L409) **preproc_def** `#define IDC_SITEMCUSTOM_EDIT_BUTTON_COLOR_DEFAULT_RESET 1108`
+- [L409–410](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L409-L410) **preproc_def** `#define IDC_CHAREDIT_BASIC_COMBO_CHAFACE 1109`
+- [L410–411](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L410-L411) **preproc_def** `#define IDC_CHAREDIT_ACTIONSLOT_BUTTON_DELETE 1109`
+- [L411–412](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L411-L412) **preproc_def** `#define IDC_CHAREDIT_BASIC_COMBO_INVENLINE 1110`
+- [L412–413](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L412-L413) **preproc_def** `#define IDC_CHAREDIT_ACTIONSLOT_BUTTON_CLEAR 1110`
+- [L413–414](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L413-L414) **preproc_def** `#define IDC_CHAREDIT_ACTIONSLOT_LIST 1111`
+- [L414–415](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L414-L415) **preproc_def** `#define IDC_CHAREDIT_SKILLSLOT_LIST 1112`
+- [L415–416](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L415-L416) **preproc_def** `#define IDC_SKILL_LIST 1113`
+- [L416–417](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L416-L417) **preproc_def** `#define IDC_CHAREDIT_QUEST_LIST_END 1113`
+- [L417–418](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L417-L418) **preproc_def** `#define IDC_INVEN_LIST 1114`
+- [L418–419](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L418-L419) **preproc_def** `#define IDC_CHAREDIT_BASIC_BUTTON_MAPSTART_RESET 1115`
+- [L419–420](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L419-L420) **preproc_def** `#define IDC_CHAREDIT_QUEST_LIST_PROC 1115`
+- [L420–421](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L420-L421) **preproc_def** `#define IDC_CHAREDIT_BASIC_BUTTON_MAPSAVE_RESET 1116`
+- [L421–422](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L421-L422) **preproc_def** `#define IDC_CHAREDIT_COOLTIME_BUTTON_ID_DELETE 1116`
+- [L422–423](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L422-L423) **preproc_def** `#define IDC_CHAREDIT_BASIC_BUTTON_MAPCALL_RESET 1117`
+- [L423–424](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L423-L424) **preproc_def** `#define IDC_CHAREDIT_COOLTIME_BUTTON_ID_CLEAR 1117`
+- [L424–425](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L424-L425) **preproc_def** `#define IDC_CHAREDIT_BASIC_BUTTON_MAPSTART_SET 1118`
+- [L425–426](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L425-L426) **preproc_def** `#define IDC_CHAREDIT_COOLTIME_BUTTON_TYPE_DELETE 1118`
+- [L426–427](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L426-L427) **preproc_def** `#define IDC_CHAREDIT_BASIC_BUTTON_MAPSAVE_SET 1119`
+- [L427–428](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L427-L428) **preproc_def** `#define IDC_CHAREDIT_COOLTIME_BUTTON_TYPE_CLEAR 1119`
+- [L428–429](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L428-L429) **preproc_def** `#define IDC_CHAREDIT_BASIC_BUTTON_MAPCALL_SET 1120`
+- [L429–430](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L429-L430) **preproc_def** `#define IDC_CHAREDIT_COOLTIME_LIST_ID 1120`
+- [L430–431](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L430-L431) **preproc_def** `#define IDC_CHAREDIT_COOLTIME_LIST_TYPE 1121`
+- [L431–432](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L431-L432) **preproc_def** `#define IDC_CHAREDIT_COOLTIME_BUTTON_ADD 1122`
+- [L432–433](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L432-L433) **preproc_def** `#define IDC_CHAREDIT_COOLTIME_EDIT_MID 1123`
+- [L433–434](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L433-L434) **preproc_def** `#define IDC_CHAREDIT_COOLTIME_EDIT_SID 1124`
+- [L434–435](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L434-L435) **preproc_def** `#define IDC_LOCKER_PAGE_LIST 1124`
+- [L435–436](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L435-L436) **preproc_def** `#define IDC_PETEDITBASIC_EDIT_PETNAME 1124`
+- [L436–437](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L436-L437) **preproc_def** `#define IDC_COMBO_SEARCH 1125`
+- [L437–438](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L437-L438) **preproc_def** `#define IDC_CHAREDIT_COOLTIME_EDIT_NAME 1125`
+- [L438–439](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L438-L439) **preproc_def** `#define IDC_LOCKER_PAGE_BUTTON_ADD 1125`
+- [L439–440](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L439-L440) **preproc_def** `#define IDC_COMBO_SEARCH_CLASS 1126`
+- [L440–441](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L440-L441) **preproc_def** `#define IDC_CHAREDIT_COOLTIME_BUTTON_INSERT 1126`
+- [L441–442](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L441-L442) **preproc_def** `#define IDC_LOCKER_PAGE_BUTTON_EDIT 1126`
+- [L442–443](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L442-L443) **preproc_def** `#define IDC_LOCKER_PAGE_BUTTON_DELETE 1127`
+- [L443–444](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L443-L444) **preproc_def** `#define IDC_LOCKER_PAGE_EDIT_TOTAL 1128`
+- [L444–445](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L444-L445) **preproc_def** `#define IDC_LOCKER_PAGE_BUTTON_CLEAR 1129`
+- [L445–446](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L445-L446) **preproc_def** `#define IDC_LOCKER_MAIN_RENTAL_EDIT_3 1130`
+- [L446–447](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L446-L447) **preproc_def** `#define IDC_LOCKER_MAIN_RENTAL_BUTTON_SET_3 1131`
+- [L447–448](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L447-L448) **preproc_def** `#define IDC_LOCKER_MAIN_RENTAL_BUTTON_RESET_3 1132`
+- [L448–449](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L448-L449) **preproc_def** `#define IDC_LOCKER_MAIN_LOCKER_GOLD 1133`
+- [L449–450](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L449-L450) **preproc_def** `#define IDC_LOCKER_MAIN_GOLD_BUTTON 1134`
+- [L450–451](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L450-L451) **preproc_def** `#define IDC_EDIT_LOCKER_GOLD 1134`
+- [L451–452](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L451-L452) **preproc_def** `#define IDC_PETEDITBASIC_EDIT_PETCOLOR 1134`
+- [L452–453](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L452-L453) **preproc_def** `#define IDC_STATIC_VALUE 1135`
+- [L453–454](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L453-L454) **preproc_def** `#define IDC_PETEDITBASIC_SLIDER_PETFOOD 1135`
+- [L454–455](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L454-L455) **preproc_def** `#define IDC_PET_PAGE_COMBO_SEARCH 1136`
+- [L455–456](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L455-L456) **preproc_def** `#define IDC_PETEDITBASIC_EDIT_PETSTYLE 1136`
+- [L456–457](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L456-L457) **preproc_def** `#define IDC_BUTTON_HELPER_SEARCH 1136`
+- [L457–458](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L457-L458) **preproc_def** `#define IDC_PET_PAGE_EDIT_SEARCH 1137`
+- [L458–459](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L458-L459) **preproc_def** `#define IDC_PETEDITBASIC_EDIT_PETSKINTIME_D 1137`
+- [L459–460](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L459-L460) **preproc_def** `#define IDC_PET_PAGE_BUTTON_SEARCH 1138`
+- [L460–461](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L460-L461) **preproc_def** `#define IDC_PETEDITBASIC_EDIT_PETSKINCROW_NAME 1138`
+- [L461–462](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L461-L462) **preproc_def** `#define IDC_LIST_PET 1139`
+- [L462–463](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L462-L463) **preproc_def** `#define IDC_PETEDITBASIC_EDIT_PETSKINTIME_H 1139`
+- [L463–464](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L463-L464) **preproc_def** `#define IDC_PET_PAGE_BUTTON_EDIT 1140`
+- [L464–465](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L464-L465) **preproc_def** `#define IDC_PETEDITBASIC_BUTTON_SKINCROW_EDIT 1140`
+- [L465–466](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L465-L466) **preproc_def** `#define IDC_COMBO_CROW_SEARCH 1140`
+- [L466–467](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L466-L467) **preproc_def** `#define IDC_VEHICLE_PAGE_COMBO_SEARCH 1141`
+- [L467–468](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L467-L468) **preproc_def** `#define IDC_PET_PAGE_COMBO_SEARCH_LIMITNUM 1141`
+- [L468–469](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L468-L469) **preproc_def** `#define IDC_PETEDITBASIC_EDIT_PETSKINTIME_M 1141`
+- [L469–470](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L469-L470) **preproc_def** `#define IDC_EDIT_CROW_SEARCH 1141`
+- [L470–471](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L470-L471) **preproc_def** `#define IDC_ITEMSHOP_PAGE_BUTTON_EDIT 1141`
+- [L471–472](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L471-L472) **preproc_def** `#define IDC_VEHICLE_PAGE_EDIT_SEARCH 1142`
+- [L472–473](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L472-L473) **preproc_def** `#define IDC_PETEDITBASIC_BUTTON_SKINCROW_DELETE 1142`
+- [L473–474](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L473-L474) **preproc_def** `#define IDC_ITEMSHOP_PAGE_BUTTON_DELETE 1142`
+- [L474–475](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L474-L475) **preproc_def** `#define IDC_VEHICLE_PAGE_BUTTON_SEARCH 1143`
+- [L475–476](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L475-L476) **preproc_def** `#define IDC_PETEDITBASIC_BUTTON_PETCOLOR 1143`
+- [L476–477](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L476-L477) **preproc_def** `#define IDC_LIST_VEHICLE 1144`
+- [L477–478](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L477-L478) **preproc_def** `#define IDC_PETEDITBASIC_EDIT_PETSKINCROW_MID 1144`
+- [L478–479](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L478-L479) **preproc_def** `#define IDC_VEHICLE_PAGE_BUTTON_EDIT 1145`
+- [L479–480](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L479-L480) **preproc_def** `#define IDC_PETEDITBASIC_EDIT_PETSKINCROW_SID 1145`
+- [L480–481](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L480-L481) **preproc_def** `#define IDC_USER_ITEMBANK_EDIT_NUM 1146`
+- [L481–482](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L481-L482) **preproc_def** `#define IDC_VEHICLE_PAGE_COMBO_SEARCH_LIMITNUM 1146`
+- [L482–483](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L482-L483) **preproc_def** `#define IDC_VEHICLEEDITBASIC_COMBO_VEHICLETYPE 1146`
+- [L483–484](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L483-L484) **preproc_def** `#define IDC_USER_ITEMBANK_EDIT_NAME 1147`
+- [L484–485](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L484-L485) **preproc_def** `#define IDC_VEHICLEEDITBASIC_SLIDER_VEHICLEFULL 1147`
+- [L485–486](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L485-L486) **preproc_def** `#define IDC_LIST_USER_ITEMBANK 1148`
+- [L486–487](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L486-L487) **preproc_def** `#define IDC_VEHICLEEDITBASIC_EDIT_VEHICLEFULL 1148`
+- [L487–488](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L487-L488) **preproc_def** `#define IDC_USER_ITEMBANK_BUTTON_REFRESH 1149`
+- [L488–489](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L488-L489) **preproc_def** `#define IDC_SHOPITEM_EDIT_PRODUCTNUM 1149`
+- [L489–490](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L489-L490) **preproc_def** `#define IDC_PETEDIT_EDIT_PETCHANUM 1150`
+- [L490–491](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L490-L491) **preproc_def** `#define IDC_SHOPITEM_EDIT_ITEM_LIST 1150`
+- [L491–492](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L491-L492) **preproc_def** `#define IDC_PETEDIT_EDIT_PETNUM 1151`
+- [L492–493](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L492-L493) **preproc_def** `#define IDC_SHOPITEM_EDIT_ITEM_CATEGORY 1151`
+- [L493–494](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L493-L494) **preproc_def** `#define IDC_PETEDIT_EDIT_PETNAME 1152`
+- [L494–495](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L494-L495) **preproc_def** `#define IDC_SHOPITEM_EDIT_ITEMNAME 1152`
+- [L495–496](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L495-L496) **preproc_def** `#define IDC_SHOPITEM_BUTTON_EDIT_ITEM 1153`
+- [L496–497](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L496-L497) **preproc_def** `#define IDC_EDIT1 1154`
+- [L497–498](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L497-L498) **preproc_def** `#define IDC_PETEDITSKILLSLOT_EDIT_SLOT_0 1154`
+- [L498–499](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L498-L499) **preproc_def** `#define IDC_SHOPITEM_BUTTON_USE_DEFAULT 1154`
+- [L499–500](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L499-L500) **preproc_def** `#define IDC_COPY_NEWUSER 1154`
+- [L500–501](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L500-L501) **preproc_def** `#define IDC_STATIC_TOOL_PETEDIT 1155`
+- [L501–502](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L501-L502) **preproc_def** `#define IDC_SHOPITEM_EDIT_ITEM_STOCK 1155`
+- [L502–503](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L502-L503) **preproc_def** `#define IDC_EDIT2 1155`
+- [L503–504](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L503-L504) **preproc_def** `#define IDC_COPY_NEWNAME 1155`
+- [L504–505](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L504-L505) **preproc_def** `#define IDC_EDIT_ACTIVITY_NAME 1155`
+- [L505–506](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L505-L506) **preproc_def** `#define IDC_PETEDITSKILLSLOT_EDIT_SLOT_1 1155`
+- [L506–507](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L506-L507) **preproc_def** `#define IDC_CHAR_PAGE_COMBO_SEARCH_LIMITNUM 1156`
+- [L507–508](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L507-L508) **preproc_def** `#define IDC_SHOPITEM_EDIT_ITEM_MONEY 1156`
+- [L508–509](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L508-L509) **preproc_def** `#define IDC_USER_PAGE_COMBO_SEARCH_LIMITNUM 1157`
+- [L509–510](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L509-L510) **preproc_def** `#define IDC_VEHICLEEDIT_EDIT_VEHICLECHANUM 1158`
+- [L510–511](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L510-L511) **preproc_def** `#define IDC_VEHICLEEDIT_EDIT_VEHICLENUM 1159`
+- [L511–512](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L511-L512) **preproc_def** `#define IDC_VEHICLEEDIT_EDIT_VEHICLENAME 1160`
+- [L512–513](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L512-L513) **preproc_def** `#define IDC_STATIC_TOOL_VEHICLEEDIT 1161`
+- [L513–514](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L513-L514) **preproc_def** `#define IDC_EQUIPMENT_LOCK_EDIT_EPASS 1161`
+- [L514–515](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L514-L515) **preproc_def** `#define IDC_PETEDITINVEN_BUTTON_EDIT 1162`
+- [L515–516](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L515-L516) **preproc_def** `#define IDC_EQUIPMENT_LOCK_EDIT_DATE 1162`
+- [L516–517](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L516-L517) **preproc_def** `#define IDC_PETEDITINVEN_BUTTON_DELETE 1163`
+- [L517–518](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L517-L518) **preproc_def** `#define IDC_PETEDITINVEN_BUTTON_CLEAR 1164`
+- [L518–519](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L518-L519) **preproc_def** `#define IDC_PETEDITSKILL_BUTTON_DELETE 1165`
+- [L519–520](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L519-L520) **preproc_def** `#define IDC_PETEDITSKILL_BUTTON_CLEAR 1166`
+- [L520–521](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L520-L521) **preproc_def** `#define IDC_LIST_PETINVEN 1168`
+- [L521–522](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L521-L522) **preproc_def** `#define IDC_LIST_PETSKILL 1169`
+- [L522–523](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L522-L523) **preproc_def** `#define IDC_PETEDITBASIC_EDIT_PETSKIN_STARTDATE 1170`
+- [L523–524](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L523-L524) **preproc_def** `#define IDC_PETEDITBASIC_BUTTON_PETSKINSTART_SET 1171`
+- [L524–525](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L524-L525) **preproc_def** `#define IDC_PETEDITBASIC_BUTTON_PETSKINSTART_RESET 1172`
+- [L525–526](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L525-L526) **preproc_def** `#define IDC_PETEDITSKILLSLOT_BUTTON_SET_0 1177`
+- [L526–527](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L526-L527) **preproc_def** `#define IDC_PETEDITSKILLSLOT_BUTTON_RESET_0 1178`
+- [L527–528](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L527-L528) **preproc_def** `#define IDC_LIST_VEHICLEINVEN 1178`
+- [L528–529](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L528-L529) **preproc_def** `#define IDC_VEHICLEEDITINVEN_BUTTON_EDIT 1179`
+- [L529–530](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L529-L530) **preproc_def** `#define IDC_PETEDITSKILLSLOT_BUTTON_SET_1 1179`
+- [L530–531](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L530-L531) **preproc_def** `#define IDC_VEHICLEEDITINVEN_BUTTON_DELETE 1180`
+- [L531–532](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L531-L532) **preproc_def** `#define IDC_PETEDITSKILLSLOT_BUTTON_RESET_1 1180`
+- [L532–533](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L532-L533) **preproc_def** `#define IDC_VEHICLEEDITINVEN_BUTTON_CLEAR 1181`
+- [L533–534](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L533-L534) **preproc_def** `#define IDC_LIST_ITEMSHOP 1182`
+- [L534–535](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L534-L535) **preproc_def** `#define IDC_ITEMSHOP_PAGE_COMBO_SEARCH 1183`
+- [L535–536](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L535-L536) **preproc_def** `#define IDC_ITEMSHOP_PAGE_EDIT_SEARCH 1184`
+- [L536–537](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L536-L537) **preproc_def** `#define IDC_ITEMSHOP_PAGE_BUTTON_SEARCH 1185`
+- [L537–538](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L537-L538) **preproc_def** `#define IDC_ITEMSHOP_PAGE_BUTTON_ADD 1186`
+- [L538–539](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L538-L539) **preproc_def** `#define IDC_COPY_CHARID 1187`
+- [L539–540](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L539-L540) **preproc_def** `#define IDC_COPY_CHARNAME 1188`
+- [L540–541](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L540-L541) **preproc_def** `#define IDC_COPY_CHARUSER 1189`
+- [L541–542](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L541-L542) **preproc_def** `#define IDC_COPY_BUTTON_COPY 1190`
+- [L542–543](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L542-L543) **preproc_def** `#define IDC_COPY_BUTTON_CHECKUSER 1191`
+- [L543–544](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L543-L544) **preproc_def** `#define IDC_COPY_BUTTON_CHECKNAME 1192`
+- [L544–545](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L544-L545) **preproc_def** `#define IDC_CHAREDIT_ITEMFOOD_BUTTON_CLEAR 1192`
+- [L545–546](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L545-L546) **preproc_def** `#define IDC_CHAREDIT_ITEMFOOD_BUTTON_DELETE 1193`
+- [L546–547](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L546-L547) **preproc_def** `#define IDC_CHAREDIT_ITEMFOOD_BUTTON_EDIT 1194`
+- [L547–548](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L547-L548) **preproc_def** `#define IDC_CHAREDIT_ITEMFOOD_LIST 1195`
+- [L548–549](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L548-L549) **preproc_def** `#define IDC_CHAREDIT_ACTIVITY_BUTTON_ADD 1195`
+- [L549–550](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L549-L550) **preproc_def** `#define IDC_CHAREDIT_ITEMFOOD_BUTTON_UNLOCK 1196`
+- [L550–551](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L550-L551) **preproc_def** `#define IDC_CHECK1 1196`
+- [L551–552](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L551-L552) **preproc_def** `#define IDC_VEHICLEEDITBASIC_CHECK_BOOSTER 1196`
+- [L552–553](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L552-L553) **preproc_def** `#define IDC_CHECK_DUAL_SKILL 1196`
+- [L553–554](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L553-L554) **preproc_def** `#define IDC_CHAREDIT_BASIC_CHECK_EQUIPMENT_LOCK_ENABLED 1196`
+- [L554–555](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L554-L555) **preproc_def** `#define IDC_CHAREDIT_ACTIVITY_LIST 1197`
+- [L555–556](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L555-L556) **preproc_def** `#define IDC_CHAREDIT_ACTIVITY_PROG_LIST 1197`
+- [L556–557](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L556-L557) **preproc_def** `#define IDC_LIST_VEHICLE_COLOR 1197`
+- [L557–558](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L557-L558) **preproc_def** `#define IDC_CHAREDIT_BASIC_CHECK_EQUIPMENT_LOCK_STATUS 1197`
+- [L558–559](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L558-L559) **preproc_def** `#define IDC_CHAREDIT_ACTIVITY_BUTTON_EDIT 1198`
+- [L559–560](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L559-L560) **preproc_def** `#define IDC_CHAREDIT_ACTIVITY_BUTTON_PROG_EDIT 1198`
+- [L560–561](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L560-L561) **preproc_def** `#define IDC_VEHICLEEDIT_COLOR_BUTTON_EDIT 1198`
+- [L561–562](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L561-L562) **preproc_def** `#define IDC_CHAREDIT_ACTIVITY_BUTTON_DELETE 1199`
+- [L562–563](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L562-L563) **preproc_def** `#define IDC_CHAREDIT_ACTIVITY_BUTTON_PROG_DELETE 1199`
+- [L563–564](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L563-L564) **preproc_def** `#define IDC_VEHICLEEDIT_COLOR_BUTTON_DELETE 1199`
+- [L564–565](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L564-L565) **preproc_def** `#define IDC_CHAREDIT_ACTIVITY_BUTTON_CLEAR 1200`
+- [L565–566](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L565-L566) **preproc_def** `#define IDC_CHAREDIT_ACTIVITY_BUTTON_PROG_CLEAR 1200`
+- [L566–567](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L566-L567) **preproc_def** `#define IDC_VEHICLEEDIT_COLOR_BUTTON_CLEAR 1200`
+- [L567–568](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L567-L568) **preproc_def** `#define IDC_COMBO_ACTIVITY_STATUS 1201`
+- [L568–569](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L568-L569) **preproc_def** `#define IDC_CHAREDIT_ACTIVITY_DONE_LIST 1201`
+- [L569–570](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L569-L570) **preproc_def** `#define IDC_LIST_EQUIPMENT_LOCK 1201`
+- [L570–571](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L570-L571) **preproc_def** `#define IDC_CHAREDIT_ACTIVITY_BUTTON_DONE_DELETE 1202`
+- [L571–572](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L571-L572) **preproc_def** `#define IDC_EQUIPMENT_LOCK_PAGE_COMBO_SEARCH 1202`
+- [L572–573](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L572-L573) **preproc_def** `#define IDC_EDIT_ACTIVITY_PROGRESS 1203`
+- [L573–574](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L573-L574) **preproc_def** `#define IDC_CHAREDIT_ACTIVITY_BUTTON_DONE_CLEAR 1203`
+- [L574–575](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L574-L575) **preproc_def** `#define IDC_EDIT_ACTIVITY_PROGRESS_NOW 1203`
+- [L575–576](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L575-L576) **preproc_def** `#define IDC_EQUIPMENT_LOCK_PAGE_EDIT_SEARCH 1203`
+- [L576–577](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L576-L577) **preproc_def** `#define IDC_CHAREDIT_ACTIVITY_BUTTON_PROG_COMPLETE 1204`
+- [L577–578](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L577-L578) **preproc_def** `#define IDC_EDIT_ACTIVITY_PROGRESS2 1204`
+- [L578–579](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L578-L579) **preproc_def** `#define IDC_EDIT_ACTIVITY_PROGRESS_MAX 1204`
+- [L579–580](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L579-L580) **preproc_def** `#define IDC_EQUIPMENT_LOCK_PAGE_BUTTON_SEARCH 1204`
+- [L580–581](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L580-L581) **preproc_def** `#define IDC_EQUIPMENT_LOCK_PAGE_COMBO_SEARCH_LIMITNUM 1205`
+- [L581–582](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L581-L582) **preproc_def** `#define IDC_EQUIPMENT_LOCK_PAGE_BUTTON_EDIT 1206`
+- [L582–583](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L582-L583) **preproc_def** `#define IDC_EQUIPMENT_LOCK_PAGE_BUTTON_ADD 1207`
+- [L583–584](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L583-L584) **preproc_def** `#define IDC_EQUIPMENT_LOCK_EDIT_NUM 1207`
+- [L584–585](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L584-L585) **preproc_def** `#define IDC_EQUIPMENT_LOCK_PAGE_BUTTON_DELETE 1208`
+- [L585–586](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L585-L586) **preproc_def** `#define IDC_EQUIPMENT_LOCK_EDIT_CHANUM 1208`
+- [L586–587](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L586-L587) **preproc_def** `#define IDC_EQUIPMENT_LOCK_EDIT_CHANAME 1209`
+- [L587–588](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L587-L588) **preproc_def** `#define IDC_COMBO_PRICE_TYPE 1211`
+- [L593–594](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L593-L594) **preproc_def** `#define _APS_NEXT_RESOURCE_VALUE 188`
+- [L594–595](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L594-L595) **preproc_def** `#define _APS_NEXT_COMMAND_VALUE 32771`
+- [L595–596](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L595-L596) **preproc_def** `#define _APS_NEXT_CONTROL_VALUE 1212`
+- [L596–597](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L596-L597) **preproc_def** `#define _APS_NEXT_SYMED_VALUE 101`
+
+
+## Conditional compilation and directives
+- [L5](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L5) `#define IDOK2 3`
+- [L6](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L6) `#define IDC_USERCHARACTERS_BUTTON_READ 3`
+- [L7](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L7) `#define ID_ADDCOLOUR 3`
+- [L8](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L8) `#define IDC_USER_ITEMBANK_BUTTON_DELETE 4`
+- [L9](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L9) `#define IDC_USER_ITEMBANK_BUTTON_CLEAR 5`
+- [L10](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L10) `#define IDC_USER_ITEMBANK_BUTTON_INSERTITEM 6`
+- [L11](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L11) `#define IDD_GMTOOL_DIALOG 102`
+- [L12](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L12) `#define IDP_SOCKETS_INIT_FAILED 103`
+- [L13](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L13) `#define IDR_MAINFRAME 128`
+- [L14](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L14) `#define IDD_DLG_LOGIN 129`
+- [L15](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L15) `#define IDD_DLG_CONFIG 130`
+- [L16](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L16) `#define IDD_DLG_PRESET_ITEM 131`
+- [L17](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L17) `#define IDD_MAINPAGE_MAIN 132`
+- [L18](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L18) `#define IDD_DLG_PRESET_ITEM_EDIT 134`
+- [L19](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L19) `#define IDD_MAINPAGE_USER 135`
+- [L20](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L20) `#define IDD_MAINPAGE_CHAR 136`
+- [L21](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L21) `#define IDD_DLG_USER_NEW 137`
+- [L22](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L22) `#define IDD_DLG_DATETIME 138`
+- [L23](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L23) `#define IDD_DLG_USER_EDIT 139`
+- [L24](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L24) `#define IDD_DLG_USER_LOGLOGIN 140`
+- [L25](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L25) `#define IDD_DLG_USER_CHARACTERS 141`
+- [L26](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L26) `#define IDD_DLG_CHAR_EDIT 142`
+- [L27](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L27) `#define IDD_CHAREDIT_PAGE_BASIC 143`
+- [L28](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L28) `#define IDD_CHAREDIT_PAGE_INVEN 144`
+- [L29](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L29) `#define IDD_CHAREDIT_PAGE_PUTON 145`
+- [L30](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L30) `#define IDD_CHAREDIT_PAGE_SKILLS 146`
+- [L31](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L31) `#define IDD_DLG_MAP 147`
+- [L32](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L32) `#define IDD_DLG_ITEM 148`
+- [L33](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L33) `#define IDD_DLG_SITEMCUSTOM_EDIT 149`
+- [L34](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L34) `#define IDD_DLG_SKILL_ADD 150`
+- [L35](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L35) `#define IDD_DLG_SKILLLEVEL_EDIT 151`
+- [L36](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L36) `#define IDD_DLG_PRESET_SKILL 152`
+- [L37](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L37) `#define IDD_DLG_PRESET_SKILL_EDIT 153`
+- [L38](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L38) `#define IDD_DLG_SKILL 154`
+- [L39](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L39) `#define IDD_CHAREDIT_PAGE_SLOT_ACTION 155`
+- [L40](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L40) `#define IDD_CHAREDIT_PAGE_SLOT_SKILL 156`
+- [L41](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L41) `#define IDD_DLG_LOCKER_EDIT_GOLD 157`
+- [L42](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L42) `#define IDD_DLG_SKILL_LIST 158`
+- [L43](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L43) `#define IDD_DLG_INVEN_LIST 159`
+- [L44](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L44) `#define IDD_CHAREDIT_PAGE_QUEST 160`
+- [L45](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L45) `#define IDD_DLG_QUEST 161`
+- [L46](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L46) `#define IDD_CHAREDIT_PAGE_COOLTIME 162`
+- [L47](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L47) `#define IDD_CHAREDIT_PAGE_LOCKER 163`
+- [L48](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L48) `#define IDD_LOCKER_PAGE_MAIN 164`
+- [L49](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L49) `#define IDD_LOCKER_PAGE_ITEM_1 165`
+- [L50](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L50) `#define IDD_LOCKER_PAGE_ITEM_2 166`
+- [L51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L51) `#define IDD_LOCKER_PAGE_ITEM_3 167`
+- [L52](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L52) `#define IDD_LOCKER_PAGE_ITEM_4 168`
+- [L53](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L53) `#define IDD_LOCKER_PAGE_ITEM_P 169`
+- [L54](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L54) `#define IDD_MAINPAGE_PET 170`
+- [L55](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L55) `#define IDD_MAINPAGE_VEHICLE 171`
+- [L56](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L56) `#define IDD_MAINPAGE_ITEMSHOP 172`
+- [L57](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L57) `#define IDD_DLG_USER_ITEMBANK 173`
+- [L58](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L58) `#define IDD_DLG_SHOP_ITEMLIST 174`
+- [L59](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L59) `#define IDD_DLG_CHAR_ACTIONLOGS 175`
+- [L60](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L60) `#define IDC_DRAGITEM 175`
+- [L61](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L61) `#define IDD_DLG_PET_EDIT 176`
+- [L62](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L62) `#define IDD_PETEDIT_PAGE_BASIC 177`
+- [L63](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L63) `#define IDD_DLG_COLOR 178`
+- [L64](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L64) `#define IDD_DLG_VEHICLE_EDIT 179`
+- [L65](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L65) `#define IDD_VEHICLE_PAGE_BASIC 180`
+- [L66](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L66) `#define IDD_PETEDIT_PAGE_INVEN 181`
+- [L67](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L67) `#define IDD_PETEDIT_PAGE_SKILL 182`
+- [L68](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L68) `#define IDD_PETEDIT_PAGE_SKILLSLOT 183`
+- [L69](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L69) `#define IDD_VEHICLE_PAGE_INVEN 184`
+- [L70](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L70) `#define IDD_DLG_SHOPITEM_EDIT 185`
+- [L71](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L71) `#define IDD_DLG_CHARCOPY 186`
+- [L72](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L72) `#define IDD_DLG_CROW 187`
+- [L73](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L73) `#define IDD_DLG_PETSKILL_LIST 188`
+- [L74](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L74) `#define IDD_CHAREDIT_PAGE_ITEMFOOD 189`
+- [L75](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L75) `#define IDD_CHAREDIT_PAGE_ACTIVITY 190`
+- [L76](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L76) `#define IDD_DLG_ACTIVITY_LIST 191`
+- [L77](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L77) `#define IDD_DLG_ACTIVITY_EDIT 192`
+- [L78](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L78) `#define IDD_VEHICLE_PAGE_COLOR 193`
+- [L79](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L79) `#define IDD_MAINPAGE_EQUIPMENT_LOCK 194`
+- [L80](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L80) `#define IDD_DLG_EQUIPMENT_LOCK_EDIT 195`
+- [L81](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L81) `#define IDD_DLG_EQUIPMENT_LOCK_EDIT1 196`
+- [L82](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L82) `#define IDD_DLG_EQUIPMENT_LOCK_ADD 196`
+- [L83](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L83) `#define IDC_LOGIN_BUTTON_LOGIN 1000`
+- [L84](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L84) `#define IDC_STATIC_TOOL 1000`
+- [L85](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L85) `#define IDC_LOGIN_EDIT_USER 1001`
+- [L86](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L86) `#define IDC_EDITCONSOLE 1001`
+- [L87](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L87) `#define IDC_LOGIN_EDIT_PASS 1002`
+- [L88](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L88) `#define IDC_LOGIN_CHECK_MD5 1003`
+- [L89](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L89) `#define IDC_USEREDIT_EDIT_SERVERGROUP 1003`
+- [L90](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L90) `#define IDC_HUE 1003`
+- [L91](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L91) `#define IDC_SAT 1004`
+- [L92](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L92) `#define IDC_EDIT_CONFIG_USERDB_SERVER 1005`
+- [L93](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L93) `#define IDC_BUTTON_SEARCH 1005`
+- [L94](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L94) `#define IDC_CHAREDIT_INVEN_BUTTON_CLEAR 1005`
+- [L95](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L95) `#define IDC_CHAREDIT_PUTON_BUTTON_CLEAR 1005`
+- [L96](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L96) `#define IDC_CHAREDIT_SKILLS_BUTTON_CLEAR 1005`
+- [L97](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L97) `#define IDC_LUM 1005`
+- [L98](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L98) `#define IDC_EDIT_CONFIG_USERDB_USER 1006`
+- [L99](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L99) `#define IDC_RED 1006`
+- [L100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L100) `#define IDC_EDIT_CONFIG_USERDB_DATABASE 1007`
+- [L101](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L101) `#define IDC_GREEN 1007`
+- [L102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L102) `#define IDC_EDIT_CONFIG_USERDB_PORT 1008`
+- [L103](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L103) `#define IDC_BLUE 1008`
+- [L104](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L104) `#define IDC_EDIT_CONFIG_LOGDB_SERVER 1009`
+- [L105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L105) `#define IDC_EDIT_CONFIG_LOGDB_USER 1010`
+- [L106](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L106) `#define IDC_USEREDIT_EDIT_NUM 1010`
+- [L107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L107) `#define IDC_USEREDIT_EDIT_NAME 1011`
+- [L108](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L108) `#define IDC_CHAREDIT_BASIC_EDIT_USERNUM 1011`
+- [L109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L109) `#define IDC_SITEMCUSTOM_EDIT_EDIT_DAMAGE 1011`
+- [L110](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L110) `#define IDC_EDIT_CONFIG_LOGDB_DATABASE 1011`
+- [L111](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L111) `#define IDC_PETEDITBASIC_EDIT_PETFOOD 1011`
+- [L112](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L112) `#define IDC_CHAREDIT_BASIC_EDIT_CHANUM 1012`
+- [L113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L113) `#define IDC_SITEMCUSTOM_EDIT_EDIT_DEFENSE 1012`
+- [L114](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L114) `#define IDC_EDIT_CONFIG_LOGDB_PORT 1012`
+- [L115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L115) `#define IDC_REF 1012`
+- [L116](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L116) `#define IDC_PETEDITBASIC_EDIT_PETSKINSCALE 1012`
+- [L117](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L117) `#define IDC_EDIT_CONFIG_GAMEDB_SERVER 1013`
+- [L118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L118) `#define IDC_USEREDIT_EDIT_PASS 1013`
+- [L119](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L119) `#define IDC_CHAREDIT_BASIC_EDIT_CHANAME 1013`
+- [L120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L120) `#define IDC_EDIT_SEARCH 1013`
+- [L121](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L121) `#define IDC_SITEMCUSTOM_EDIT_EDIT_RES_FIRE 1013`
+- [L122](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L122) `#define IDC_EDIT_CONFIG_GAMEDB_USER 1014`
+- [L123](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L123) `#define IDC_USEREDIT_EDIT_PASS2 1014`
+- [L124](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L124) `#define IDC_CHAREDIT_BASIC_EDIT_CHAGUNAME 1014`
+- [L125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L125) `#define IDC_SITEMCUSTOM_EDIT_EDIT_RES_ICE 1014`
+- [L126](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L126) `#define IDC_USEREDIT_EDIT_EMAIL 1015`
+- [L127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L127) `#define IDC_CHAREDIT_BASIC_EDIT_CHAEXP 1015`
+- [L128](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L128) `#define IDC_SITEMCUSTOM_EDIT_EDIT_RES_ELECTRIC 1015`
+- [L129](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L129) `#define IDC_EDIT_CONFIG_GAMEDB_DATABASE 1015`
+- [L130](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L130) `#define IDC_LIST_PRESET_ITEM 1016`
+- [L131](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L131) `#define IDC_USEREDIT_BUTTON_MD5 1016`
+- [L132](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L132) `#define IDC_CHAREDIT_BASIC_EDIT_CHAMONEY 1016`
+- [L133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L133) `#define IDC_CHAREDIT_INVEN_LIST 1016`
+- [L134](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L134) `#define IDC_SITEMCUSTOM_EDIT_EDIT_RES_POISON 1016`
+- [L135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L135) `#define IDC_EDIT_CONFIG_GAMEDB_PORT 1016`
+- [L136](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L136) `#define IDC_CHAREDIT_PUTON_LIST 1016`
+- [L137](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L137) `#define IDC_CHAREDIT_SKILLS_LIST 1016`
+- [L138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L138) `#define IDC_SKILLADD_LIST_SKILL 1016`
+- [L139](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L139) `#define IDC_EDIT_CONFIG_SHOPDB_SERVER 1017`
+- [L140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L140) `#define IDC_USEREDIT_BUTTON_MD52 1017`
+- [L141](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L141) `#define IDC_CHAREDIT_BASIC_EDIT_CHABRIGHT 1017`
+- [L142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L142) `#define IDC_SITEMCUSTOM_EDIT_EDIT_RES_SPIRIT 1017`
+- [L143](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L143) `#define IDC_SKILLADD_LIST_SELECT 1017`
+- [L144](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L144) `#define IDC_EDIT_CONFIG_SHOPDB_USER 1018`
+- [L145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L145) `#define IDC_USEREDIT_COMBO_USERTYPE 1018`
+- [L146](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L146) `#define IDC_CHAREDIT_BASIC_EDIT_CHALIVING 1018`
+- [L147](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L147) `#define IDC_USEREDIT_COMBO_LOGINSTATE 1019`
+- [L148](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L148) `#define IDC_CHAREDIT_BASIC_EDIT_CHAHAIRCOLOR 1019`
+- [L149](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L149) `#define IDC_EDIT_CONFIG_SHOPDB_DATABASE 1019`
+- [L150](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L150) `#define IDC_USEREDIT_COMBO_AVAILABLE 1020`
+- [L151](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L151) `#define IDC_CHAREDIT_BASIC_EDIT_CHAPK 1020`
+- [L152](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L152) `#define IDC_EDIT_CONFIG_LOG_SQLCODE 1021`
+- [L153](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L153) `#define IDC_USEREDIT_COMBO_USERBLOCK 1021`
+- [L154](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L154) `#define IDC_CHAREDIT_BASIC_EDIT_CHALEVEL 1021`
+- [L155](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L155) `#define IDC_EDIT_CONFIG_LOG_SQLERROR 1022`
+- [L156](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L156) `#define IDC_USEREDIT_EDIT_USERBLOCK 1022`
+- [L157](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L157) `#define IDC_CHAREDIT_BASIC_EDIT_CHAREEXP 1022`
+- [L158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L158) `#define IDC_EDIT_CONFIG_LOG_DATAERROR 1023`
+- [L159](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L159) `#define IDC_USEREDIT_EDIT_CHATBLOCK 1023`
+- [L160](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L160) `#define IDC_EDIT_SEL_NAME 1023`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L161) `#define IDC_CHAREDIT_BASIC_EDIT_SCALERANGE 1023`
+- [L162](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L162) `#define IDC_LOCKER_MAIN_RENTAL_EDIT_2 1023`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L163) `#define IDC_CHAREDIT_BASIC_EDIT_CHALEVEL2 1023`
+- [L164](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L164) `#define IDC_CHAREDIT_BASIC_EDIT_CHASCALERANGE 1023`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L165) `#define IDC_EDIT_CONFIG_PRINT_SQLCODE 1024`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L166) `#define IDC_EDIT_GM_INFO 1024`
+- [L167](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L167) `#define IDC_USEREDIT_EDIT_PREMIUMDATE 1024`
+- [L168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L168) `#define IDC_LOCKER_MAIN_RENTAL_EDIT_1 1024`
+- [L169](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L169) `#define IDC_CHAREDIT_BASIC_EDIT_CHA_CONTRIBUTION 1024`
+- [L170](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L170) `#define IDC_EDIT_CONFIG_PRINT_SQLERROR 1025`
+- [L171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L171) `#define IDC_MAINPAGE_BUTTON_SETTING 1025`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L172) `#define IDC_USEREDIT_EDIT_CREATEDATE 1025`
+- [L173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L173) `#define IDC_LIST_SELECT 1025`
+- [L174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L174) `#define IDC_CHAREDIT_BASIC_EDIT_CHASCALERANGE2 1025`
+- [L175](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L175) `#define IDC_CHAREDIT_BASIC_EDIT_CHACP 1025`
+- [L176](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L176) `#define IDC_EDIT_CONFIG_PRINT_DATAERROR 1026`
+- [L177](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L177) `#define IDC_MAINPAGE_COMBO_SETTING 1026`
+- [L178](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L178) `#define IDC_USEREDIT_EDIT_LOGINDATE 1026`
+- [L179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L179) `#define IDC_CHAREDIT_BASIC_EDIT_STAT_POWER 1026`
+- [L180](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L180) `#define IDC_EDIT_CONFIG_USERDB_PASS 1027`
+- [L181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L181) `#define IDC_MAIN_PAGE_BUTTON_CLEAR 1027`
+- [L182](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L182) `#define IDC_CHAREDIT_BASIC_EDIT_STAT_DEX 1027`
+- [L183](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L183) `#define IDC_GMTOOL_MAIN_STATIC 1028`
+- [L184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L184) `#define IDC_USEREDIT_BUTTON_USERBLOCK_SET 1028`
+- [L185](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L185) `#define IDC_CHAREDIT_BASIC_EDIT_STAT_SPIRIT 1028`
+- [L186](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L186) `#define IDC_EDIT_CONFIG_LOGDB_PASS 1029`
+- [L187](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L187) `#define IDC_USEREDIT_BUTTON_USERBLOCK_RESET 1029`
+- [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L188) `#define IDC_CHAREDIT_BASIC_EDIT_STAT_STRONG 1029`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L189) `#define IDC_USEREDIT_BUTTON_CHATBLOCK_SET 1030`
+- [L190](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L190) `#define IDC_CHAREDIT_BASIC_EDIT_STAT_STRENGTH 1030`
+- [L191](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L191) `#define IDC_LOCKER_MAIN_RENTAL_BUTTON_SET_2 1030`
+- [L192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L192) `#define IDC_EDIT_CONFIG_GAMEDB_PASS 1031`
+- [L193](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L193) `#define IDC_PRESET_ITEM_BUTTON_NEW 1031`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L194) `#define IDC_USEREDIT_BUTTON_CHATBLOCK_RESET 1031`
+- [L195](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L195) `#define IDC_CHAREDIT_BASIC_EDIT_STAT_INTEL 1031`
+- [L196](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L196) `#define IDC_LOCKER_MAIN_RENTAL_BUTTON_RESET_2 1031`
+- [L197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L197) `#define IDC_PRESET_ITEM_BUTTON_EDIT 1032`
+- [L198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L198) `#define IDC_PRESET_ITEM_EDIT_ID 1032`
+- [L199](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L199) `#define IDC_USEREDIT_BUTTON_PREMIUMDATE_SET 1032`
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L200) `#define IDC_CHAREDIT_BASIC_EDIT_CHASTREMAIN 1032`
+- [L201](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L201) `#define IDC_LOCKER_MAIN_RENTAL_BUTTON_SET_1 1032`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L202) `#define IDC_EDIT_CONFIG_SHOPDB_PASS 1033`
+- [L203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L203) `#define IDC_PRESET_ITEM_BUTTON_DELETE 1033`
+- [L204](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L204) `#define IDC_PRESET_ITEM_EDIT_NAME 1033`
+- [L205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L205) `#define IDC_USEREDIT_BUTTON_PREMIUMDATE_RESET 1033`
+- [L206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L206) `#define IDC_CHAREDIT_BASIC_EDIT_CHASKILLPOINTS 1033`
+- [L207](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L207) `#define IDC_LOCKER_MAIN_RENTAL_BUTTON_RESET_1 1033`
+- [L208](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L208) `#define IDC_PRESET_ITEM_BUTTON_CLEAR 1034`
+- [L209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L209) `#define IDC_PRESET_ITEM_EDIT_DAMAGE 1034`
+- [L210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L210) `#define IDC_USEREDIT_EDIT_CHAREMAIN 1034`
+- [L211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L211) `#define IDC_CHAREDIT_BASIC_EDIT_MAPSTART_GATE 1034`
+- [L212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L212) `#define IDC_EDIT_CONFIG_SHOPDB_PORT 1034`
+- [L213](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L213) `#define IDC_PRESET_ITEM_EDIT_DEFENSE 1035`
+- [L214](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L214) `#define IDC_USEREDIT_EDIT_USERPOINT 1035`
+- [L215](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L215) `#define IDC_CHAREDIT_BASIC_EDIT_MAPSTART_NAME 1035`
+- [L216](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L216) `#define IDC_PRESET_ITEM_EDIT_RES_FIRE 1036`
+- [L217](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L217) `#define IDC_USEREDIT_EDIT_SERVERNUMBER 1036`
+- [L218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L218) `#define IDC_CHAREDIT_BASIC_EDIT_MAPSTART_POSX 1036`
+- [L219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L219) `#define IDC_PRESET_ITEM_EDIT_RES_ICE 1037`
+- [L220](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L220) `#define IDC_CHAREDIT_BASIC_EDIT_MAPSTART_POSY 1037`
+- [L221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L221) `#define IDC_PRESET_ITEM_EDIT_RES_ELECTRIC 1038`
+- [L222](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L222) `#define IDC_CHAREDIT_BASIC_EDIT_MAPSTART_POSZ 1038`
+- [L223](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L223) `#define IDC_PRESET_ITEM_EDIT_RES_POISON 1039`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L224) `#define IDC_CHAREDIT_BASIC_BUTTON_CHANAME_CHECK 1039`
+- [L225](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L225) `#define IDC_CHAREDIT_INVEN_BUTTON_DELETE 1039`
+- [L226](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L226) `#define IDC_SITEMCUSTOM_EDIT_BUTTON_ITEMID 1039`
+- [L227](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L227) `#define IDC_CHAREDIT_PUTON_BUTTON_DELETE 1039`
+- [L228](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L228) `#define IDC_CHAREDIT_SKILLS_BUTTON_DELETE 1039`
+- [L229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L229) `#define IDC_SKILLADD_BUTTON_SELECTED_ADD 1039`
+- [L230](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L230) `#define IDC_PRESET_ITEM_EDIT_RES_SPIRIT 1040`
+- [L231](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L231) `#define IDC_CHAREDIT_BASIC_EDIT_MAPSAVE_POSX 1040`
+- [L232](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L232) `#define IDC_SITEMCUSTOM_EDIT_BUTTON_DIS_ID 1040`
+- [L233](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L233) `#define IDC_SKILLADD_BUTTON_SELECTED_ADDALL 1040`
+- [L234](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L234) `#define IDC_PRESET_ITEM_COMBO_RV_OPTION_1 1041`
+- [L235](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L235) `#define IDC_CHAREDIT_BASIC_EDIT_MAPSAVE_POSY 1041`
+- [L236](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L236) `#define IDC_SITEMCUSTOM_EDIT_BUTTON_DIS_DATE 1041`
+- [L237](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L237) `#define IDC_PRESET_ITEM_COMBO_RV_OPTION_2 1042`
+- [L238](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L238) `#define IDC_CHAREDIT_BASIC_EDIT_MAPSAVE_NAME 1042`
+- [L239](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L239) `#define IDC_PRESET_ITEM_COMBO_RV_OPTION_3 1043`
+- [L240](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L240) `#define IDC_CHAREDIT_BASIC_EDIT_MAPSAVE_POSZ 1043`
+- [L241](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L241) `#define IDC_CHAREDIT_QUEST_BUTTON_PROC_INSERT 1043`
+- [L242](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L242) `#define IDC_PRESET_ITEM_COMBO_RV_OPTION_4 1044`
+- [L243](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L243) `#define IDC_CHAREDIT_BASIC_EDIT_MAPCALL_POSX 1044`
+- [L244](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L244) `#define IDC_CHAREDIT_QUEST_BUTTON_PROC_COMPLETE 1044`
+- [L245](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L245) `#define IDC_PRESET_ITEM_CHECK_NONDROP 1045`
+- [L246](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L246) `#define IDC_CHAREDIT_BASIC_EDIT_MAPCALL_POSY 1045`
+- [L247](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L247) `#define IDC_SKILLADD_BUTTON_SELECTION_REMOVE 1045`
+- [L248](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L248) `#define IDC_CHAREDIT_QUEST_BUTTON_PROC_DELETE 1045`
+- [L249](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L249) `#define IDC_PRESET_ITEM_EDIT_RV_VALUE_1 1046`
+- [L250](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L250) `#define IDC_USER_PAGE_BUTTON_NEW 1046`
+- [L251](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L251) `#define IDC_CHAREDIT_BASIC_EDIT_MAPCALL_POSZ 1046`
+- [L252](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L252) `#define IDC_SKILLADD_BUTTON_SELECTION_REMOVEALL 1046`
+- [L253](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L253) `#define IDC_CHAREDIT_QUEST_BUTTON_PROC_CLEAR 1046`
+- [L254](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L254) `#define IDC_PRESET_ITEM_EDIT_RV_VALUE_2 1047`
+- [L255](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L255) `#define IDC_USER_PAGE_BUTTON_EDIT 1047`
+- [L256](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L256) `#define IDC_CHAREDIT_BASIC_EDIT_MAPSTART_MID 1047`
+- [L257](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L257) `#define IDC_CHAREDIT_QUEST_BUTTON_END_DELETE 1047`
+- [L258](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L258) `#define IDC_PRESET_ITEM_EDIT_RV_VALUE_3 1048`
+- [L259](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L259) `#define IDC_CHAREDIT_BASIC_EDIT_MAPCALL_NAME 1048`
+- [L260](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L260) `#define IDC_CHAREDIT_QUEST_BUTTON_END_CLEAR 1048`
+- [L261](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L261) `#define IDC_USER_PAGE_BUTTON_ITEMBANK 1048`
+- [L262](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L262) `#define IDC_PRESET_ITEM_EDIT_RV_VALUE_4 1049`
+- [L263](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L263) `#define IDC_USER_PAGE_BUTTON_BLOCK 1049`
+- [L264](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L264) `#define IDC_CHAREDIT_BASIC_EDIT_MAPSTART_SID 1049`
+- [L265](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L265) `#define IDC_USER_PAGE_BUTTON_UNBLOCK 1050`
+- [L266](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L266) `#define IDC_CHAREDIT_BASIC_EDIT_MAPSAVE_MID 1050`
+- [L267](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L267) `#define IDC_USER_PAGE_BUTTON_CHATUNBLOCK 1051`
+- [L268](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L268) `#define IDC_CHAREDIT_BASIC_EDIT_MAPSAVE_SID 1051`
+- [L269](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L269) `#define IDC_USER_PAGE_BUTTON_CHATBLOCK 1052`
+- [L270](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L270) `#define IDC_CHAREDIT_BASIC_EDIT_MAPCALL_MID 1052`
+- [L271](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L271) `#define IDC_USER_PAGE_BUTTON_LOGLOGIN 1053`
+- [L272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L272) `#define IDC_CHAREDIT_BASIC_EDIT_MAPCALL_SID 1053`
+- [L273](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L273) `#define IDC_CHAREDIT_BASIC_BUTTON_HAIRCOLOR 1054`
+- [L274](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L274) `#define IDC_USER_PAGE_COMBO_SEARCH 1055`
+- [L275](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L275) `#define IDC_SITEMCUSTOM_EDIT_EDIT_TOTAL 1055`
+- [L276](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L276) `#define IDC_CHAREDIT_BASIC_EDIT_CHA_ACTIVITY_EASY 1055`
+- [L277](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L277) `#define IDC_CHAREDIT_BASIC_EDIT_CHA_ACTIVITY 1055`
+- [L278](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L278) `#define IDC_USER_PAGE_EDIT_SEARCH 1056`
+- [L279](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L279) `#define IDC_CHAREDIT_BASIC_EDIT_CHA_ACTIVITY_NORMAL 1056`
+- [L280](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L280) `#define IDC_CHAREDIT_BASIC_EDIT_CHA_ACTIVITY2 1056`
+- [L281](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L281) `#define IDC_CHAREDIT_BASIC_EDIT_CHA_BADGE_ID 1056`
+- [L282](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L282) `#define IDC_SITEMCUSTOM_EDIT_EDIT_COLOR_1 1056`
+- [L283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L283) `#define IDC_USER_PAGE_BUTTON_SEARCH 1057`
+- [L284](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L284) `#define IDC_MONTHCALENDAR 1057`
+- [L285](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L285) `#define IDC_CHAREDIT_BASIC_EDIT_CHA_CONTRIBUTION4 1057`
+- [L286](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L286) `#define IDC_CHAREDIT_BASIC_EDIT_CHA_ACTIVITY_HARD 1057`
+- [L287](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L287) `#define IDC_CHAREDIT_BASIC_EDIT_CHA_PK_SCORE 1057`
+- [L288](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L288) `#define IDC_SITEMCUSTOM_EDIT_EDIT_COLOR_2 1057`
+- [L289](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L289) `#define IDC_CHAR_PAGE_COMBO_SEARCH 1058`
+- [L290](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L290) `#define IDC_USER_PAGE_BUTTON_CHARACTERS 1058`
+- [L291](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L291) `#define IDC_CHAREDIT_BASIC_EDIT_CHACP3 1058`
+- [L292](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L292) `#define IDC_CHAREDIT_BASIC_EDIT_CHA_PK_DEATH 1058`
+- [L293](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L293) `#define IDC_CHAR_PAGE_EDIT_SEARCH 1059`
+- [L294](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L294) `#define IDC_USER_PAGE_BUTTON_SETLOGOUT 1059`
+- [L295](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L295) `#define IDC_CHAREDIT_EDIT_CHANUM 1059`
+- [L296](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L296) `#define IDC_CHAR_PAGE_BUTTON_SEARCH 1060`
+- [L297](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L297) `#define IDC_CHAREDIT_EDIT_CHANAME 1060`
+- [L298](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L298) `#define IDC_LIST_USER 1061`
+- [L299](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L299) `#define IDC_DATETIMEPICKER 1061`
+- [L300](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L300) `#define IDC_CHAREDIT_EDIT_USERNUM 1061`
+- [L301](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L301) `#define IDC_CHAREDIT_INVEN_BUTTON_ADD 1061`
+- [L302](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L302) `#define IDC_CHAREDIT_SKILLS_BUTTON_ADD 1061`
+- [L303](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L303) `#define IDC_PETEDITSKILL_BUTTON_ADD 1061`
+- [L304](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L304) `#define IDC_USERNEW_EDIT_USERNAME 1062`
+- [L305](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L305) `#define IDC_CHAREDIT_INVEN_BUTTON_EDIT 1062`
+- [L306](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L306) `#define IDC_CHAREDIT_PUTON_BUTTON_EDIT 1062`
+- [L307](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L307) `#define IDC_CHAREDIT_SKILLS_BUTTON_EDIT 1062`
+- [L308](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L308) `#define IDC_SKILLADD_COMBO_SEARCH 1062`
+- [L309](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L309) `#define IDC_USERNEW_EDIT_USERPASS 1063`
+- [L310](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L310) `#define IDC_BUTTON_CURTIME 1063`
+- [L311](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L311) `#define IDC_SKILLADD_EDIT_SEARCH 1063`
+- [L312](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L312) `#define IDC_USERNEW_EDIT_USERPASS2 1064`
+- [L313](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L313) `#define IDC_USERNEW_EDIT_USEREMAIL 1065`
+- [L314](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L314) `#define IDC_USERNEW_EDIT_CHAREMAIN 1066`
+- [L315](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L315) `#define IDC_USERNEW_EDIT_USERPOINT 1067`
+- [L316](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L316) `#define IDC_USERNEW_BUTTON_MD5_1 1070`
+- [L317](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L317) `#define IDC_SKILLADD_COMBO_SKILLLEVEL 1070`
+- [L318](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L318) `#define IDC_USERNEW_BUTTON_MD5_2 1071`
+- [L319](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L319) `#define IDC_USERNEW_COMBO_USERTYPE 1072`
+- [L320](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L320) `#define IDC_USERNEW_BUTTON_USERCHECK 1073`
+- [L321](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L321) `#define IDC_USERLOGLOGIN_BUTTON_READ_ALL 1074`
+- [L322](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L322) `#define IDC_USERLOGLOGIN_BUTTON_READ_IP 1075`
+- [L323](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L323) `#define IDC_USERLOGLOGIN_BUTTON_CLEAR 1076`
+- [L324](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L324) `#define IDC_SITEMCUSTOM_EDIT_EDIT_ITEM_MID 1076`
+- [L325](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L325) `#define IDC_SHOPITEM_EDIT_ITEM_MID 1076`
+- [L326](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L326) `#define IDC_USERLOGLOGIN_EDIT_NUM 1077`
+- [L327](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L327) `#define IDC_SITEMCUSTOM_EDIT_EDIT_ITEM_SID 1077`
+- [L328](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/GMTool/resource.h#L328) `#define IDC_SHOPITEM_EDIT_ITEM_SID 1077`

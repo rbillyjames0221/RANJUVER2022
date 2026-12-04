@@ -1,0 +1,929 @@
+# RanSource/EditorSkill/Search.cpp — part 1
+
+[Back to file index](Search.cpp.md)
+
+## Includes
+- [L1](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L1) `stdafx.h` — relative-exact: [RanSource/EditorSkill/stdafx.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/stdafx.h)
+- [L5](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L5) `EditorSkill.h` — relative-exact: [RanSource/EditorSkill/EditorSkill.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/EditorSkill.h)
+- [L6](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L6) `Search.h` — relative-exact: [RanSource/EditorSkill/Search.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.h)
+- [L7](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L7) `EtcFunction.h` — basename-candidate: [RanSource/Lib_Helper/EtcFunction.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/EtcFunction.h)
+- [L8](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L8) `DxSkinAniMan.h` — basename-candidate: [RanSource/Lib_Engine/Meshs/DxSkinAniMan.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Engine/Meshs/DxSkinAniMan.h)
+- [L9](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L9) `GLSkill.h` — basename-candidate: [RanSource/Lib_Client/G-Logic/GLSkill.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLSkill.h)
+- [L10](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L10) `GLCharDefine.h` — basename-candidate: [RanSource/Lib_Client/G-Logic/GLCharDefine.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Client/G-Logic/GLCharDefine.h)
+- [L11](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L11) `algorithm` — external/unresolved
+- [L12](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L12) `HLibDataConvert.h` — basename-candidate: [RanSource/Lib_Helper/HLibDataConvert.h](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/Lib_Helper/HLibDataConvert.h)
+
+
+## Function list
+- [L19–25](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L19-L25) `CSearch::CSearch(CWnd* pParent /*=NULL*/) : CDialog(CSearch::IDD, pParent) , m_sID( NATIVEID_NULL() ) , m_vec( NULL )` → [`CSearch`](../../symbols/08.md#sym-0849c75fde8ba6bf749f333898ee64298f361298)
+- [L27–30](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L27-L30) `CSearch::~CSearch()` → [`~CSearch`](../../symbols/22.md#sym-22fc0a86ced3cd63b41975bb11add5a5db2b7f73)
+- [L32–36](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L32-L36) `void CSearch::DoDataExchange(CDataExchange* pDX)` → [`DoDataExchange`](../../symbols/69.md#sym-69069457769ac060909fbc27431c935483e7e4fa)
+- [L47–84](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L47-L84) `BOOL CSearch::OnInitDialog()` → [`OnInitDialog`](../../symbols/ca.md#sym-cab6dbd68654f17f9c864e4b619da33ad2f44025)
+- [L86–718](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L86-L718) `void CSearch::OnBnClickedButtonSearch()` → [`OnBnClickedButtonSearch`](../../symbols/17.md#sym-17fd81204a5d2500e2ce6d231e93a61243d6d94d)
+- [L720–723](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L720-L723) `void CSearch::OnCbnSelchangeComboSearchtype()` → [`OnCbnSelchangeComboSearchtype`](../../symbols/5a.md#sym-5a4f74fb6537418b4025793fc0c5b42728ef4b25)
+- [L725–799](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L725-L799) `void CSearch::SearchInit()` → [`SearchInit`](../../symbols/31.md#sym-31e028e5032e1fea3c6cdb70347a2be511944f1e)
+- [L801–820](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L801-L820) `void CSearch::ShowResults()` → [`ShowResults`](../../symbols/7e.md#sym-7ef987a72d8b0378a421b717c3d615eefc1fdbe4)
+- [L821–829](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L821-L829) `void CSearch::OnBnClickedButtonGo()` → [`OnBnClickedButtonGo`](../../symbols/95.md#sym-9522323c74160ff10de113001490fa45800e554d)
+
+
+### CSearch::CSearch — [L19–25](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L19-L25)
+
+`CSearch::CSearch(CWnd* pParent /*=NULL*/) : CDialog(CSearch::IDD, pParent) , m_sID( NATIVEID_NULL() ) , m_vec( NULL )`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L21](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L21) **call_expression** `NATIVEID_NULL()`
+
+
+### CSearch::~CSearch — [L27–30](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L27-L30)
+
+`CSearch::~CSearch()`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L29](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L29) **assignment_expression** `m_vec = NULL`
+
+
+### CSearch::DoDataExchange — [L32–36](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L32-L36)
+
+`void CSearch::DoDataExchange(CDataExchange* pDX)`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L34](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L34) **call_expression** `CDialog::DoDataExchange(pDX)`
+- [L35](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L35) **call_expression** `DDX_Control(pDX, IDC_LIST_RESULT, m_List)`
+
+
+### CSearch::OnInitDialog — [L47–84](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L47-L84)
+
+`BOOL CSearch::OnInitDialog()`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L49](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L49) **call_expression** `CDialog::OnInitDialog()`
+- [L51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L51) **binary_expression** `m_List.GetExtendedStyle() \| LVS_EX_FULLROWSELECT`
+- [L51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L51) **binary_expression** `m_List.GetExtendedStyle() \| LVS_EX_FULLROWSELECT \| LVS_EX_GRIDLINES`
+- [L51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L51) **call_expression** `m_List.GetExtendedStyle()`
+- [L51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L51) **call_expression** `m_List.SetExtendedStyle ( m_List.GetExtendedStyle() \| LVS_EX_FULLROWSELECT \| LVS_EX_GRIDLINES )`
+- [L52](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L52) **call_expression** `m_List.InsertColumn( 0, "<string>", LVCFMT_LEFT, 60 )`
+- [L53](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L53) **call_expression** `m_List.InsertColumn( 1, "<string>", LVCFMT_LEFT, 60 )`
+- [L54](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L54) **call_expression** `m_List.InsertColumn( 2, "<string>", LVCFMT_LEFT, 60 )`
+- [L55](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L55) **call_expression** `m_List.InsertColumn( 3, "<string>", LVCFMT_LEFT, 250 )`
+- [L56](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L56) **call_expression** `m_List.InsertColumn( 4, "<string>", LVCFMT_LEFT,150 )`
+- [L58–74](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L58-L74) **init_declarator** `strSEARCH[EMSEARCH_TOTAL] = { "<string>", "<string>", "<string>", "<string>", "<string>", "<string>", "<string>", "<string>", "<string>", "<string>", "<string>", "<string>", "<string>", "<string>", }`
+- [L76](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L76) **call_expression** `SetWin_Combo_Init( this, IDC_COMBO_SEARCHTYPE, strSEARCH, EMSEARCH_TOTAL )`
+- [L78](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L78) **assignment_expression** `m_sID = NATIVEID_NULL()`
+- [L78](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L78) **call_expression** `NATIVEID_NULL()`
+- [L80](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L80) **call_expression** `ShowResults()`
+- [L81](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L81) **call_expression** `SearchInit()`
+- [L83](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L83) **return_statement** `return TRUE;`
+
+
+### CSearch::OnBnClickedButtonSearch — [L86–718](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L86-L718)
+
+`void CSearch::OnBnClickedButtonSearch()`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L88](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L88) **call_expression** `GetWin_Combo_Sel( this, IDC_COMBO_SEARCHTYPE )`
+- [L88](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L88) **call_expression** `static_cast< EMSEARCH > ( GetWin_Combo_Sel( this, IDC_COMBO_SEARCHTYPE ))`
+- [L88](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L88) **init_declarator** `emSearch = static_cast< EMSEARCH > ( GetWin_Combo_Sel( this, IDC_COMBO_SEARCHTYPE ))`
+- [L89](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L89) **call_expression** `GetWin_Text( this, IDC_EDIT_SEARCH )`
+- [L89](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L89) **init_declarator** `strSEARCH = GetWin_Text( this, IDC_EDIT_SEARCH )`
+- [L90](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L90) **call_expression** `GetWin_Num_int( this, IDC_EDIT_SEARCH )`
+- [L90](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L90) **init_declarator** `nSEARCH = GetWin_Num_int( this, IDC_EDIT_SEARCH )`
+- [L91](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L91) **call_expression** `GetWin_Num_int( this, IDC_EDIT_X )`
+- [L91](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L91) **init_declarator** `nSEARCHX = GetWin_Num_int( this, IDC_EDIT_X )`
+- [L92](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L92) **call_expression** `GetWin_Num_int( this, IDC_EDIT_Y )`
+- [L92](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L92) **init_declarator** `nSEARCHY = GetWin_Num_int( this, IDC_EDIT_Y )`
+- [L93](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L93) **call_expression** `GetWin_Combo_Sel( this, IDC_COMBO_SEARCH )`
+- [L93](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L93) **init_declarator** `nSELECTED = GetWin_Combo_Sel( this, IDC_COMBO_SEARCH )`
+- [L95](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L95) **call_expression** `m_List.DeleteAllItems()`
+- [L96](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L96) **assignment_expression** `m_sID = NATIVEID_NULL()`
+- [L96](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L96) **call_expression** `NATIVEID_NULL()`
+- [L100](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L100) **switch_statement** `switch ( emSearch )`
+- [L102](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L102) **case_statement** `case EMSEARCH_NAME`
+- [L105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L105) **binary_expression** `MID < EMSKILLCLASS_NSIZE`
+- [L105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L105) **for_statement** `for ( int MID = 0; MID < EMSKILLCLASS_NSIZE; MID++ )`
+- [L105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L105) **init_declarator** `MID = 0`
+- [L105](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L105) **update_expression** `MID++`
+- [L107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L107) **binary_expression** `SID < GLSkillMan::MAX_CLASSSKILL`
+- [L107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L107) **for_statement** `for ( int SID = 0; SID < GLSkillMan::MAX_CLASSSKILL; SID++ )`
+- [L107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L107) **init_declarator** `SID = 0`
+- [L107](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L107) **update_expression** `SID++`
+- [L109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L109) **call_expression** `GLSkillMan::GetInstance()`
+- [L109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L109) **call_expression** `GLSkillMan::GetInstance().GetData( MID, SID )`
+- [L109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L109) **init_declarator** `pSKILL = GLSkillMan::GetInstance().GetData( MID, SID )`
+- [L110](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L110) **if_statement** `if ( pSKILL )`
+- [L112](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L112) **init_declarator** `strSearch = strSEARCH`
+- [L113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L113) **call_expression** `pSKILL->GetName()`
+- [L113](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L113) **init_declarator** `strFindString = pSKILL->GetName()`
+- [L115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L115) **binary_expression** `strFindString.size() > 0`
+- [L115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L115) **call_expression** `strFindString.size()`
+- [L115](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L115) **if_statement** `if ( strFindString.size() > 0 )`
+- [L117](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L117) **call_expression** `std::transform ( strSearch.begin(), strSearch.end(), strSearch.begin(), tolower )`
+- [L117](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L117) **call_expression** `strSearch.begin()`
+- [L117](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L117) **call_expression** `strSearch.end()`
+- [L118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L118) **call_expression** `std::transform ( strFindString.begin(), strFindString.end(), strFindString.begin(), tolower )`
+- [L118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L118) **call_expression** `strFindString.begin()`
+- [L118](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L118) **call_expression** `strFindString.end()`
+- [L120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L120) **call_expression** `strFindString.find(strSearch.c_str())`
+- [L120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L120) **call_expression** `strSearch.c_str()`
+- [L120](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L120) **init_declarator** `found = strFindString.find(strSearch.c_str())`
+- [L121](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L121) **binary_expression** `found!=std::string::npos`
+- [L121](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L121) **if_statement** `if (found!=std::string::npos)`
+- [L124](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L124) **assignment_expression** `sResult.sID = pSKILL->m_sBASIC.sNATIVEID`
+- [L125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L125) **assignment_expression** `sResult.strNAME = pSKILL->GetName()`
+- [L125](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L125) **call_expression** `pSKILL->GetName()`
+- [L126](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L126) **assignment_expression** `sResult.strFIND = strFindString.c_str()`
+- [L126](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L126) **call_expression** `strFindString.c_str()`
+- [L127](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L127) **call_expression** `vec.push_back( sResult )`
+- [L133](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L133) **break_statement** `break;`
+- [L135](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L135) **case_statement** `case EMSEARCH_MID`
+- [L138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L138) **binary_expression** `MID < EMSKILLCLASS_NSIZE`
+- [L138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L138) **for_statement** `for ( int MID = 0; MID < EMSKILLCLASS_NSIZE; MID++ )`
+- [L138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L138) **init_declarator** `MID = 0`
+- [L138](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L138) **update_expression** `MID++`
+- [L140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L140) **binary_expression** `SID < GLSkillMan::MAX_CLASSSKILL`
+- [L140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L140) **for_statement** `for ( int SID = 0; SID < GLSkillMan::MAX_CLASSSKILL; SID++ )`
+- [L140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L140) **init_declarator** `SID = 0`
+- [L140](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L140) **update_expression** `SID++`
+- [L142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L142) **call_expression** `GLSkillMan::GetInstance()`
+- [L142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L142) **call_expression** `GLSkillMan::GetInstance().GetData( MID, SID )`
+- [L142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L142) **init_declarator** `pSKILL = GLSkillMan::GetInstance().GetData( MID, SID )`
+- [L143](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L143) **if_statement** `if ( pSKILL )`
+- [L145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L145) **binary_expression** `pSKILL->m_sBASIC.sNATIVEID.wMainID == nSEARCH`
+- [L145](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L145) **if_statement** `if ( pSKILL->m_sBASIC.sNATIVEID.wMainID == nSEARCH )`
+- [L148](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L148) **assignment_expression** `sResult.sID = pSKILL->m_sBASIC.sNATIVEID`
+- [L149](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L149) **assignment_expression** `sResult.strNAME = pSKILL->GetName()`
+- [L149](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L149) **call_expression** `pSKILL->GetName()`
+- [L150](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L150) **assignment_expression** `sResult.strFIND = strSEARCH.c_str()`
+- [L150](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L150) **call_expression** `strSEARCH.c_str()`
+- [L151](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L151) **call_expression** `vec.push_back( sResult )`
+- [L156](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L156) **break_statement** `break;`
+- [L158](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L158) **case_statement** `case EMSEARCH_SID`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L161) **binary_expression** `MID < EMSKILLCLASS_NSIZE`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L161) **for_statement** `for ( int MID = 0; MID < EMSKILLCLASS_NSIZE; MID++ )`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L161) **init_declarator** `MID = 0`
+- [L161](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L161) **update_expression** `MID++`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L163) **binary_expression** `SID < GLSkillMan::MAX_CLASSSKILL`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L163) **for_statement** `for ( int SID = 0; SID < GLSkillMan::MAX_CLASSSKILL; SID++ )`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L163) **init_declarator** `SID = 0`
+- [L163](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L163) **update_expression** `SID++`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L165) **call_expression** `GLSkillMan::GetInstance()`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L165) **call_expression** `GLSkillMan::GetInstance().GetData( MID, SID )`
+- [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L165) **init_declarator** `pSKILL = GLSkillMan::GetInstance().GetData( MID, SID )`
+- [L166](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L166) **if_statement** `if ( pSKILL )`
+- [L168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L168) **binary_expression** `pSKILL->m_sBASIC.sNATIVEID.wSubID == nSEARCH`
+- [L168](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L168) **if_statement** `if ( pSKILL->m_sBASIC.sNATIVEID.wSubID == nSEARCH )`
+- [L171](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L171) **assignment_expression** `sResult.sID = pSKILL->m_sBASIC.sNATIVEID`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L172) **assignment_expression** `sResult.strNAME = pSKILL->GetName()`
+- [L172](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L172) **call_expression** `pSKILL->GetName()`
+- [L173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L173) **assignment_expression** `sResult.strFIND = strSEARCH.c_str()`
+- [L173](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L173) **call_expression** `strSEARCH.c_str()`
+- [L174](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L174) **call_expression** `vec.push_back( sResult )`
+- [L179](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L179) **break_statement** `break;`
+- [L181](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L181) **case_statement** `case EMSEARCH_EFFECT`
+- [L184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L184) **binary_expression** `MID < EMSKILLCLASS_NSIZE`
+- [L184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L184) **for_statement** `for ( int MID = 0; MID < EMSKILLCLASS_NSIZE; MID++ )`
+- [L184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L184) **init_declarator** `MID = 0`
+- [L184](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L184) **update_expression** `MID++`
+- [L186](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L186) **binary_expression** `SID < GLSkillMan::MAX_CLASSSKILL`
+- [L186](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L186) **for_statement** `for ( int SID = 0; SID < GLSkillMan::MAX_CLASSSKILL; SID++ )`
+- [L186](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L186) **init_declarator** `SID = 0`
+- [L186](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L186) **update_expression** `SID++`
+- [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L188) **call_expression** `GLSkillMan::GetInstance()`
+- [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L188) **call_expression** `GLSkillMan::GetInstance().GetData( MID, SID )`
+- [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L188) **init_declarator** `pSKILL = GLSkillMan::GetInstance().GetData( MID, SID )`
+- [L189](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L189) **if_statement** `if ( pSKILL )`
+- [L192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L192) **binary_expression** `nSLOT < EMELEMENT_MAXNUM`
+- [L192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L192) **for_statement** `for ( int nSLOT=0; nSLOT < EMELEMENT_MAXNUM; ++ nSLOT )`
+- [L192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L192) **init_declarator** `nSLOT=0`
+- [L192](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L192) **update_expression** `++ nSLOT`
+- [L194](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L194) **init_declarator** `str = pSKILL->m_sEXT_DATA.strTARG[nSLOT]`
+- [L195](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L195) **binary_expression** `str.size() > 0`
+- [L195](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L195) **call_expression** `str.size()`
+- [L195](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L195) **if_statement** `if ( str.size() > 0 )`
+- [L197](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L197) **init_declarator** `strSearch = strSEARCH`
+- [L198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L198) **call_expression** `str.c_str()`
+- [L198](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L198) **init_declarator** `strFindString = str.c_str()`
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L200) **binary_expression** `strFindString.size() > 0`
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L200) **call_expression** `strFindString.size()`
+- [L200](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L200) **if_statement** `if ( strFindString.size() > 0 )`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L202) **call_expression** `std::transform ( strSearch.begin(), strSearch.end(), strSearch.begin(), tolower )`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L202) **call_expression** `strSearch.begin()`
+- [L202](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L202) **call_expression** `strSearch.end()`
+- [L203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L203) **call_expression** `std::transform ( strFindString.begin(), strFindString.end(), strFindString.begin(), tolower )`
+- [L203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L203) **call_expression** `strFindString.begin()`
+- [L203](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L203) **call_expression** `strFindString.end()`
+- [L205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L205) **call_expression** `strFindString.find(strSearch.c_str())`
+- [L205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L205) **call_expression** `strSearch.c_str()`
+- [L205](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L205) **init_declarator** `found = strFindString.find(strSearch.c_str())`
+- [L206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L206) **binary_expression** `found!=std::string::npos`
+- [L206](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L206) **if_statement** `if (found!=std::string::npos)`
+- [L209](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L209) **assignment_expression** `sResult.sID = pSKILL->m_sBASIC.sNATIVEID`
+- [L210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L210) **assignment_expression** `sResult.strNAME = pSKILL->GetName()`
+- [L210](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L210) **call_expression** `pSKILL->GetName()`
+- [L211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L211) **assignment_expression** `sResult.strFIND = strFindString.c_str()`
+- [L211](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L211) **call_expression** `strFindString.c_str()`
+- [L212](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L212) **call_expression** `vec.push_back( sResult )`
+- [L213](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L213) **break_statement** `break;`
+- [L218](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L218) **assignment_expression** `str = pSKILL->m_sEXT_DATA.strSELFZONE01[nSLOT]`
+- [L219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L219) **binary_expression** `str.size() > 0`
+- [L219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L219) **call_expression** `str.size()`
+- [L219](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L219) **if_statement** `if ( str.size() > 0 )`
+- [L221](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L221) **init_declarator** `strSearch = strSEARCH`
+- [L222](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L222) **call_expression** `str.c_str()`
+- [L222](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L222) **init_declarator** `strFindString = str.c_str()`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L224) **binary_expression** `strFindString.size() > 0`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L224) **call_expression** `strFindString.size()`
+- [L224](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L224) **if_statement** `if ( strFindString.size() > 0 )`
+- [L226](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L226) **call_expression** `std::transform ( strSearch.begin(), strSearch.end(), strSearch.begin(), tolower )`
+- [L226](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L226) **call_expression** `strSearch.begin()`
+- [L226](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L226) **call_expression** `strSearch.end()`
+- [L227](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L227) **call_expression** `std::transform ( strFindString.begin(), strFindString.end(), strFindString.begin(), tolower )`
+- [L227](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L227) **call_expression** `strFindString.begin()`
+- [L227](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L227) **call_expression** `strFindString.end()`
+- [L229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L229) **call_expression** `strFindString.find(strSearch.c_str())`
+- [L229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L229) **call_expression** `strSearch.c_str()`
+- [L229](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L229) **init_declarator** `found = strFindString.find(strSearch.c_str())`
+- [L230](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L230) **binary_expression** `found!=std::string::npos`
+- [L230](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L230) **if_statement** `if (found!=std::string::npos)`
+- [L233](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L233) **assignment_expression** `sResult.sID = pSKILL->m_sBASIC.sNATIVEID`
+- [L234](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L234) **assignment_expression** `sResult.strNAME = pSKILL->GetName()`
+- [L234](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L234) **call_expression** `pSKILL->GetName()`
+- [L235](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L235) **assignment_expression** `sResult.strFIND = strFindString.c_str()`
+- [L235](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L235) **call_expression** `strFindString.c_str()`
+- [L236](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L236) **call_expression** `vec.push_back( sResult )`
+- [L237](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L237) **break_statement** `break;`
+- [L242](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L242) **assignment_expression** `str = pSKILL->m_sEXT_DATA.strSELFZONE02[nSLOT]`
+- [L243](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L243) **binary_expression** `str.size() > 0`
+- [L243](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L243) **call_expression** `str.size()`
+- [L243](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L243) **if_statement** `if ( str.size() > 0 )`
+- [L245](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L245) **init_declarator** `strSearch = strSEARCH`
+- [L246](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L246) **call_expression** `str.c_str()`
+- [L246](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L246) **init_declarator** `strFindString = str.c_str()`
+- [L248](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L248) **binary_expression** `strFindString.size() > 0`
+- [L248](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L248) **call_expression** `strFindString.size()`
+- [L248](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L248) **if_statement** `if ( strFindString.size() > 0 )`
+- [L250](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L250) **call_expression** `std::transform ( strSearch.begin(), strSearch.end(), strSearch.begin(), tolower )`
+- [L250](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L250) **call_expression** `strSearch.begin()`
+- [L250](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L250) **call_expression** `strSearch.end()`
+- [L251](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L251) **call_expression** `std::transform ( strFindString.begin(), strFindString.end(), strFindString.begin(), tolower )`
+- [L251](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L251) **call_expression** `strFindString.begin()`
+- [L251](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L251) **call_expression** `strFindString.end()`
+- [L253](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L253) **call_expression** `strFindString.find(strSearch.c_str())`
+- [L253](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L253) **call_expression** `strSearch.c_str()`
+- [L253](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L253) **init_declarator** `found = strFindString.find(strSearch.c_str())`
+- [L254](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L254) **binary_expression** `found!=std::string::npos`
+- [L254](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L254) **if_statement** `if (found!=std::string::npos)`
+- [L257](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L257) **assignment_expression** `sResult.sID = pSKILL->m_sBASIC.sNATIVEID`
+- [L258](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L258) **assignment_expression** `sResult.strNAME = pSKILL->GetName()`
+- [L258](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L258) **call_expression** `pSKILL->GetName()`
+- [L259](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L259) **assignment_expression** `sResult.strFIND = strFindString.c_str()`
+- [L259](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L259) **call_expression** `strFindString.c_str()`
+- [L260](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L260) **call_expression** `vec.push_back( sResult )`
+- [L261](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L261) **break_statement** `break;`
+- [L266](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L266) **assignment_expression** `str = pSKILL->m_sEXT_DATA.strTARGZONE01[nSLOT]`
+- [L267](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L267) **binary_expression** `str.size() > 0`
+- [L267](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L267) **call_expression** `str.size()`
+- [L267](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L267) **if_statement** `if ( str.size() > 0 )`
+- [L269](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L269) **init_declarator** `strSearch = strSEARCH`
+- [L270](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L270) **call_expression** `str.c_str()`
+- [L270](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L270) **init_declarator** `strFindString = str.c_str()`
+- [L272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L272) **binary_expression** `strFindString.size() > 0`
+- [L272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L272) **call_expression** `strFindString.size()`
+- [L272](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L272) **if_statement** `if ( strFindString.size() > 0 )`
+- [L274](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L274) **call_expression** `std::transform ( strSearch.begin(), strSearch.end(), strSearch.begin(), tolower )`
+- [L274](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L274) **call_expression** `strSearch.begin()`
+- [L274](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L274) **call_expression** `strSearch.end()`
+- [L275](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L275) **call_expression** `std::transform ( strFindString.begin(), strFindString.end(), strFindString.begin(), tolower )`
+- [L275](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L275) **call_expression** `strFindString.begin()`
+- [L275](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L275) **call_expression** `strFindString.end()`
+- [L277](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L277) **call_expression** `strFindString.find(strSearch.c_str())`
+- [L277](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L277) **call_expression** `strSearch.c_str()`
+- [L277](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L277) **init_declarator** `found = strFindString.find(strSearch.c_str())`
+- [L278](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L278) **binary_expression** `found!=std::string::npos`
+- [L278](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L278) **if_statement** `if (found!=std::string::npos)`
+- [L281](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L281) **assignment_expression** `sResult.sID = pSKILL->m_sBASIC.sNATIVEID`
+- [L282](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L282) **assignment_expression** `sResult.strNAME = pSKILL->GetName()`
+- [L282](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L282) **call_expression** `pSKILL->GetName()`
+- [L283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L283) **assignment_expression** `sResult.strFIND = strFindString.c_str()`
+- [L283](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L283) **call_expression** `strFindString.c_str()`
+- [L284](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L284) **call_expression** `vec.push_back( sResult )`
+- [L285](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L285) **break_statement** `break;`
+- [L290](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L290) **assignment_expression** `str = pSKILL->m_sEXT_DATA.strTARGZONE02[nSLOT]`
+- [L291](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L291) **binary_expression** `str.size() > 0`
+- [L291](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L291) **call_expression** `str.size()`
+- [L291](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L291) **if_statement** `if ( str.size() > 0 )`
+- [L293](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L293) **init_declarator** `strSearch = strSEARCH`
+- [L294](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L294) **call_expression** `str.c_str()`
+- [L294](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L294) **init_declarator** `strFindString = str.c_str()`
+- [L296](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L296) **binary_expression** `strFindString.size() > 0`
+- [L296](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L296) **call_expression** `strFindString.size()`
+- [L296](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L296) **if_statement** `if ( strFindString.size() > 0 )`
+- [L298](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L298) **call_expression** `std::transform ( strSearch.begin(), strSearch.end(), strSearch.begin(), tolower )`
+- [L298](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L298) **call_expression** `strSearch.begin()`
+- [L298](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L298) **call_expression** `strSearch.end()`
+- [L299](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L299) **call_expression** `std::transform ( strFindString.begin(), strFindString.end(), strFindString.begin(), tolower )`
+- [L299](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L299) **call_expression** `strFindString.begin()`
+- [L299](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L299) **call_expression** `strFindString.end()`
+- [L301](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L301) **call_expression** `strFindString.find(strSearch.c_str())`
+- [L301](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L301) **call_expression** `strSearch.c_str()`
+- [L301](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L301) **init_declarator** `found = strFindString.find(strSearch.c_str())`
+- [L302](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L302) **binary_expression** `found!=std::string::npos`
+- [L302](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L302) **if_statement** `if (found!=std::string::npos)`
+- [L305](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L305) **assignment_expression** `sResult.sID = pSKILL->m_sBASIC.sNATIVEID`
+- [L306](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L306) **assignment_expression** `sResult.strNAME = pSKILL->GetName()`
+- [L306](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L306) **call_expression** `pSKILL->GetName()`
+- [L307](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L307) **assignment_expression** `sResult.strFIND = strFindString.c_str()`
+- [L307](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L307) **call_expression** `strFindString.c_str()`
+- [L308](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L308) **call_expression** `vec.push_back( sResult )`
+- [L309](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L309) **break_statement** `break;`
+- [L314](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L314) **assignment_expression** `str = pSKILL->m_sEXT_DATA.strSELFBODY[nSLOT]`
+- [L315](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L315) **binary_expression** `str.size() > 0`
+- [L315](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L315) **call_expression** `str.size()`
+- [L315](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L315) **if_statement** `if ( str.size() > 0 )`
+- [L317](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L317) **init_declarator** `strSearch = strSEARCH`
+- [L318](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L318) **call_expression** `str.c_str()`
+- [L318](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L318) **init_declarator** `strFindString = str.c_str()`
+- [L320](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L320) **binary_expression** `strFindString.size() > 0`
+- [L320](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L320) **call_expression** `strFindString.size()`
+- [L320](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L320) **if_statement** `if ( strFindString.size() > 0 )`
+- [L322](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L322) **call_expression** `std::transform ( strSearch.begin(), strSearch.end(), strSearch.begin(), tolower )`
+- [L322](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L322) **call_expression** `strSearch.begin()`
+- [L322](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L322) **call_expression** `strSearch.end()`
+- [L323](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L323) **call_expression** `std::transform ( strFindString.begin(), strFindString.end(), strFindString.begin(), tolower )`
+- [L323](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L323) **call_expression** `strFindString.begin()`
+- [L323](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L323) **call_expression** `strFindString.end()`
+- [L325](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L325) **call_expression** `strFindString.find(strSearch.c_str())`
+- [L325](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L325) **call_expression** `strSearch.c_str()`
+- [L325](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L325) **init_declarator** `found = strFindString.find(strSearch.c_str())`
+- [L326](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L326) **binary_expression** `found!=std::string::npos`
+- [L326](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L326) **if_statement** `if (found!=std::string::npos)`
+- [L329](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L329) **assignment_expression** `sResult.sID = pSKILL->m_sBASIC.sNATIVEID`
+- [L330](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L330) **assignment_expression** `sResult.strNAME = pSKILL->GetName()`
+- [L330](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L330) **call_expression** `pSKILL->GetName()`
+- [L331](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L331) **assignment_expression** `sResult.strFIND = strFindString.c_str()`
+- [L331](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L331) **call_expression** `strFindString.c_str()`
+- [L332](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L332) **call_expression** `vec.push_back( sResult )`
+- [L333](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L333) **break_statement** `break;`
+- [L338](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L338) **assignment_expression** `str = pSKILL->m_sEXT_DATA.strTARGBODY01[nSLOT]`
+- [L339](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L339) **binary_expression** `str.size() > 0`
+- [L339](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L339) **call_expression** `str.size()`
+- [L339](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L339) **if_statement** `if ( str.size() > 0 )`
+- [L341](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L341) **init_declarator** `strSearch = strSEARCH`
+- [L342](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L342) **call_expression** `str.c_str()`
+- [L342](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L342) **init_declarator** `strFindString = str.c_str()`
+- [L344](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L344) **binary_expression** `strFindString.size() > 0`
+- [L344](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L344) **call_expression** `strFindString.size()`
+- [L344](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L344) **if_statement** `if ( strFindString.size() > 0 )`
+- [L346](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L346) **call_expression** `std::transform ( strSearch.begin(), strSearch.end(), strSearch.begin(), tolower )`
+- [L346](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L346) **call_expression** `strSearch.begin()`
+- [L346](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L346) **call_expression** `strSearch.end()`
+- [L347](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L347) **call_expression** `std::transform ( strFindString.begin(), strFindString.end(), strFindString.begin(), tolower )`
+- [L347](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L347) **call_expression** `strFindString.begin()`
+- [L347](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L347) **call_expression** `strFindString.end()`
+- [L349](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L349) **call_expression** `strFindString.find(strSearch.c_str())`
+- [L349](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L349) **call_expression** `strSearch.c_str()`
+- [L349](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L349) **init_declarator** `found = strFindString.find(strSearch.c_str())`
+- [L350](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L350) **binary_expression** `found!=std::string::npos`
+- [L350](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L350) **if_statement** `if (found!=std::string::npos)`
+- [L353](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L353) **assignment_expression** `sResult.sID = pSKILL->m_sBASIC.sNATIVEID`
+- [L354](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L354) **assignment_expression** `sResult.strNAME = pSKILL->GetName()`
+- [L354](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L354) **call_expression** `pSKILL->GetName()`
+- [L355](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L355) **assignment_expression** `sResult.strFIND = strFindString.c_str()`
+- [L355](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L355) **call_expression** `strFindString.c_str()`
+- [L356](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L356) **call_expression** `vec.push_back( sResult )`
+- [L357](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L357) **break_statement** `break;`
+- [L362](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L362) **assignment_expression** `str = pSKILL->m_sEXT_DATA.strTARGBODY02[nSLOT]`
+- [L363](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L363) **binary_expression** `str.size() > 0`
+- [L363](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L363) **call_expression** `str.size()`
+- [L363](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L363) **if_statement** `if ( str.size() > 0 )`
+- [L365](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L365) **init_declarator** `strSearch = strSEARCH`
+- [L366](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L366) **call_expression** `str.c_str()`
+- [L366](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L366) **init_declarator** `strFindString = str.c_str()`
+- [L368](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L368) **binary_expression** `strFindString.size() > 0`
+- [L368](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L368) **call_expression** `strFindString.size()`
+- [L368](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L368) **if_statement** `if ( strFindString.size() > 0 )`
+- [L370](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L370) **call_expression** `std::transform ( strSearch.begin(), strSearch.end(), strSearch.begin(), tolower )`
+- [L370](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L370) **call_expression** `strSearch.begin()`
+- [L370](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L370) **call_expression** `strSearch.end()`
+- [L371](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L371) **call_expression** `std::transform ( strFindString.begin(), strFindString.end(), strFindString.begin(), tolower )`
+- [L371](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L371) **call_expression** `strFindString.begin()`
+- [L371](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L371) **call_expression** `strFindString.end()`
+- [L373](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L373) **call_expression** `strFindString.find(strSearch.c_str())`
+- [L373](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L373) **call_expression** `strSearch.c_str()`
+- [L373](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L373) **init_declarator** `found = strFindString.find(strSearch.c_str())`
+- [L374](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L374) **binary_expression** `found!=std::string::npos`
+- [L374](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L374) **if_statement** `if (found!=std::string::npos)`
+- [L377](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L377) **assignment_expression** `sResult.sID = pSKILL->m_sBASIC.sNATIVEID`
+- [L378](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L378) **assignment_expression** `sResult.strNAME = pSKILL->GetName()`
+- [L378](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L378) **call_expression** `pSKILL->GetName()`
+- [L379](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L379) **assignment_expression** `sResult.strFIND = strFindString.c_str()`
+- [L379](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L379) **call_expression** `strFindString.c_str()`
+- [L380](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L380) **call_expression** `vec.push_back( sResult )`
+- [L381](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L381) **break_statement** `break;`
+- [L389](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L389) **init_declarator** `str = pSKILL->m_sEXT_DATA.strHOLDOUT`
+- [L390](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L390) **binary_expression** `str.size() > 0`
+- [L390](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L390) **call_expression** `str.size()`
+- [L390](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L390) **if_statement** `if ( str.size() > 0 )`
+- [L392](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L392) **init_declarator** `strSearch = strSEARCH`
+- [L393](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L393) **call_expression** `str.c_str()`
+- [L393](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L393) **init_declarator** `strFindString = str.c_str()`
+- [L395](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L395) **binary_expression** `strFindString.size() > 0`
+- [L395](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L395) **call_expression** `strFindString.size()`
+- [L395](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L395) **if_statement** `if ( strFindString.size() > 0 )`
+- [L397](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L397) **call_expression** `std::transform ( strSearch.begin(), strSearch.end(), strSearch.begin(), tolower )`
+- [L397](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L397) **call_expression** `strSearch.begin()`
+- [L397](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L397) **call_expression** `strSearch.end()`
+- [L398](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L398) **call_expression** `std::transform ( strFindString.begin(), strFindString.end(), strFindString.begin(), tolower )`
+- [L398](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L398) **call_expression** `strFindString.begin()`
+- [L398](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L398) **call_expression** `strFindString.end()`
+- [L400](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L400) **call_expression** `strFindString.find(strSearch.c_str())`
+- [L400](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L400) **call_expression** `strSearch.c_str()`
+- [L400](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L400) **init_declarator** `found = strFindString.find(strSearch.c_str())`
+- [L401](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L401) **binary_expression** `found!=std::string::npos`
+- [L401](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L401) **if_statement** `if (found!=std::string::npos)`
+- [L404](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L404) **assignment_expression** `sResult.sID = pSKILL->m_sBASIC.sNATIVEID`
+- [L405](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L405) **assignment_expression** `sResult.strNAME = pSKILL->GetName()`
+- [L405](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L405) **call_expression** `pSKILL->GetName()`
+- [L406](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L406) **assignment_expression** `sResult.strFIND = strFindString.c_str()`
+- [L406](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L406) **call_expression** `strFindString.c_str()`
+- [L407](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L407) **call_expression** `vec.push_back( sResult )`
+- [L415](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L415) **call_expression** `pSKILL->m_sSPECIAL_SKILL.strEffectName.c_str()`
+- [L415](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L415) **init_declarator** `str = pSKILL->m_sSPECIAL_SKILL.strEffectName.c_str()`
+- [L416](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L416) **binary_expression** `str.size() > 0`
+- [L416](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L416) **call_expression** `str.size()`
+- [L416](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L416) **if_statement** `if ( str.size() > 0 )`
+- [L418](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L418) **init_declarator** `strSearch = strSEARCH`
+- [L419](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L419) **call_expression** `str.c_str()`
+- [L419](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L419) **init_declarator** `strFindString = str.c_str()`
+- [L421](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L421) **binary_expression** `strFindString.size() > 0`
+- [L421](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L421) **call_expression** `strFindString.size()`
+- [L421](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L421) **if_statement** `if ( strFindString.size() > 0 )`
+- [L423](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L423) **call_expression** `std::transform ( strSearch.begin(), strSearch.end(), strSearch.begin(), tolower )`
+- [L423](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L423) **call_expression** `strSearch.begin()`
+- [L423](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L423) **call_expression** `strSearch.end()`
+- [L424](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L424) **call_expression** `std::transform ( strFindString.begin(), strFindString.end(), strFindString.begin(), tolower )`
+- [L424](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L424) **call_expression** `strFindString.begin()`
+- [L424](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L424) **call_expression** `strFindString.end()`
+- [L426](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L426) **call_expression** `strFindString.find(strSearch.c_str())`
+- [L426](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L426) **call_expression** `strSearch.c_str()`
+- [L426](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L426) **init_declarator** `found = strFindString.find(strSearch.c_str())`
+- [L427](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L427) **binary_expression** `found!=std::string::npos`
+- [L427](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L427) **if_statement** `if (found!=std::string::npos)`
+- [L430](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L430) **assignment_expression** `sResult.sID = pSKILL->m_sBASIC.sNATIVEID`
+- [L431](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L431) **assignment_expression** `sResult.strNAME = pSKILL->GetName()`
+- [L431](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L431) **call_expression** `pSKILL->GetName()`
+- [L432](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L432) **assignment_expression** `sResult.strFIND = strFindString.c_str()`
+- [L432](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L432) **call_expression** `strFindString.c_str()`
+- [L433](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L433) **call_expression** `vec.push_back( sResult )`
+- [L442](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L442) **break_statement** `break;`
+- [L444](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L444) **case_statement** `case EMSEARCH_DDS`
+- [L447](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L447) **binary_expression** `MID < EMSKILLCLASS_NSIZE`
+- [L447](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L447) **for_statement** `for ( int MID = 0; MID < EMSKILLCLASS_NSIZE; MID++ )`
+- [L447](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L447) **init_declarator** `MID = 0`
+- [L447](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L447) **update_expression** `MID++`
+- [L449](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L449) **binary_expression** `SID < GLSkillMan::MAX_CLASSSKILL`
+- [L449](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L449) **for_statement** `for ( int SID = 0; SID < GLSkillMan::MAX_CLASSSKILL; SID++ )`
+- [L449](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L449) **init_declarator** `SID = 0`
+- [L449](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L449) **update_expression** `SID++`
+- [L451](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L451) **call_expression** `GLSkillMan::GetInstance()`
+- [L451](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L451) **call_expression** `GLSkillMan::GetInstance().GetData( MID, SID )`
+- [L451](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L451) **init_declarator** `pSKILL = GLSkillMan::GetInstance().GetData( MID, SID )`
+- [L452](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L452) **if_statement** `if ( pSKILL )`
+- [L454](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L454) **init_declarator** `strSearch = strSEARCH`
+- [L455](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L455) **call_expression** `pSKILL->m_sEXT_DATA.strICONFILE.c_str()`
+- [L455](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L455) **init_declarator** `strFindString = pSKILL->m_sEXT_DATA.strICONFILE.c_str()`
+- [L457](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L457) **binary_expression** `strFindString.size() > 0`
+- [L457](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L457) **call_expression** `strFindString.size()`
+- [L457](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L457) **if_statement** `if ( strFindString.size() > 0 )`
+- [L459](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L459) **call_expression** `std::transform ( strSearch.begin(), strSearch.end(), strSearch.begin(), tolower )`
+- [L459](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L459) **call_expression** `strSearch.begin()`
+- [L459](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L459) **call_expression** `strSearch.end()`
+- [L460](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L460) **call_expression** `std::transform ( strFindString.begin(), strFindString.end(), strFindString.begin(), tolower )`
+- [L460](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L460) **call_expression** `strFindString.begin()`
+- [L460](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L460) **call_expression** `strFindString.end()`
+- [L462](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L462) **call_expression** `strFindString.find(strSearch.c_str())`
+- [L462](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L462) **call_expression** `strSearch.c_str()`
+- [L462](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L462) **init_declarator** `found = strFindString.find(strSearch.c_str())`
+- [L463](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L463) **binary_expression** `found!=std::string::npos`
+- [L463](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L463) **if_statement** `if (found!=std::string::npos)`
+- [L466](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L466) **assignment_expression** `sResult.sID = pSKILL->m_sBASIC.sNATIVEID`
+- [L467](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L467) **assignment_expression** `sResult.strNAME = pSKILL->GetName()`
+- [L467](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L467) **call_expression** `pSKILL->GetName()`
+- [L468](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L468) **assignment_expression** `sResult.strFIND = strFindString.c_str()`
+- [L468](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L468) **call_expression** `strFindString.c_str()`
+- [L469](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L469) **call_expression** `vec.push_back( sResult )`
+- [L475](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L475) **break_statement** `break;`
+- [L477](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L477) **case_statement** `case EMSEARCH_DDSXY`
+- [L480](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L480) **binary_expression** `MID < EMSKILLCLASS_NSIZE`
+- [L480](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L480) **for_statement** `for ( int MID = 0; MID < EMSKILLCLASS_NSIZE; MID++ )`
+- [L480](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L480) **init_declarator** `MID = 0`
+- [L480](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L480) **update_expression** `MID++`
+- [L482](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L482) **binary_expression** `SID < GLSkillMan::MAX_CLASSSKILL`
+- [L482](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L482) **for_statement** `for ( int SID = 0; SID < GLSkillMan::MAX_CLASSSKILL; SID++ )`
+- [L482](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L482) **init_declarator** `SID = 0`
+- [L482](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L482) **update_expression** `SID++`
+- [L484](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L484) **call_expression** `GLSkillMan::GetInstance()`
+- [L484](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L484) **call_expression** `GLSkillMan::GetInstance().GetData( MID, SID )`
+- [L484](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L484) **init_declarator** `pSKILL = GLSkillMan::GetInstance().GetData( MID, SID )`
+- [L485](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L485) **if_statement** `if ( pSKILL )`
+- [L487](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L487) **init_declarator** `strSearch = strSEARCH`
+- [L488](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L488) **call_expression** `pSKILL->m_sEXT_DATA.strICONFILE.c_str()`
+- [L488](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L488) **init_declarator** `strFindString = pSKILL->m_sEXT_DATA.strICONFILE.c_str()`
+- [L490](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L490) **binary_expression** `strFindString.size() > 0`
+- [L490](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L490) **call_expression** `strFindString.size()`
+- [L490](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L490) **if_statement** `if ( strFindString.size() > 0 )`
+- [L492](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L492) **call_expression** `std::transform ( strSearch.begin(), strSearch.end(), strSearch.begin(), tolower )`
+- [L492](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L492) **call_expression** `strSearch.begin()`
+- [L492](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L492) **call_expression** `strSearch.end()`
+- [L493](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L493) **call_expression** `std::transform ( strFindString.begin(), strFindString.end(), strFindString.begin(), tolower )`
+- [L493](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L493) **call_expression** `strFindString.begin()`
+- [L493](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L493) **call_expression** `strFindString.end()`
+- [L495](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L495) **call_expression** `strFindString.find(strSearch.c_str())`
+- [L495](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L495) **call_expression** `strSearch.c_str()`
+- [L495](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L495) **init_declarator** `found = strFindString.find(strSearch.c_str())`
+- [L496](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L496) **binary_expression** `found!=std::string::npos`
+- [L496](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L496) **if_statement** `if (found!=std::string::npos)`
+- [L498](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L498) **binary_expression** `pSKILL->m_sEXT_DATA.sICONINDEX.wMainID == nSEARCHX`
+- [L498](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L498) **binary_expression** `pSKILL->m_sEXT_DATA.sICONINDEX.wMainID == nSEARCHX && pSKILL->m_sEXT_DATA.sICONINDEX.wSubID == nSEARCHY`
+- [L498](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L498) **binary_expression** `pSKILL->m_sEXT_DATA.sICONINDEX.wSubID == nSEARCHY`
+- [L498](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L498) **if_statement** `if ( pSKILL->m_sEXT_DATA.sICONINDEX.wMainID == nSEARCHX && pSKILL->m_sEXT_DATA.sICONINDEX.wSubID == nSEARCHY )`
+- [L501](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L501) **assignment_expression** `sResult.sID = pSKILL->m_sBASIC.sNATIVEID`
+- [L502](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L502) **assignment_expression** `sResult.strNAME = pSKILL->GetName()`
+- [L502](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L502) **call_expression** `pSKILL->GetName()`
+- [L503](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L503) **assignment_expression** `sResult.strFIND = strFindString.c_str()`
+- [L503](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L503) **call_expression** `strFindString.c_str()`
+- [L504](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L504) **call_expression** `vec.push_back( sResult )`
+- [L511](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L511) **break_statement** `break;`
+- [L513](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L513) **case_statement** `case EMSEARCH_SKILL_ANIMAIN`
+- [L516](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L516) **binary_expression** `MID < EMSKILLCLASS_NSIZE`
+- [L516](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L516) **for_statement** `for ( int MID = 0; MID < EMSKILLCLASS_NSIZE; MID++ )`
+- [L516](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L516) **init_declarator** `MID = 0`
+- [L516](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L516) **update_expression** `MID++`
+- [L518](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L518) **binary_expression** `SID < GLSkillMan::MAX_CLASSSKILL`
+- [L518](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L518) **for_statement** `for ( int SID = 0; SID < GLSkillMan::MAX_CLASSSKILL; SID++ )`
+- [L518](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L518) **init_declarator** `SID = 0`
+- [L518](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L518) **update_expression** `SID++`
+- [L520](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L520) **call_expression** `GLSkillMan::GetInstance()`
+- [L520](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L520) **call_expression** `GLSkillMan::GetInstance().GetData( MID, SID )`
+- [L520](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L520) **init_declarator** `pSKILL = GLSkillMan::GetInstance().GetData( MID, SID )`
+- [L521](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L521) **if_statement** `if ( pSKILL )`
+- [L523](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L523) **binary_expression** `pSKILL->m_sEXT_DATA.emANIMTYPE == static_cast<EMANI_MAINTYPE>( nSELECTED )`
+- [L523](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L523) **call_expression** `static_cast<EMANI_MAINTYPE>( nSELECTED )`
+- [L523](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L523) **if_statement** `if ( pSKILL->m_sEXT_DATA.emANIMTYPE == static_cast<EMANI_MAINTYPE>( nSELECTED ) )`
+- [L526](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L526) **assignment_expression** `sResult.sID = pSKILL->m_sBASIC.sNATIVEID`
+- [L527](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L527) **assignment_expression** `sResult.strNAME = pSKILL->GetName()`
+- [L527](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L527) **call_expression** `pSKILL->GetName()`
+- [L528](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L528) **assignment_expression** `sResult.strFIND = COMMENT::ANI_MAINTYPE_CHAR[pSKILL->m_sEXT_DATA.emANIMTYPE].c_str()`
+- [L528](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L528) **call_expression** `COMMENT::ANI_MAINTYPE_CHAR[pSKILL->m_sEXT_DATA.emANIMTYPE].c_str()`
+- [L529](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L529) **call_expression** `vec.push_back( sResult )`
+- [L534](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L534) **break_statement** `break;`
+- [L536](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L536) **case_statement** `case EMSEARCH_SKILL_ANISUB`
+- [L539](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L539) **binary_expression** `MID < EMSKILLCLASS_NSIZE`
+- [L539](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L539) **for_statement** `for ( int MID = 0; MID < EMSKILLCLASS_NSIZE; MID++ )`
+- [L539](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L539) **init_declarator** `MID = 0`
+- [L539](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L539) **update_expression** `MID++`
+- [L541](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L541) **binary_expression** `SID < GLSkillMan::MAX_CLASSSKILL`
+- [L541](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L541) **for_statement** `for ( int SID = 0; SID < GLSkillMan::MAX_CLASSSKILL; SID++ )`
+- [L541](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L541) **init_declarator** `SID = 0`
+- [L541](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L541) **update_expression** `SID++`
+- [L543](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L543) **call_expression** `GLSkillMan::GetInstance()`
+- [L543](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L543) **call_expression** `GLSkillMan::GetInstance().GetData( MID, SID )`
+- [L543](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L543) **init_declarator** `pSKILL = GLSkillMan::GetInstance().GetData( MID, SID )`
+- [L544](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L544) **if_statement** `if ( pSKILL )`
+- [L546](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L546) **binary_expression** `pSKILL->m_sEXT_DATA.emANISTYPE == static_cast<EMANI_SUBTYPE>( nSELECTED )`
+- [L546](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L546) **call_expression** `static_cast<EMANI_SUBTYPE>( nSELECTED )`
+- [L546](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L546) **if_statement** `if ( pSKILL->m_sEXT_DATA.emANISTYPE == static_cast<EMANI_SUBTYPE>( nSELECTED ) )`
+- [L549](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L549) **assignment_expression** `sResult.sID = pSKILL->m_sBASIC.sNATIVEID`
+- [L550](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L550) **assignment_expression** `sResult.strNAME = pSKILL->GetName()`
+- [L550](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L550) **call_expression** `pSKILL->GetName()`
+- [L551](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L551) **assignment_expression** `sResult.strFIND = COMMENT::ANI_SUBTYPE_SKILL[pSKILL->m_sEXT_DATA.emANISTYPE].c_str()`
+- [L551](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L551) **call_expression** `COMMENT::ANI_SUBTYPE_SKILL[pSKILL->m_sEXT_DATA.emANISTYPE].c_str()`
+- [L552](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L552) **call_expression** `vec.push_back( sResult )`
+- [L557](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L557) **break_statement** `break;`
+- [L559](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L559) **case_statement** `case EMSEARCH_SKILL_APPLYTYPE`
+- [L562](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L562) **binary_expression** `MID < EMSKILLCLASS_NSIZE`
+- [L562](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L562) **for_statement** `for ( int MID = 0; MID < EMSKILLCLASS_NSIZE; MID++ )`
+- [L562](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L562) **init_declarator** `MID = 0`
+- [L562](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L562) **update_expression** `MID++`
+- [L564](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L564) **binary_expression** `SID < GLSkillMan::MAX_CLASSSKILL`
+- [L564](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L564) **for_statement** `for ( int SID = 0; SID < GLSkillMan::MAX_CLASSSKILL; SID++ )`
+- [L564](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L564) **init_declarator** `SID = 0`
+- [L564](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L564) **update_expression** `SID++`
+- [L566](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L566) **call_expression** `GLSkillMan::GetInstance()`
+- [L566](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L566) **call_expression** `GLSkillMan::GetInstance().GetData( MID, SID )`
+- [L566](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L566) **init_declarator** `pSKILL = GLSkillMan::GetInstance().GetData( MID, SID )`
+- [L567](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L567) **if_statement** `if ( pSKILL )`
+- [L569](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L569) **binary_expression** `pSKILL->m_sAPPLY.emBASIC_TYPE == static_cast<SKILL::EMTYPES>( nSELECTED )`
+- [L569](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L569) **call_expression** `static_cast<SKILL::EMTYPES>( nSELECTED )`
+- [L569](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L569) **if_statement** `if ( pSKILL->m_sAPPLY.emBASIC_TYPE == static_cast<SKILL::EMTYPES>( nSELECTED ) )`
+- [L572](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L572) **assignment_expression** `sResult.sID = pSKILL->m_sBASIC.sNATIVEID`
+- [L573](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L573) **assignment_expression** `sResult.strNAME = pSKILL->GetName()`
+- [L573](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L573) **call_expression** `pSKILL->GetName()`
+- [L574](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L574) **assignment_expression** `sResult.strFIND = COMMENT::SKILL_TYPES[pSKILL->m_sAPPLY.emBASIC_TYPE].c_str()`
+- [L574](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L574) **call_expression** `COMMENT::SKILL_TYPES[pSKILL->m_sAPPLY.emBASIC_TYPE].c_str()`
+- [L575](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L575) **call_expression** `vec.push_back( sResult )`
+- [L580](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L580) **break_statement** `break;`
+- [L582](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L582) **case_statement** `case EMSEARCH_SKILL_STATETROUBLE`
+- [L585](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L585) **binary_expression** `MID < EMSKILLCLASS_NSIZE`
+- [L585](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L585) **for_statement** `for ( int MID = 0; MID < EMSKILLCLASS_NSIZE; MID++ )`
+- [L585](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L585) **init_declarator** `MID = 0`
+- [L585](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L585) **update_expression** `MID++`
+- [L587](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L587) **binary_expression** `SID < GLSkillMan::MAX_CLASSSKILL`
+- [L587](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L587) **for_statement** `for ( int SID = 0; SID < GLSkillMan::MAX_CLASSSKILL; SID++ )`
+- [L587](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L587) **init_declarator** `SID = 0`
+- [L587](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L587) **update_expression** `SID++`
+- [L589](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L589) **call_expression** `GLSkillMan::GetInstance()`
+- [L589](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L589) **call_expression** `GLSkillMan::GetInstance().GetData( MID, SID )`
+- [L589](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L589) **init_declarator** `pSKILL = GLSkillMan::GetInstance().GetData( MID, SID )`
+- [L590](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L590) **if_statement** `if ( pSKILL )`
+- [L592](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L592) **binary_expression** `pSKILL->m_sAPPLY.emSTATE_BLOW == static_cast<EMSTATE_BLOW>( nSELECTED )`
+- [L592](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L592) **call_expression** `static_cast<EMSTATE_BLOW>( nSELECTED )`
+- [L592](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L592) **if_statement** `if ( pSKILL->m_sAPPLY.emSTATE_BLOW == static_cast<EMSTATE_BLOW>( nSELECTED ) )`
+- [L595](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L595) **assignment_expression** `sResult.sID = pSKILL->m_sBASIC.sNATIVEID`
+- [L596](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L596) **assignment_expression** `sResult.strNAME = pSKILL->GetName()`
+- [L596](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L596) **call_expression** `pSKILL->GetName()`
+- [L597](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L597) **assignment_expression** `sResult.strFIND = COMMENT::BLOW[pSKILL->m_sAPPLY.emSTATE_BLOW].c_str()`
+- [L597](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L597) **call_expression** `COMMENT::BLOW[pSKILL->m_sAPPLY.emSTATE_BLOW].c_str()`
+- [L598](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L598) **call_expression** `vec.push_back( sResult )`
+- [L603](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L603) **break_statement** `break;`
+- [L605](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L605) **case_statement** `case EMSEARCH_SKILL_IMPACTADDON`
+- [L608](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L608) **binary_expression** `MID < EMSKILLCLASS_NSIZE`
+- [L608](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L608) **for_statement** `for ( int MID = 0; MID < EMSKILLCLASS_NSIZE; MID++ )`
+- [L608](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L608) **init_declarator** `MID = 0`
+- [L608](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L608) **update_expression** `MID++`
+- [L610](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L610) **binary_expression** `SID < GLSkillMan::MAX_CLASSSKILL`
+- [L610](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L610) **for_statement** `for ( int SID = 0; SID < GLSkillMan::MAX_CLASSSKILL; SID++ )`
+- [L610](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L610) **init_declarator** `SID = 0`
+- [L610](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L610) **update_expression** `SID++`
+- [L612](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L612) **call_expression** `GLSkillMan::GetInstance()`
+- [L612](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L612) **call_expression** `GLSkillMan::GetInstance().GetData( MID, SID )`
+- [L612](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L612) **init_declarator** `pSKILL = GLSkillMan::GetInstance().GetData( MID, SID )`
+- [L613](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L613) **if_statement** `if ( pSKILL )`
+- [L615](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L615) **binary_expression** `nImpact<SKILL::MAX_IMPACT`
+- [L615](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L615) **for_statement** `for( int nImpact=0; nImpact<SKILL::MAX_IMPACT; ++nImpact )`
+- [L615](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L615) **init_declarator** `nImpact=0`
+- [L615](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L615) **update_expression** `++nImpact`
+- [L617](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L617) **binary_expression** `pSKILL->m_sAPPLY.sImpacts[nImpact].emADDON == static_cast<EMIMPACT_ADDON>( nSELECTED )`
+- [L617](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L617) **call_expression** `static_cast<EMIMPACT_ADDON>( nSELECTED )`
+- [L617](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L617) **if_statement** `if ( pSKILL->m_sAPPLY.sImpacts[nImpact].emADDON == static_cast<EMIMPACT_ADDON>( nSELECTED ) )`
+- [L620](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L620) **assignment_expression** `sResult.sID = pSKILL->m_sBASIC.sNATIVEID`
+- [L621](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L621) **assignment_expression** `sResult.strNAME = pSKILL->GetName()`
+- [L621](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L621) **call_expression** `pSKILL->GetName()`
+- [L622](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L622) **assignment_expression** `sResult.strFIND = COMMENT::IMPACT_ADDON[pSKILL->m_sAPPLY.sImpacts[nImpact].emADDON].c_str()`
+- [L622](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L622) **call_expression** `COMMENT::IMPACT_ADDON[pSKILL->m_sAPPLY.sImpacts[nImpact].emADDON].c_str()`
+- [L623](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L623) **call_expression** `vec.push_back( sResult )`
+- [L629](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L629) **break_statement** `break;`
+- [L631](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L631) **case_statement** `case EMSEARCH_SKILL_SPECADDON`
+- [L634](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L634) **binary_expression** `MID < EMSKILLCLASS_NSIZE`
+- [L634](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L634) **for_statement** `for ( int MID = 0; MID < EMSKILLCLASS_NSIZE; MID++ )`
+- [L634](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L634) **init_declarator** `MID = 0`
+- [L634](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L634) **update_expression** `MID++`
+- [L636](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L636) **binary_expression** `SID < GLSkillMan::MAX_CLASSSKILL`
+- [L636](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L636) **for_statement** `for ( int SID = 0; SID < GLSkillMan::MAX_CLASSSKILL; SID++ )`
+- [L636](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L636) **init_declarator** `SID = 0`
+- [L636](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L636) **update_expression** `SID++`
+- [L638](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L638) **call_expression** `GLSkillMan::GetInstance()`
+- [L638](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L638) **call_expression** `GLSkillMan::GetInstance().GetData( MID, SID )`
+- [L638](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L638) **init_declarator** `pSKILL = GLSkillMan::GetInstance().GetData( MID, SID )`
+- [L639](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L639) **if_statement** `if ( pSKILL )`
+- [L641](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L641) **binary_expression** `nSpec<SKILL::MAX_SPEC`
+- [L641](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L641) **for_statement** `for( int nSpec=0; nSpec<SKILL::MAX_SPEC; ++nSpec )`
+- [L641](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L641) **init_declarator** `nSpec=0`
+- [L641](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L641) **update_expression** `++nSpec`
+- [L643](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L643) **binary_expression** `pSKILL->m_sAPPLY.sSpecs[nSpec].emSPEC == static_cast<EMSPEC_ADDON>( nSELECTED )`
+- [L643](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L643) **call_expression** `static_cast<EMSPEC_ADDON>( nSELECTED )`
+- [L643](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L643) **if_statement** `if ( pSKILL->m_sAPPLY.sSpecs[nSpec].emSPEC == static_cast<EMSPEC_ADDON>( nSELECTED ) )`
+- [L646](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L646) **assignment_expression** `sResult.sID = pSKILL->m_sBASIC.sNATIVEID`
+- [L647](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L647) **assignment_expression** `sResult.strNAME = pSKILL->GetName()`
+- [L647](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L647) **call_expression** `pSKILL->GetName()`
+- [L648](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L648) **assignment_expression** `sResult.strFIND = COMMENT::SPEC_ADDON[pSKILL->m_sAPPLY.sSpecs[nSpec].emSPEC].c_str()`
+- [L648](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L648) **call_expression** `COMMENT::SPEC_ADDON[pSKILL->m_sAPPLY.sSpecs[nSpec].emSPEC].c_str()`
+- [L649](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L649) **call_expression** `vec.push_back( sResult )`
+- [L655](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L655) **break_statement** `break;`
+- [L657](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L657) **case_statement** `case EMSEARCH_SKILL_SPECIALTYPE`
+- [L660](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L660) **binary_expression** `MID < EMSKILLCLASS_NSIZE`
+- [L660](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L660) **for_statement** `for ( int MID = 0; MID < EMSKILLCLASS_NSIZE; MID++ )`
+- [L660](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L660) **init_declarator** `MID = 0`
+- [L660](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L660) **update_expression** `MID++`
+- [L662](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L662) **binary_expression** `SID < GLSkillMan::MAX_CLASSSKILL`
+- [L662](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L662) **for_statement** `for ( int SID = 0; SID < GLSkillMan::MAX_CLASSSKILL; SID++ )`
+- [L662](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L662) **init_declarator** `SID = 0`
+- [L662](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L662) **update_expression** `SID++`
+- [L664](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L664) **call_expression** `GLSkillMan::GetInstance()`
+- [L664](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L664) **call_expression** `GLSkillMan::GetInstance().GetData( MID, SID )`
+- [L664](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L664) **init_declarator** `pSKILL = GLSkillMan::GetInstance().GetData( MID, SID )`
+- [L665](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L665) **if_statement** `if ( pSKILL )`
+- [L667](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L667) **binary_expression** `pSKILL->m_sSPECIAL_SKILL.emSSTYPE == static_cast<SKILL::EMSPECIALSKILLTYPE>( nSELECTED )`
+- [L667](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L667) **call_expression** `static_cast<SKILL::EMSPECIALSKILLTYPE>( nSELECTED )`
+- [L667](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L667) **if_statement** `if ( pSKILL->m_sSPECIAL_SKILL.emSSTYPE == static_cast<SKILL::EMSPECIALSKILLTYPE>( nSELECTED ) )`
+- [L670](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L670) **assignment_expression** `sResult.sID = pSKILL->m_sBASIC.sNATIVEID`
+- [L671](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L671) **assignment_expression** `sResult.strNAME = pSKILL->GetName()`
+- [L671](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L671) **call_expression** `pSKILL->GetName()`
+- [L672](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L672) **assignment_expression** `sResult.strFIND = COMMENT::SPECIAL_SKILL_TYPE[pSKILL->m_sSPECIAL_SKILL.emSSTYPE].c_str()`
+- [L672](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L672) **call_expression** `COMMENT::SPECIAL_SKILL_TYPE[pSKILL->m_sSPECIAL_SKILL.emSSTYPE].c_str()`
+- [L673](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L673) **call_expression** `vec.push_back( sResult )`
+- [L678](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L678) **break_statement** `break;`
+- [L680](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L680) **case_statement** `case EMSEARCH_SKILL_ACTIONTYPE`
+- [L683](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L683) **binary_expression** `MID < EMSKILLCLASS_NSIZE`
+- [L683](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L683) **for_statement** `for ( int MID = 0; MID < EMSKILLCLASS_NSIZE; MID++ )`
+- [L683](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L683) **init_declarator** `MID = 0`
+- [L683](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L683) **update_expression** `MID++`
+- [L685](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L685) **binary_expression** `SID < GLSkillMan::MAX_CLASSSKILL`
+- [L685](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L685) **for_statement** `for ( int SID = 0; SID < GLSkillMan::MAX_CLASSSKILL; SID++ )`
+- [L685](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L685) **init_declarator** `SID = 0`
+- [L685](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L685) **update_expression** `SID++`
+- [L687](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L687) **call_expression** `GLSkillMan::GetInstance()`
+- [L687](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L687) **call_expression** `GLSkillMan::GetInstance().GetData( MID, SID )`
+- [L687](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L687) **init_declarator** `pSKILL = GLSkillMan::GetInstance().GetData( MID, SID )`
+- [L688](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L688) **if_statement** `if ( pSKILL )`
+- [L690](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L690) **binary_expression** `pSKILL->m_sBASIC.emACTION == static_cast<SKILL::EMACTION>( nSELECTED )`
+- [L690](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L690) **call_expression** `static_cast<SKILL::EMACTION>( nSELECTED )`
+- [L690](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L690) **if_statement** `if ( pSKILL->m_sBASIC.emACTION == static_cast<SKILL::EMACTION>( nSELECTED ) )`
+- [L693](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L693) **assignment_expression** `sResult.sID = pSKILL->m_sBASIC.sNATIVEID`
+- [L694](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L694) **assignment_expression** `sResult.strNAME = pSKILL->GetName()`
+- [L694](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L694) **call_expression** `pSKILL->GetName()`
+- [L695](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L695) **assignment_expression** `sResult.strFIND = COMMENT::SKILL_ACTION_TYPE[pSKILL->m_sBASIC.emACTION].c_str()`
+- [L695](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L695) **call_expression** `COMMENT::SKILL_ACTION_TYPE[pSKILL->m_sBASIC.emACTION].c_str()`
+- [L696](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L696) **call_expression** `vec.push_back( sResult )`
+- [L701](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L701) **break_statement** `break;`
+- [L707](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L707) **if_statement** `if ( m_vec )`
+- [L709](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L709) **call_expression** `m_vec->clear()`
+- [L710](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L710) **binary_expression** `i<vec.size()`
+- [L710](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L710) **call_expression** `vec.size()`
+- [L710](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L710) **for_statement** `for( size_t i=0; i<vec.size(); ++i)`
+- [L710](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L710) **init_declarator** `i=0`
+- [L710](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L710) **update_expression** `++i`
+- [L712](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L712) **init_declarator** `sRESULT = vec[i]`
+- [L713](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L713) **call_expression** `m_vec->push_back( sRESULT )`
+- [L717](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L717) **call_expression** `ShowResults()`
+
+
+### CSearch::OnCbnSelchangeComboSearchtype — [L720–723](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L720-L723)
+
+`void CSearch::OnCbnSelchangeComboSearchtype()`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L722](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L722) **call_expression** `SearchInit()`
+
+
+### CSearch::SearchInit — [L725–799](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L725-L799)
+
+`void CSearch::SearchInit()`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L727](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L727) **call_expression** `GetWin_Combo_Sel( this, IDC_COMBO_SEARCHTYPE )`
+- [L727](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L727) **call_expression** `static_cast< EMSEARCH > ( GetWin_Combo_Sel( this, IDC_COMBO_SEARCHTYPE ))`
+- [L727](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L727) **init_declarator** `emSearch = static_cast< EMSEARCH > ( GetWin_Combo_Sel( this, IDC_COMBO_SEARCHTYPE ))`
+- [L728](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L728) **call_expression** `GetWin_Combo_Sel_Text( this, IDC_COMBO_SEARCHTYPE )`
+- [L728](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L728) **call_expression** `GetWin_Combo_Sel_Text( this, IDC_COMBO_SEARCHTYPE ).GetString()`
+- [L728](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L728) **init_declarator** `strTEXT = GetWin_Combo_Sel_Text( this, IDC_COMBO_SEARCHTYPE ).GetString()`
+- [L730](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L730) **call_expression** `SetWin_Enable( this, IDC_EDIT_SEARCH, FALSE )`
+- [L731](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L731) **call_expression** `SetWin_Enable( this, IDC_EDIT_X, FALSE )`
+- [L732](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L732) **call_expression** `SetWin_Enable( this, IDC_EDIT_Y, FALSE )`
+- [L733](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L733) **call_expression** `SetWin_Enable( this, IDC_COMBO_SEARCH, FALSE )`
+- [L734](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L734) **call_expression** `SetWin_Text( this, IDC_EDIT_SEARCH, "<string>" )`
+- [L735](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L735) **call_expression** `SetWin_Text( this, IDC_EDIT_X, "<string>" )`
+- [L736](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L736) **call_expression** `SetWin_Text( this, IDC_EDIT_Y, "<string>" )`
+- [L737](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L737) **call_expression** `SetWin_Text( this, IDC_STATIC_SEARCH_1, "<string>" )`
+- [L738](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L738) **call_expression** `SetWin_Text( this, IDC_STATIC_SEARCH_2, "<string>" )`
+- [L739](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L739) **call_expression** `SetWin_Text( this, IDC_STATIC_SEARCH_3, "<string>" )`
+- [L740](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L740) **init_declarator** `str[1] = {"<string>"}`
+- [L741](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L741) **call_expression** `SetWin_Combo_Init( this, IDC_COMBO_SEARCH, str, 1 )`
+- [L743](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L743) **binary_expression** `emSearch == EMSEARCH_DDS`
+- [L743](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L743) **binary_expression** `emSearch == EMSEARCH_EFFECT`
+- [L743](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L743) **binary_expression** `emSearch == EMSEARCH_MID`
+- [L743](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L743) **binary_expression** `emSearch == EMSEARCH_MID \|\| emSearch == EMSEARCH_SID`
+- [L743](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L743) **binary_expression** `emSearch == EMSEARCH_MID \|\| emSearch == EMSEARCH_SID \|\| emSearch == EMSEARCH_NAME`
+- [L743](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L743) **binary_expression** `emSearch == EMSEARCH_MID \|\| emSearch == EMSEARCH_SID \|\| emSearch == EMSEARCH_NAME \|\| emSearch == EMSEARCH_EFFECT`
+- [L743](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L743) **binary_expression** `emSearch == EMSEARCH_MID \|\| emSearch == EMSEARCH_SID \|\| emSearch == EMSEARCH_NAME \|\| emSearch == EMSEARCH_EFFECT \|\| emSearch == EMSEARCH_DDS`
+- [L743](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L743) **binary_expression** `emSearch == EMSEARCH_NAME`
+- [L743](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L743) **binary_expression** `emSearch == EMSEARCH_SID`
+- [L743](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L743) **if_statement** `if ( emSearch == EMSEARCH_MID \|\| emSearch == EMSEARCH_SID \|\| emSearch == EMSEARCH_NAME \|\| emSearch == EMSEARCH_EFFECT \|\| emSearch == EMSEARCH_DDS )`
+- [L745](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L745) **call_expression** `SetWin_Enable( this, IDC_EDIT_SEARCH, TRUE )`
+- [L746](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L746) **call_expression** `SetWin_Text( this, IDC_STATIC_SEARCH_1, strTEXT.c_str() )`
+- [L746](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L746) **call_expression** `strTEXT.c_str()`
+- [L748](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L748) **binary_expression** `emSearch == EMSEARCH_DDSXY`
+- [L748](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L748) **if_statement** `if ( emSearch == EMSEARCH_DDSXY )`
+- [L750](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L750) **call_expression** `SetWin_Enable( this, IDC_EDIT_SEARCH, TRUE )`
+- [L751](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L751) **call_expression** `SetWin_Enable( this, IDC_EDIT_X, TRUE )`
+- [L752](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L752) **call_expression** `SetWin_Enable( this, IDC_EDIT_Y, TRUE )`
+- [L753](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L753) **call_expression** `SetWin_Text( this, IDC_STATIC_SEARCH_1, strTEXT.c_str() )`
+- [L753](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L753) **call_expression** `strTEXT.c_str()`
+- [L754](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L754) **call_expression** `SetWin_Text( this, IDC_STATIC_SEARCH_2, "<string>" )`
+- [L756](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L756) **binary_expression** `emSearch == EMSEARCH_SKILL_ANIMAIN`
+- [L756](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L756) **binary_expression** `emSearch == EMSEARCH_SKILL_ANIMAIN \|\| emSearch == EMSEARCH_SKILL_ANISUB`
+- [L756](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L756) **binary_expression** `emSearch == EMSEARCH_SKILL_ANIMAIN \|\| emSearch == EMSEARCH_SKILL_ANISUB \|\| emSearch == EMSEARCH_SKILL_APPLYTYPE`
+- [L756](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L756) **binary_expression** `emSearch == EMSEARCH_SKILL_ANISUB`
+- [L756](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L756) **binary_expression** `emSearch == EMSEARCH_SKILL_APPLYTYPE`
+- [L756](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L756) **if_statement** `if ( emSearch == EMSEARCH_SKILL_ANIMAIN \|\| emSearch == EMSEARCH_SKILL_ANISUB \|\| emSearch == EMSEARCH_SKILL_APPLYTYPE \|\| emSearch == EMSEARCH_SKILL_STATETROUBLE \|\| emSearch == EMSEARCH_SKILL_IMPACTADDON \|\| emSearch == EMSEARCH_SKILL_SPECADDON \|\| emSearch == EMSEARCH_SKILL_SPECIALTYPE \|\| emSearch == EMSEARCH_SKILL_ACTIONTYPE )`
+- [L756–757](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L756-L757) **binary_expression** `emSearch == EMSEARCH_SKILL_ANIMAIN \|\| emSearch == EMSEARCH_SKILL_ANISUB \|\| emSearch == EMSEARCH_SKILL_APPLYTYPE \|\| emSearch == EMSEARCH_SKILL_STATETROUBLE`
+- [L756–757](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L756-L757) **binary_expression** `emSearch == EMSEARCH_SKILL_ANIMAIN \|\| emSearch == EMSEARCH_SKILL_ANISUB \|\| emSearch == EMSEARCH_SKILL_APPLYTYPE \|\| emSearch == EMSEARCH_SKILL_STATETROUBLE \|\| emSearch == EMSEARCH_SKILL_IMPACTADDON`
+- [L756–757](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L756-L757) **binary_expression** `emSearch == EMSEARCH_SKILL_ANIMAIN \|\| emSearch == EMSEARCH_SKILL_ANISUB \|\| emSearch == EMSEARCH_SKILL_APPLYTYPE \|\| emSearch == EMSEARCH_SKILL_STATETROUBLE \|\| emSearch == EMSEARCH_SKILL_IMPACTADDON \|\| emSearch == EMSEARCH_SKILL_SPECADDON`
+- [L756–758](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L756-L758) **binary_expression** `emSearch == EMSEARCH_SKILL_ANIMAIN \|\| emSearch == EMSEARCH_SKILL_ANISUB \|\| emSearch == EMSEARCH_SKILL_APPLYTYPE \|\| emSearch == EMSEARCH_SKILL_STATETROUBLE \|\| emSearch == EMSEARCH_SKILL_IMPACTADDON \|\| emSearch == EMSEARCH_SKILL_SPECADDON \|\| emSearch == EMSEARCH_SKILL_SPECIALTYPE`
+- [L756–758](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L756-L758) **binary_expression** `emSearch == EMSEARCH_SKILL_ANIMAIN \|\| emSearch == EMSEARCH_SKILL_ANISUB \|\| emSearch == EMSEARCH_SKILL_APPLYTYPE \|\| emSearch == EMSEARCH_SKILL_STATETROUBLE \|\| emSearch == EMSEARCH_SKILL_IMPACTADDON \|\| emSearch == EMSEARCH_SKILL_SPECADDON \|\| emSearch == EMSEARCH_SKILL_SPECIALTYPE \|\| emSearch == EMSEARCH_SKILL_ACTIONTYPE`
+- [L757](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L757) **binary_expression** `emSearch == EMSEARCH_SKILL_IMPACTADDON`
+- [L757](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L757) **binary_expression** `emSearch == EMSEARCH_SKILL_SPECADDON`
+- [L757](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L757) **binary_expression** `emSearch == EMSEARCH_SKILL_STATETROUBLE`
+- [L758](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L758) **binary_expression** `emSearch == EMSEARCH_SKILL_ACTIONTYPE`
+- [L758](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L758) **binary_expression** `emSearch == EMSEARCH_SKILL_SPECIALTYPE`
+- [L760](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L760) **call_expression** `SetWin_Enable( this, IDC_COMBO_SEARCH, TRUE )`
+- [L761](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L761) **call_expression** `SetWin_Text( this, IDC_STATIC_SEARCH_3, strTEXT.c_str() )`
+- [L761](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L761) **call_expression** `strTEXT.c_str()`
+- [L764](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L764) **switch_statement** `switch ( emSearch )`
+- [L766](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L766) **case_statement** `case EMSEARCH_SKILL_ANIMAIN`
+- [L768](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L768) **call_expression** `SetWin_Combo_Init( this, IDC_COMBO_SEARCH, COMMENT::ANI_MAINTYPE_CHAR, AN_TYPE_SIZE )`
+- [L769](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L769) **break_statement** `break;`
+- [L770](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L770) **case_statement** `case EMSEARCH_SKILL_ANISUB`
+- [L772](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L772) **call_expression** `SetWin_Combo_Init( this, IDC_COMBO_SEARCH, COMMENT::ANI_SUBTYPE_SKILL, AN_SUB_00_SIZE )`
+- [L773](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L773) **break_statement** `break;`
+- [L774](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L774) **case_statement** `case EMSEARCH_SKILL_APPLYTYPE`
+- [L776](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L776) **call_expression** `SetWin_Combo_Init( this, IDC_COMBO_SEARCH, COMMENT::SKILL_TYPES, SKILL::FOR_TYPE_SIZE )`
+- [L777](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L777) **break_statement** `break;`
+- [L778](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L778) **case_statement** `case EMSEARCH_SKILL_STATETROUBLE`
+- [L780](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L780) **call_expression** `SetWin_Combo_Init( this, IDC_COMBO_SEARCH, COMMENT::BLOW, EMBLOW_SIZE )`
+- [L781](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L781) **break_statement** `break;`
+- [L782](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L782) **case_statement** `case EMSEARCH_SKILL_IMPACTADDON`
+- [L784](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L784) **call_expression** `SetWin_Combo_Init( this, IDC_COMBO_SEARCH, COMMENT::IMPACT_ADDON, EIMPACTA_SIZE )`
+- [L785](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L785) **break_statement** `break;`
+- [L786](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L786) **case_statement** `case EMSEARCH_SKILL_SPECADDON`
+- [L788](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L788) **call_expression** `SetWin_Combo_Init( this, IDC_COMBO_SEARCH, COMMENT::SPEC_ADDON, EMSPECA_NSIZE )`
+- [L789](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L789) **break_statement** `break;`
+- [L790](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L790) **case_statement** `case EMSEARCH_SKILL_SPECIALTYPE`
+- [L792](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L792) **call_expression** `SetWin_Combo_Init( this, IDC_COMBO_SEARCH, COMMENT::SPECIAL_SKILL_TYPE, SKILL::EMSSTYPE_NSIZE )`
+- [L793](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L793) **break_statement** `break;`
+- [L794](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L794) **case_statement** `case EMSEARCH_SKILL_ACTIONTYPE`
+- [L796](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L796) **call_expression** `SetWin_Combo_Init( this, IDC_COMBO_SEARCH, COMMENT::SKILL_ACTION_TYPE, SKILL::EMACTION_NSIZE )`
+- [L797](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L797) **break_statement** `break;`
+
+
+### CSearch::ShowResults — [L801–820](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L801-L820)
+
+`void CSearch::ShowResults()`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L803](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L803) **if_statement** `if ( m_vec )`
+- [L805](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L805) **call_expression** `m_List.DeleteAllItems()`
+- [L806](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L806) **call_expression** `m_List.SetRedraw( FALSE )`
+- [L808](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L808) **binary_expression** `i<m_vec->size()`
+- [L808](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L808) **call_expression** `m_vec->size()`
+- [L808](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L808) **for_statement** `for( size_t i=0; i<m_vec->size(); ++i)`
+- [L808](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L808) **init_declarator** `i=0`
+- [L808](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L808) **update_expression** `++i`
+- [L810](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L810) **call_expression** `m_vec->at(i)`
+- [L810](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L810) **init_declarator** `sRESULT = m_vec->at(i)`
+- [L811](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L811) **call_expression** `_HLIB::cstring_dword( i )`
+- [L811](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L811) **call_expression** `_HLIB::cstring_dword( i ).GetString()`
+- [L811](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L811) **call_expression** `m_List.InsertItem( i, _HLIB::cstring_dword( i ).GetString(), NULL )`
+- [L812](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L812) **call_expression** `_HLIB::cstring_dword( sRESULT.sID.wMainID )`
+- [L812](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L812) **call_expression** `_HLIB::cstring_dword( sRESULT.sID.wMainID ).GetString()`
+- [L812](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L812) **call_expression** `m_List.SetItemText( i, 1, _HLIB::cstring_dword( sRESULT.sID.wMainID ).GetString() )`
+- [L813](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L813) **call_expression** `_HLIB::cstring_dword( sRESULT.sID.wSubID )`
+- [L813](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L813) **call_expression** `_HLIB::cstring_dword( sRESULT.sID.wSubID ).GetString()`
+- [L813](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L813) **call_expression** `m_List.SetItemText( i, 2, _HLIB::cstring_dword( sRESULT.sID.wSubID ).GetString() )`
+- [L814](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L814) **call_expression** `m_List.SetItemText( i, 3, sRESULT.strNAME.c_str() )`
+- [L814](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L814) **call_expression** `sRESULT.strNAME.c_str()`
+- [L815](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L815) **call_expression** `m_List.SetItemText( i, 4, sRESULT.strFIND.c_str() )`
+- [L815](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L815) **call_expression** `sRESULT.strFIND.c_str()`
+- [L818](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L818) **call_expression** `m_List.SetRedraw( TRUE )`
+
+
+### CSearch::OnBnClickedButtonGo — [L821–829](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L821-L829)
+
+`void CSearch::OnBnClickedButtonGo()`
+
+Ordered static implementation evidence (operations, calls, conditions and returns):
+- [L823](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L823) **binary_expression** `LVNI_ALL \| LVNI_SELECTED`
+- [L823](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L823) **call_expression** `m_List.GetNextItem(-1, LVNI_ALL \| LVNI_SELECTED)`
+- [L823](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L823) **init_declarator** `nSelect = m_List.GetNextItem(-1, LVNI_ALL \| LVNI_SELECTED)`
+- [L824](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L824) **binary_expression** `nSelect == -1`
+- [L824](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L824) **if_statement** `if( nSelect == -1 )`
+- [L824](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L824) **return_statement** `return;`
+- [L826](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L826) **assignment_expression** `m_sID.wMainID = (WORD)atoi( m_List.GetItemText(nSelect,1).GetString() )`
+- [L826](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L826) **call_expression** `atoi( m_List.GetItemText(nSelect,1).GetString() )`
+- [L826](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L826) **call_expression** `m_List.GetItemText(nSelect,1)`
+- [L826](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L826) **call_expression** `m_List.GetItemText(nSelect,1).GetString()`
+- [L826](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L826) **cast_expression** `(WORD)atoi( m_List.GetItemText(nSelect,1).GetString() )`
+- [L827](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L827) **assignment_expression** `m_sID.wSubID = (WORD)atoi( m_List.GetItemText(nSelect,2).GetString() )`
+- [L827](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L827) **call_expression** `atoi( m_List.GetItemText(nSelect,2).GetString() )`
+- [L827](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L827) **call_expression** `m_List.GetItemText(nSelect,2)`
+- [L827](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L827) **call_expression** `m_List.GetItemText(nSelect,2).GetString()`
+- [L827](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L827) **cast_expression** `(WORD)atoi( m_List.GetItemText(nSelect,2).GetString() )`
+- [L828](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L828) **call_expression** `OnOK()`
+
+
+## Global, member initializer and inline expression evidence
+- [L17](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L17) **call_expression** `IMPLEMENT_DYNAMIC(CSearch, CDialog)`
+- [L39](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L39) **call_expression** `BEGIN_MESSAGE_MAP(CSearch, CDialog)`
+- [L40](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L40) **call_expression** `ON_BN_CLICKED(IDC_BUTTON_SEARCH, OnBnClickedButtonSearch)`
+- [L41](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L41) **call_expression** `ON_CBN_SELCHANGE(IDC_COMBO_SEARCHTYPE, OnCbnSelchangeComboSearchtype)`
+- [L42](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L42) **call_expression** `ON_BN_CLICKED(IDC_BUTTON_GO, OnBnClickedButtonGo)`
+- [L43](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L43) **call_expression** `END_MESSAGE_MAP()`
+
+
+## Call-name cross-reference candidates
+- [`BEGIN_MESSAGE_MAP`](../../symbols/19.md#sym-193e036a057b65172149ec3d7dd3b3931eb92a62): [L39](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L39)
+- [`DDX_Control`](../../symbols/a8.md#sym-a86043129e01362fd697fe634b959629b4bafb16): [L35](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L35)
+- [`DeleteAllItems`](../../symbols/d2.md#sym-d2ac410276c2ac5600368d24a23ddafea87cbc13): [L95](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L95), [L805](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L805)
+- [`DoDataExchange`](../../symbols/69.md#sym-69069457769ac060909fbc27431c935483e7e4fa): [L34](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L34)
+- [`END_MESSAGE_MAP`](../../symbols/6c.md#sym-6cc4c16e9e6976270bc96a0d507f6fb6f498ede6): [L43](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L43)
+- [`GetData`](../../symbols/26.md#sym-26c56148f78de270a5cb919b104b55f901c44db3): [L109](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L109), [L142](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L142), [L165](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L165), [L188](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L188), [L451](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L451), [L484](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L484), [L520](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L520), [L543](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L543), [L566](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L566), [L589](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L589), [L612](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L612), [L638](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L638), [L664](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L664), [L687](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L687)
+- [`GetExtendedStyle`](../../symbols/5d.md#sym-5d48af2950e9cc6b8c9fee27f2a7ae2151eb7d88): [L51](https://github.com/rbillyjames0221/RANJUVER2022/blob/e1ba48e55d97cf692338888fc7eaf463ac257d2e/RanSource/EditorSkill/Search.cpp#L51)
