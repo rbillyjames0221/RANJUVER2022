@@ -37,7 +37,7 @@ def inspect_header(path: pathlib.Path) -> dict[str, Any]:
             raise HeaderError("Invalid DDS dimensions/mipmap count")
         fourcc = head[84:88].rstrip(b"\0").decode("ascii", "replace")
         result.update(valid=True, width=width, height=height, mips=mips,
-                      fourcc=fourcc, "alpha_proven": False)
+                      fourcc=fourcc, alpha_proven=False)
         if fourcc == "DX10":
             if len(head) < 148:
                 raise HeaderError("Truncated DDS DX10 header")
@@ -55,7 +55,7 @@ def inspect_header(path: pathlib.Path) -> dict[str, Any]:
             raise HeaderError("Unknown DirectX .x encoding: " + fmt)
         result.update(valid=True, x_version=head[4:8].decode("ascii", "replace"),
                       encoding=fmt.strip(), precision=head[12:16].decode("ascii", "replace"),
-                      "skinning_verified": False)
+                      skinning_verified=False
         return result
     prefix = {
         ".png": head.startswith(b"\x89PNG\r\n\x1a\n"),
