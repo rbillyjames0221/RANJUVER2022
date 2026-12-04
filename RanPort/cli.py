@@ -32,10 +32,11 @@ def main(argv: list[str] | None = None) -> int:
     imp.add_argument("--allow-dds", action="store_true", help="Experimental ImageMagick DDS to PNG")
     imp.add_argument("--allow-x", action="store_true", help="Experimental Assimp .x to glTF/GLB")
     imp.add_argument("--max-conversions", type=int, default=0)
-    ui = sub.add_parser("ui", help="Convert the 41 source XML layouts and all control IDs")
+    ui = sub.add_parser("ui", help="Convert 36 original UI XML layouts (41 XML incl 5 text files)")
     ui.add_argument("--source", type=pathlib.Path, default=pathlib.Path("RanClient/RAN EP7/data/gui"))
     ui.add_argument("--out", type=pathlib.Path, default=pathlib.Path("RanGodot/generated/ui_registry.json"))
     ui.add_argument("--locale", default="Common")
+    ui.add_argument("--expected-controls", type=int, default=0)
     t = sub.add_parser("text", help="Convert five original localization resources")
     t.add_argument("--source", type=pathlib.Path, default=pathlib.Path("RanClient/RAN EP7/data/gui"))
     t.add_argument("--out", type=pathlib.Path, default=pathlib.Path("RanGodot/generated/text_registry.json"))
@@ -57,6 +58,10 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "ui":
         result = write_registry(args.source, args.out, args.locale)
         print(json.dumps({k: result[k] for k in ("status", "layout_count", "control_count", "unique_control_ids", "blockers")}, indent=2))
+        if args.expected_controls and result["control_count"] != args.expected_controls:
+            print("UI COUNT DIFFERENCE: expected %d got %d" %
+                  (args.expected_controls, result["control_count"]), file=sys.stderr)
+            return 3
         return 0 if not result["blockers"] else 2
     if args.command == "text":
         result = write_text_registry(args.source, args.out, args.locale)

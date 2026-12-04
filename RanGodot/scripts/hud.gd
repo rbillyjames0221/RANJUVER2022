@@ -354,6 +354,32 @@ func _open_panel(mode: String) -> void:
         slider.value = db_to_linear(AudioServer.get_bus_volume_db(0))
         slider.value_changed.connect(_set_volume)
         body.add_child(slider)
+        body.add_child(_label("OPTIONAL TCP PROBE — NO LOGIN OR GAME PACKETS", 11))
+        var server_address := LineEdit.new()
+        server_address.placeholder_text = "Disposable test server IP / hostname"
+        server_address.text = "127.0.0.1"
+        body.add_child(server_address)
+        var port_input := LineEdit.new()
+        port_input.placeholder_text = "Explicit test port"
+        port_input.text = ""
+        body.add_child(port_input)
+        var connect_probe := _button("Read-only protocol header probe")
+        connect_probe.pressed.connect(func() -> void:
+            if not port_input.text.is_valid_int():
+                notify("Enter a valid test port. This never authenticates.")
+                return
+            var port_number := int(port_input.text)
+            var err: Error = NetworkClient.probe_transport(
+                server_address.text.strip_edges(), port_number)
+            if err == OK:
+                notify("TCP probe only. No login or character access.")
+            else:
+                notify("TCP probe failed: error %d" % int(err))
+        )
+        body.add_child(connect_probe)
+        var disconnect_probe := _button("Disconnect test probe")
+        disconnect_probe.pressed.connect(NetworkClient.disconnect_transport)
+        body.add_child(disconnect_probe)
     elif mode == "Character":
         body.add_child(_label("Offline calibration avatar — not a real character.", 12))
         body.add_child(_label("Level / HP / MP / SP are mock display values only."))
