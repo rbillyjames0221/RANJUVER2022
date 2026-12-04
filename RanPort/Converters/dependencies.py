@@ -104,7 +104,7 @@ def stage_image_dependencies(
             source_sha256=source_sha,
             sha256=_digest(destination), bytes=destination.stat().st_size,
             path="res://generated/assets/" +
-                 destination.relative_to(root).as_posix(),
+                 destination.resolve().relative_to(root).as_posix(),
             evidence="E2_BYTE_IDENTICAL_IMAGE_SIDECAR",
         )
     return dependencies
