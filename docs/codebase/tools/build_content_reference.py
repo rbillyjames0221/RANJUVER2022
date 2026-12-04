@@ -59,6 +59,8 @@ for kind in ("NOR","ENC"):
         listed[p]=kind
 order+=sorted(p for p in files.values() if p not in listed)
 rows_by_file={}
+text_by_file={}
+recovery_issues=[]
 errors=[]
 allids=set()
 textures=defaultdict(list)
@@ -73,12 +75,57 @@ for p in order:
     for mode,b in tries:
         try:
             root=parse(b)
-            if root.tag.upper()!="INTERFACE": continue
+            if root.tag.upper() not in {"INTERFACE","TEXT"}: continue
             data=root
             break
         except ValueError: pass
     if data is None:
-        errors.append((p.name,kind,"not parseable as INTERFACE"))
+        # TinyXML accepts some legacy input that ElementTree rejects. Recover
+        # independent records conservatively; preserve the original and flag every
+        # non-strict parse. Do not equate tolerant recovery with runtime validity.
+        for mode,b in tries:
+            txt=b.decode("utf-8-sig",errors="replace")
+            if not re.search(r"<(?:INTERFACE|TEXT)(?:\s|>)",txt,re.I): continue
+            txt=re.sub(r"<!--.*?-->","",txt,flags=re.S)
+            tag="INTERFACE" if re.search(r"<INTERFACE(?:\s|>)",txt,re.I) else "TEXT"
+            data=ET.Element(tag)
+            expected=r"CONTROL" if tag=="INTERFACE" else r"(?:SENTENSE|WORD)"
+            matches=list(re.finditer(r"<("+expected+r")\b[^>]*>.*?</\1\s*>",txt,re.S|re.I))
+            if not matches:
+                data=None;continue
+            failed=0
+            for m in matches:
+                fragment=m[0]
+                try:
+                    # Bare & and malformed XML comments are common in old assets.
+                    node=ET.fromstring(re.sub(r"&(?!#\d+;|#x[0-9A-Fa-f]+;|amp;|lt;|gt;|apos;|quot;)","&amp;",fragment))
+                    data.append(node)
+                except ET.ParseError:
+                    failed+=1
+                    recovery_issues.append((p.name,m.start(), "record could not be parsed independently"))
+                    # Keep a record identifier even if the original child structure
+                    # cannot be reconstructed. Extract only explicitly quoted fields.
+                    opening=fragment.split(">",1)[0]
+                    attrs=dict((a,v) for a,_,v in re.findall(r"""([\w:-]+)\s*=\s*(["'])(.*?)\2""",opening,re.S))
+                    node=ET.Element(m[1].upper(),attrs)
+                    for child in re.finditer(r"<(WINDOW_POS|WINDOW_ALIGN|WINDOW_CHANGE|TEXTURE|TEXTURE_POS|VALUE)\b([^>]*?)(?:/\s*>|>(.*?)</\1\s*>)",fragment,re.S|re.I):
+                        ca=dict((a,v) for a,_,v in re.findall(r"""([\w:-]+)\s*=\s*(["'])(.*?)\2""",child[2],re.S))
+                        c=ET.SubElement(node,child[1].upper(),ca)
+                        if child[1].upper()=="TEXTURE": c.text=(child[3] or "").strip()
+                    data.append(node)
+            mode=mode+" / tolerant record recovery ("+str(failed)+" lexical records)"
+            break
+    if data is None:
+        errors.append((p.name,kind,"not parseable or recoverable as INTERFACE or TEXT"))
+        continue
+    if data.tag.upper()=="TEXT":
+        entries=[]
+        for n in data:
+            if n.tag.upper() not in {"SENTENSE","WORD"}: continue
+            tid=n.get("Id","")
+            entries.append((n.tag,n.get("Ver",""),tid,[(v.get("Lang",""),v.get("Index","")) for v in n.findall("VALUE")]))
+            if tid: allids.add(tid)
+        text_by_file[p]=(mode,entries)
         continue
     rows=[]
     for c in data.findall("CONTROL"):
@@ -112,7 +159,7 @@ for p in paths:
                 refs[token].append((p,i))
 owners=defaultdict(list)
 summary=[]
-metrics=Counter(xml_files=len(order),parsed_xml=len(rows_by_file),xml_errors=len(errors),missing_list_entries=len(missing))
+metrics=Counter(xml_files=len(order),parsed_xml=len(rows_by_file)+len(text_by_file),layout_files=len(rows_by_file),text_resource_files=len(text_by_file),xml_errors=len(errors),missing_list_entries=len(missing),tolerant_layouts=sum("tolerant" in m for _,m,_ in rows_by_file.values()),tolerant_text_files=sum("tolerant" in m for m,_ in text_by_file.values()),lexically_recovered_records=len(recovery_issues))
 for index,(p,(kind,mode,rows)) in enumerate(rows_by_file.items(),1):
     name=f"UI-{index:02d}.md"
     summary.append(f"| [{md(p.name)}]({name}) | {kind} | {mode} | {len(rows)} |")
@@ -129,8 +176,21 @@ for index,(p,(kind,mode,rows)) in enumerate(rows_by_file.items(),1):
         if candidates: texture+="; "+"; ".join(link(q) for q in candidates)
         out.append("| "+" | ".join([md(cid),md(local),md(",".join(pos)),md(",".join(align)),md(",".join(change)),texture,md(",".join(rect)),md(uv),sr or "—"])+" |")
     write(name,"\n".join(out)+"\n")
-metrics["unique_control_ids"]=len(allids)
-metrics["unique_ids_with_literal_source_match"]=sum(bool(refs[x]) for x in allids)
+metrics["unique_control_ids"]=len(owners)
+metrics["unique_ids_with_literal_source_match"]=sum(bool(refs[x]) for x in owners)
+textindex=["# Localization and text resources","","These files use TEXT rather than INTERFACE. IDs and language/index metadata only; user-facing strings are not duplicated.","","| File | Parse mode | Records |","|---|---|---:|"]
+for i,(p,(mode,entries)) in enumerate(text_by_file.items(),1):
+    name=f"TEXT-{i:02d}.md"
+    textindex.append(f"| [{md(p.name)}]({name}) | {md(mode)} | {len(entries)} |")
+    out=["# "+p.name,"","Original: "+link(rel(p)),"","Parse mode: "+mode,"","| Type | Version | ID | Languages / indexes | Source literal matches |","|---|---|---|---|---|"]
+    for typ,ver,tid,langs in entries:
+        metrics["text_records"]+=1
+        if refs[tid]:metrics["text_records_with_source_match"]+=1
+        sr="; ".join("["+Path(q).name+":"+str(n)+"]("+BASE+quote(q,safe="/")+"#L"+str(n)+")" for q,n in sorted(set(refs[tid])))
+        out.append("| "+" | ".join([md(typ),md(ver),md(tid),md("; ".join(a+(":"+b if b else "") for a,b in langs)),sr or "—"])+" |")
+    write(name,"\n".join(out)+"\n")
+write("TEXT_RESOURCES.md","\n".join(textindex)+"\n")
+write("RECOVERY_ISSUES.md","# Legacy XML recovery issues\n\nRecovered fields are lexical candidates, not proof of valid runtime XML. Offsets below are character positions in the in-memory text.\n\n"+"\n".join(f"- {md(p)} @ {n}: {md(e)}" for p,n,e in recovery_issues)+"\n")
 index=["# UI control ID reverse index","","All actual layout IDs; duplicate IDs and locales are retained.","","| ID | Layout pages / locale | Source reference count |","|---|---|---|"]
 for cid in sorted(owners):
     index.append("| "+md(cid)+" | "+"; ".join(f"[{n}]({n}) ({md(l)})" for n,l in owners[cid])+" | "+str(len(set(refs[cid])))+" |")
@@ -151,7 +211,7 @@ for p in sqls:
     metrics["sql_declaration_candidates"]+=len(objects)
     sqlout.append(f"| {link(p)} | read | "+("; ".join(md(a+" "+b) for a,b in objects) or "none detected")+" |")
 write("SQL_OBJECTS.md","\n".join(sqlout)+"\n")
-report=["# Client UI and SQL content reference","","UI layouts are parsed using the existing repository's byte decoder where needed. Exact ID matches and filename matches are candidates, not a runtime call graph. No asset bytes, SQL bodies, or account records are published.","","## Coverage","","| Metric | Count |","|---|---:|"]+[f"| {k} | {v} |" for k,v in sorted(metrics.items())]+["","## Layouts","","| Layout | List flag | Parsed as | Controls |","|---|---|---|---:|"]+summary+["","[Reverse control-ID index](UI_CONTROL_INDEX.md) · [SQL declaration index](SQL_OBJECTS.md)","","## Missing list entries / parse failures",""]+[f"- Missing: {md(k)} {md(n)}" for k,n in missing]+[f"- Parse failure: {md(n)} ({md(k)}): {md(e)}" for n,k,e in errors]+["","Unlisted XML files are documented but are not assumed to be loaded. Unmatched IDs may be dynamically constructed or unused; unmatched textures may use alternate names or packages. SQL scripts are only read if hydrated; backup files are not restored."]
+report=["# Client UI and SQL content reference","","UI layouts are parsed using the existing repository's byte decoder where needed. Exact ID matches and filename matches are candidates, not a runtime call graph. No asset bytes, SQL bodies, or account records are published.","","## Coverage","","| Metric | Count |","|---|---:|"]+[f"| {k} | {v} |" for k,v in sorted(metrics.items())]+["","## Layouts","","| Layout | List flag | Parsed as | Controls |","|---|---|---|---:|"]+summary+["","[Reverse control-ID index](UI_CONTROL_INDEX.md) · [Text resource index](TEXT_RESOURCES.md) · [SQL declaration index](SQL_OBJECTS.md) · [Recovery issues](RECOVERY_ISSUES.md)","","## Missing list entries / parse failures",""]+[f"- Missing: {md(k)} {md(n)}" for k,n in missing]+[f"- Parse failure: {md(n)} ({md(k)}): {md(e)}" for n,k,e in errors]+["","Unlisted XML files are documented but are not assumed to be loaded. Unmatched IDs may be dynamically constructed or unused; unmatched textures may use alternate names or packages. SQL scripts are only read if hydrated; backup files are not restored."]
 write("README.md","\n".join(report)+"\n")
 write("coverage.json",json.dumps(dict(metrics),indent=2,sort_keys=True)+"\n")
 print(json.dumps(dict(metrics),sort_keys=True))

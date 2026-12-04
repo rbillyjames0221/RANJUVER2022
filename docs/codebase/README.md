@@ -17,7 +17,7 @@ This is the repository-specific engineering reference for the Juver EP7 snapshot
 | [Build, editors, dependencies](BUILD_EDITORS.md) | Solution/projects, editors, resources and platform boundary |
 | [Engine and UI mathematics](ENGINE_UI_MATH.md) | Camera, projection, frustum, animation, UI, inventory placement |
 | [Versioned formats and loaders](DATA_FORMATS.md) | Level, skill, UI and gameplay serialization |
-| [UI and SQL content reference](content-reference/README.md) | Actual layout records, coordinates, texture links, ID reverse index, SQL declarations |
+| [UI and SQL content reference](content-reference/README.md) | Actual layout records, coordinates, texture links, ID reverse index, localization and SQL declarations |
 | [Coverage and verification](COVERAGE.md) | What is evidenced, automatically indexed, not yet resolved, and how to regenerate |
 
 ## Generated implementation reference
