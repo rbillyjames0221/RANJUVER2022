@@ -25,7 +25,7 @@ var _network_label: Label
 var _hp: ProgressBar
 var _mp: ProgressBar
 var _sp: ProgressBar
-var _minimap: Control
+var _minimap
 var _dialog: PanelContainer
 var _dialog_mode: String = ""
 var _list: ItemList

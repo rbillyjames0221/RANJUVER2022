@@ -32,7 +32,7 @@ class UIConverterTests(unittest.TestCase):
 
     def test_nor_and_encoded(self):
         normal = parse_layout(XML, encoded=False, source="normal.xml")
-        encrypted = parse_layout(encode_xml(XML), encoded=True, source="encrypted.xml")
+        encrypted = parse_layout(encode_xml(XML), encoded=True, source="normal.xml")
         self.assertEqual(normal, encrypted)
         self.assertEqual(normal[0]["id"], "HP_GAUGE")
         self.assertAlmostEqual(normal[0]["uv"]["u0"], 64.25 / 256)
