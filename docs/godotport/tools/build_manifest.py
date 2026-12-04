@@ -129,7 +129,7 @@ def main() -> int:
     blockers = []
     for item in entries:
         header, name = item.split(b"\t", 1)
-        mode, kind, sha, size = header.decode("ascii").split(" ")
+        mode, kind, sha, size = header.decode("ascii").split()
         if kind != "blob":
             continue
         path = name.decode("utf-8", "surrogateescape")
