@@ -1,6 +1,6 @@
 # RANJUVER2022 → Godot: engineering migration dossier
 
-**Status: documentation / discovery only. No converter, migrated client, connection or parity test is claimed as complete.**
+**Status: implementation in progress, NOT complete or production-ready.** See [implementation checkpoint](20_IMPLEMENTATION_STATUS.md) for actual code and verified evidence. All migration/parity gates remain binding; no functioning server-authenticated client is claimed.
 
 **Primary objective (P1):** account for and make every shipped RanClient asset either (a) reproducibly convertible into Godot-consumable, versioned content, (b) server/tool-only and intentionally excluded from the Godot export, (c) an intentionally retired legacy runtime binary, or (d) explicitly BLOCKED with an owner, decoder investigation and fixture. No silently dropped file. Next: preserve a compatible authoritative RAN server and port client networking and presentation; next: unify every existing editor and GM/admin workflow in RAN Studio.
 
@@ -29,6 +29,8 @@
 | 18 | [References](18_REFERENCE_INDEX.md) | Exact codebase and upstream technical documentation |
 | 19 | [Measured coverage and all observed suffixes](19_MEASURED_COVERAGE_AND_FORMAT_VARIANTS.md) | Full 59,351-file registry results, anomalies, remaining proof obligations |
 
+| 20 | [Implementation checkpoint and verified blockers](20_IMPLEMENTATION_STATUS.md) | Actual RanPort and RanGodot code, tests and open conversion gates |
+
 ## Canonical baseline
 
 - Source snapshot: **e1ba48e55d97cf692338888fc7eaf463ac257d2e**.
@@ -50,4 +52,4 @@ Until acceptance tests pass, **do not alter** RanSource, RanClient or the four a
 - Every existing editor operation must be documented, assigned a replacement in RAN Studio, then independently tested against the original save/load behavior.
 - Any unproven item is **UNVERIFIED/BLOCKED**, never quietly marked DONE.
 
-This dossier is the requested implementation blueprint; no feature or asset has been ported merely by writing these documents.
+This dossier remains the technical baseline; the executable offline pilot and conservative converters are linked in checkpoint 20. Converters and CI syntax tests do not establish live game parity.
