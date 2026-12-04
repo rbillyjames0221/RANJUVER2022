@@ -1,0 +1,2 @@
+path,root,family,extension,disposition,proposed_equivalent,git_blob_sha,git_blob_bytes,lfs_worktree_state,lfs_sha256,lfs_declared_bytes,evidence,format_proven,runtime_parity_proven,blocker
+RanSource/RanOnline.sln,SOURCE,RanOnline.sln,.sln,REVIEW_PER_FILE,NOT_YET_ASSIGNED,a4c081069ed3ee6a4aba860d345c883de0f380da,20151,NOT_PROVEN,,,E1_GIT_PATH_ONLY,NO,NO,AWAIT_SOURCE_AND_FIXTURE

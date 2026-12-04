@@ -1,0 +1,478 @@
+{
+  "source_tree": "0038b0e7b9381a767991bdd5c8160e18401e13df",
+  "client_tree": "4256cd35ca57e7b2ede789fca43659d1d3847b14",
+  "baseline_mismatch": {},
+  "source_files": 3401,
+  "client_files": 55950,
+  "total": 59351,
+  "families": {
+    "ANIMATION": 12963,
+    "BGM": 30,
+    "BugTrap": 122,
+    "CHARACTER_VFX": 203,
+    "CryptionRCC": 11,
+    "DATABASE": 23,
+    "DATA_TEXTURE": 2,
+    "EDITOR_ART": 8,
+    "EditGenItem": 12,
+    "EditorActivity": 18,
+    "EditorItem": 42,
+    "EditorItemMix": 13,
+    "EditorLevel": 64,
+    "EditorMapsList": 10,
+    "EditorMobNpc": 30,
+    "EditorNpcAction": 38,
+    "EditorQuest": 38,
+    "EditorSkill": 27,
+    "EditorSkinChar": 33,
+    "EditorSkinPiece": 76,
+    "EditorTaxi": 14,
+    "EditorText": 30,
+    "FileCrypt": 12,
+    "GAME_DATA": 302,
+    "GMTool": 188,
+    "GUI": 42,
+    "GameClient": 15,
+    "GameEmulator": 22,
+    "GameViewer": 36,
+    "HELP": 6,
+    "LEGACY_ANTICHEAT": 46,
+    "LEGACY_WINDOWS_RUNTIME": 19,
+    "LEVEL": 210,
+    "Lib_Client": 431,
+    "Lib_ClientUI": 794,
+    "Lib_Engine": 796,
+    "Lib_Helper": 55,
+    "Lib_Network": 171,
+    "Lib_ZLib": 36,
+    "NPC_TALK": 314,
+    "OBJECT_MESH": 718,
+    "PATCH_OR_VERSION_METADATA": 2,
+    "PIECE": 604,
+    "QUEST": 883,
+    "RUNTIME_CONFIG": 4,
+    "RanOnline.sln": 1,
+    "SERVER_CFG": 4,
+    "SERVER_GAME_DATA": 622,
+    "SFX": 838,
+    "SKELETON": 742,
+    "SKIN": 2686,
+    "SKINOBJECT": 14654,
+    "ServerAgent": 7,
+    "ServerField": 7,
+    "ServerLogin": 10,
+    "ServerSession": 7,
+    "TEXTURE": 16497,
+    "Tik": 232,
+    "VFX": 3247,
+    "WORLD": 281,
+    "res": 3
+  },
+  "actions": {
+    "DECODE_AND_CONVERT": 55174,
+    "KEEP_AUTHORITY": 31,
+    "KEEP_SERVER_ADAPT_CLIENT": 171,
+    "KEEP_SERVER_ONLY": 4,
+    "KEEP_SERVER_PRIVATE": 23,
+    "KEEP_SERVER_STUDIO_EDIT": 622,
+    "KEEP_STUDIO_ONLY": 8,
+    "PORTABILITY_AUDIT": 91,
+    "REBUILD_WITH_ID_MAP": 42,
+    "REPLACE_AFTER_PARITY": 691,
+    "RETIRE_AFTER_PARITY": 34,
+    "RETIRE_AFTER_SECURITY_REVIEW": 46,
+    "REUSE_DECODER_CANDIDATE": 23,
+    "REVERSE_ENGINEER": 2,
+    "REVIEW_AND_CONVERT": 10,
+    "REVIEW_PER_FILE": 435,
+    "SPLIT_CONVERTER_REPLACE_RUNTIME": 1590,
+    "VENDOR_REVIEW": 354
+  },
+  "extensions": {
+    ".abf": 476,
+    ".abl": 1005,
+    ".als": 10,
+    ".ani": 1,
+    ".aps": 493,
+    ".asf": 1,
+    ".avi": 1,
+    ".bak": 5,
+    ".bin": 6585,
+    ".bmp": 40,
+    ".c": 17,
+    ".cfg": 6738,
+    ".charclass": 2,
+    ".charset": 71,
+    ".chf": 1154,
+    ".classconst": 16,
+    ".cpp": 1586,
+    ".cps": 11359,
+    ".crowsale": 134,
+    ".cur": 8,
+    ".dat": 3,
+    ".db": 3,
+    ".dds": 15481,
+    ".def": 1,
+    ".dll": 56,
+    ".effskin": 12,
+    ".effskin_a": 190,
+    ".effskin_a_before": 1,
+    ".egp": 3247,
+    ".ehs": 10,
+    ".enm": 51,
+    ".env": 1,
+    ".exe": 4,
+    ".filters": 3,
+    ".genitem": 259,
+    ".gif": 3,
+    ".h": 1576,
+    ".hlp": 1,
+    ".htm": 1,
+    ".html": 1,
+    ".ico": 9,
+    ".ims": 1,
+    ".ini": 36,
+    ".inl": 2,
+    ".isf": 1,
+    ".jpg": 64,
+    ".lev": 212,
+    ".lib": 83,
+    ".log": 2,
+    ".lst": 3,
+    ".mhe": 1,
+    ".mmp": 150,
+    ".mnsf": 1,
+    ".msd": 1,
+    ".mst": 1,
+    ".mtf": 604,
+    ".mxf": 9,
+    ".ncb": 1,
+    ".nor": 10,
+    ".npcex": 25,
+    ".npcshop": 9,
+    ".ntk": 318,
+    ".ntk -- back up": 1,
+    ".ogg": 30,
+    ".pie": 209,
+    ".pie15": 56,
+    ".pis": 339,
+    ".png": 183,
+    ".qst": 882,
+    ".rc": 25,
+    ".rc2": 18,
+    ".rcc": 2,
+    ".scc": 1,
+    ".scd": 6,
+    ".sg": 1,
+    ".sln": 1,
+    ".sql": 19,
+    ".ssf": 1,
+    ".ssf123": 1,
+    ".tga": 135,
+    ".tif": 3,
+    ".tsf": 1,
+    ".txt": 6,
+    ".txt123": 1,
+    ".ui": 1,
+    ".user": 11,
+    ".vcf": 35,
+    ".vcxproj": 33,
+    ".vps": 126,
+    ".wav": 837,
+    ".wld": 74,
+    ".wld0": 56,
+    ".x": 4066,
+    ".xml": 42
+  },
+  "unclassified_count": 0,
+  "unclassified_paths": [],
+  "casefold_collision_count": 0,
+  "casefold_collisions": [],
+  "shards": [
+    {
+      "file": "client__animation__001.csv",
+      "count": 4000
+    },
+    {
+      "file": "client__animation__002.csv",
+      "count": 4000
+    },
+    {
+      "file": "client__animation__003.csv",
+      "count": 4000
+    },
+    {
+      "file": "client__animation__004.csv",
+      "count": 963
+    },
+    {
+      "file": "client__bgm__001.csv",
+      "count": 30
+    },
+    {
+      "file": "client__character_vfx__001.csv",
+      "count": 203
+    },
+    {
+      "file": "client__database__001.csv",
+      "count": 23
+    },
+    {
+      "file": "client__data_texture__001.csv",
+      "count": 2
+    },
+    {
+      "file": "client__editor_art__001.csv",
+      "count": 8
+    },
+    {
+      "file": "client__game_data__001.csv",
+      "count": 302
+    },
+    {
+      "file": "client__gui__001.csv",
+      "count": 42
+    },
+    {
+      "file": "client__help__001.csv",
+      "count": 6
+    },
+    {
+      "file": "client__legacy_anticheat__001.csv",
+      "count": 46
+    },
+    {
+      "file": "client__legacy_windows_runtime__001.csv",
+      "count": 19
+    },
+    {
+      "file": "client__level__001.csv",
+      "count": 210
+    },
+    {
+      "file": "client__npc_talk__001.csv",
+      "count": 314
+    },
+    {
+      "file": "client__object_mesh__001.csv",
+      "count": 718
+    },
+    {
+      "file": "client__patch_or_version_metadata__001.csv",
+      "count": 2
+    },
+    {
+      "file": "client__piece__001.csv",
+      "count": 604
+    },
+    {
+      "file": "client__quest__001.csv",
+      "count": 883
+    },
+    {
+      "file": "client__runtime_config__001.csv",
+      "count": 4
+    },
+    {
+      "file": "client__server_cfg__001.csv",
+      "count": 4
+    },
+    {
+      "file": "client__server_game_data__001.csv",
+      "count": 622
+    },
+    {
+      "file": "client__sfx__001.csv",
+      "count": 838
+    },
+    {
+      "file": "client__skeleton__001.csv",
+      "count": 742
+    },
+    {
+      "file": "client__skin__001.csv",
+      "count": 2686
+    },
+    {
+      "file": "client__skinobject__001.csv",
+      "count": 4000
+    },
+    {
+      "file": "client__skinobject__002.csv",
+      "count": 4000
+    },
+    {
+      "file": "client__skinobject__003.csv",
+      "count": 4000
+    },
+    {
+      "file": "client__skinobject__004.csv",
+      "count": 2654
+    },
+    {
+      "file": "client__texture__001.csv",
+      "count": 4000
+    },
+    {
+      "file": "client__texture__002.csv",
+      "count": 4000
+    },
+    {
+      "file": "client__texture__003.csv",
+      "count": 4000
+    },
+    {
+      "file": "client__texture__004.csv",
+      "count": 4000
+    },
+    {
+      "file": "client__texture__005.csv",
+      "count": 497
+    },
+    {
+      "file": "client__vfx__001.csv",
+      "count": 3247
+    },
+    {
+      "file": "client__world__001.csv",
+      "count": 281
+    },
+    {
+      "file": "source__bugtrap__001.csv",
+      "count": 122
+    },
+    {
+      "file": "source__cryptionrcc__001.csv",
+      "count": 11
+    },
+    {
+      "file": "source__editgenitem__001.csv",
+      "count": 12
+    },
+    {
+      "file": "source__editoractivity__001.csv",
+      "count": 18
+    },
+    {
+      "file": "source__editoritem__001.csv",
+      "count": 42
+    },
+    {
+      "file": "source__editoritemmix__001.csv",
+      "count": 13
+    },
+    {
+      "file": "source__editorlevel__001.csv",
+      "count": 64
+    },
+    {
+      "file": "source__editormapslist__001.csv",
+      "count": 10
+    },
+    {
+      "file": "source__editormobnpc__001.csv",
+      "count": 30
+    },
+    {
+      "file": "source__editornpcaction__001.csv",
+      "count": 38
+    },
+    {
+      "file": "source__editorquest__001.csv",
+      "count": 38
+    },
+    {
+      "file": "source__editorskill__001.csv",
+      "count": 27
+    },
+    {
+      "file": "source__editorskinchar__001.csv",
+      "count": 33
+    },
+    {
+      "file": "source__editorskinpiece__001.csv",
+      "count": 76
+    },
+    {
+      "file": "source__editortaxi__001.csv",
+      "count": 14
+    },
+    {
+      "file": "source__editortext__001.csv",
+      "count": 30
+    },
+    {
+      "file": "source__filecrypt__001.csv",
+      "count": 12
+    },
+    {
+      "file": "source__gmtool__001.csv",
+      "count": 188
+    },
+    {
+      "file": "source__gameclient__001.csv",
+      "count": 15
+    },
+    {
+      "file": "source__gameemulator__001.csv",
+      "count": 22
+    },
+    {
+      "file": "source__gameviewer__001.csv",
+      "count": 36
+    },
+    {
+      "file": "source__lib_client__001.csv",
+      "count": 431
+    },
+    {
+      "file": "source__lib_clientui__001.csv",
+      "count": 794
+    },
+    {
+      "file": "source__lib_engine__001.csv",
+      "count": 796
+    },
+    {
+      "file": "source__lib_helper__001.csv",
+      "count": 55
+    },
+    {
+      "file": "source__lib_network__001.csv",
+      "count": 171
+    },
+    {
+      "file": "source__lib_zlib__001.csv",
+      "count": 36
+    },
+    {
+      "file": "source__ranonline.sln__001.csv",
+      "count": 1
+    },
+    {
+      "file": "source__serveragent__001.csv",
+      "count": 7
+    },
+    {
+      "file": "source__serverfield__001.csv",
+      "count": 7
+    },
+    {
+      "file": "source__serverlogin__001.csv",
+      "count": 10
+    },
+    {
+      "file": "source__serversession__001.csv",
+      "count": 7
+    },
+    {
+      "file": "source__tik__001.csv",
+      "count": 232
+    },
+    {
+      "file": "source__res__001.csv",
+      "count": 3
+    }
+  ],
+  "assurance": "Only E1 inventory established; format and runtime parity NOT proven"
+}

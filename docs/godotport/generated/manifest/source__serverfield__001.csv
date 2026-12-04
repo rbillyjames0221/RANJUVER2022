@@ -1,0 +1,8 @@
+path,root,family,extension,disposition,proposed_equivalent,git_blob_sha,git_blob_bytes,lfs_worktree_state,lfs_sha256,lfs_declared_bytes,evidence,format_proven,runtime_parity_proven,blocker
+RanSource/ServerField/Resource.h,SOURCE,ServerField,.h,KEEP_AUTHORITY,SERVER_ONLY,69be4df42174500abb1f438173af50e144a352a8,1503,NOT_PROVEN,,,E1_GIT_PATH_ONLY,NO,NO,AWAIT_SOURCE_AND_FIXTURE
+RanSource/ServerField/ServerField.cpp,SOURCE,ServerField,.cpp,KEEP_AUTHORITY,SERVER_ONLY,aea6bf8837fe480fec08f78b1912a71e3f736dd1,8477,NOT_PROVEN,,,E1_GIT_PATH_ONLY,NO,NO,AWAIT_SOURCE_AND_FIXTURE
+RanSource/ServerField/ServerField.h,SOURCE,ServerField,.h,KEEP_AUTHORITY,SERVER_ONLY,1f14e1eb5068b9771196f8bdb8bd2f4e8d58adca,858,NOT_PROVEN,,,E1_GIT_PATH_ONLY,NO,NO,AWAIT_SOURCE_AND_FIXTURE
+RanSource/ServerField/ServerField.rc,SOURCE,ServerField,.rc,KEEP_AUTHORITY,SERVER_ONLY,9b32d0fafd5d069f727e600d56432d616db4fadc,13718,NOT_PROVEN,,,E1_GIT_PATH_ONLY,NO,NO,AWAIT_SOURCE_AND_FIXTURE
+RanSource/ServerField/ServerField.vcxproj,SOURCE,ServerField,.vcxproj,KEEP_AUTHORITY,SERVER_ONLY,7b11deba0e5abaf7c27c0b8eface7a1c5cfd1cbd,10007,NOT_PROVEN,,,E1_GIT_PATH_ONLY,NO,NO,AWAIT_SOURCE_AND_FIXTURE
+RanSource/ServerField/stdafx.cpp,SOURCE,ServerField,.cpp,KEEP_AUTHORITY,SERVER_ONLY,804d0881d33fe650c14bd7df8f1aaa460809ed97,21,NOT_A_POINTER_IN_WORKTREE,,,E1_GIT_PATH_ONLY,NO,NO,AWAIT_SOURCE_AND_FIXTURE
+RanSource/ServerField/stdafx.h,SOURCE,ServerField,.h,KEEP_AUTHORITY,SERVER_ONLY,2dc88cd52755e59b6f3e3eb67e3a84a456b4e369,1354,NOT_PROVEN,,,E1_GIT_PATH_ONLY,NO,NO,AWAIT_SOURCE_AND_FIXTURE

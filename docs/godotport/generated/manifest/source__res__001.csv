@@ -1,0 +1,4 @@
+path,root,family,extension,disposition,proposed_equivalent,git_blob_sha,git_blob_bytes,lfs_worktree_state,lfs_sha256,lfs_declared_bytes,evidence,format_proven,runtime_parity_proven,blocker
+RanSource/res/Icon_Game.ico,SOURCE,res,.ico,REVIEW_PER_FILE,NOT_YET_ASSIGNED,4de59c594dcd42fed28f84d293e6d7fc0554f1b6,348451,NOT_PROVEN,,,E1_GIT_PATH_ONLY,NO,NO,AWAIT_SOURCE_AND_FIXTURE
+RanSource/res/Icon_Server.ico,SOURCE,res,.ico,REVIEW_PER_FILE,NOT_YET_ASSIGNED,f2d5e2476cfb2856d7e6cda5c5d1c9743892d2de,292697,NOT_PROVEN,,,E1_GIT_PATH_ONLY,NO,NO,AWAIT_SOURCE_AND_FIXTURE
+RanSource/res/Icon_Tool.ico,SOURCE,res,.ico,REVIEW_PER_FILE,NOT_YET_ASSIGNED,135c205fccc350620094e3c2adae2c75ddfa19c5,250276,NOT_PROVEN,,,E1_GIT_PATH_ONLY,NO,NO,AWAIT_SOURCE_AND_FIXTURE
