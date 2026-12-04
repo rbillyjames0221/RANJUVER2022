@@ -56,6 +56,9 @@ def parse_text(data: bytes, filename: str) -> dict[str, Any]:
         return {"state": "DECODED_UNVERIFIED", "records": records,
                 "warnings": [], "blockers": []}
     except ET.ParseError as exc:
+        # Match original content-reference tolerant recovery: disabled
+        # entries inside XML comments are not active localization records.
+        content = re.sub(r"<!--.*?-->", "", content, flags=re.DOTALL)
         matches = list(BLOCK.finditer(content))
         errors = []
         warnings = ["Malformed source XML: partial record recovery (%s)" % exc]

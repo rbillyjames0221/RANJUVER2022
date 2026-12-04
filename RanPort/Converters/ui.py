@@ -170,6 +170,10 @@ def recover_layout(data: bytes, *, encoded: bool, source: str) -> tuple[
         content = re.sub(r"(?m)^[ \t]*//[^\r\n]*(?:\r?\n|$)", "", content)
         # Some old layouts contain C-style comments, which XML forbids.
         content = re.sub(r"/\*.*?\*/", "", content, flags=re.DOTALL)
+        # Use the same tolerant comment exclusion as the existing audited
+        # docs/codebase/tools/build_content_reference.py. XML comments often
+        # wrap disabled controls and contain invalid triple-dash terminators.
+        content = re.sub(r"<!--.*?-->", "", content, flags=re.DOTALL)
         opening_count = len(re.findall(r"<CONTROL\b", content, flags=re.IGNORECASE))
         blocks = list(re.finditer(r"<CONTROL\b[^>]*>.*?</CONTROL\s*>",
                                   content, flags=re.IGNORECASE | re.DOTALL))
