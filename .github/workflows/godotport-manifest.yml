@@ -1,0 +1,53 @@
+name: Godot-port complete file registry
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "RanSource/**"
+      - "RanClient/**"
+      - "docs/godotport/tools/**"
+      - ".github/workflows/godotport-manifest.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: godotport-registry-main
+  cancel-in-progress: false
+
+jobs:
+  manifest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          lfs: false
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Enumerate every tracked source and client file, without LFS hydration
+        run: python docs/godotport/tools/build_manifest.py --expect-baseline
+      - name: Review generated integrity totals
+        run: |
+          python - <<'PY'
+          import json
+          p="docs/godotport/generated/PORT_COVERAGE.json"
+          d=json.load(open(p, encoding="utf-8"))
+          assert d["source_files"]==3401 and d["client_files"]==55950, d
+          assert sum(s["count"] for s in d["shards"])==59351, "A tracked file is missing from shards"
+          print("Complete inventory established:",d["total"],"unclassified:",d["unclassified_count"])
+          PY
+      - name: Commit generated manifest and blockers (no original asset modifications)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A docs/godotport/generated
+          if ! git diff --cached --quiet; then
+            git commit -m "docs(godotport): generate complete per-file conversion disposition and coverage"
+            git push origin HEAD:main
+          fi

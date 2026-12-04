@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RAN canonical migration asset record (draft)",
+  "type": "object",
+  "required": ["source_path", "source_sha256", "legacy_kind", "disposition", "evidence", "references", "converter_version", "schema_version"],
+  "properties": {
+    "source_path": {"type": "string", "minLength": 1},
+    "source_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "legacy_kind": {"type": "string", "minLength": 1},
+    "legacy_native_ids": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "legacy_format_version": {"type": ["integer", "string", "null"]},
+    "format_signature": {"type": ["string", "null"]},
+    "source_reader": {"type": ["string", "null"]},
+    "source_writer": {"type": ["string", "null"]},
+    "disposition": {"enum": ["UNKNOWN", "CONVERT", "SERVER_ONLY", "TOOL_ONLY", "RETIRE_WITH_SUCCESSOR", "BLOCKED"]},
+    "evidence": {"enum": ["E0_SOURCE", "E1_INVENTORY", "E2_STATIC_LINK", "E3_FORMAT", "E4_RUNTIME", "E5_RELEASE"]},
+    "references": {"type": "array", "items": {"type": "object", "required": ["kind", "target"], "properties": {"kind": {"type": "string"}, "target": {"type": "string"}, "confidence": {"type": "string"}}, "additionalProperties": true}},
+    "source_offsets": {"type": "array", "items": {"type": "integer", "minimum": 0}},
+    "converter_version": {"type": "string"},
+    "schema_version": {"type": "integer", "minimum": 1},
+    "coord_profile": {"type": ["string", "null"]},
+    "unknown_fields_preserved": {"type": "boolean"},
+    "exported_artifacts": {"type": "array", "items": {"type": "object", "required": ["path", "sha256"], "properties": {"path": {"type": "string"}, "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}, "platform": {"type": "string"}}, "additionalProperties": true}},
+    "test_fixture": {"type": ["string", "null"]},
+    "reviewer": {"type": ["string", "null"]},
+    "blocker": {"type": ["string", "null"]}
+  },
+  "additionalProperties": true
+}
