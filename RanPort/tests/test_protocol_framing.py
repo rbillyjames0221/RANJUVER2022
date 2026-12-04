@@ -1,7 +1,7 @@
 """Synthetic fragmentation and bounds; not a server-level interoperability test."""
 import struct
 import unittest
-from RanPort.Protocol.framing import Framer, FrameError, check_compression_envelope
+from RanPort.Protocol.framing import Framer, FrameError, check_compression_envelope, unpack_uncompressed_wrapper
 
 
 def frame(opcode: int, body: bytes = b"") -> bytes:
@@ -21,6 +21,24 @@ class FramingTests(unittest.TestCase):
         self.assertEqual(f.buffered_bytes, 0)
         self.assertEqual(check_compression_envelope(rest[-1])["state"],
                          "BLOCKED_LZO_OR_COMBINED_READER_UNVERIFIED")
+
+    def test_composite_envelope_uncompressed_original_layout(self):
+        # 8-byte NET_MSG_GENERIC + bool (1) + C++ padding (3) + stream.
+        packed = frame(170, b"\x00\x00\x00\x00" + frame(160) + frame(161))
+        parent = Framer().feed(packed)[0]
+        inner = unpack_uncompressed_wrapper(parent)
+        self.assertEqual([x.opcode for x in inner], [160, 161])
+
+    def test_no_partial_nested_or_lzo_bombs(self):
+        invalid = [
+            frame(170, b"\x00\x00\x00\x00" + frame(160)[:-2]),
+            frame(170, b"\x00\x00\x00\x00" + frame(170, b"\x00\x00\x00\x00" + frame(160))),
+            frame(170, b"\x01\x00\x00\x00" + b"\xaa" * 15),
+        ]
+        for source in invalid:
+            with self.subTest(data=source[:18]):
+                with self.assertRaises(FrameError):
+                    unpack_uncompressed_wrapper(Framer().feed(source)[0])
 
     def test_bounded(self):
         f = Framer()

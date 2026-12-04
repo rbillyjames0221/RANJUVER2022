@@ -60,9 +60,42 @@ func _poll_frames() -> void:
             return
         if _pending.size() < frame_size:
             break
+        var frame_bytes: PackedByteArray = _pending.slice(0, frame_size)
         frame_count += 1
         header_observed.emit(opcode, frame_size)
+        if opcode == NET_MSG_COMPRESS:
+            if not _inspect_composite(frame_bytes):
+                _abort_invalid_frame()
+                return
         _pending = _pending.slice(frame_size, _pending.size())
+
+
+
+
+func _inspect_composite(frame: PackedByteArray) -> bool:
+    # The native C++ NET_COMPRESS has 8-byte NET_MSG_GENERIC, a bool at offset
+    # 8 and 3 bytes of struct padding (sizeof=12). No LZO decode is attempted.
+    if frame.size() < 12:
+        return false
+    var compression_flag: int = frame[8]
+    if compression_flag == 1:
+        return true  # Opaque, blocked LZO mode. Never interpret as plaintext.
+    if compression_flag != 0:
+        return false
+    var offset := 12
+    var subframe_count := 0
+    while offset + 8 <= frame.size():
+        var child_length := frame.decode_u32(offset)
+        var child_opcode := frame.decode_u32(offset + 4)
+        if child_length < HEADER_LENGTH or child_length > MAX_FRAME:
+            return false
+        if child_length > frame.size() - offset or child_opcode == NET_MSG_COMPRESS:
+            return false  # no nesting or incomplete fragments
+        offset += child_length
+        subframe_count += 1
+        # Source-enveloped packet metadata only: never expose client credentials.
+        header_observed.emit(child_opcode, child_length)
+    return offset == frame.size() and subframe_count > 0
 
 
 func _abort_invalid_frame() -> void:

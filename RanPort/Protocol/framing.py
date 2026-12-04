@@ -91,3 +91,30 @@ def check_compression_envelope(frame: WireFrame) -> dict[str, bool | str]:
         raise FrameError("Invalid NET_COMPRESS flag")
     return {"is_wrapper": True, "compressed": bool(flag),
             "state": "BLOCKED_LZO_OR_COMBINED_READER_UNVERIFIED"}
+
+
+
+def unpack_uncompressed_wrapper(frame: WireFrame) -> list[WireFrame]:
+    """Original NET_COMPRESS bool=false = 12-byte envelope + packed frames.
+
+    A CSendMsgBuffer compression failure sends a NET_COMPRESS envelope with
+    bool false; RcvMsgBuffer.cpp removes sizeof(NET_COMPRESS) before reading
+    contained NET_MSG_GENERIC packets. Does NOT handle bool true / LZO.
+
+    Never recursively unpack nested wrappers or accept partial child frames.
+    """
+    info = check_compression_envelope(frame)
+    if not info["is_wrapper"]:
+        raise FrameError("Not a NET_COMPRESS envelope")
+    if info["compressed"]:
+        raise FrameError("LZO compressed payload intentionally unsupported")
+    stream = frame._raw_body[4:]
+    if not stream:
+        raise FrameError("Empty composite NET_COMPRESS body")
+    child_reader = Framer()
+    children = child_reader.feed(stream)
+    if child_reader.buffered_bytes:
+        raise FrameError("Incomplete NET_MSG_GENERIC in composite body")
+    if not children or any(child.opcode == NET_MSG_COMPRESS for child in children):
+        raise FrameError("Nested/empty compressed wrapper unsupported")
+    return children
