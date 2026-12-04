@@ -254,8 +254,8 @@ func notify(message: String) -> void:
 
 
 func _on_stats(data: Dictionary) -> void:
-    _name_label.text = "%s • LV %s" % [String(data.get("name", "PREVIEW")),
-                                         String(data.get("level", 1))]
+    _name_label.text = "%s • LV %s" % [str(data.get("name", "PREVIEW")),
+                                         str(data.get("level", 1))]
     for key_pair in [["hp", "max_hp", _hp], ["mp", "max_mp", _mp], ["sp", "max_sp", _sp]]:
         var amount := float(data.get(key_pair[0], 0))
         var maximum := maxf(1.0, float(data.get(key_pair[1], 1)))
@@ -434,7 +434,7 @@ func _populate_list(term: String) -> void:
     var matching: int = 0
     if _dialog_mode == "Assets":
         for entry in AssetCatalog.assets:
-            var path := String(entry.get("path", ""))
+            var path := str(entry.get("path", ""))
             if not path.to_lower().contains(term.to_lower()):
                 continue
             _list.add_item(path.get_file())
@@ -448,7 +448,7 @@ func _populate_list(term: String) -> void:
         var keys: Array = AssetCatalog.ui_controls.keys()
         keys.sort()
         for raw in keys:
-            var key := String(raw)
+            var key := str(raw)
             if not key.to_lower().contains(term.to_lower()):
                 continue
             _list.add_item(key)
@@ -463,11 +463,11 @@ func _populate_list(term: String) -> void:
 func _select_item(index: int) -> void:
     if _list == null:
         return
-    var value := String(_list.get_item_metadata(index))
+    var value := str(_list.get_item_metadata(index))
     if _dialog_mode == "Assets":
         var record := AssetCatalog.find_asset(value)
         _list_info.text = "Source: %s\nFormat: %s\nUnverified staged output" % [
-            String(record.get("legacy_source_path", "")), String(record.get("format", ""))]
+            str(record.get("legacy_source_path", "")), str(record.get("format", ""))]
         if value.ends_with(".glb"):
             model_requested.emit(value)
     else:
@@ -475,7 +475,7 @@ func _select_item(index: int) -> void:
         var pos: Dictionary = info.get("position", {})
         var texture: Dictionary = info.get("texture", {})
         _list_info.text = "%s (%s)\nX/Y: %s/%s  W/H: %s/%s\nTexture: %s" % [
-            String(info.get("source", "")), String(info.get("locale", "")),
-            String(pos.get("x", 0)), String(pos.get("y", 0)),
-            String(pos.get("w", 0)), String(pos.get("h", 0)),
-            String(texture.get("name", "none"))]
+            str(info.get("source", "")), str(info.get("locale", "")),
+            str(pos.get("x", 0)), str(pos.get("y", 0)),
+            str(pos.get("w", 0)), str(pos.get("h", 0)),
+            str(texture.get("name", "none"))]

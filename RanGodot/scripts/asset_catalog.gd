@@ -42,7 +42,7 @@ func reload() -> void:
         total_input = int(data.get("files_visited", 0))
         counts = data.get("state_counts", {})
         for raw in data.get("assets", []):
-            if raw is Dictionary and String(raw.get("path", "")).begins_with(ASSET_PREFIX):
+            if raw is Dictionary and str(raw.get("path", "")).begins_with(ASSET_PREFIX):
                 assets.append(raw)
         if not data.get("proven_parity", false):
             warnings.append("Converted/staged assets have NOT passed legacy parity checks")
@@ -90,7 +90,7 @@ func legacy_text(native_id: String, index: int = 0) -> String:
     var choices: Array = text_by_id.get(native_id, [])
     for value in choices:
         if str(value.get("index", "")) == str(index):
-            return String(value.get("value", ""))
+            return str(value.get("value", ""))
     if index >= 0 and index < choices.size():
-        return String(choices[index].get("value", ""))
+        return str(choices[index].get("value", ""))
     return native_id
