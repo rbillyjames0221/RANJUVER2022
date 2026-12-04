@@ -14,7 +14,7 @@ For automated syntax/import/smoke:
     godot --headless --path RanGodot --quit-after 10
 
 The preview shows a clearly artificial grid, non-authoritative actor, WASD or
-touch buttons, camera orbit, HP/MP/SP HUD, calibration minimap, skill bar,
+touch buttons, mouse/right-drag or touchscreen world-drag orbit, portrait HUD scaling, HP/MP/SP HUD, calibration minimap, skill bar,
 inventory placeholders, quests, party, settings and UI-control/asset registry
 inspectors. Legacy localization is available through AssetCatalog.legacy_text.
 

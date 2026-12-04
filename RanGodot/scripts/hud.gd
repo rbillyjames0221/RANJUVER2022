@@ -271,24 +271,54 @@ func _on_position(pos: Vector3) -> void:
 
 
 func _layout() -> void:
-    var viewport_size := get_viewport().get_visible_rect().size
-    var narrow := viewport_size.x < 900
-    _profile.position = Vector2(16, 16)
-    _map_card.position = Vector2(viewport_size.x - 206, 16)
-    _quest_card.position = Vector2(16, 166)
-    _party_card.position = Vector2(16, 290)
+    var view := get_viewport().get_visible_rect().size
+    var narrow := view.x < 900.0
+    var portrait := view.x < 600.0
+    var margin := 8.0 if narrow else 16.0
+    var header_scale := minf(1.0, maxf(0.62, (view.x - 24.0) / 310.0))
+    _profile.scale = Vector2.ONE * header_scale
+    _profile.position = Vector2(margin, margin)
+
+    # In a portrait viewport, keep the profile readable and hide the tiny
+    # in-world calibration map until proper minimap touch interactions land.
+    _map_card.visible = not portrait
+    var map_scale := minf(1.0, maxf(0.75, view.x / 1000.0))
+    _map_card.scale = Vector2.ONE * map_scale
+    _map_card.position = Vector2(view.x - 190.0 * map_scale - margin, margin)
+
     _quest_card.visible = not narrow
     _party_card.visible = not narrow
-    _skill_card.position = Vector2(
-        maxf(8, (viewport_size.x - 570) * 0.5),
-        viewport_size.y - 102)
-    _menu_card.position = Vector2(viewport_size.x - 218, viewport_size.y - 154)
-    _touch_card.position = Vector2(16, viewport_size.y - 179)
+    _quest_card.position = Vector2(margin, 166.0)
+    _party_card.position = Vector2(margin, 290.0)
+
+    var skill_scale := minf(1.0, maxf(0.32, (view.x - margin * 2.0) / 570.0))
+    _skill_card.scale = Vector2.ONE * skill_scale
+    var skill_width := 570.0 * skill_scale
+    _skill_card.position = Vector2(maxf(margin, (view.x - skill_width) * 0.5),
+                                   view.y - 84.0 * skill_scale - margin)
+
+    var side_scale := minf(1.0, maxf(0.55, (view.x - 24.0) / 560.0))
+    _menu_card.scale = Vector2.ONE * side_scale
+    _touch_card.scale = Vector2.ONE * side_scale
+    _menu_card.position = Vector2(view.x - 202.0 * side_scale - margin,
+                                  view.y - 137.0 * side_scale - 102.0 * skill_scale - margin)
     _touch_card.visible = OS.has_feature("mobile") or narrow
-    _toast_card.position = Vector2(16, viewport_size.y - 224 if _touch_card.visible else viewport_size.y - 65)
+    _touch_card.position = Vector2(margin,
+                                   view.y - 153.0 * side_scale - 102.0 * skill_scale - margin)
+
+    var toast_scale := minf(1.0, maxf(0.55, (view.x - margin * 2.0) / 330.0))
+    _toast_card.scale = Vector2.ONE * toast_scale
+    _toast_card.position = Vector2(margin, maxf(146.0, view.y - 260.0))
+
     if _dialog != null:
-        _dialog.position = Vector2(maxf(8, (viewport_size.x - _dialog.size.x) / 2.0),
-                                   maxf(8, (viewport_size.y - _dialog.size.y) / 2.0))
+        var fitted_scale := minf(1.0,
+            minf((view.x - margin * 2.0) / _dialog.size.x,
+                 (view.y - margin * 2.0) / _dialog.size.y))
+        fitted_scale = maxf(0.2, fitted_scale)
+        _dialog.scale = Vector2.ONE * fitted_scale
+        _dialog.position = Vector2(
+            maxf(margin, (view.x - _dialog.size.x * fitted_scale) * 0.5),
+            maxf(margin, (view.y - _dialog.size.y * fitted_scale) * 0.5))
 
 
 func close_panel() -> void:
@@ -306,8 +336,9 @@ func _open_panel(mode: String) -> void:
         return
     close_panel()
     _dialog_mode = mode
-    _dialog = _card(Vector2(430, 354))
-    _dialog.size = Vector2(430, 354)
+    var panel_size := Vector2(430, 465) if mode == "Settings" else Vector2(430, 354)
+    _dialog = _card(panel_size)
+    _dialog.size = panel_size
     var body := _content(_dialog)
     var header := HBoxContainer.new()
     body.add_child(header)
