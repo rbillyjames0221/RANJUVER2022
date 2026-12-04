@@ -27,6 +27,7 @@
 | 16 | [Retirement crosswalk](16_RETIREMENT_EQUIVALENCE_REGISTER.md) | Legacy API/file/tool to successor and gate |
 | 17 | [Open questions and audit backlog](17_GAPS_AND_PROOF_QUEUE.md) | Unknowns must stay visible |
 | 18 | [References](18_REFERENCE_INDEX.md) | Exact codebase and upstream technical documentation |
+| 19 | [Measured coverage and all observed suffixes](19_MEASURED_COVERAGE_AND_FORMAT_VARIANTS.md) | Full 59,351-file registry results, anomalies, remaining proof obligations |
 
 ## Canonical baseline
 
