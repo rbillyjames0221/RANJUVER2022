@@ -1,0 +1,53 @@
+name: Mobile port baseline and editor static audit
+on:
+  push:
+    paths:
+      - 'MobilePort/**'
+      - 'RanSource/**'
+      - 'RanClient/**'
+      - 'docs/godotport/generated/manifest/**'
+      - 'docs/sld3-bgfx-android/**'
+      - 'docs/sdl3-bgdx-ios/**'
+      - '.github/workflows/mobile-port-static-audit.yml'
+  pull_request:
+    paths:
+      - 'MobilePort/**'
+      - 'RanSource/**'
+      - 'RanClient/**'
+      - 'docs/godotport/generated/manifest/**'
+      - '.github/workflows/mobile-port-static-audit.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  source-and-editor-inventory:
+    name: Static source/mobile disposition audit (NOT APK validation)
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run pure-Python safety and classification tests
+        run: python -m unittest discover -s MobilePort/tests -v
+      - name: Reconcile every original game file against mobile disposition
+        run: python MobilePort/tools/generate_mobile_ledger.py
+      - name: Inventory original editor/GM resource ID and handler candidates
+        run: python MobilePort/tools/generate_editor_ledger.py
+      - name: Archive machine-readable evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: mobile-static-inventory-${{ github.run_id }}
+          path: |
+            MobilePort/generated/mobile_dispositions.csv
+            MobilePort/generated/mobile_dispositions.summary.json
+            MobilePort/generated/editor_actions.csv
+            MobilePort/generated/editor_actions.summary.json
+          if-no-files-found: error
+          retention-days: 7
