@@ -23,6 +23,7 @@ from RanPort.Converters.ui import write_registry
 from RanPort.Converters.localization import write_text_registry
 from RanPort.Converters.formats import HeaderError, inspect_header
 from RanPort.Converters.gltf_audit import inspect_glb, GLBError
+from RanPort.Converters.dependencies import image_index, stage_image_dependencies
 
 VERSION = "0.1.0"
 LFS_MAGIC = b"version https://git-lfs.github.com/spec/v1"
@@ -180,6 +181,8 @@ def _convert_one(
     *,
     allow_dds: bool,
     allow_x: bool,
+    available_images: dict[str, list[pathlib.Path]] | None = None,
+    client_root: pathlib.Path | None = None,
 ) -> dict[str, Any]:
     family = classify(relative)
     src = relative.as_posix()
@@ -246,6 +249,13 @@ def _convert_one(
         output.unlink(missing_ok=True)
         result.update(state="BLOCKED_EXPORT_FAILURE", reason=issue)
         return result
+    if suffix == ".x":
+        listed_images = result["glb_inspection"].get("image_uris", [])
+        if listed_images and client_root is not None and available_images is not None:
+            result["image_dependencies"] = stage_image_dependencies(
+                listed_images, output, dest_root, available_images, client_root)
+        else:
+            result["image_dependencies"] = []
     src_hash, out_hash = digest(source), digest(output)
     if suffix in STAGED and src_hash != out_hash:
         output.unlink(missing_ok=True)
@@ -259,6 +269,7 @@ def _convert_one(
             "sha256": out_hash, "bytes": output.stat().st_size,
             "format": "glb" if suffix == ".x" else "png" if suffix == ".dds" else suffix.lstrip("."),
             "inspection": result.get("glb_inspection") if suffix == ".x" else result.get("format_probe"),
+            "dependencies": result.get("image_dependencies", []) if suffix == ".x" else [],
         }],
         reason="Needs Godot import, texture/material/animation and original-runtime parity checks",
     )
@@ -290,6 +301,14 @@ def convert(
     entries: list[dict[str, Any]] = []
     seen_outputs: dict[str, str] = {}
     conversions = 0
+    # Index all plausible original texture locations once. Never resolve a
+    # bare filename by guesswork when multiple source families share it.
+    all_image_files = [
+        source for source, relative in list_files(client_root)
+        if classify(relative) in {"TEXTURE", "DATA_TEXTURE"} and
+           relative.suffix.casefold() in IMAGES
+    ] if allow_x else []
+    available_images = image_index(all_image_files)
     for source, relative in list_files(client_root):
         suffix, family = relative.suffix.casefold(), classify(relative)
         should_try = family not in EXCLUDED | TOOL | {"GUI"} and (
@@ -300,7 +319,7 @@ def convert(
             entries.append({"source_path": "RanClient/" + relative.as_posix(), "family": family,
                             "state": "DEFERRED_BATCH", "artifacts": [], "reason": "max_conversions limit"})
             continue
-        row = _convert_one(source, relative, dest_root, allow_dds=allow_dds, allow_x=allow_x)
+        row = _convert_one(source, relative, dest_root, allow_dds=allow_dds, allow_x=allow_x, available_images=available_images, client_root=client_root)
         # The limit counts *hydrated candidates*, never Git LFS pointer text.
         # Every unresolved LFS pointer remains an explicit POINTER_BLOCKED row.
         if should_try and marker is None:
@@ -400,7 +419,28 @@ def verify_catalog(dest_root: pathlib.Path) -> dict[str, Any]:
             issues.append("Missing staged artifact: " + url)
         elif digest(actual) != item["sha256"]:
             issues.append("Artifact hash mismatch: " + url)
+    image_dependency_count = 0
+    missing_dependency_count = 0
+    for item in catalog["assets"]:
+        for dep in item.get("dependencies", []):
+            image_dependency_count += 1
+            if dep["status"] != "STAGED_UNVERIFIED":
+                missing_dependency_count += 1
+                continue
+            external = dep["path"]
+            if not external.startswith("res://generated/assets/"):
+                issues.append("Unsafe staged image URI: " + external)
+                continue
+            rel = pathlib.PurePosixPath(external.removeprefix("res://generated/"))
+            if ".." in rel.parts:
+                issues.append("Staged image URI traversal: " + external)
+                continue
+            staged = dest_root.joinpath(*rel.parts)
+            if not staged.is_file() or digest(staged) != dep["sha256"]:
+                issues.append("External image hash failure: " + external)
     return {
+        "image_dependencies": image_dependency_count,
+        "unresolved_image_dependencies": missing_dependency_count,
         "checked": len(catalog["assets"]),
         "issues": issues, "ok": not issues,
         "parity_verified": False,

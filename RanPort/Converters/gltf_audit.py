@@ -82,7 +82,17 @@ def inspect_glb(path: pathlib.Path) -> dict[str, Any]:
         "animation_count": len(model.get("animations", [])),
         "material_count": len(model.get("materials", [])),
         "texture_count": len(model.get("textures", [])),
-        "has_external_uris": False,
+        "has_external_uris": any(
+            isinstance(img, dict) and isinstance(img.get("uri"), str) and
+            not img["uri"].startswith("data:")
+            for img in model.get("images", [])
+        ),
+        "image_uris": [
+            img["uri"]
+            for img in model.get("images", [])
+            if isinstance(img, dict) and isinstance(img.get("uri"), str) and
+               not img["uri"].startswith("data:")
+        ],
         "not_verified": ["vertex_equivalence", "coordinate_handedness", "units",
                          "UV_semantics", "bone_weights", "inverse_bind",
                          "animation_events", "blend_modes", "material_mapping"],
