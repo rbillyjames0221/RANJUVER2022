@@ -1,0 +1,169 @@
+name: Import RAN source and client archives
+
+on:
+  workflow_dispatch:
+    inputs:
+      source_drive_id:
+        description: "Google Drive file ID for Source Code VS2022.rar (optional if RanSource exists)"
+        required: false
+        type: string
+      client_drive_id:
+        description: "Google Drive file ID for RAN EP7 VS2022.rar"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ran-archive-import
+  cancel-in-progress: false
+
+jobs:
+  import:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - name: Install archive tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y unrar git-lfs
+          python3 -m pip install --user gdown rarfile
+          git lfs install --local
+          git config core.autocrlf false
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Download verified archives and extract safely
+        env:
+          SOURCE_ID: ${{ inputs.source_drive_id }}
+          CLIENT_ID: ${{ inputs.client_drive_id }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import hashlib, os, pathlib, re, shutil, subprocess, tempfile
+          import gdown, rarfile
+
+          root = pathlib.Path.cwd()
+          work = pathlib.Path(tempfile.mkdtemp(prefix="ran-import-", dir=os.environ["RUNNER_TEMP"]))
+          configs = [
+              ("RanSource", os.environ.get("SOURCE_ID", ""), "ecdeae192604fc20d89b22cea2ee0505b2a401fb7fe5cd833b9479094b612eb3", {"sourcecodevs2022", "ransource"}),
+              ("RanClient", os.environ.get("CLIENT_ID", ""), "2af7e612bf4080c1390f86ca89bc6f7c6def1ff061171f019824536108ad1542", {"ranep7vs2022", "ranep7", "ranclient", "client", "ranonline", "ran", "ranonlineep7", "ranep7client"}),
+          ]
+          try:
+              for folder, file_id, digest, wrappers in configs:
+                  target = root / folder
+                  if target.exists():
+                      if folder == "RanSource" and target.is_dir():
+                          print("RanSource already exists; preserving it.")
+                          continue
+                      raise SystemExit(f"{folder} already exists; refusing overwrite")
+                  if not re.fullmatch(r"[A-Za-z0-9_-]{10,}", file_id):
+                      raise SystemExit(f"Missing or invalid Drive file ID for {folder}")
+                  print(f"::add-mask::{file_id}", flush=True)
+                  archive = work / (folder + ".rar")
+                  out = work / (folder + "-extracted")
+                  out.mkdir()
+                  if not gdown.download(id=file_id, output=str(archive), quiet=True):
+                      raise SystemExit(f"Drive download failed for {folder}; verify public link access")
+                  with archive.open("rb") as f:
+                      if hashlib.file_digest(f, "sha256").hexdigest() != digest:
+                          raise SystemExit(f"SHA-256 mismatch for {folder}")
+                  expected = {}
+                  seen = set()
+                  with rarfile.RarFile(archive) as rar:
+                      for info in rar.infolist():
+                          raw = info.filename.replace(chr(92), "/").rstrip("/")
+                          p = pathlib.PurePosixPath(raw)
+                          if not raw or p.is_absolute() or any(x in ("..", ".git") or ":" in x or any(ord(c) < 32 for c in x) for x in p.parts):
+                              raise SystemExit("Unsafe path in archive")
+                          if info.is_symlink() or getattr(info, "file_redir", None) or info.needs_password():
+                              raise SystemExit("Unsupported link or encrypted entry")
+                          k = str(p).casefold()
+                          if k in seen:
+                              raise SystemExit("Duplicate or case-colliding archive path")
+                          seen.add(k)
+                          if not info.isdir():
+                              if info.file_size > 2_000_000_000:
+                                  raise SystemExit("A file exceeds the conservative Git LFS per-file limit")
+                              expected[str(p)] = info.file_size
+                  if not expected:
+                      raise SystemExit("Archive contains no files")
+                  expanded = sum(expected.values())
+                  if expanded > 10 * 1024**3:
+                      raise SystemExit("Expanded archive exceeds 10 GiB; review storage quota before importing")
+                  if shutil.disk_usage(work).free < expanded + 2 * 1024**3:
+                      raise SystemExit("Insufficient runner disk space")
+                  subprocess.run(["unrar", "x", "-o-", "-idq", str(archive), str(out) + "/"], check=True)
+                  actual = {}
+                  for p in out.rglob("*"):
+                      if p.is_symlink():
+                          raise SystemExit("Unexpected extracted link")
+                      if p.is_file():
+                          actual[p.relative_to(out).as_posix()] = p.stat().st_size
+                  if actual != expected:
+                      raise SystemExit("Extracted file paths or sizes do not match archive")
+                  top = list(out.iterdir())
+                  normalize = lambda s: re.sub(r"[^a-z0-9]", "", s.casefold())
+                  payload = top[0] if len(top) == 1 and top[0].is_dir() and normalize(top[0].name) in wrappers else out
+                  if any(p.name.casefold() == ".git" for p in payload.rglob("*")):
+                      raise SystemExit("Nested Git metadata is not allowed")
+                  shutil.move(str(payload), str(target))
+                  archive.unlink()
+                  print(f"{folder}: verified {len(expected):,} files, {expanded:,} bytes")
+          finally:
+              shutil.rmtree(work, ignore_errors=True)
+          PY
+      - name: Configure Git LFS and validate staged files
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import pathlib, subprocess
+          root = pathlib.Path.cwd()
+          attrs = root / ".gitattributes"
+          lines = ["", "# Track binary RanClient assets with Git LFS; retain text configuration in Git.", "RanClient/** filter=lfs diff=lfs merge=lfs -text"]
+          for ext in ("txt","ini","cfg","conf","xml","json","csv","tsv","lua","py","md","bat","cmd","ps1","hlsl","fx","vert","frag","glsl","yaml","yml"):
+              lines.append(f"RanClient/**/*.{ext} !filter !diff !merge -text")
+          with attrs.open("a", encoding="utf-8", newline="\n") as f:
+              f.write("\n".join(lines) + "\n")
+          def git(*args):
+              subprocess.run(["git", *args], check=True)
+          for folder in ("RanSource", "RanClient"):
+              for p in (root / folder).rglob("*"):
+                  if p.is_file() and p.stat().st_size >= 25 * 1024**2:
+                      git("lfs", "track", "--filename", p.relative_to(root).as_posix())
+          git("add", "--", ".gitattributes")
+          git("add", "-f", "--", "RanSource", "RanClient")
+          index = subprocess.check_output(["git", "ls-files", "-z", "--", "RanSource", "RanClient"]).split(b"\x00")
+          tracked = {p.decode("utf-8", "surrogateescape") for p in index if p}
+          expected = {p.relative_to(root).as_posix() for folder in ("RanSource","RanClient") for p in (root / folder).rglob("*") if p.is_file()}
+          if not expected.issubset(tracked):
+              raise SystemExit("Not every archive file was staged")
+          large = subprocess.check_output(["git", "ls-files", "-s", "-z", "--", "RanSource", "RanClient"])
+          for entry in large.split(b"\x00"):
+              if not entry: continue
+              meta, _, path = entry.partition(b"\t")
+              if meta.startswith(b"160000 "):
+                  raise SystemExit("Unexpected nested Git repository")
+          for name in tracked:
+              p = root / name
+              if p.is_file() and p.stat().st_size >= 25 * 1024**2:
+                  staged_size = int(subprocess.check_output(["git", "cat-file", "-s", ":" + name]))
+                  if staged_size > 1024:
+                      raise SystemExit("Large file not staged as an LFS pointer")
+          print(f"Verified {len(expected):,} tracked source/client files")
+          PY
+          git lfs status
+          git diff --cached --stat | tail -n 1
+      - name: Commit and push
+        shell: bash
+        run: |
+          git commit -m "Import RAN EP7 VS2022 source and client assets"
+          git lfs fsck
+          git push origin HEAD:main
+          git fetch origin main
+          test "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)"
+          git lfs ls-files | wc -l
