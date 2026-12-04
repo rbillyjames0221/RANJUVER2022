@@ -1,0 +1,52 @@
+# RANJUVER2022 → Godot: engineering migration dossier
+
+**Status: documentation / discovery only. No converter, migrated client, connection or parity test is claimed as complete.**
+
+**Primary objective (P1):** account for and make every shipped RanClient asset either (a) reproducibly convertible into Godot-consumable, versioned content, (b) server/tool-only and intentionally excluded from the Godot export, (c) an intentionally retired legacy runtime binary, or (d) explicitly BLOCKED with an owner, decoder investigation and fixture. No silently dropped file. Next: preserve a compatible authoritative RAN server and port client networking and presentation; next: unify every existing editor and GM/admin workflow in RAN Studio.
+
+## Read the dossier
+
+| Order | Document | Why |
+|---|---|---|
+| 0 | [Evidence, no-assumptions and completeness gates](00_EVIDENCE_AND_COMPLETENESS.md) | Exactly what has and has not been proved |
+| 1 | [Every location and codebase link](01_REPOSITORY_LOCATION_ATLAS.md) | Exhaustive directory ownership and per-file index routes |
+| 2 | [All RanClient asset families](02_RANCLIENT_CONVERSION_MATRIX.md) | Source → converter → Godot/tool/server destination |
+| 3 | [Versioned formats and dependency graph](03_ASSET_FORMATS_AND_DEPENDENCIES.md) | Find the actual reader/writer and record schema first |
+| 4 | [Conversion math and parity tests](04_CONVERSION_MATH_AND_VALIDATION.md) | Handedness, transforms, skinning, movement, time, UI |
+| 5 | [Full asset pipeline](05_ASSET_PIPELINE.md) | Conversion tools, manifests, cache, artifact import and gates |
+| 6 | [Source reuse and retirement](06_SOURCE_REUSE_AND_RETIREMENT.md) | Keep/port/adapt/replace for all code modules |
+| 7 | [Target runtime architecture](07_RUNTIME_ARCHITECTURE.md) | Cross-platform client and unchanged legacy server |
+| 8 | [Networking and protocol](08_NETWORK_PROTOCOL_AND_SECURITY.md) | Login/agent/field/session compatibility contract |
+| 9 | [Game rules and calculations](09_GAMEPLAY_CALCULATIONS_AND_TEST_VECTORS.md) | Preserve authority and exact calculations |
+| 10 | [Map, rendering, characters and effects](10_WORLD_RENDER_CHARACTER_EFFECTS.md) | Rendering pass-by-pass replacement plan |
+| 11 | [UI migration](11_UI_ACCESSIBILITY_AND_PLATFORM_INPUT.md) | Match control IDs, migrate layouts, design new desktop/touch experiences |
+| 12 | [RAN Studio unified tool](12_UNIFIED_STUDIO_AND_WEB.md) | Architecture to edit both legacy and converted assets |
+| 13 | [Every editor and GM/admin function](13_EDITOR_AND_ADMIN_FEATURE_PARITY.md) | Unified replacement features and rights |
+| 14 | [Deployment, CI and parity](14_BUILD_TEST_CI_AND_RELEASE.md) | Portable builds, test fixtures, reproducibility |
+| 15 | [Execution schedule and go/no-go](15_IMPLEMENTATION_ROADMAP.md) | Concrete implementation order; asset conversion first |
+| 16 | [Retirement crosswalk](16_RETIREMENT_EQUIVALENCE_REGISTER.md) | Legacy API/file/tool to successor and gate |
+| 17 | [Open questions and audit backlog](17_GAPS_AND_PROOF_QUEUE.md) | Unknowns must stay visible |
+| 18 | [References](18_REFERENCE_INDEX.md) | Exact codebase and upstream technical documentation |
+
+## Canonical baseline
+
+- Source snapshot: **e1ba48e55d97cf692338888fc7eaf463ac257d2e**.
+- Git source tree: **0038b0e7b9381a767991bdd5c8160e18401e13df**; **3,401** tracked files.
+- Git client tree: **4256cd35ca57e7b2ede789fca43659d1d3847b14**; **55,950** tracked files.
+- Overall source+client: **59,351** files in **158** directory inventory entries (including subtree roots).
+- **49,126** LFS pointers represent ~**6.76 GB** of declared original data (not hydrated/validated).
+- Baseline source is **Direct3D 9**, not D3D11. The target engine is **Godot 4.x**; pin a concrete Godot and godot-cpp release at the implementation gate rather than assuming arbitrary 4.x binaries are ABI-compatible.
+
+The existing [docs/codebase/README.md](../codebase/README.md), [full directory inventory](../codebase/DIRECTORY_INDEX.md), [actual per-file implementation index](../codebase/generated/SOURCE_INDEX.md), [asset references](../codebase/generated/ASSET_REFERENCES.md), [control ID reference](../codebase/content-reference/README.md), and [coverage report](../codebase/generated/COVERAGE.md) are required inputs, **not** treated as complete semantic truth.
+
+## Change policy
+
+Until acceptance tests pass, **do not alter** RanSource, RanClient or the four authoritative servers. Keep new work under RanPort, RanGodot and RanStudio; never overwrite originals or ship database backups, credentials, historical executables or Hackshield libraries in a mobile build.
+
+- Every original file gets a manifest row, including files excluded from mobile.
+- Every format requires a byte-level spec, decoder/encoder or read-only transformer, a fixture, a cross-reference graph and roundtrip/parity evidence.
+- Every reused C++ class must pass platform/ownership/ABI review; naming something portable is not proof.
+- Every existing editor operation must be documented, assigned a replacement in RAN Studio, then independently tested against the original save/load behavior.
+- Any unproven item is **UNVERIFIED/BLOCKED**, never quietly marked DONE.
+
+This dossier is the requested implementation blueprint; no feature or asset has been ported merely by writing these documents.
