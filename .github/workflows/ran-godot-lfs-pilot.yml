@@ -26,9 +26,9 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y git-lfs assimp-utils imagemagick
           git lfs install --local
-      - name: Hydrate ONLY three small original assets (no blanket GB download)
+      - name: Hydrate ONLY four original assets and one necessary shared sidecar (no blanket GB download)
         run: |
-          git lfs pull --include="RanClient/RAN EP7/data/object/01_plane.x,RanClient/RAN EP7/data/skeleton/b_3lvl_f.x,RanClient/RAN EP7/textures/gui/11th_12th.dds" --exclude=""
+          git lfs pull --include="RanClient/RAN EP7/data/object/01_plane.x,RanClient/RAN EP7/data/skeleton/b_3lvl_f.x,RanClient/RAN EP7/textures/gui/11th_12th.dds,RanClient/RAN EP7/textures/effect/skill/sfx_003.tga" --exclude=""
       - name: Byte-verify original LFS payloads against tracked OIDs
         run: |
           python - <<'PY'
@@ -41,6 +41,8 @@ jobs:
                   ("13d5e5b46e3ac05aff476dc54d683f124623960856256df0ffdfb2f988fae738", 4460),
               "RanClient/RAN EP7/textures/gui/11th_12th.dds":
                   ("6ea6998151e58659f6198bf5aaabcabce6a8a4b558a81a060e3efda5816268aa", 349680),
+              "RanClient/RAN EP7/textures/effect/skill/sfx_003.tga":
+                  ("944ccf2317d7434450ae24e5f62a360c250938d74f05ff5bb6c8c60d9ebbfe97", 64790),
           }
           for name, (oid, size) in expected.items():
               raw = Path(name).read_bytes()
@@ -53,6 +55,19 @@ jobs:
         run: |
           python -m RanPort.cli convert --client-root RanClient --out RanGodot/generated --allow-dds --allow-x
           python -m RanPort.cli verify --out RanGodot/generated
+      - name: Enforce exact scene texture sidecar provenance
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          data = json.loads(Path("RanGodot/generated/asset_catalog.json").read_text())
+          asset = next(x for x in data["assets"] if x["path"].endswith("/01_plane.glb"))
+          print("Original scene images:", asset.get("dependencies", []))
+          required = [x for x in asset.get("dependencies", []) if x["uri"].casefold() == "sfx_003.tga"]
+          if len(required) != 1 or required[0]["status"] != "STAGED_UNVERIFIED":
+              raise SystemExit("Original imported scene texture dependency is not hydrated/linked")
+          print("Original scene image SHA256 and expected Godot path confirmed")
+          PY
       - name: Verify example conversion states without claiming game parity
         run: |
           python - <<'PY'
@@ -94,5 +109,6 @@ jobs:
             RanGodot/generated/assets/data/object/01_plane.glb
             RanGodot/generated/assets/data/skeleton/b_3lvl_f.glb
             RanGodot/generated/assets/textures/gui/11th_12th.png
+            RanGodot/generated/assets/data/object/sfx_003.tga
           retention-days: 7
           if-no-files-found: warn
