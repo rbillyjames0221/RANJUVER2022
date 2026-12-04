@@ -5,6 +5,8 @@ This iOS plan is a **sibling platform of the same portable RAN mobile client** d
 
 Read [01_IOS_XCODE_CMAKE.md](01_IOS_XCODE_CMAKE.md), [02_IOS_ASSETS_NETWORK_UI_R2.md](02_IOS_ASSETS_NETWORK_UI_R2.md), [03_IOS_PARITY_RELEASE.md](03_IOS_PARITY_RELEASE.md) and [source crosswalk](../sld3-bgfx-android/09_SOURCE_CROSSWALK.md).
 
+The shared [MobilePort Android Studio/CMake starter](../../MobilePort/README.md) currently implements an SDL3 Android bootstrap only; the iOS Xcode project remains a documented design, not a generated IPA.
+
 ## Required common interfaces
 `IWindowSurface`, `IGraphicsDevice`, `IContentStore`, `IInputAdapter`, `IFileSystem`, `ITransport`, `IAudioDevice`, `IRuntimePlatform`, `IEditorPreview`. Platform-specific code implements surfaces/storage/push/background/IME; platform-neutral code owns original IDs, input actions, replica state, packet codec, resource IR, VFX schemas and UI semantics.
 

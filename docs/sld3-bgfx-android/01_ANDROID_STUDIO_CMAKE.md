@@ -49,13 +49,14 @@ find_package(SDL3 CONFIG REQUIRED)
 # and link bx/bimg transitively; do NOT assume a random CMake export.
 if(ANDROID)
   add_library(main SHARED client/App.cpp client/PlatformSurface.cpp)
+  set(app_target main)
 else()
   add_executable(ranmobile client/App.cpp client/PlatformSurface.cpp)
+  set(app_target ranmobile)
 endif()
-target_link_libraries($<$<BOOL:ANDROID>:main>$<$<NOT:$<BOOL:ANDROID>>:ranmobile>
-  PRIVATE ran_game SDL3::SDL3 bgfx::bgfx)
+target_link_libraries(${app_target} PRIVATE ran_game SDL3::SDL3 bgfx::bgfx)
 ~~~
-The final `target_link_libraries` should use a normal `if(ANDROID) set(app_target main) else() ... endif()` rather than a complex generator expression; the above states the intended ABI edges, not copy-paste-guaranteed syntax. Use the implementation skeleton's verified dependency targets when available.
+This conceptual example assumes the declared project source files exist and a compatible `bgfx::bgfx` imported target has actually been configured. **It is not a standalone build.** See the actual [MobilePort/CMakeLists.txt](../../MobilePort/CMakeLists.txt), [Android Studio Gradle project](../../MobilePort/android/app/build.gradle.kts) and [platform entrypoint](../../MobilePort/src/main.cpp); the scaffold uses an SDL3-only option until real bgfx libraries are supplied.
 
 ## Gradle ↔ native handshake
 ~~~kotlin

@@ -32,6 +32,9 @@
 | [11_IMPLEMENTATION_SEQUENCE.md](11_IMPLEMENTATION_SEQUENCE.md) | Dependency-ordered engineering execution contracts |
 | [REFERENCES.md](REFERENCES.md) | Upstream specifications, licenses and retrieval date |
 
+## Checked-in implementation starting point
+[Android Studio + CMake + SDL3 starter](../../MobilePort/README.md) · [mobile file ledger generator](../../MobilePort/tools/generate_mobile_ledger.py) · [editor action candidate scanner](../../MobilePort/tools/generate_editor_ledger.py). These are working source/artifact **scaffolds**, not evidence of a fully converted original client, registered editors or released APK.
+
 ## Proposed runtime boundaries
 ~~~text
 Android Activity (SDL3 SDLActivity/JNI) / iOS SDL3/UIKit
