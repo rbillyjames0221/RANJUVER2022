@@ -70,6 +70,21 @@ jobs:
                         row.get("artifacts", []))
           print("PASS only means bytes were staged and hash-checked; no visual or animation parity.")
           PY
+      - name: Obtain pinned Godot 4.7.2 Linux standard editor
+        run: |
+          curl --retry 3 -fL -o /tmp/godot.zip https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_linux.x86_64.zip
+          unzip -q /tmp/godot.zip -d /tmp
+          chmod +x /tmp/Godot_v4.7.2-stable_linux.x86_64
+      - name: Import converted original mesh, skeleton and DDS into Godot
+        run: |
+          set -o pipefail
+          /tmp/Godot_v4.7.2-stable_linux.x86_64 --headless --editor --path RanGodot --import --quit 2>&1 | tee /tmp/godot-original-import.log
+          if grep -Ei 'SCRIPT ERROR|Parse Error|Failed to load script|Invalid call' /tmp/godot-original-import.log; then exit 2; fi
+      - name: Instantiate original mesh + skeleton and load original DDS in Godot
+        run: |
+          set -o pipefail
+          /tmp/Godot_v4.7.2-stable_linux.x86_64 --headless --path RanGodot --script res://scripts/test_real_assets.gd 2>&1 | tee /tmp/godot-original-smoke.log
+          if grep -Ei 'SCRIPT ERROR|Parse Error|Failed to load script|Invalid call|RAN_IMPORT_FAILURE' /tmp/godot-original-smoke.log; then exit 3; fi
       - name: Upload small exported sample assets for original-model import review
         if: always()
         uses: actions/upload-artifact@v4
