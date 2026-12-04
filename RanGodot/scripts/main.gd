@@ -6,7 +6,7 @@ const HUD_SCRIPT = preload("res://scripts/hud.gd")
 
 var _actor: CharacterBody3D
 var _camera: Camera3D
-var _hud: CanvasLayer
+var _hud
 var _shown_model: Node3D
 var _camera_angle: float = 0.0
 const MOVE_SPEED := 4.0
