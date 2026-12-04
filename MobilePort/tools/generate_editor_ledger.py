@@ -45,6 +45,14 @@ def decode(path: Path) -> str:
     return path.read_bytes().decode("utf-8-sig", errors="replace")
 
 
+def display_path(path: Path) -> str:
+    """Display repository-relative source paths; support isolated test fixtures."""
+    try:
+        return str(path.relative_to(ROOT))
+    except ValueError:
+        return str(path)
+
+
 def module_sources(module: Path):
     definitions: dict[str, list[str]] = defaultdict(list)
     values: dict[str, str] = {}
@@ -59,7 +67,7 @@ def module_sources(module: Path):
             if match:
                 key, value = match.groups()
                 values[key] = value
-                definitions[key].append(str(header.relative_to(ROOT)) + ":" + str(line_no))
+                definitions[key].append(display_path(header) + ":" + str(line_no))
     for resource in sorted(module.rglob("*.rc")):
         for key in ID.findall(decode(resource)):
             in_resource.add(key)
@@ -69,13 +77,13 @@ def module_sources(module: Path):
             macro, key, handler = match.groups()
             line_no = text.count("\n", 0, match.start()) + 1
             handlers[key].add(
-                str(code.relative_to(ROOT)) + ":" + str(line_no) + " "
+                display_path(code) + ":" + str(line_no) + " "
                 + macro + "(" + handler.strip() + ")")
         for match in CASE.finditer(text):
             key = match.group(1)
             line_no = text.count("\n", 0, match.start()) + 1
             handlers[key].add(
-                str(code.relative_to(ROOT)) + ":" + str(line_no) + " switch-case")
+                display_path(code) + ":" + str(line_no) + " switch-case")
     return definitions, values, in_resource, handlers
 
 
