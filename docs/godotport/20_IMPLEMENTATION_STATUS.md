@@ -51,10 +51,21 @@ the docs/godotport roadmap has been implemented.
   (349,680 bytes→PNG 87,502 bytes). A former Godot import attempt exposed
   an actual texture dependency sfx_003.tga, tracked by Git LFS at
   RanClient/RAN EP7/textures/effect/skill/sfx_003.tga (64,790 bytes).
-  A strict source texture resolver and a full Godot resource-import test were
-  added; those two deeper checks must pass before E3 sample status is claimed.
-  Small output artifacts (7-day retention):
-  https://github.com/rbillyjames0221/RANJUVER2022/actions/runs/47437000658/artifacts/15896321432
+  **The complete four-file SHA256 check, external TGA staging and actual
+  Godot 4.7.2 resource import/instantiate PASSED** in
+  https://github.com/rbillyjames0221/RANJUVER2022/actions/runs/47438769342 .
+  Source-derived texture sfx_003.tga (TGA RLE, 256x256) was resolved to its
+  exact Git LFS SHA and copied to the GLB's expected relative directory.
+  Godot loaded 01_plane.glb as 3 nodes and 1 mesh; loaded b_3lvl_f.glb as
+  30 nodes, but **0 Skeleton3D and 0 animation players**: this explicitly
+  PROVES the current Assimp result does not yet implement faithful skeletal
+  animation/rigging. Original DDS loaded as 512x512 Texture2D. These facts
+  support E3 importability only, NOT source renderer visual or material parity.
+  Download the four sample output files (7-day retention):
+  https://github.com/rbillyjames0221/RANJUVER2022/actions/runs/47438769342/artifacts/15896333996
+- Headless seven-window HUD opening/closing and portrait modal layout smoke
+  passed in scene-check CI (e.g. run 47438488454). This validates the new
+  preview UI interactions, NOT the behavior of the original RAN GUI.
 - No actual client-server login test, Windows/Android export or golden
   original model/world visual comparison has been executed.
 - Current preview's actor, grid, HP/MP/SP, quests and inventory are not
@@ -67,11 +78,11 @@ the docs/godotport roadmap has been implemented.
 | TEXTURE | 16,497 | hydrated standard images can be staged; DDS conversion opt-in, not verified |
 | ANIMATION | 12,963 | .cfg/.bin/.rcc bytes and original animation timeline decoder blocked |
 | SKINOBJECT | 14,654 | .cps/.chf/.abl/.aps/.abf relationships/packing blocked |
-| SKIN + SKELETON | 2,686 + 742 | .x to GLB exploratory; inverse-bind, skin weights, bones blocked |
+| SKIN + SKELETON | 2,686 + 742 | REAL b_3lvl_f.x→GLB Godot import passed but 30 nodes/0 Skeleton3D/0 animations: dedicated inverse-bind/rig/weights pipeline BLOCKED |
 | OBJECT_MESH + PIECE | 718 + 604 | .x exploratory, .pis/.pie placement opaque |
 | WORLD + LEVEL | 281 + 210 | .wld/.wld0/.mmp/.lev binary source fixture blocked |
 | VFX + CHARACTER_VFX | 3,247 + 203 | .egp/.effskin schedulers and shaders blocked |
-| GUI (36 layouts + 5 texts + list) | 42 | 6,891 UI and 2,353 TEXT source records parsed and count-verified; 3D material, UI controls, event binding and runtime behavior unverified |
+| GUI (36 layouts + 5 texts + list) | 42 | 6,891 UI and 2,353 TEXT source records count-verified; synthetic HUD panel opening + portrait smoke passed, but original UI hierarchy, event binding and runtime behavior unverified |
 | QUEST + NPC_TALK + GAME_DATA | 883 + 314 + 302 | proprietary native records need decoders/IR/gameplay ID tests |
 | SERVER_GAME_DATA | 622 | server-only by default; never package |
 | Legacy DLL/EXE, Hackshield, DB/CFG | variable | excluded from mobile; successor/owner verification pending |
