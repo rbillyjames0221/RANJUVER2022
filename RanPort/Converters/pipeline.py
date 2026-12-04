@@ -295,12 +295,15 @@ def convert(
         should_try = family not in EXCLUDED | TOOL | {"GUI"} and (
             suffix in STAGED or (allow_dds and suffix == ".dds") or (allow_x and suffix == ".x")
         )
-        if max_conversions and should_try and conversions >= max_conversions:
+        marker = pointer(source) if should_try else None
+        if max_conversions and should_try and marker is None and conversions >= max_conversions:
             entries.append({"source_path": "RanClient/" + relative.as_posix(), "family": family,
                             "state": "DEFERRED_BATCH", "artifacts": [], "reason": "max_conversions limit"})
             continue
         row = _convert_one(source, relative, dest_root, allow_dds=allow_dds, allow_x=allow_x)
-        if should_try:
+        # The limit counts *hydrated candidates*, never Git LFS pointer text.
+        # Every unresolved LFS pointer remains an explicit POINTER_BLOCKED row.
+        if should_try and marker is None:
             conversions += 1
         for artifact in row["artifacts"]:
             k = artifact["path"].casefold()

@@ -48,6 +48,21 @@ class PipelineTests(unittest.TestCase):
             (out / "assets" / "textures" / "gui" / "actual.png").write_bytes(b"changed")
             self.assertFalse(verify_catalog(out)["ok"])
 
+    def test_bounded_batch_does_not_hide_lfs_pointers(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = pathlib.Path(tmp)
+            root, out = base / "RanClient", base / "out"
+            tex = root / "RAN EP7" / "textures"
+            tex.mkdir(parents=True)
+            (tex / "00_missing.dds").write_bytes(LFS)
+            (tex / "01_actual.png").write_bytes(PNG)
+            (tex / "02_deferred.png").write_bytes(PNG)
+            result = convert(root, out, max_conversions=1)
+            self.assertEqual(result["files_visited"], 3)
+            self.assertEqual(result["state_counts"]["POINTER_BLOCKED"], 1)
+            self.assertEqual(result["state_counts"]["STAGED_UNVERIFIED"], 1)
+            self.assertEqual(result["state_counts"]["DEFERRED_BATCH"], 1)
+
     def test_no_output_inside_legacy_tree(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = pathlib.Path(tmp) / "RanClient"
