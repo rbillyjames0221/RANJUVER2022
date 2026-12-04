@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f4f6fa">
+  <title>RAN Studio · Mobile Draft Workspace</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">R</span><div><strong>RAN Studio</strong><small>Local draft workspace</small></div></div>
+      <div class="top-actions">
+        <span class="status-pill"><span aria-hidden="true" class="status-dot"></span> Offline draft</span>
+        <button id="import-btn" class="btn secondary" type="button">Import JSON</button>
+        <button id="export-btn" class="btn primary" type="button">Export JSON</button>
+        <input id="import-file" type="file" accept=".json,application/json" hidden>
+      </div>
+    </header>
+    <div class="notice" role="note"><strong>Prototype, not live RAN.</strong> These are editable draft schemas; original .egp/.effskin/.wld/.chf imports, 3D previews, native write-back, GM commands and R2 publishing are not connected. Do not enter credentials or personal data.</div>
+    <div class="workspace">
+      <aside class="sidebar" aria-label="Source editors">
+        <div class="sidebar-heading"><span>Original tool families</span><small id="module-total"></small></div>
+        <input id="module-search" class="search-field" type="search" placeholder="Search tools…" aria-label="Filter tools">
+        <nav id="module-list" class="module-list" aria-label="Editor modules"></nav>
+      </aside>
+      <main class="main">
+        <section class="module-head" aria-labelledby="current-title">
+          <div>
+            <p class="eyebrow">Legacy → Mobile</p>
+            <h1 id="current-title">Select a tool</h1>
+            <p id="current-description" class="muted"></p>
+            <p id="current-source" class="source-ref"></p>
+          </div>
+          <div class="module-head-actions">
+            <button id="reset-btn" class="btn subtle" type="button">Clear local drafts</button>
+            <button id="undo-btn" class="btn secondary" type="button">Undo</button>
+            <button id="add-btn" class="btn primary" type="button">+ New draft</button>
+          </div>
+        </section>
+        <section class="editing-grid" aria-label="Draft editing">
+          <div class="panel records-panel">
+            <div class="panel-head"><div><h2>Draft records</h2><p>Local browser only</p></div><span id="record-count" class="badge">0</span></div>
+            <div id="record-list" class="record-list" role="listbox" aria-label="Select a draft"></div>
+            <div id="empty-records" class="empty"><span aria-hidden="true">◇</span><strong>No records</strong><p>Create a record to start a local JSON draft. This will not change game files or servers.</p></div>
+          </div>
+          <section class="panel details-panel" aria-labelledby="details-title">
+            <div class="panel-head"><div><h2 id="details-title">Draft inspector</h2><p id="editor-hint">Choose or create a record.</p></div><span class="badge amber">Unverified IR</span></div>
+            <div id="editor-form" class="form-grid"></div>
+            <div class="editor-bottom">
+              <div id="validation-msg" class="validation" role="status" aria-live="polite"></div>
+              <button id="duplicate-btn" class="btn secondary" type="button" disabled>Duplicate</button>
+              <button id="delete-btn" class="btn danger" type="button" disabled>Delete draft</button>
+            </div>
+          </section>
+          <section class="panel preview-panel" aria-labelledby="preview-title">
+            <div class="panel-head"><div><h2 id="preview-title">Reference & preview</h2><p>Local conceptual preview, no original engine</p></div></div>
+            <div id="preview-content"></div>
+          </section>
+        </section>
+      </main>
+    </div>
+    <footer class="footer">No network API · No game-server connection · No native binary editing · Source-parity review required</footer>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
