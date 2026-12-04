@@ -22,6 +22,7 @@ from typing import Any, Iterator
 from RanPort.Converters.ui import write_registry
 from RanPort.Converters.localization import write_text_registry
 from RanPort.Converters.formats import HeaderError, inspect_header
+from RanPort.Converters.gltf_audit import inspect_glb, GLBError
 
 VERSION = "0.1.0"
 LFS_MAGIC = b"version https://git-lfs.github.com/spec/v1"
@@ -233,8 +234,11 @@ def _convert_one(
             result.update(state="BLOCKED_MISSING_TOOL", reason="Assimp CLI required for experimental .x export")
             return result
         ok, issue = _run_tool(["assimp", "export", str(source), str(output), "-fglb2"], output)
-        if ok and output.read_bytes()[:4] != b"glTF":
-            ok, issue = False, "No GLB magic; Assimp export was not a valid glTF binary"
+        if ok:
+            try:
+                result["glb_inspection"] = inspect_glb(output)
+            except GLBError as exc:
+                ok, issue = False, "GLB container validation: " + str(exc)
     else:
         shutil.copyfile(source, output)
         ok, issue = True, ""
@@ -254,6 +258,7 @@ def _convert_one(
             "path": "res://generated/assets/" + target_rel.as_posix(),
             "sha256": out_hash, "bytes": output.stat().st_size,
             "format": "glb" if suffix == ".x" else "png" if suffix == ".dds" else suffix.lstrip("."),
+            "inspection": result.get("glb_inspection") if suffix == ".x" else result.get("format_probe"),
         }],
         reason="Needs Godot import, texture/material/animation and original-runtime parity checks",
     )
