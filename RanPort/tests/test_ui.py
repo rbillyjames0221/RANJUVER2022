@@ -6,7 +6,7 @@ import tempfile
 import unittest
 
 from RanPort.Converters.ui import (
-    UIConversionError, build_ui_registry, decode_xml, encode_xml, parse_layout
+    UIConversionError, build_ui_registry, decode_xml, encode_xml, parse_layout, recover_layout
 )
 
 
@@ -38,6 +38,13 @@ class UIConverterTests(unittest.TestCase):
         self.assertAlmostEqual(normal[0]["uv"]["u0"], 64.25 / 256)
         self.assertAlmostEqual(normal[0]["uv"]["v0"], 0.25 / 128)
         self.assertAlmostEqual(normal[0]["uv"]["du"], 120 / 256)
+
+    def test_broken_root_recovers_but_reports_warning(self):
+        malformed = XML.replace(b"</INTERFACE>", b"<NONSENSE></INTERFACE>")
+        rows, warnings, blockers = recover_layout(malformed, encoded=False, source="broken.xml")
+        self.assertEqual(len(rows), 2)
+        self.assertTrue(warnings)
+        self.assertFalse(blockers)
 
     def test_pointer_rejected(self):
         with self.assertRaisesRegex(UIConversionError, "POINTER_ONLY"):

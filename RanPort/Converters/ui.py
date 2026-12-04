@@ -142,6 +142,66 @@ def parse_layout(data: bytes, *, encoded: bool, source: str) -> list[dict[str, A
     return [_parse_control(item, source, i) for i, item in enumerate(root.findall("CONTROL"))]
 
 
+
+# Five XML files in this folder belong to the text/localization loader, not
+# CListXML::LOAD (see docs/codebase/content-reference/TEXT_RESOURCES.md).
+TEXT_RESOURCE_XML = {
+    "gameextext.xml", "gameintext.xml", "gameword.xml",
+    "launcher.xml", "servertext.xml",
+}
+
+
+def recover_layout(data: bytes, *, encoded: bool, source: str) -> tuple[
+    list[dict[str, Any]], list[str], list[str]
+]:
+    """Salvage complete CONTROL elements from malformed legacy wrapper XML.
+
+    The original client/UI index reports five tolerant XML layouts. Recovery
+    is always flagged and NEVER means equivalence of the malformed regions.
+    Unmatched or malformed CONTROL blocks become explicit blocking errors.
+    """
+    try:
+        return parse_layout(data, encoded=encoded, source=source), [], []
+    except UIConversionError as exc:
+        if not str(exc).startswith("XML structure failure"):
+            raise
+        decoded = decode_xml(data) if encoded else data
+        content = decoded.decode("utf-8-sig")
+        content = re.sub(r"(?m)^[ \t]*//[^\r\n]*(?:\r?\n|$)", "", content)
+        # Some old layouts contain C-style comments, which XML forbids.
+        content = re.sub(r"/\*.*?\*/", "", content, flags=re.DOTALL)
+        opening_count = len(re.findall(r"<CONTROL\b", content, flags=re.IGNORECASE))
+        blocks = list(re.finditer(r"<CONTROL\b[^>]*>.*?</CONTROL\s*>",
+                                  content, flags=re.IGNORECASE | re.DOTALL))
+        if not blocks:
+            raise UIConversionError("No recoverable CONTROL elements: " + source) from exc
+        rows: list[dict[str, Any]] = []
+        problems: list[str] = []
+        warnings = ["Malformed XML wrapper; individual CONTROL recovery used (E2, not full parity)"]
+        if opening_count != len(blocks):
+            problems.append("CONTROL_STARTS_%d_MATCHED_BLOCKS_%d" % (opening_count, len(blocks)))
+        for idx, block in enumerate(blocks):
+            fragment = block.group(0)
+            try:
+                element = ET.fromstring(fragment)
+            except ET.ParseError:
+                # A bare & not followed by an XML entity is common in titles.
+                # Record the repair rather than silently changing user text.
+                fixed = re.sub(
+                    r"&(?!#\d+;|#x[0-9a-fA-F]+;|[A-Za-z][A-Za-z0-9_.:-]*;)",
+                    "&amp;", fragment)
+                try:
+                    element = ET.fromstring(fixed)
+                    warnings.append("Invalid XML entity repaired in CONTROL #%d" % idx)
+                except ET.ParseError as inner:
+                    problems.append("CONTROL #%d unparsable: %s" % (idx, inner))
+                    continue
+            try:
+                rows.append(_parse_control(element, source, idx))
+            except UIConversionError as invalid:
+                problems.append("CONTROL #%d invalid: %s" % (idx, invalid))
+        return rows, warnings, problems
+
 def build_ui_registry(directory: pathlib.Path, locale: str = "Common") -> dict[str, Any]:
     """Read all XMLList entries; nothing missing is silently considered converted."""
     if not directory.is_dir():
@@ -151,6 +211,8 @@ def build_ui_registry(directory: pathlib.Path, locale: str = "Common") -> dict[s
     records: list[dict[str, Any]] = []
     sources: list[dict[str, Any]] = []
     problems: list[dict[str, str]] = []
+    warnings: list[dict[str, str]] = []
+    non_layout: list[str] = []
     loaded: set[str] = set()
     for flag, listed in plan:
         actual = files.get(listed.casefold())
@@ -165,16 +227,28 @@ def build_ui_registry(directory: pathlib.Path, locale: str = "Common") -> dict[s
         item = {"file": actual.name, "flag": flag, "sha256": hashlib.sha256(raw).hexdigest(),
                 "byte_size": len(raw), "state": "BLOCKED"}
         try:
-            rows = parse_layout(raw, encoded=flag == "ENC", source=actual.name)
+            rows, recovery_warnings, recovery_problems = recover_layout(
+                raw, encoded=flag == "ENC", source=actual.name)
             records.extend(rows)
-            item.update(state="DECODED_UNVERIFIED", controls=len(rows))
+            item.update(
+                state="PARTIAL_DECODED_BLOCKED" if recovery_problems else
+                      "DECODED_RECOVERED_UNVERIFIED" if recovery_warnings else "DECODED_UNVERIFIED",
+                controls=len(rows), warnings=recovery_warnings,
+                recovery_blockers=recovery_problems)
+            for issue in recovery_warnings:
+                warnings.append({"file": actual.name, "reason": issue})
+            for issue in recovery_problems:
+                problems.append({"file": actual.name, "reason": issue})
         except UIConversionError as exc:
             item["blocker"] = str(exc)
             problems.append({"file": actual.name, "reason": str(exc)})
         sources.append(item)
     for name, actual in sorted(files.items()):
         if actual.suffix.casefold() == ".xml" and name not in loaded:
-            problems.append({"file": actual.name, "reason": "UNLISTED_XML_REQUIRES_OWNER_REVIEW"})
+            if name in TEXT_RESOURCE_XML:
+                non_layout.append(actual.name)
+            else:
+                problems.append({"file": actual.name, "reason": "UNLISTED_XML_REQUIRES_OWNER_REVIEW"})
     merged: dict[str, dict[str, Any]] = {}
     # Match the original language override semantics; preserve all source rows.
     for row in records:
@@ -192,6 +266,7 @@ def build_ui_registry(directory: pathlib.Path, locale: str = "Common") -> dict[s
         "unique_control_ids": len({r["id"] for r in records}),
         "controls": records, "effective_controls": merged,
         "sources": sources, "blockers": problems,
+        "recovery_warnings": warnings, "non_layout_xml": non_layout,
         "evidence": "E3_PARSER_ONLY_NO_RUNTIME_PARITY",
     }
 
