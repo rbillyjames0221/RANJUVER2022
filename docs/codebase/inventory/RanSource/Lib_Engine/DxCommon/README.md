@@ -1,0 +1,123 @@
+# RanSource/Lib_Engine/DxCommon
+
+- Snapshot: `e1ba48e55d97cf692338888fc7eaf463ac257d2e`
+- Purpose: Camera, input, lighting, fog, shadow, environment, weather, render states, post-process, texture and collision managers.
+- Direct tracked files: 112; direct subdirectories: 0.
+- Extensions: `.cpp`: 59, `.h`: 53.
+
+## Direct files
+
+| File | Blob bytes |
+|---|---:|
+| Collision.cpp | 39489 |
+| Collision.h | 7917 |
+| CollisionAABBTree.cpp | 16787 |
+| D3DFontX.cpp | 13816 |
+| D3DFontX.h | 1966 |
+| DebugSet.cpp | 25438 |
+| DebugSet.h | 3036 |
+| DxBackUpRendTarget.cpp | 1055 |
+| DxBackUpRendTarget.h | 312 |
+| DxCamAniMan.cpp | 16713 |
+| DxCamAniMan.h | 3100 |
+| DxClubMan.cpp | 21900 |
+| DxClubMan.h | 3832 |
+| DxCubeMap.cpp | 14112 |
+| DxCubeMap.h | 2212 |
+| DxCursor.cpp | 10088 |
+| DxCursor.h | 1325 |
+| DxCustomTypes.cpp | 228 |
+| DxCustomTypes.h | 1223 |
+| DxDamper.h | 600 |
+| DxDynamicVB.cpp | 30122 |
+| DxDynamicVB.h | 9301 |
+| DxEditBox.cpp | 6787 |
+| DxEditBox.h | 910 |
+| DxEditMat.cpp | 9896 |
+| DxEditMat.h | 1206 |
+| DxEffToTexMan.cpp | 13667 |
+| DxEffToTexMan.h | 1504 |
+| DxEnvironment.cpp | 47847 |
+| DxEnvironment.h | 7313 |
+| DxFogMan.cpp | 14620 |
+| DxFogMan.h | 4038 |
+| DxFontMan.cpp | 8300 |
+| DxFontMan.h | 4100 |
+| DxGlowMan.cpp | 20151 |
+| DxGlowMan.h | 2440 |
+| DxGrapUtils.cpp | 9482 |
+| DxGrapUtils.h | 408 |
+| DxInputDevice.cpp | 34077 |
+| DxInputDevice.h | 5881 |
+| DxLightMan.cpp | 36505 |
+| DxLightMan.h | 8653 |
+| DxLightManSetSaveLoad.cpp | 16824 |
+| DxMeshTexMan.cpp | 12761 |
+| DxMeshTexMan.h | 2802 |
+| DxMethods.cpp | 83354 |
+| DxMethods.h | 10105 |
+| DxObject.h | 1323 |
+| DxObjectMRS.cpp | 14056 |
+| DxObjectMRS.h | 6170 |
+| DxObjectMRS_MOVE.cpp | 20873 |
+| DxObjectMRS_ROTATE.cpp | 14481 |
+| DxObjectMRS_SCALE.cpp | 20187 |
+| DxPhysical.cpp | 15975 |
+| DxPhysical.h | 4167 |
+| DxPostProcess.cpp | 19199 |
+| DxPostProcess.h | 1917 |
+| DxQUADTree.cpp | 14517 |
+| DxQUADTree.h | 3378 |
+| DxRenderStates.cpp | 15643 |
+| DxRenderStates.h | 3866 |
+| DxSequenceUV.cpp | 1084 |
+| DxSequenceUV.h | 587 |
+| DxShadowMap.cpp | 31304 |
+| DxShadowMap.h | 3397 |
+| DxSkyBase.cpp | 9901 |
+| DxSkyBase.h | 1507 |
+| DxSkyCloud.cpp | 6264 |
+| DxSkyCloud.h | 1220 |
+| DxSkyMan.cpp | 28583 |
+| DxSkyMan.h | 9471 |
+| DxSkyManDayNight.cpp | 15440 |
+| DxSkyManEtc.cpp | 28204 |
+| DxSkyManEx.cpp | 163 |
+| DxSpring.h | 1255 |
+| DxSurfaceTex.cpp | 34839 |
+| DxSurfaceTex.h | 4679 |
+| DxVertexFVF.h | 2042 |
+| DxViewPort.cpp | 29005 |
+| DxViewPort.h | 6314 |
+| DxViewPortSetCamera.cpp | 5576 |
+| DxWeatherMan.cpp | 7412 |
+| DxWeatherMan.h | 11341 |
+| DxWeatherManEx.cpp | 21785 |
+| DxWeatherManSnow.cpp | 4079 |
+| DxWind.h | 1595 |
+| EditMeshs.cpp | 21895 |
+| EditMeshs.h | 1186 |
+| GammaControl.cpp | 1836 |
+| GammaControl.h | 395 |
+| MatrixDecompose.cpp | 15754 |
+| MatrixDecompose.h | 767 |
+| MemoryTexture.cpp | 3996 |
+| MemoryTexture.h | 728 |
+| MemoryXFile.cpp | 3699 |
+| MemoryXFile.h | 662 |
+| NsCollisionMap.cpp | 23543 |
+| NsCollisionMap.h | 2766 |
+| NsOCTree.cpp | 35393 |
+| NsOCTree.h | 12739 |
+| NsOCTreeSaveLoad.cpp | 44315 |
+| NsOCTreeSaveLoad2.cpp | 755 |
+| NsOptimizeMesh.cpp | 8062 |
+| NsOptimizeMesh.h | 378 |
+| PreProcessor.h | 416 |
+| ScanCode.h | 1916 |
+| TextureManager.cpp | 45398 |
+| TextureManager.h | 5031 |
+| bmp2jpeg.cpp | 3715 |
+| bmp2jpeg.h | 90 |
+| d3dfont.cpp | 28074 |
+| d3dfont.h | 4013 |

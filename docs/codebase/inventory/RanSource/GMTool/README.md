@@ -1,0 +1,170 @@
+# RanSource/GMTool
+
+- Snapshot: `e1ba48e55d97cf692338888fc7eaf463ac257d2e`
+- Purpose: Administrative tool and related logic/resources.
+- Direct tracked files: 154; direct subdirectories: 2.
+- Extensions: `.h`: 76, `.cpp`: 74, `.aps`: 1, `.rc`: 1, `.vcxproj`: 1, `.user`: 1.
+
+## Child directories
+
+- [Logic](Logic/README.md) — Subdirectory of RanSource/GMTool; inspect inventory and links rather than assuming functionality.
+- [res](res/README.md) — Windows resource files for the containing project (icons, bitmaps, RC resources).
+
+## Direct files
+
+| File | Blob bytes |
+|---|---:|
+| CharEditPageActivity.cpp | 9193 |
+| CharEditPageActivity.h | 1290 |
+| CharEditPageBasic.cpp | 27304 |
+| CharEditPageBasic.h | 1746 |
+| CharEditPageCoolTime.cpp | 10519 |
+| CharEditPageCoolTime.h | 1381 |
+| CharEditPageInven.cpp | 8380 |
+| CharEditPageInven.h | 1153 |
+| CharEditPageItemFood.cpp | 7560 |
+| CharEditPageItemFood.h | 1094 |
+| CharEditPageLocker.cpp | 1599 |
+| CharEditPageLocker.h | 847 |
+| CharEditPagePutOn.cpp | 4912 |
+| CharEditPagePutOn.h | 1102 |
+| CharEditPageQuest.cpp | 8694 |
+| CharEditPageQuest.h | 1252 |
+| CharEditPageSkills.cpp | 7935 |
+| CharEditPageSkills.h | 1243 |
+| CharEditPageSlotAction.cpp | 5261 |
+| CharEditPageSlotAction.h | 1150 |
+| CharEditPageSlotSkill.cpp | 5019 |
+| CharEditPageSlotSkill.h | 1142 |
+| CharEditTab.cpp | 7224 |
+| CharEditTab.h | 2056 |
+| DlgActivityEdit.cpp | 2148 |
+| DlgActivityEdit.h | 703 |
+| DlgActivityList.cpp | 2390 |
+| DlgActivityList.h | 589 |
+| DlgCharCopy.cpp | 4426 |
+| DlgCharCopy.h | 882 |
+| DlgCharEdit.cpp | 3845 |
+| DlgCharEdit.h | 1078 |
+| DlgConfig.cpp | 7873 |
+| DlgConfig.h | 535 |
+| DlgCrow.cpp | 4447 |
+| DlgCrow.h | 817 |
+| DlgDatetime.cpp | 1704 |
+| DlgDatetime.h | 923 |
+| DlgEquipmentLockAdd.cpp | 3564 |
+| DlgEquipmentLockAdd.h | 516 |
+| DlgEquipmentLockEdit.cpp | 5148 |
+| DlgEquipmentLockEdit.h | 1047 |
+| DlgInvenList.cpp | 6166 |
+| DlgInvenList.h | 968 |
+| DlgItem.cpp | 4454 |
+| DlgItem.h | 811 |
+| DlgLockerGoldEdit.cpp | 1147 |
+| DlgLockerGoldEdit.h | 594 |
+| DlgLogin.cpp | 3538 |
+| DlgLogin.h | 538 |
+| DlgMap.cpp | 4339 |
+| DlgMap.h | 805 |
+| DlgPetEdit.cpp | 3820 |
+| DlgPetEdit.h | 1064 |
+| DlgPetSkillList.cpp | 3605 |
+| DlgPetSkillList.h | 817 |
+| DlgPresetItem.cpp | 6557 |
+| DlgPresetItem.h | 799 |
+| DlgPresetItemEdit.cpp | 8222 |
+| DlgPresetItemEdit.h | 662 |
+| DlgPresetSkill.cpp | 4965 |
+| DlgPresetSkill.h | 843 |
+| DlgPresetSkillEdit.cpp | 8742 |
+| DlgPresetSkillEdit.h | 1206 |
+| DlgQuest.cpp | 5192 |
+| DlgQuest.h | 1292 |
+| DlgSItemCustomEdit.cpp | 26834 |
+| DlgSItemCustomEdit.h | 1889 |
+| DlgShopItemEdit.cpp | 5692 |
+| DlgShopItemEdit.h | 850 |
+| DlgShopItemList.cpp | 4829 |
+| DlgShopItemList.h | 867 |
+| DlgSkill.cpp | 5538 |
+| DlgSkill.h | 888 |
+| DlgSkillAdd.cpp | 11646 |
+| DlgSkillAdd.h | 1446 |
+| DlgSkillLevelEdit.cpp | 2504 |
+| DlgSkillLevelEdit.h | 700 |
+| DlgSkillList.cpp | 5941 |
+| DlgSkillList.h | 969 |
+| DlgUserCharacters.cpp | 3820 |
+| DlgUserCharacters.h | 998 |
+| DlgUserEdit.cpp | 13595 |
+| DlgUserEdit.h | 1470 |
+| DlgUserItemBank.cpp | 5857 |
+| DlgUserItemBank.h | 1250 |
+| DlgUserLogLogin.cpp | 4141 |
+| DlgUserLogLogin.h | 1058 |
+| DlgUserNew.cpp | 7077 |
+| DlgUserNew.h | 649 |
+| DlgVehicleEdit.cpp | 4092 |
+| DlgVehicleEdit.h | 1144 |
+| GMTool.aps | 165100 |
+| GMTool.cpp | 3765 |
+| GMTool.h | 505 |
+| GMTool.rc | 103049 |
+| GMTool.vcxproj | 18334 |
+| GMTool.vcxproj.user | 168 |
+| GMToolDlg.cpp | 6133 |
+| GMToolDlg.h | 818 |
+| GMToolTab.h | 87 |
+| LockerPageItem1.cpp | 8906 |
+| LockerPageItem1.h | 1158 |
+| LockerPageItem2.cpp | 8906 |
+| LockerPageItem2.h | 1158 |
+| LockerPageItem3.cpp | 8906 |
+| LockerPageItem3.h | 1158 |
+| LockerPageItem4.cpp | 8906 |
+| LockerPageItem4.h | 1158 |
+| LockerPageItemP.cpp | 8906 |
+| LockerPageItemP.h | 1160 |
+| LockerPageMain.cpp | 4606 |
+| LockerPageMain.h | 1178 |
+| LockerTab.cpp | 6377 |
+| LockerTab.h | 1516 |
+| PageChar.cpp | 11741 |
+| PageChar.h | 1364 |
+| PageEquipmentLock.cpp | 9268 |
+| PageEquipmentLock.h | 1295 |
+| PageItemShop.cpp | 9850 |
+| PageItemShop.h | 1149 |
+| PageMain.cpp | 1470 |
+| PageMain.h | 717 |
+| PagePet.cpp | 9968 |
+| PagePet.h | 1063 |
+| PageUser.cpp | 16432 |
+| PageUser.h | 1615 |
+| PageVehicle.cpp | 10464 |
+| PageVehicle.h | 1107 |
+| PetEditPageBasic.cpp | 10464 |
+| PetEditPageBasic.h | 1382 |
+| PetEditPageInven.cpp | 4293 |
+| PetEditPageInven.h | 1067 |
+| PetEditPageSkill.cpp | 4180 |
+| PetEditPageSkill.h | 995 |
+| PetEditPageSkillSlot.cpp | 3272 |
+| PetEditPageSkillSlot.h | 1038 |
+| PetEditTab.cpp | 6347 |
+| PetEditTab.h | 1427 |
+| SelColorDlg.cpp | 33305 |
+| SelColorDlg.h | 4787 |
+| SheetWithTab.cpp | 6927 |
+| SheetWithTab.h | 1589 |
+| VehicleEditPageBasic.cpp | 2998 |
+| VehicleEditPageBasic.h | 1010 |
+| VehicleEditPageColor.cpp | 4308 |
+| VehicleEditPageColor.h | 1129 |
+| VehicleEditPageInven.cpp | 4457 |
+| VehicleEditPageInven.h | 1126 |
+| VehicleEditTab.cpp | 6412 |
+| VehicleEditTab.h | 1512 |
+| resource.h | 28155 |
+| stdafx.cpp | 208 |
+| stdafx.h | 1438 |
