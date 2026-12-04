@@ -5,6 +5,9 @@ on:
     branches: ["godot/ranclient-implementation"]
     paths:
       - ".github/workflows/ran-godot-lfs-pilot.yml"
+      - "RanPort/Converters/dependencies.py"
+      - "RanPort/Converters/pipeline.py"
+      - "RanGodot/scripts/test_real_assets.gd"
   workflow_dispatch:
 
 permissions:
