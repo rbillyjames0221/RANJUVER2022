@@ -17,23 +17,44 @@ the docs/godotport roadmap has been implemented.
 | XML layout import | RanPort/Converters/ui.py | Original XMLEncrypt byte transform, XMLList NOR/ENC, 0.25 atlas UV math, per-control source IDs; tolerant XML fallback flags |
 | Text/localization | RanPort/Converters/localization.py | Five original TEXT XML files, SENTENSE/WORD, Lang/Index/Ver and duplicate preservation; schema 1 |
 | Non-lossy source inspection | RanPort/Converters/formats.py | DDS, .x, standard image/audio headers with bounded metadata checks; no mesh skinning decoder |
-| Safe asset staging | RanPort/Converters/pipeline.py | Stages approved hydrated image/audio, optional experimental DDS/.x, SHA256 verification; excludes DB/server/legacy binaries |
-| Wire-level structure | RanPort/Protocol/framing.py | Source-anchored NET_MSG_GENERIC 8-byte LE header, opcode metadata, size bounds and fragmentation tests; no auth/LZO/gameplay |
+| Safe asset staging | RanPort/Converters/pipeline.py, dependencies.py, gltf_audit.py | Hydrated image/audio staging, experimental DDS/.x, GLB structure validation, exact external image sidecar indexing, SHA256 checks, no arbitrary ambiguous texture lookup |
+| Wire-level structure | RanPort/Protocol/framing.py | Original NET_MSG_GENERIC 8-byte LE framing, split/coalesced TCP frames, uncompressed NET_COMPRESS multi-packet inspection, bounded redacted metadata; no auth/LZO/gameplay |
 | Godot bootstrap | RanGodot/project.godot; RanGodot/scripts/* | Godot 4.7.2 GDScript offline client, grid/actor/camera, responsive HUD/minimap, asset/UI browser, read-only TCP probe |
-| Automated checks | RanPort/tests/*; .github/workflows/ran-godot-ci.yml | Synthetic codecs/pipeline tests + original 55,950 path audit + Godot headless import and scene smoke |
+| Automated checks | RanPort/tests/*; .github/workflows/ranport-corpus.yml, ran-godot-scene-check.yml, ran-godot-lfs-pilot.yml | Synthetic Python tests, measured 55,950 original-client path audit, exact original UI/TEXT source record counts, Godot headless import/runtime; bounded real-LFS source fixtures |
 
 ## Evidence observed
 
 - Original baseline in source documents: 55,950 client paths and 3,401
   source paths, 49,126 LFS pointers, ~6.76 GB declared original bytes.
   Those numbers describe the original snapshot, not conversion success.
-- Initial workflow run
-  https://github.com/rbillyjames0221/RANJUVER2022/actions/runs/47435637806 :
-  Python tests passed, RanClient 55,950 file scan passed, Godot 4.7.2
-  headless import/scene smoke passed. UI actual source conversion FAILED:
-  5 malformed UI source XML layouts, plus 5 TEXT XML misclassified as
-  unlisted layout. Recovery and TEXT separation were subsequently committed.
-  Their full 6,891 control / 2,353 text parity still requires fresh CI proof.
+- **Original-source audit PASSED** on
+  https://github.com/rbillyjames0221/RANJUVER2022/actions/runs/47437201566
+  and subsequently on
+  https://github.com/rbillyjames0221/RANJUVER2022/actions/runs/47437482801 :
+  every original **55,950** RanClient path accounted for; **36** GUI layouts,
+  **6,891** recovered CONTROL records, **5** TEXT files,
+  **2,353** recovered SENTENSE/WORD records, **zero structural parse blockers**.
+  Those counts are source-structure parity, NOT UI event/texture/locale runtime
+  equivalence. The original XML has malformed comments in source, so tolerant
+  recovery is explicitly tagged instead of falsely reporting strict XML.
+- **Actual executable Godot 4.7.2 standard scene headless import AND runtime
+  smoke PASSED** on
+  https://github.com/rbillyjames0221/RANJUVER2022/actions/runs/47437667518
+  and again on
+  https://github.com/rbillyjames0221/RANJUVER2022/actions/runs/47438318306 .
+  This establishes basic GDScript runtime viability, not game parity.
+- **Real original LFS byte-level conversion PASSED** on
+  https://github.com/rbillyjames0221/RANJUVER2022/actions/runs/47437000658 .
+  Three exact SHA256/size-verified inputs converted: 01_plane.x
+  (1,540 bytes→GLB 1,948 bytes), b_3lvl_f.x
+  (4,460 bytes→GLB 8,816 bytes), and 11th_12th.dds
+  (349,680 bytes→PNG 87,502 bytes). A former Godot import attempt exposed
+  an actual texture dependency sfx_003.tga, tracked by Git LFS at
+  RanClient/RAN EP7/textures/effect/skill/sfx_003.tga (64,790 bytes).
+  A strict source texture resolver and a full Godot resource-import test were
+  added; those two deeper checks must pass before E3 sample status is claimed.
+  Small output artifacts (7-day retention):
+  https://github.com/rbillyjames0221/RANJUVER2022/actions/runs/47437000658/artifacts/15896321432
 - No actual client-server login test, Windows/Android export or golden
   original model/world visual comparison has been executed.
 - Current preview's actor, grid, HP/MP/SP, quests and inventory are not
@@ -50,7 +71,7 @@ the docs/godotport roadmap has been implemented.
 | OBJECT_MESH + PIECE | 718 + 604 | .x exploratory, .pis/.pie placement opaque |
 | WORLD + LEVEL | 281 + 210 | .wld/.wld0/.mmp/.lev binary source fixture blocked |
 | VFX + CHARACTER_VFX | 3,247 + 203 | .egp/.effskin schedulers and shaders blocked |
-| GUI (36 layouts + 5 texts + list) | 42 | decoder committed, behavior and 100% source counts unproven |
+| GUI (36 layouts + 5 texts + list) | 42 | 6,891 UI and 2,353 TEXT source records parsed and count-verified; 3D material, UI controls, event binding and runtime behavior unverified |
 | QUEST + NPC_TALK + GAME_DATA | 883 + 314 + 302 | proprietary native records need decoders/IR/gameplay ID tests |
 | SERVER_GAME_DATA | 622 | server-only by default; never package |
 | Legacy DLL/EXE, Hackshield, DB/CFG | variable | excluded from mobile; successor/owner verification pending |
@@ -61,13 +82,15 @@ NOT satisfied by per-file row counts.
 
 ## Blockers to reach next gate
 
-1. Hydrate selected original Git LFS inputs and prove SHA256/size; never treat
-   pointer text as a model, texture or format header.
+1. Limited original Git LFS examples are hydrated and SHA256-verified in CI;
+   a broad controlled hydration/coverage sweep is still required. Never
+   treat pointer text as original model, texture or other format bytes.
 2. Derive exact source serializers and all version branches, with original
    editor roundtrip fixtures for mesh/skeleton/animation then map/level.
 3. Map texture/material/culling/coordinate conventions and dependent IDs.
-4. Regenerate GUI/text catalogs and compare real-source counts 6,891 / 2,353;
-   annotate recovered original invalid XML independently of truly decoded data.
+4. GUI/TEXT source counts have passed 6,891 / 2,353 structural audit; next
+   rebuild original UI hierarchy, behavior, texture atlas lookup and locale
+   fallback and verify against the original executable.
 5. Capture original client ↔ isolated server packet fixtures, compress/crypto
    modes, login/lobby/field state machine. Preserve authority on servers.
 6. Build all native editor/GM operations in RanStudio with strict RBAC,
