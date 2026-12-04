@@ -14,6 +14,7 @@ import sys
 
 from RanPort.Converters.pipeline import convert, inventory, verify_catalog
 from RanPort.Converters.ui import write_registry
+from RanPort.Converters.localization import write_text_registry
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -35,6 +36,11 @@ def main(argv: list[str] | None = None) -> int:
     ui.add_argument("--source", type=pathlib.Path, default=pathlib.Path("RanClient/RAN EP7/data/gui"))
     ui.add_argument("--out", type=pathlib.Path, default=pathlib.Path("RanGodot/generated/ui_registry.json"))
     ui.add_argument("--locale", default="Common")
+    t = sub.add_parser("text", help="Convert five original localization resources")
+    t.add_argument("--source", type=pathlib.Path, default=pathlib.Path("RanClient/RAN EP7/data/gui"))
+    t.add_argument("--out", type=pathlib.Path, default=pathlib.Path("RanGodot/generated/text_registry.json"))
+    t.add_argument("--locale", default="Common")
+    t.add_argument("--expected-records", type=int, default=0)
     check = sub.add_parser("verify", help="Re-hash produced artifacts against the catalog")
     check.add_argument("--out", type=pathlib.Path, default=pathlib.Path("RanGodot/generated"))
     args = p.parse_args(argv)
@@ -51,6 +57,16 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "ui":
         result = write_registry(args.source, args.out, args.locale)
         print(json.dumps({k: result[k] for k in ("status", "layout_count", "control_count", "unique_control_ids", "blockers")}, indent=2))
+        return 0 if not result["blockers"] else 2
+    if args.command == "text":
+        result = write_text_registry(args.source, args.out, args.locale)
+        summary = {key: result[key] for key in
+                   ("status", "source_count", "record_count", "unique_ids", "blockers")}
+        print(json.dumps(summary, indent=2))
+        if args.expected_records and result["record_count"] != args.expected_records:
+            print("TEXT COUNT DIFFERENCE: expected %d got %d" %
+                  (args.expected_records, result["record_count"]), file=sys.stderr)
+            return 3
         return 0 if not result["blockers"] else 2
     if args.command == "convert":
         result = convert(args.client_root, args.out, locale=args.locale, allow_dds=args.allow_dds,

@@ -6,9 +6,11 @@ signal catalog_changed()
 
 const CATALOG_PATH := "res://generated/asset_catalog.json"
 const UI_PATH := "res://generated/ui_registry.json"
+const TEXT_PATH := "res://generated/text_registry.json"
 const ASSET_PREFIX := "res://generated/assets/"
 var assets: Array[Dictionary] = []
 var ui_controls: Dictionary = {}
+var text_by_id: Dictionary = {}
 var warnings: Array[String] = []
 var counts: Dictionary = {}
 var total_input: int = 0
@@ -32,6 +34,7 @@ func reload() -> void:
     assets.clear()
     warnings.clear()
     ui_controls.clear()
+    text_by_id.clear()
     counts.clear()
     total_input = 0
     var data: Variant = _json_file(CATALOG_PATH)
@@ -50,6 +53,11 @@ func reload() -> void:
         ui_controls = controls.get("effective_controls", {})
         if controls.get("blockers", []).size() > 0:
             warnings.append("Some legacy GUI layouts could not be decoded")
+    var text_data: Variant = _json_file(TEXT_PATH)
+    if text_data is Dictionary:
+        text_by_id = text_data.get("effective", {})
+        if text_data.get("blockers", []).size() > 0:
+            warnings.append("Original localization has blocked/corrupt records")
     catalog_changed.emit()
 
 
@@ -74,3 +82,15 @@ func load_model_preview(path: String) -> Node3D:
             return instance
         instance.queue_free()
     return null
+
+
+func legacy_text(native_id: String, index: int = 0) -> String:
+    # Lookups are preview-only; full C++ language override behavior requires
+    # runtime fixture verification.
+    var choices: Array = text_by_id.get(native_id, [])
+    for value in choices:
+        if str(value.get("index", "")) == str(index):
+            return String(value.get("value", ""))
+    if index >= 0 and index < choices.size():
+        return String(choices[index].get("value", ""))
+    return native_id

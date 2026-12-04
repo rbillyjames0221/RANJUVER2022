@@ -20,6 +20,7 @@ import time
 from typing import Any, Iterator
 
 from RanPort.Converters.ui import write_registry
+from RanPort.Converters.localization import write_text_registry
 from RanPort.Converters.formats import HeaderError, inspect_header
 
 VERSION = "0.1.0"
@@ -322,8 +323,26 @@ def convert(
             "state": ui["status"], "layouts": ui["layout_count"], "controls": ui["control_count"],
             "blockers": ui["blockers"], "path": "res://generated/ui_registry.json",
         }
+        text_data = write_text_registry(ui_root, dest_root / "text_registry.json", locale)
+        text_by_file = {x["file"].casefold(): x for x in text_data["sources"]}
+        for item in entries:
+            if item["family"] != "GUI":
+                continue
+            original_name = pathlib.Path(item["source_path"]).name.casefold()
+            source_info = text_by_file.get(original_name)
+            if source_info is not None:
+                item["state"] = source_info["state"]
+                item["evidence"] = "E3_TEXT_STRUCTURAL_ONLY" if item["state"].startswith("DECODED") else "E1_INVENTORY"
+                item["reason"] = source_info.get("blocker", "Text values preserved; source handler/locale parity pending")
+        text_summary = {
+            "state": text_data["status"], "records": text_data["record_count"],
+            "sources": text_data["source_count"], "blockers": text_data["blockers"],
+            "duplicates": len(text_data["duplicate_records"]),
+            "path": "res://generated/text_registry.json",
+        }
     else:
         ui_summary = {"state": "BLOCKED_UI_LIST_MISSING", "blockers": ["No XMLList.ini"]}
+        text_summary = {"state": "BLOCKED_TEXT_MISSING", "blockers": ["No GUI source folder"]}
     counts = dict(sorted(collections.Counter(row["state"] for row in entries).items()))
     export = [dict(legacy_source_path=row["source_path"], **artifact)
               for row in entries for artifact in row["artifacts"]]
@@ -332,7 +351,7 @@ def convert(
         "source_root": "RanClient/RAN EP7", "files_visited": len(entries),
         "input_files": scan["total_files"], "lfs_pointer_count": scan["pointer_count"],
         "lfs_original_bytes_unavailable": scan["lfs_declared_bytes"],
-        "state_counts": counts, "ui": ui_summary,
+        "state_counts": counts, "ui": ui_summary, "localization": text_summary,
         "assets": export, "proven_parity": False,
         "warning": "Staged only: DO NOT SHIP until all required content and protocol gates pass",
     }
@@ -342,7 +361,7 @@ def convert(
         "schema_version": 1, "converter_version": VERSION,
         "source_scope": "RanClient/**", "total_files": len(entries),
         "casefold_collisions": scan["casefold_collisions"], "state_counts": counts,
-        "ui": ui_summary, "files": entries,
+        "ui": ui_summary, "localization": text_summary, "files": entries,
         "unverified": True, "blocker_count": len(entries) - counts.get("STAGED_UNVERIFIED", 0),
     }
     (dest_root / "conversion_report.json").write_text(
