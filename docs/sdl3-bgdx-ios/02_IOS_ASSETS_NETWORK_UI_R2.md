@@ -18,6 +18,9 @@ Shared mandatory contracts are [Android authority](../sld3-bgfx-android/04_SERVE
 - Preserve authoritative item/currency/skill/map/quest/PvP validation; iOS Metal renderer never changes gameplay rules.
 - Protect credentials in iOS Keychain; no game passwords in asset cache, crash logs or R2 URLs. Server-approved session resume token policy and duplicate-session handling.
 
+## Client installer distribution: iOS vs Android
+Android direct APK HTTPS distribution through R2 can support sideloading subject to OS user consent and signing. **An iOS IPA hosted as a plain R2 file is not a valid unrestricted iPhone installation mechanism.** Use App Store or TestFlight for general distribution, or only authorized provisioned enterprise/ad hoc/MDM channels when eligible. R2 may retain signed release archives privately but iOS must use Apple's accepted install flow. All iOS in-app R2 downloads are **immutable, verified non-executable content**, not native app binary replacement. See [Android APK delivery](../sld3-bgfx-android/06_R2_CONTENT_DELIVERY.md).
+
 ## App Store red lines
 Review current [App Review Guidelines](https://developer.apple.com/app-store/review/guidelines/): `2.5.2` limits downloaded code/feature-changing executable content; `2.5.5` requires IPv6; `4.2.3(i)` requires disclosure/permission for required additional resources. R2 downloads must remain **assets and data**, not bundled unreviewed native code, arbitrary executable scripts or an alternate app installer. Check intellectual-property ownership of original game resources and third-party libraries before distribution.
 

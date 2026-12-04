@@ -55,6 +55,21 @@ Android/iOS patcher
 ~~~
 Numbers and filenames are **examples**, not measured asset sizes. Signed material should be *deterministic canonical JSON or CBOR* excluding `signature`; include channel and platform in signed payload. Native binary embeds only trusted public verification keys and pinned manifest endpoint. Use key rotation with dual-key compatibility and explicit revocation plan.
 
+## Separate Android APK download through Cloudflare R2 (explicit installer flow)
+**Yes:** a signed **Android APK** can be stored on R2 and downloaded over HTTPS by an Android browser for private testing or direct non-Play distribution; a Play-generated **AAB is not directly installable**. This is distinct from in-app converted **data-pack** downloads. Never silently install or execute the downloaded APK from an ordinary game client.
+
+Proposed release objects (paths are **examples**, not configured buckets):
+```text
+<private-or-public-R2>/releases/android/0.1.0/ranmobile-0.1.0-arm64.apk
+<private-or-public-R2>/releases/android/0.1.0/release.json
+<private-or-public-R2>/v1/packs/sha256/<sha256>.pack
+```
+`release.json` includes `packageName`, `versionCode`, `versionName`, `abi`, `minSdk`, `apkBytes`, `apkSha256`, `signingCertificateSha256`, `releaseNotes`, `minServerProtocol`, `contentManifestUrl`, and **release metadata signature**. Sign APK with a properly protected keystore, use the same signing identity for updates, check compatibility/monotonic version code and stage to trusted testers before public promotion. Use a **custom domain CDN** for public immutable APK downloads or short-lived S3 endpoint presigned GET/Worker auth for private builds. Never use `r2.dev` as production origin.
+
+Android visitor opens the project download site, chooses a compatible signed arm64 APK, receives a browser/system download, approves Android's **Install unknown apps** prompt if sideloading is allowed, then uses the OS installer. Android **does not silently install an update** without required platform/user authorization. Treat OS safety warnings and signing-cert mismatches as security failures, not prompts to disable protections. Publish checksums and official link, do not instruct people to bypass scanning. Prefer Google Play install/update where available and compliant. Android store policies and Play policy on self-updaters apply if a Play-distributed app is used.
+
+**iOS does not support Android-style arbitrary `.ipa` installation from an R2 download link.** A signed IPA can be archived to private storage, but ordinary users need App Store/TestFlight (or an eligible and properly provisioned enterprise/ad hoc/MDM distribution flow). R2 still serves signed game data to the installed iOS app. See [iOS distribution note](../sdl3-bgdx-ios/02_IOS_ASSETS_NETWORK_UI_R2.md).
+
 ## First install and delta flow
 1. Probe network and available app-private disk, display actual bytes to download and optional Wi-Fi-only mode; support user cancel. Core pack selection computed via transitive dependency closure and entitlement rules from authenticated API, not guessed filenames.
 2. Fetch HTTPS manifest; validate TLS/server identity, signature, expiration, minimum app version, platform/backend, entitlement and anti-rollback policy. Reject rollback to revoked manifests unless explicit server-approved rollback with safe epoch handling.
