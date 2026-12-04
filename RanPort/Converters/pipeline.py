@@ -20,6 +20,7 @@ import time
 from typing import Any, Iterator
 
 from RanPort.Converters.ui import write_registry
+from RanPort.Converters.formats import HeaderError, inspect_header
 
 VERSION = "0.1.0"
 LFS_MAGIC = b"version https://git-lfs.github.com/spec/v1"
@@ -206,6 +207,11 @@ def _convert_one(
     suffix = relative.suffix.casefold()
     if suffix not in STAGED and not (suffix == ".dds" and allow_dds) and not (suffix == ".x" and allow_x):
         result["reason"] = "Proprietary/unsupported format; original decoder and golden fixture required"
+        return result
+    try:
+        result["format_probe"] = inspect_header(source)
+    except HeaderError as exc:
+        result.update(state="BLOCKED_SIGNATURE_MISMATCH", reason=str(exc))
         return result
     runtime_rel = _under_runtime(relative)
     if runtime_rel is None:
