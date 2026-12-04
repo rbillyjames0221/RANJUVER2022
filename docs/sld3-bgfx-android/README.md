@@ -35,6 +35,8 @@
 ## Checked-in implementation starting point
 [Android Studio + CMake + SDL3 starter](../../MobilePort/README.md) · [mobile file ledger generator](../../MobilePort/tools/generate_mobile_ledger.py) · [editor action candidate scanner](../../MobilePort/tools/generate_editor_ledger.py). These are working source/artifact **scaffolds**, not evidence of a fully converted original client, registered editors or released APK.
 
+The [mobile-friendly Studio draft workspace](../../MobilePort/studio-prototype/README.md) provides browser-based local JSON draft editing and the [development pack tool](../../MobilePort/tools/dev_pack.py) handles explicitly pre-converted data. Neither is an original-format editor, production R2 updater, or authenticated GM console.
+
 ## Proposed runtime boundaries
 ~~~text
 Android Activity (SDL3 SDLActivity/JNI) / iOS SDL3/UIKit

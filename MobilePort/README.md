@@ -22,6 +22,10 @@ This repository keeps the original source untouched. Android Studio project: **`
 - `python MobilePort/tools/generate_editor_ledger.py`: creates one row per discovered Editor/GMTool source resource identifier and C++ command-handler candidate (with unverified status); compiles source file existence into an editor/feature coverage starter. This **does not implement or validate** editing behavior or map command routing.
 - `python -m unittest discover -s MobilePort/tests -v`: stdlib tool tests. Not a substitute for device or original-server tests.
 
+## Mobile authoring UI and converted-data pack demos
+- [Android/iOS browser Studio draft prototype](studio-prototype/README.md): responsive 26-module draft workspace for MobNpc, ItemEdit, TextEdit, Effect, CharEffect, Character, Level, Skill, Quest, GM (read-only) and other documented tools; local JSON import/export and undo. **No legacy binary writer or trusted admin endpoint**.
+- [Developer-only converted-content pack tool](tools/dev_pack.py): deterministic content-addressed ZIP pack and SHA-256 checker, refuses original client/server directories and executable/LFS pointer bytes, manifest explicitly **UNSIGNED_DEV_ONLY_RELEASE_BLOCKED**. Production R2 signing/publishing is not implemented.
+
 ## Required follow-on implementations
 - `core/` portable original IDs, exact protocol framing/cipher/serializer and runtime actor view-models.
 - Offline decoder/writer/IR+shader converter for all original formats from `RanClient/RAN EP7`; no raw LFS pointers or Win32 DLLs shipped.
