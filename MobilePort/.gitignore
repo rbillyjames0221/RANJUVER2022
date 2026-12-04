@@ -1,0 +1,14 @@
+# Reproducible generated reports and native/IDE build outputs
+/generated/
+/android/.gradle/
+/android/.idea/
+/android/local.properties
+/android/build/
+/android/app/build/
+/android/.cxx/
+/android/app/.cxx/
+/android/app/libs/*.aar
+/cmake-build-*/
+*.apk
+*.aab
+*.ipa
