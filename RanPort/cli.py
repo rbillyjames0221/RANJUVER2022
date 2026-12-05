@@ -109,7 +109,12 @@ def main(argv: list[str] | None = None) -> int:
                          allow_world_metadata=args.allow_world_metadata,
                          selected_paths=selected_paths,
                          max_conversions=args.max_conversions)
-        print(json.dumps({k: v for k, v in result.items() if k != "assets"}, indent=2))
+        report = {k: v for k, v in result.items()
+                  if k not in {"assets", "rigs", "animation_configs",
+                               "animation_curves", "world_metadata"}}
+        report["artifact_counts"] = {key: len(result.get(key, [])) for key in (
+            "assets", "rigs", "animation_configs", "animation_curves", "world_metadata")}
+        print(json.dumps(report, indent=2))
         return 0  # Blockers are reported, not hidden. Use release gates to reject shipping.
     if args.command == "verify":
         result = verify_catalog(args.out)
