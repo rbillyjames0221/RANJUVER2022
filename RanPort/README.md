@@ -64,3 +64,11 @@ authoritative SQL remain on the original server; do NOT expose them to a
 browser or put backups/passwords in client packages.
 
 See docs/godotport/20_IMPLEMENTATION_STATUS.md for checkpoint and blockers.
+
+## Full original animation asset conversion (metadata and curves)
+
+Use: python -m RanPort.cli convert --client-root RanClient --out RanGodot/generated --allow-animation-cfg --allow-animation-bin --allow-rig-ir
+
+Then: python -m RanPort.cli verify --out RanGodot/generated
+
+Every hydrated CFG/BIN gets versioned source-aligned typed JSON under generated/animation/cfg and generated/animation/bin, with hashes, original source paths and explicit parity_verified=false. Unsupported effects remain PARTIAL; unhydrated Git LFS objects remain POINTER_BLOCKED. No original source bytes are altered. This is NOT complete Godot AnimationPlayer or skinned runtime conversion.

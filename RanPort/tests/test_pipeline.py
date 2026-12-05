@@ -86,6 +86,45 @@ class PipelineTests(unittest.TestCase):
             ir.write_text(ir.read_text(encoding="utf-8") + " ", encoding="utf-8")
             self.assertFalse(verify_catalog(out)["ok"])
 
+    def test_animation_config_and_binary_metadata_in_full_catalog(self):
+        from RanPort.tests.test_animation_cfg import sample_107
+        from RanPort.tests.test_animation_bin import example_0200
+        with tempfile.TemporaryDirectory() as temp:
+            root, output = pathlib.Path(temp) / "RanClient", pathlib.Path(temp) / "Godot" / "generated"
+            data = root / "RAN EP7" / "data" / "animation"
+            data.mkdir(parents=True)
+            (data / "attack.cfg").write_bytes(sample_107())
+            (data / "attack.bin").write_bytes(example_0200())
+            (data / "missing.bin").write_bytes(LFS)
+            (root / "Database").mkdir()
+            (root / "Database" / "backup.bak").write_bytes(b"NOT_A_CLIENT_FILE")
+            result = convert(root, output, allow_animation_cfg=True, allow_animation_bin=True)
+            self.assertEqual(result["files_visited"], 4)
+            self.assertEqual(len(result["animation_configs"]), 1)
+            self.assertEqual(len(result["animation_curves"]), 1)
+            self.assertEqual(result["state_counts"]["POINTER_BLOCKED"], 1)
+            self.assertFalse(result["proven_parity"])
+            self.assertNotIn(b"NOT_A_CLIENT_FILE", (output / "asset_catalog.json").read_bytes())
+            self.assertTrue(verify_catalog(output)["ok"])
+            self.assertEqual(verify_catalog(output)["animation_ir_checked"], 2)
+            key_file = output / "animation" / "bin" / "attack.anim.bin.json"
+            key_file.write_bytes(key_file.read_bytes() + b"\n")
+            self.assertFalse(verify_catalog(output)["ok"])
+
+    def test_animation_partial_state_never_claims_conversion_complete(self):
+        from RanPort.tests.test_animation_cfg import sample_107
+        with tempfile.TemporaryDirectory() as temp:
+            root = pathlib.Path(temp) / "RanClient"
+            clips = root / "RAN EP7" / "data" / "animation"
+            clips.mkdir(parents=True)
+            (clips / "attack.cfg").write_bytes(sample_107(effects=3))
+            yes = convert(root, pathlib.Path(temp) / "yes", allow_animation_cfg=True)
+            self.assertEqual(yes["state_counts"]["PARTIAL_CFG_METADATA_EFFECTS_BLOCKED"], 1)
+            self.assertEqual(len(yes["animation_configs"]), 1)
+            no = convert(root, pathlib.Path(temp) / "no")
+            self.assertEqual(no["state_counts"]["BLOCKED_UNKNOWN_FORMAT"], 1)
+            self.assertEqual(len(no["animation_configs"]), 0)
+
     def test_no_output_inside_legacy_tree(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = pathlib.Path(tmp) / "RanClient"
