@@ -27,7 +27,8 @@ from RanPort.Converters.bytecrypt import OriginalByteCrypt, ByteCryptError
 
 HEADER_LENGTH = 132
 MAX_CFG = 16 * 1024 * 1024
-SUPPORTED_VERSIONS = frozenset({0x0107, 0x0108, 0x0109, 0x0110,
+SUPPORTED_VERSIONS = frozenset({0x0101, 0x0102, 0x0103, 0x0104,
+                                0x0105, 0x0106, 0x0107, 0x0108, 0x0109, 0x0110,
                                 0x0111, 0x0112, 0x0114, 0x0115, 0x0200})
 SOUND_BYTES = 388  # C++ SChaSoundData with 2-byte end padding
 STRIKE_LIMIT = 9
@@ -125,6 +126,60 @@ def _sounds(cursor: Cursor) -> dict[str, Any]:
     }
 
 
+def _sounds_old(cursor: Cursor, *, model: int) -> dict[str, Any]:
+    """Old Windows structs, including explicit C++ 4-byte alignment padding."""
+    if model not in (102, 103):
+        raise CfgDecodeError("BAD_SOUND_MODEL")
+    begin = cursor.pos
+    slots = 6 if model == 102 else 10
+    count = cursor.i32()
+    if not 0 <= count <= slots:
+        raise CfgDecodeError("BAD_LEGACY_SOUND_COUNT_%d" % count)
+    names = [cursor.text(32) for _ in range(slots)]
+    buffers = [cursor.u16() for _ in range(slots)]
+    loops = [cursor.i32() for _ in range(slots)]
+    play_types = [cursor.u16() for _ in range(slots)]
+    frames = [cursor.u16() for _ in range(slots + 1)]
+    pad = cursor.take(2)
+    expected = 260 if model == 102 else 428
+    if cursor.pos - begin != expected:
+        raise CfgDecodeError("BAD_LEGACY_SOUND_STRUCT_SIZE")
+    return {
+        "count": count,
+        "sound_events": [
+            {"file": names[i], "buffers": buffers[i],
+             "loop": loops[i] != 0, "play_type": play_types[i],
+             "frame_key": frames[i]} for i in range(count)],
+        "all_slots_sha256": hashlib.sha256(cursor.data[begin:cursor.pos]).hexdigest(),
+        "padding_hex": pad.hex(),
+        "historical_layout": model,
+    }
+
+
+def _old_struct_metadata(cursor: Cursor, version: int) -> dict[str, Any]:
+    """C++ SANIMCONINFO_101 .. 104 read through sizeof(struct)."""
+    clip, skeleton = cursor.text(128), cursor.text(128)
+    flags = cursor.u32()
+    start, end, original_end, unit = cursor.u32(), cursor.u32(), cursor.u32(), cursor.u32()
+    main, sub = cursor.u32(), cursor.u32()
+    div_count, divisions = _divisions(cursor)
+    strike_count, strikes = (0, [])
+    if version == 0x0104:
+        strike_count, strikes = _strikes(cursor)
+    return {
+        "clip_name": clip, "skeleton_name": skeleton,
+        "references": {"clip_x": clip, "skeleton_x": skeleton,
+                       "clip_bin_candidate": clip[:-2] + ".bin" if clip.lower().endswith(".x") else ""},
+        "flag_raw": flags, "loop_flag": bool(flags & 0x10),
+        "upper_body_flag": bool(flags & 0x100),
+        "lower_body_flag": bool(flags & 0x200),
+        "start_key": start, "end_key": end, "original_end_key": original_end,
+        "unit_time_raw": unit, "main_type_id": main, "sub_type_id": sub,
+        "division_count": div_count, "division_frame_keys": divisions,
+        "strike_count": strike_count, "strikes": strikes, "warnings": [],
+    }
+
+
 def _bone_scale(cursor: Cursor) -> list[dict[str, Any]]:
     bones = cursor.u32()
     if bones > 2048:
@@ -218,12 +273,29 @@ def decode_cfg(raw: bytes, source: str = "<bytes>",
         payload = used_cipher.decode("CFG", payload)
         result["bytecrypt_source_sha256"] = used_cipher.source_sha256
     cursor = Cursor(payload)
+    if version in (0x0101, 0x0102, 0x0103, 0x0104):
+        result["core"] = _old_struct_metadata(cursor, version)
+        # Before sound data, C++ aligns the _101/_102/_103 structs to 4.
+        if version != 0x0104:
+            cursor.take(2)
+        if version >= 0x0102:
+            result["sound"] = _sounds_old(cursor, model=102 if version == 0x0102 else 103)
+        if cursor.pos != len(payload):
+            result.update(status="PARTIAL_CFG_TRAILING_BYTES_BLOCKED",
+                          reason="Unexpected bytes after native sizeof(struct)",
+                          trailing_bytes=len(payload)-cursor.pos,
+                          trailing_sha256=hashlib.sha256(payload[cursor.pos:]).hexdigest())
+            return result
+        result.update(status="CFG_METADATA_DECODED_NO_ANIMATION",
+                      decoded_payload_bytes=cursor.pos,
+                      warning="Legacy struct metadata only; no .bin animation, VFX or runtime parity")
+        return result
     newer = version >= 0x0108 and version not in (0x0111, 0x0112, 0x0114, 0x0115)
     dynamic = version in (0x0111, 0x0112, 0x0114, 0x0115)
     result["core"] = _basic(cursor, newer_order=newer, dynamic_names=dynamic)
     # Original _0107 and _0111..0115 save sound before variable effects.
-    if version in (0x0107, 0x0111, 0x0112, 0x0114, 0x0115):
-        result["sound"] = _sounds(cursor)
+    if version in (0x0105, 0x0106, 0x0107, 0x0111, 0x0112, 0x0114, 0x0115):
+        result["sound"] = _sounds_old(cursor, model=103) if version == 0x0105 else _sounds(cursor)
     effects = cursor.u32()
     if effects > 4096:
         raise CfgDecodeError("BAD_EFFECT_COUNT_%d" % effects)
@@ -239,8 +311,8 @@ def decode_cfg(raw: bytes, source: str = "<bytes>",
             parsed_payload_prefix_bytes=cursor.pos,
         )
         return result
-    result["bone_scale"] = _bone_scale(cursor)
-    if version not in (0x0107, 0x0111, 0x0112, 0x0114, 0x0115):
+    result["bone_scale"] = [] if version in (0x0105, 0x0106) else _bone_scale(cursor)
+    if version not in (0x0105, 0x0106, 0x0107, 0x0111, 0x0112, 0x0114, 0x0115):
         result["sound"] = _sounds(cursor)
     if cursor.pos != len(payload):
         result.update(
