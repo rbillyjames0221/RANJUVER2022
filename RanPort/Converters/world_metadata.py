@@ -59,8 +59,8 @@ def decode_wld(raw: bytes, source: str = "<bytes>") -> dict[str, Any]:
         return result
     cipher = OriginalByteCrypt()
     # File header remains plaintext in CSerialFile; WLD body is per-read BYTECRYPT.
-    head = cipher.decode("WLD", raw[HEADER_SIZE:HEADER_SIZE + 160])
-    if len(head) < 160:
+    head = cipher.decode("WLD", raw[HEADER_SIZE:HEADER_SIZE + 156])
+    if len(head) < 156:
         raise WorldDecodeError("WLD_TRUNCATED_ID_NAME_AND_MARKS")
     map_id = struct.unpack_from("<I", head, 0)[0]
     map_name = head[4:132].split(b"\0", 1)[0].decode("cp949", "replace")
@@ -77,9 +77,9 @@ def decode_wld(raw: bytes, source: str = "<bytes>") -> dict[str, Any]:
         filemark_version=filemark_ver,
         section_marks=dict(zip(names, marks)),
         bytecrypt_source_sha256=cipher.source_sha256,
-        decoded_header_bytes=160,
-        opaque_world_payload_bytes=len(raw) - HEADER_SIZE - 160,
-        opaque_world_payload_sha256=hashlib.sha256(raw[HEADER_SIZE + 160:]).hexdigest(),
+        decoded_header_bytes=156,
+        opaque_world_payload_bytes=len(raw) - HEADER_SIZE - 156,
+        opaque_world_payload_sha256=hashlib.sha256(raw[HEADER_SIZE + 156:]).hexdigest(),
         reason="Octree, terrain, objects, light, weather, gate and collision serializers not decoded",
     )
     return result
