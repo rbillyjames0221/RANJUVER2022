@@ -3,11 +3,13 @@ extends Node3D
 ## Imported models remain optional until RanClient .x + animation parity is proven.
 
 const HUD_SCRIPT = preload("res://scripts/hud.gd")
+const RIG_PREVIEW_SCRIPT = preload("res://scripts/legacy_rig_preview.gd")
 
 var _actor: CharacterBody3D
 var _camera: Camera3D
 var _hud
 var _shown_model: Node3D
+var _rig_preview: Node3D
 var _camera_angle: float = 0.0
 const MOVE_SPEED := 4.0
 const GRAVITY := 22.0
@@ -17,6 +19,7 @@ func _ready() -> void:
     _build_environment()
     _build_actor()
     _build_camera()
+    _build_rig_preview()
     _hud = HUD_SCRIPT.new()
     add_child(_hud)
     _hud.model_requested.connect(_show_model)
@@ -116,6 +119,15 @@ func _build_camera() -> void:
     _camera.look_at(_actor.global_position + Vector3(0, 0.4, 0))
 
 
+func _build_rig_preview() -> void:
+    _rig_preview = RIG_PREVIEW_SCRIPT.new()
+    _rig_preview.name = "OptionalOriginal29FrameRigGizmo"
+    _rig_preview.position = Vector3(-3.5, 0, 0)
+    add_child(_rig_preview)
+    _rig_preview.load_source("res://generated/rigs/b_3lvl_f.rig.json")
+    _rig_preview.visible = false
+
+
 func _physics_process(delta: float) -> void:
     var movement := Vector2.ZERO
     if Input.is_key_pressed(KEY_W) or Input.is_key_pressed(KEY_UP):
@@ -151,6 +163,12 @@ func _unhandled_input(event: InputEvent) -> void:
         _camera_angle -= event.relative.x * 0.006
     elif event is InputEventScreenDrag:
         _camera_angle -= event.relative.x * 0.005
+    elif event is InputEventKey and event.pressed and not event.echo and event.keycode == KEY_F9:
+        if _rig_preview.has_original_rig:
+            _rig_preview.visible = not _rig_preview.visible
+            _hud.notify("29-frame original-source rest preview (no mesh/animation parity)" if _rig_preview.visible else "Rest preview hidden")
+        else:
+            _hud.notify("No original X rig IR. Run RanPort x_skeleton converter after LFS hydration")
     elif event is InputEventKey and event.pressed and not event.echo and event.keycode == KEY_ESCAPE:
         _hud.close_panel()
 
