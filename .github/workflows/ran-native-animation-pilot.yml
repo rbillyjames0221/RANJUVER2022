@@ -1,0 +1,79 @@
+name: RAN original native animation scene pilot
+on:
+  push:
+    branches: ["godot/full-client-assets"]
+    paths:
+      - "RanPort/Converters/export_animation.gd"
+      - "RanPort/Converters/test_native_animation.gd"
+      - "RanPort/Converters/animation_bin.py"
+      - "RanPort/Converters/x_skeleton.py"
+      - ".github/workflows/ran-native-animation-pilot.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  original-animation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Hydrate original matched skeleton and animation
+        run: |
+          git lfs pull --include="RanClient/RAN EP7/data/skeleton/101_5F_enemy_BOSS.X,RanClient/RAN EP7/data/animation/101_5f_enemy_boss_attack.bin" --exclude=""
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib, json
+          from RanPort.Converters.x_skeleton import decode_rig
+          from RanPort.Converters.animation_bin import decode_bin
+          from RanPort.Converters.animation_cfg import decode_cfg
+          root=Path("RanClient/RAN EP7/data")
+          out=Path("/tmp/ran-native-animation")
+          out.mkdir(exist_ok=True)
+          rig=root/"skeleton/101_5F_enemy_BOSS.X"
+          clip=root/"animation/101_5f_enemy_boss_attack.bin"
+          cfg=root/"animation/101_5f_enemy_boss_attack.cfg"
+          for path,oid,size in [(rig,"33e9add3db7085990c95553e52a878c3721554bc68636ff4e8de7fa39b0e1957",129723),(clip,"380df2d3b29e9e91beab1948b6a0f2acf477842ed04f7ad65a0a709de41e254e",78491)]:
+              raw=path.read_bytes()
+              assert len(raw)==size and hashlib.sha256(raw).hexdigest()==oid,path
+          metadata=decode_cfg(cfg.read_bytes(),cfg.as_posix())
+          refs=metadata["core"]["references"]
+          assert Path(refs["skeleton_x"].replace("\\","/")).name.casefold()==rig.name.casefold(),refs
+          assert Path(refs["clip_x"].replace("\\","/")).stem.casefold()==clip.stem.casefold(),refs
+          skeleton=decode_rig(rig.read_bytes(),source=rig.as_posix())
+          animation=decode_bin(clip.read_bytes(),source=clip.as_posix())
+          for name,data in [("rig",skeleton),("clip",animation),("cfg",metadata)]:
+              (out/(name+".json")).write_text(json.dumps(data,indent=2,allow_nan=False))
+          names={frame["name"] for frame in skeleton["frames"]}
+          missing=sorted({track["bone_name"] for group in animation["groups"] for track in group["tracks"]}-names)
+          print("ORIGINAL_RIG_CLIP_MATCH",skeleton["frame_count"],animation["track_count"],"missing",missing)
+          assert not missing,missing
+          PY
+      - name: Get pinned Godot build
+        run: |
+          curl --retry 3 -fL -o /tmp/godot.zip https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_linux.x86_64.zip
+          unzip -q /tmp/godot.zip -d /tmp
+          chmod +x /tmp/Godot_v4.7.2-stable_linux.x86_64
+      - name: Generate native PackedScene and prove bone animation keys execute
+        run: |
+          set -o pipefail
+          cd /tmp/ran-native-animation
+          printf 'config_version=5\n[rendering]\nrenderer/rendering_method="gl_compatibility"\n' > project.godot
+          cp "$GITHUB_WORKSPACE/RanPort/Converters/export_animation.gd" .
+          cp "$GITHUB_WORKSPACE/RanPort/Converters/test_native_animation.gd" .
+          /tmp/Godot_v4.7.2-stable_linux.x86_64 --headless --path . --script res://export_animation.gd -- "$PWD/rig.json" "$PWD/clip.json" res://generated/boss_attack.tscn 2>&1 | tee export.log
+          grep -q NATIVE_ANIMATION_PREVIEW_EXPORTED export.log
+          /tmp/Godot_v4.7.2-stable_linux.x86_64 --headless --path . --script res://test_native_animation.gd -- res://generated/boss_attack.tscn 2>&1 | tee playback.log
+          grep -q NATIVE_ANIMATION_KEY_PLAYBACK_PASS playback.log
+          if grep -Ei 'SCRIPT ERROR|Parse Error|Invalid call|Failed to load script' export.log playback.log; then exit 3; fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: original-native-animation-preview-evidence
+          path: /tmp/ran-native-animation/
+          retention-days: 7
+          if-no-files-found: warn
