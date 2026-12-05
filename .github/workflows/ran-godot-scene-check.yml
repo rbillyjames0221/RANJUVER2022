@@ -54,3 +54,10 @@ jobs:
           set -o pipefail
           /tmp/Godot_v4.7.2-stable_linux.x86_64 --headless --path RanGodot --script res://scripts/test_ui_smoke.gd 2>&1 | tee /tmp/godot-ui-smoke.log
           if grep -Ei 'SCRIPT ERROR|Parse Error|Failed to load script|Invalid call|RAN_UI_SMOKE_FAILURE' /tmp/godot-ui-smoke.log; then exit 4; fi
+
+      - name: Exercise original UI layout geometry in running Godot
+        run: |
+          set -o pipefail
+          /tmp/Godot_v4.7.2-stable_linux.x86_64 --headless --path RanGodot --script res://scripts/test_legacy_layouts.gd 2>&1 | tee /tmp/godot-layout-smoke.log
+          grep -q "RAN_LAYOUT_PREVIEW_PASS" /tmp/godot-layout-smoke.log
+          if grep -Ei 'SCRIPT ERROR|Parse Error|Invalid call|RAN_LAYOUT_PREVIEW_FAILURE' /tmp/godot-layout-smoke.log; then exit 5; fi

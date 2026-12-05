@@ -11,6 +11,7 @@ config/features=PackedStringArray("4.7", "GL Compatibility")
 AssetCatalog="*res://scripts/asset_catalog.gd"
 NetworkClient="*res://scripts/network_client.gd"
 GameState="*res://scripts/game_state.gd"
+LegacyUIInspector="*res://scripts/legacy_ui_inspector.gd"
 
 [display]
 window/size/viewport_width=1280
