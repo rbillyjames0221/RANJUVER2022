@@ -291,6 +291,7 @@ def convert(
     allow_animation_cfg: bool = False,
     allow_animation_bin: bool = False,
     allow_world_metadata: bool = False,
+    selected_paths: set[str] | None = None,
     max_conversions: int = 0,
 ) -> dict[str, Any]:
     """Stage verified byte copies and optional *experimental* converters.
@@ -313,6 +314,7 @@ def convert(
     world_metadata: list[dict[str, Any]] = []
     seen_outputs: dict[str, str] = {}
     conversions = 0
+    selected_seen: set[str] = set()
     # Index all plausible original texture locations once. Never resolve a
     # bare filename by guesswork when multiple source families share it.
     all_image_files = [
@@ -323,6 +325,20 @@ def convert(
     available_images = image_index(all_image_files)
     for source, relative in list_files(client_root):
         suffix, family = relative.suffix.casefold(), classify(relative)
+        full_name = "RanClient/" + relative.as_posix()
+        # Chunking never silently removes paths. All unselected original paths
+        # retain explicit deferred dispositions in this full-client ledger.
+        if selected_paths is not None and full_name not in selected_paths and (
+                family not in EXCLUDED | TOOL | {"GUI"}):
+            entries.append({
+                "source_path": full_name, "family": family,
+                "state": "DEFERRED_NOT_SELECTED_IN_LFS_BATCH",
+                "reason": "Exact bounded batch excludes this source",
+                "artifacts": [], "parity_verified": False,
+            })
+            continue
+        if selected_paths is not None and full_name in selected_paths:
+            selected_seen.add(full_name)
         should_try = family not in EXCLUDED | TOOL | {"GUI"} and (
             suffix in STAGED or (allow_dds and suffix == ".dds") or
             (allow_x and suffix == ".x") or
@@ -417,6 +433,12 @@ def convert(
                 raise ValueError("Output collision: %s versus %s" % (seen_outputs[k], row["source_path"]))
             seen_outputs[k] = row["source_path"]
         entries.append(row)
+    if selected_paths is not None:
+        missing_selection = sorted(selected_paths - selected_seen)
+        if missing_selection:
+            raise ValueError(
+                "Selected original assets missing from current client tree or excluded: "
+                + str(missing_selection[:12]))
     # Treat RAN UI as one ordered set; each source file retains a separate row.
     ui_root = client_root / "RAN EP7" / "data" / "gui"
     if ui_root.is_dir() and (ui_root / "XMLList.ini").exists():
@@ -464,6 +486,7 @@ def convert(
     catalog = {
         "schema_version": 1, "converter_version": VERSION,
         "source_root": "RanClient/RAN EP7", "files_visited": len(entries),
+        "selected_batch_sources": len(selected_seen) if selected_paths is not None else None,
         "input_files": scan["total_files"], "lfs_pointer_count": scan["pointer_count"],
         "lfs_original_bytes_unavailable": scan["lfs_declared_bytes"],
         "state_counts": counts, "ui": ui_summary, "localization": text_summary,

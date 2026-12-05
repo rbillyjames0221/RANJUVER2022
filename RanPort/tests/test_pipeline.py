@@ -147,6 +147,23 @@ class PipelineTests(unittest.TestCase):
             output.write_bytes(output.read_bytes() + b" ")
             self.assertFalse(verify_catalog(dest)["ok"])
 
+    def test_explicit_bounded_source_selection_still_accounts_for_all_inputs(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = pathlib.Path(temp) / "RanClient"
+            tex = root / "RAN EP7" / "textures"
+            tex.mkdir(parents=True)
+            (tex / "first.png").write_bytes(PNG)
+            (tex / "second.png").write_bytes(PNG)
+            chosen = {"RanClient/RAN EP7/textures/first.png"}
+            converted = convert(root, pathlib.Path(temp) / "selected", selected_paths=chosen)
+            self.assertEqual(converted["files_visited"], 2)
+            self.assertEqual(converted["selected_batch_sources"], 1)
+            self.assertEqual(converted["state_counts"]["STAGED_UNVERIFIED"], 1)
+            self.assertEqual(converted["state_counts"]["DEFERRED_NOT_SELECTED_IN_LFS_BATCH"], 1)
+            self.assertTrue(verify_catalog(pathlib.Path(temp) / "selected")["ok"])
+            with self.assertRaisesRegex(ValueError, "Selected original assets missing"):
+                convert(root, pathlib.Path(temp) / "invalid", selected_paths={"RanClient/RAN EP7/textures/missing.png"})
+
     def test_no_output_inside_legacy_tree(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = pathlib.Path(tmp) / "RanClient"
