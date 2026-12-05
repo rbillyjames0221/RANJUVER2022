@@ -128,7 +128,6 @@ func _load_source() -> void:
     for source in _model.get("sources", []):
         if source is Dictionary and source.get("controls", 0) > 0:
             _picker.add_item(str(source.get("file", "")))
-    _picker.sort_items_by_text()
     _info.text = "Loaded %d layouts; all positions are RAW original control-local values." % _picker.item_count
 
 
