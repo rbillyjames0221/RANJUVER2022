@@ -1,0 +1,132 @@
+name: RAN original CPS skinned asset pilot
+on:
+  push:
+    branches: ["godot/full-client-assets"]
+    paths:
+      - "RanPort/Converters/skin_audit.py"
+      - "RanPort/Converters/skin_piece.py"
+      - "RanPort/Converters/export_skin_piece.py"
+      - "RanPort/tests/test_skin*.py"
+      - "RanPort/tests/test_export_skin_piece.py"
+      - ".github/workflows/ran-godot-skin-pilot.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  original-skin-pilot:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Execute conversion regression suite
+        run: python -m unittest discover -s RanPort/tests -v
+      - name: Install Assimp
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y assimp-utils
+      - name: Hydrate and verify bounded original dependency graph
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib, json, re, subprocess
+          from RanPort.Converters.skin_piece import decode, resolve
+          from RanPort.Converters.export_skin_piece import convert_piece
+          root=Path("RanClient/RAN EP7/data")
+          out=Path("/tmp/ran-skin-pilot")
+          out.mkdir(exist_ok=True)
+          samples=["101_5F_enemy_BOSS_1.cps","101_5F_enemy_BOSS_2.cps","2011_npc_art.cps"]
+          evidence=[]
+          def hydrate(p):
+              rel=p.as_posix()
+              pointer=subprocess.check_output(["git","show","HEAD:"+rel])
+              oid=re.search(rb"^oid sha256:([0-9a-f]{64})$",pointer,re.M)
+              size=re.search(rb"^size ([0-9]+)$",pointer,re.M)
+              if oid and size:
+                  if int(size[1])>32*1024*1024 or any(c in rel for c in ",*?[]"):
+                      raise ValueError("Dependency exceeds pilot policy")
+                  subprocess.run(["git","lfs","pull","--include="+rel,"--exclude="],check=True,timeout=120)
+                  raw=p.read_bytes()
+                  assert len(raw)==int(size[1]) and hashlib.sha256(raw).hexdigest()==oid[1].decode(),rel
+              else:
+                  assert p.read_bytes()==pointer,rel
+          for name in samples:
+              piece=root/"skinobject"/name
+              entry={"source":piece.as_posix(),"status":"BLOCKED"}
+              try:
+                  hydrate(piece)
+                  info=decode(piece.read_bytes(),piece.as_posix())
+                  (out/(piece.stem+".cps.json")).write_text(json.dumps(info,indent=2))
+                  entry["cps_decoded"]=True
+                  for field,family in (("skin","skin"),("skeleton","skeleton")):
+                      dep=resolve(root,info[field]["text"],family)
+                      hydrate(dep)
+                      entry[field]=dep.as_posix()
+                  report=convert_piece(piece,root,out/(piece.stem+".glb"))
+                  (out/(piece.stem+".skin-report.json")).write_text(json.dumps(report,indent=2))
+                  entry["status"]=report["status"]
+              except Exception as exc:
+                  entry["error"]=str(exc)
+              evidence.append(entry)
+              print(json.dumps(entry))
+          (out/"pilot-evidence.json").write_text(json.dumps(evidence,indent=2))
+          assert any(x["status"]=="SKIN_GLB_PREVIEW_EXPORTED" for x in evidence),"No original skinned preview exported; inspect artifact evidence"
+          PY
+      - name: Get pinned Godot build
+        run: |
+          curl --retry 3 -fL -o /tmp/godot.zip https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_linux.x86_64.zip
+          unzip -q /tmp/godot.zip -d /tmp
+          chmod +x /tmp/Godot_v4.7.2-stable_linux.x86_64
+      - name: Verify actual GLB produces skinned Godot scene nodes
+        run: |
+          mkdir -p /tmp/ran-godot-check
+          printf 'config_version=5\n[rendering]\nrenderer/rendering_method="gl_compatibility"\n' > /tmp/ran-godot-check/project.godot
+          cat > /tmp/ran-godot-check/check.gd <<'GD'
+          extends SceneTree
+          func _initialize():
+              var paths = OS.get_cmdline_user_args()
+              var failures = 0
+              for path in paths:
+                  var doc = GLTFDocument.new()
+                  var state = GLTFState.new()
+                  var err = doc.append_from_file(path, state)
+                  if err != OK:
+                      push_error("GLB load failed: " + path)
+                      failures += 1
+                      continue
+                  var scene = doc.generate_scene(state)
+                  if scene == null:
+                      failures += 1
+                      continue
+                  var bones = 0
+                  var skins = 0
+                  for n in scene.find_children("*", "Skeleton3D", true, false):
+                      bones += n.get_bone_count()
+                  for n in scene.find_children("*", "MeshInstance3D", true, false):
+                      if n.skin != null and n.mesh != null:
+                          skins += 1
+                  if bones == 0 or skins == 0:
+                      push_error("No skinned skeleton/mesh: " + path)
+                      failures += 1
+                  else:
+                      print("RAN_SKIN_IMPORT_PREVIEW_PASS ",path," bones=",bones," skins=",skins)
+                  scene.free()
+              quit(1 if failures > 0 or paths.is_empty() else 0)
+          GD
+          set -o pipefail
+          /tmp/Godot_v4.7.2-stable_linux.x86_64 --headless --path /tmp/ran-godot-check --script /tmp/ran-godot-check/check.gd -- /tmp/ran-skin-pilot/*.glb 2>&1 | tee /tmp/ran-skin-pilot/godot-import.log
+          grep -q "RAN_SKIN_IMPORT_PREVIEW_PASS" /tmp/ran-skin-pilot/godot-import.log
+          if grep -Ei 'SCRIPT ERROR|Parse Error|Failed to load script|Invalid call' /tmp/ran-skin-pilot/godot-import.log; then exit 3; fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ran-original-skinned-preview-evidence
+          path: /tmp/ran-skin-pilot/
+          retention-days: 7
+          if-no-files-found: warn
