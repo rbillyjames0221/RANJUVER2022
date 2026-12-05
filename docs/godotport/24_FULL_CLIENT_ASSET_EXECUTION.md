@@ -81,3 +81,7 @@ ImageMagick DDS and Assimp X export are experimental; they require their executa
 - Record E3 binary semantic roundtrip; E4 original-vs-Godot visual, bone, collision, VFX and timing fixtures; E5 platform memory/performance, build and import results. Only then approve a Godot content release.
 
 **Safety:** This status is an evidence-based, not an estimated, completion claim. A 55,950-row ledger or successful one-family metadata export is NOT 100% successfully converted Godot assets. Unverified assets remain BLOCKED.
+
+## Phase 2 continuation
+
+See [Phase 2 original skin and animation validation](25_ORIGINAL_SKIN_ANIMATION_VALIDATION.md) for later verified original-asset and native Godot playback evidence. The earlier counts and release limitations above remain the initial baseline, not a claim of complete conversion.
