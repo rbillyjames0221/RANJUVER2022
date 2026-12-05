@@ -77,7 +77,7 @@ class Phase3Tests(unittest.TestCase):
         with self.assertRaises(PieceError):decode_wld0(world_fixture()[:-20],cipher=Identity())
     def test_egp_point_light(self):
         prop=f(*([1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1]))+u(0)+f(0,4)+u(0)+f(*([1]*16))
-        raw=hdr("EFF_PROPGROUP",0x200,2)+u(0)+f(*([0]*9))+u(1,19,0x101)+blk(prop)+b"tail"
+        raw=hdr("EFF_PROPGROUP",0x200,2)+u(0)+f(*([0]*9))+u(1,19,0x101)+blk(prop)+struct.pack("<HH",100,101)+f(0,0)+u(0,0,0,0)+b"tail"
         x=decode_egp(raw,cipher=Identity())
         self.assertTrue(x["root"]["preview_supported"])
         self.assertEqual(x["root"]["lifetime"],4)

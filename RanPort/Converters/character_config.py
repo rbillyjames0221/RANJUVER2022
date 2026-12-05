@@ -69,9 +69,19 @@ def decode_chf(raw,source="",cipher=None):
         out["scale"],out["height"],out["radius"]=c.floats(3)
         out["max"],out["min"]=c.floats(3),c.floats(3)
         out["world_object"]=c.flag()
+    elif version in (0x100,0x101,0x102):
+        if c.flag():
+            out["max"],out["min"]=c.floats(3),c.floats(3)
+        else:
+            out["max"],out["min"]=[7,20,7],[-7,0,-7]
+        if version!=0x100 and c.flag():
+            out["world_object"]=c.flag()
+            if c.flag():
+                out["height"],out["radius"]=c.floats(2)
+                out["legacy_final_exists_flag"]=c.flag()
     elif version in (0x104,0x106,0x107,0x108):
         out["scale"]=c.floats(1)[0]
     tail=c.data[c.pos:]
-    out.update(status="CHF_COMPOSITION_DECODED" if not tail and version==0x200 else "CHF_PREFIX_DECODED_REMAINDER_BLOCKED",
+    out.update(status="CHF_COMPOSITION_DECODED" if not tail and version in (0x100,0x101,0x102,0x200) else "CHF_PREFIX_DECODED_REMAINDER_BLOCKED",
                tail_bytes=len(tail),tail_sha256=hashlib.sha256(tail).hexdigest(),tail_hex=tail.hex())
     return out
