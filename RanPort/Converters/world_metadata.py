@@ -53,13 +53,13 @@ def decode_wld(raw: bytes, source: str = "<bytes>") -> dict[str, Any]:
     if filetype != "LAND.MAN" or ver not in SUPPORTED_WLD:
         result["reason"] = "Original DxLandMan unsupported LAND.MAN magic/version"
         return result
-    if ver != 0x0200:
-        result.update(status="BLOCKED_WLD_LEGACY_LAYOUT",
-                      reason="Original pre-0200 map/FILEMARK layout requires exact branch-specific decoder")
-        return result
-    cipher = OriginalByteCrypt()
-    # File header remains plaintext in CSerialFile; WLD body is per-read BYTECRYPT.
-    head = cipher.decode("WLD", raw[HEADER_SIZE:HEADER_SIZE + 156])
+    # All supported DxLandMan::LoadFile_VER108 .. VER200 variants begin with
+    # SNATIVEID DWORD + MAXLANDNAME[128] + SLAND_FILEMARK.LoadSet().
+    # Only >=0x0200 activates EMBYTECRYPT_WLD; older bodies are plaintext.
+    cipher = OriginalByteCrypt() if ver >= 0x0200 else None
+    head = raw[HEADER_SIZE:HEADER_SIZE + 156]
+    if cipher is not None:
+        head = cipher.decode("WLD", head)
     if len(head) < 156:
         raise WorldDecodeError("WLD_TRUNCATED_ID_NAME_AND_MARKS")
     map_id = struct.unpack_from("<I", head, 0)[0]
@@ -76,7 +76,7 @@ def decode_wld(raw: bytes, source: str = "<bytes>") -> dict[str, Any]:
         map_id_u32=map_id, map_name=map_name,
         filemark_version=filemark_ver,
         section_marks=dict(zip(names, marks)),
-        bytecrypt_source_sha256=cipher.source_sha256,
+        bytecrypt_source_sha256=cipher.source_sha256 if cipher else None,
         decoded_header_bytes=156,
         opaque_world_payload_bytes=len(raw) - HEADER_SIZE - 156,
         opaque_world_payload_sha256=hashlib.sha256(raw[HEADER_SIZE + 156:]).hexdigest(),
