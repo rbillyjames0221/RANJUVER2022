@@ -110,3 +110,63 @@ jobs:
           path: /tmp/ran-bin-real/
           retention-days: 7
           if-no-files-found: warn
+
+  full-client-asset-ledger:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Plan bounded Git LFS hydration of all 55,950 original client paths
+        run: |
+          python -m RanPort.Converters.full_asset_batches \
+            --client-root RanClient \
+            --max-batch-bytes 67108864 \
+            --max-batch-files 150 \
+            --out /tmp/ran-full-lfs-plan.json
+      - name: Run all hydrated safe converters and native source metadata import
+        run: |
+          python -m RanPort.cli convert \
+            --client-root RanClient --out /tmp/ran-godot-full-assets \
+            --allow-animation-cfg --allow-animation-bin --allow-world-metadata --allow-rig-ir
+      - name: Verify complete catalog artifact hashes, original pointer accounting and no false parity
+        run: |
+          python -m RanPort.cli verify --out /tmp/ran-godot-full-assets
+          python - <<'PY'
+          from pathlib import Path
+          import json
+          plan=json.loads(Path("/tmp/ran-full-lfs-plan.json").read_text(encoding="utf-8"))
+          cat=json.loads(Path("/tmp/ran-godot-full-assets/asset_catalog.json").read_text(encoding="utf-8"))
+          report=json.loads(Path("/tmp/ran-godot-full-assets/conversion_report.json").read_text(encoding="utf-8"))
+          assert plan["full_client_total_files"]==55950, "Original full client LFS path coverage mismatch"
+          assert sum(plan["state_counts"].values())==55950
+          assert cat["files_visited"]==55950==report["total_files"]
+          assert sum(cat["state_counts"].values())==55950, "Missing original asset row"
+          assert cat["proven_parity"] is False and report["unverified"] is True
+          assert len(cat["animation_configs"])==6734, "Original CFG metadata output count incomplete"
+          assert len(cat["animation_curves"])==0, "Unhydrated Git LFS objects must remain blocked"
+          assert report["casefold_collisions"]==[]
+          print("RAN_ASSET_LEDGER_FULL_CLIENT_PASS files=",cat["files_visited"],
+                " cfg_outputs=",len(cat["animation_configs"]),
+                " LFS_batches=",plan["batch_count"],
+                " LFS_planned_bytes=",plan["planned_original_bytes"],
+                " LFS_deferred=",cat["state_counts"].get("POINTER_BLOCKED",0))
+          print("RAN_ASSET_LEDGER_CONVERSION_STATES",cat["state_counts"])
+          print("RAN_ASSET_RELEASE_NOT_APPROVED: original art/animation/world/parity BLOCKED")
+          PY
+      - name: Publish complete source-to-output proof and all decoded source CFG JSON
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ran-all-client-asset-ledger-and-cfg-ir-unverified
+          path: |
+            /tmp/ran-full-lfs-plan.json
+            /tmp/ran-godot-full-assets/asset_catalog.json
+            /tmp/ran-godot-full-assets/conversion_report.json
+            /tmp/ran-godot-full-assets/animation/cfg/
+          retention-days: 7
+          if-no-files-found: warn
