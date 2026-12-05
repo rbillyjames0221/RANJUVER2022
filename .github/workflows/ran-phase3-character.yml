@@ -41,15 +41,49 @@ jobs:
           print("CHARACTER_BUILD_EVIDENCE",r)
           assert r["status"]=="CHARACTER_PREVIEW_ASSEMBLED",r
           assert len(r["slots"])==2 and len(r["animations"])==10
-          assert all(x["status"]=="TEXTURED_CPS_PREVIEW" for x in r["slots"]),r
+          assert all(x["status"] in ("TEXTURED_CPS_PREVIEW","PARTIAL_TEXTURED_CPS_PREVIEW") for x in r["slots"]),r
+          # Missing textures are a distinct source integrity failure, not a geometry failure.
+          runtime=Path("RanClient/RAN EP7")
+          names={p.name.casefold() for p in runtime.rglob("*") if p.is_file()}
+          blockers=[b for x in r["slots"] for b in x["material_blockers"]]
+          for b in blockers:
+              ref=b["texture"]
+              assert Path(ref).name.casefold() not in names and Path(ref).with_suffix(".mtf").name.casefold() not in names, b
+          print("BOSS_SOURCE_MISSING_TEXTURES",len(blockers),[b["texture"] for b in blockers])
           assert all(x["status"]=="NATIVE_ANIMATION_PREVIEW_EXPORTED" for x in r["animations"]),r
           assert all(x["git_verified"] for x in r["source_objects"].values())
           print(invoke("/tmp/godot/Godot_v4.7.2-stable_linux.x86_64",p,Path("RanPort/Converters/test_character_preview.gd"),["res://generated/character.tscn"],"NATIVE_CHARACTER_WEIGHTED_MOTION_PASS"))
+          PY
+      - name: Build additional original characters with available texture names
+        if: always()
+        run: |
+          python -m RanPort.Converters.batch_character_build --runtime "RanClient/RAN EP7" --out /tmp/ran-character-samples --select data/skinobject/mob_egg.chf --select data/skinobject/mob_bat_gangster.chf --select data/skinobject/mob_blue_snowman.chf --max-characters 3 --max-clips 2 --max-bytes 134217728 --godot /tmp/godot/Godot_v4.7.2-stable_linux.x86_64 --hydrate-lfs || true
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          out=Path("/tmp/ran-character-samples")
+          complete=[]
+          for p in out.rglob("character-build-report.json"):
+              r=json.loads(p.read_text())
+              good=[s for s in r["slots"] if s["status"]=="TEXTURED_CPS_PREVIEW"]
+              textures=0
+              overrides=0
+              for s in good:
+                  m=json.loads((Path(s["output"]).parent/"piece-report.json").read_text())
+                  textures+=len(m["texture_results"])
+                  overrides+=len(m.get("override_slots",[]))
+              print("TEXTURED_CHARACTER_SAMPLE",p.parent.name,r["status"],"slots",len(good),"textures",textures,"overrides",overrides)
+              if r["status"]=="CHARACTER_PREVIEW_ASSEMBLED" and good and len(good)==len(r["slots"]) and textures:
+                  complete.append(p.parent.name)
+          assert complete,"No fully textured original sample assembled"
+          print("ORIGINAL_TEXTURED_CHARACTER_PASS",complete)
           PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: chf-textured-native-character
-          path: /tmp/ran-character-batch/
+          path: |
+            /tmp/ran-character-batch/
+            /tmp/ran-character-samples/
           if-no-files-found: warn
           retention-days: 7
