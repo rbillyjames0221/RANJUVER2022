@@ -4,6 +4,9 @@ on:
     branches: ["godot/full-client-assets"]
     paths:
       - "RanPort/Converters/character_build.py"
+      - "RanPort/Converters/x_compression.py"
+      - "RanPort/Converters/x_skeleton.py"
+      - "RanPort/Converters/material_slots.py"
       - "RanPort/Converters/batch_character_build.py"
       - "RanPort/Converters/merge_character_clips.gd"
       - ".github/workflows/ran-phase3-character.yml"
@@ -23,6 +26,7 @@ jobs:
           python-version: "3.12"
       - run: |
           pip install Pillow==12.0.0
+          python -m unittest discover -s RanPort/tests -v
           sudo apt-get update -qq
           sudo apt-get install -y assimp-utils
           curl -fsSL --retry 3 https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_linux.x86_64.zip -o /tmp/godot.zip
