@@ -73,26 +73,38 @@ def decode(raw, source='', cipher=None):
         raise PieceError('LFS pointer only')
     if not 4 <= len(raw) <= 64 * 1024 * 1024:
         raise PieceError('CPS size outside bounds')
-    version = struct.unpack_from('<I', raw)[0]
-    supported = (0x0108,0x0109,0x0110,0x0112,0x0113,0x0114,0x0115,0x0116,0x0200,0x0201)
+    # CSerialFile::ReadFileType consumes FILETYPESIZE=128 plus DWORD file ID.
+    # SavePiece leaves the file type at the basestream default.
+    if len(raw) < 136 or raw[:128].split(b'\0', 1)[0] != b'default':
+        raise PieceError('Missing or truncated default CSerialFile header')
+    file_id, version = struct.unpack_from('<II', raw, 128)
+    supported = (0x0101,0x0102,0x0103,0x0104,0x0105,0x0106,0x0107,0x0108,0x0109,0x0110,0x0112,0x0113,0x0114,0x0115,0x0116,0x0200,0x0201)
     if version not in supported:
         raise PieceError('Unsupported CPS version %04x' % version)
-    payload = raw[4:]
+    payload = raw[136:]
     if version >= 0x0200:
         if cipher is None:
             from RanPort.Converters.bytecrypt import OriginalByteCrypt
             cipher = OriginalByteCrypt()
         payload = cipher.decode('PIECE', payload)
     c = Cursor(payload)
-    result = {'schema_version':1, 'source_path':source, 'source_sha256':hashlib.sha256(raw).hexdigest(),
-              'version':version, 'reference':c.u32(), 'skeleton':c.string(), 'skin':c.string(), 'mesh':c.string()}
+    result = {'schema_version':2, 'source_path':source, 'source_sha256':hashlib.sha256(raw).hexdigest(),
+              'file_type':'default', 'file_id':file_id, 'version':version, 'reference':c.u32()}
+    if version <= 0x0107:
+        result['skin'], result['skeleton'] = c.string(), c.string()
+        result['piece_type_native'] = c.u32()
+        result['weapon_back_native'] = c.u32() if version >= 0x0106 else None
+        result['mesh'] = c.string()
+    else:
+        result['skeleton'], result['skin'], result['mesh'] = c.string(), c.string(), c.string()
     if 0x0112 <= version <= 0x0116:
         result['legacy_0112_marker'] = c.u32()
-    n = c.u32()
+    n = c.u32() if version >= 0x0104 else 0
     if n > 4096:
         raise PieceError('Excessive material count')
     result['materials'] = [material(c) for _ in range(n)]
-    result['piece_type_native'], result['weapon_back_native'] = c.u32(), c.u32()
+    if version >= 0x0108:
+        result['piece_type_native'], result['weapon_back_native'] = c.u32(), c.u32()
     tail = payload[c.pos:]
     result.update(status='PARTIAL_CPS_DEPENDENCIES_DECODED', decoded_payload_bytes=c.pos,
                   opaque_tail_bytes=len(tail), opaque_tail_sha256=hashlib.sha256(tail).hexdigest(),
