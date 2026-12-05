@@ -36,8 +36,8 @@ jobs:
           from RanPort.Converters.world_metadata import convert_file
           import hashlib,json,struct
           files={
-            "2010_228.mmp":("172e59462d948f1c70adfb81fbef770dd5c68034402330cbf6c761414bac834",126),
-            "MarketPlace.mmp":("21672a1b2b265e794f41f0375f8a9988bd2929305f2c4a67ae41a80bc1a7839a6",125),
+            "2010_228.mmp":("172e59462d948f1c70adfb81ffbef770dd5c68034402330cbf6c761414bac834",126),
+            "MarketPlace.mmp":("21672a1b2b265e794f41f0375f8a9988bd229305f2c4a67ae41a80bc1a7839a6",125),
             "Lead01_waitingroom.wld":("dc8c41e4d9d99eddd10a296c8198be61eb42dc20e7989baeb62df07abf73a2f7",65476),
           }
           source=Path("RanClient/RAN EP7/data/map")
