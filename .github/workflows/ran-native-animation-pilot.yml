@@ -5,6 +5,8 @@ on:
     paths:
       - "RanPort/Converters/export_animation.gd"
       - "RanPort/Converters/test_native_animation.gd"
+      - "RanPort/Converters/assemble_character_preview.gd"
+      - "RanPort/Converters/test_character_preview.gd"
       - "RanPort/Converters/animation_bin.py"
       - "RanPort/Converters/x_skeleton.py"
       - ".github/workflows/ran-native-animation-pilot.yml"
@@ -70,6 +72,41 @@ jobs:
           /tmp/Godot_v4.7.2-stable_linux.x86_64 --headless --path . --script res://test_native_animation.gd -- res://generated/boss_attack.tscn 2>&1 | tee playback.log
           grep -q NATIVE_ANIMATION_KEY_PLAYBACK_PASS playback.log
           if grep -Ei 'SCRIPT ERROR|Parse Error|Invalid call|Failed to load script' export.log playback.log; then exit 3; fi
+      - name: Hydrate original boss equipment meshes and export their skins
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y assimp-utils
+          git lfs pull --include="RanClient/RAN EP7/data/skinobject/101_5F_enemy_BOSS_1.cps,RanClient/RAN EP7/data/skinobject/101_5F_enemy_BOSS_2.cps,RanClient/RAN EP7/data/skin/101_5F_enemy_BOSS_1.X,RanClient/RAN EP7/data/skin/101_5F_enemy_BOSS_2.X" --exclude=""
+          python - <<'PY'
+          import hashlib,json
+          from pathlib import Path
+          from RanPort.Converters.export_skin_piece import convert_piece
+          root=Path("RanClient/RAN EP7/data")
+          out=Path("/tmp/ran-native-animation")
+          expected=[
+              ("skinobject/101_5F_enemy_BOSS_1.cps","59b134065c510ba8f907a82c4dd94c40731e7fa27403b9f254a04ff8f32254dc",13510),
+              ("skinobject/101_5F_enemy_BOSS_2.cps","c85ea2b27f0e59d47d9e240525a717306b157764e2c806a3b38ce0f1312c8c57",3127),
+              ("skin/101_5F_enemy_BOSS_1.X","16981e7c6d2d1139fc7b9d04b3a20a67ec0183e2d08af3a01f4fad95a326510b",697917),
+              ("skin/101_5F_enemy_BOSS_2.X","ac5a9d34f04a488007219ec9bdda9f8c3a4e77d5a52006fcf16720b1bd034158",176079)]
+          for path,oid,size in expected:
+              raw=(root/path).read_bytes()
+              assert len(raw)==size and hashlib.sha256(raw).hexdigest()==oid,path
+          for i in (1,2):
+              piece=root/f"skinobject/101_5F_enemy_BOSS_{i}.cps"
+              report=convert_piece(piece,root,out/f"boss_{i}.glb")
+              (out/f"boss_{i}.skin-report.json").write_text(json.dumps(report,indent=2))
+          PY
+      - name: Assemble full rig, original meshes and clip, then test weighted motion
+        run: |
+          set -o pipefail
+          cd /tmp/ran-native-animation
+          cp "$GITHUB_WORKSPACE/RanPort/Converters/assemble_character_preview.gd" .
+          cp "$GITHUB_WORKSPACE/RanPort/Converters/test_character_preview.gd" .
+          /tmp/Godot_v4.7.2-stable_linux.x86_64 --headless --path . --script res://assemble_character_preview.gd -- res://generated/boss_attack.tscn res://generated/boss_character.tscn "$PWD/boss_1.glb" "$PWD/boss_2.glb" 2>&1 | tee assembly.log
+          grep -q NATIVE_CHARACTER_ASSEMBLY_PASS assembly.log
+          /tmp/Godot_v4.7.2-stable_linux.x86_64 --headless --path . --script res://test_character_preview.gd -- res://generated/boss_character.tscn 2>&1 | tee weighted-motion.log
+          grep -q NATIVE_CHARACTER_WEIGHTED_MOTION_PASS weighted-motion.log
+          if grep -Ei 'SCRIPT ERROR|Parse Error|Invalid call|Failed to load script' assembly.log weighted-motion.log; then exit 3; fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
