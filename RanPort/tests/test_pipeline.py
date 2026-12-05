@@ -125,6 +125,28 @@ class PipelineTests(unittest.TestCase):
             self.assertEqual(no["state_counts"]["BLOCKED_UNKNOWN_FORMAT"], 1)
             self.assertEqual(len(no["animation_configs"]), 0)
 
+    def test_native_minimap_and_wld_metadata_share_original_file_ledger(self):
+        from RanPort.tests.test_world_metadata import sample_wld, sample_mmp
+        with tempfile.TemporaryDirectory() as temp:
+            root = pathlib.Path(temp) / "RanClient"
+            maps = root / "RAN EP7" / "data" / "map"
+            maps.mkdir(parents=True)
+            (maps / "map.mmp").write_bytes(sample_mmp())
+            (maps / "map.wld").write_bytes(sample_wld())
+            (maps / "unhydrated.wld").write_bytes(LFS)
+            dest = pathlib.Path(temp) / "converted"
+            result = convert(root, dest, allow_world_metadata=True)
+            self.assertEqual(result["files_visited"], 3)
+            self.assertEqual(len(result["world_metadata"]), 2)
+            self.assertEqual(result["state_counts"]["POINTER_BLOCKED"], 1)
+            self.assertEqual(result["state_counts"]["MINIMAP_AXES_EXTRACTED_UNVERIFIED"], 1)
+            self.assertEqual(result["state_counts"]["WLD_HEADER_EXTRACTED_WORLD_GEOMETRY_BLOCKED"], 1)
+            self.assertTrue(verify_catalog(dest)["ok"])
+            self.assertEqual(verify_catalog(dest)["world_metadata_checked"], 2)
+            output = dest / "world" / "map.wld.map.json"
+            output.write_bytes(output.read_bytes() + b" ")
+            self.assertFalse(verify_catalog(dest)["ok"])
+
     def test_no_output_inside_legacy_tree(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = pathlib.Path(tmp) / "RanClient"

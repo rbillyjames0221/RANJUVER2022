@@ -72,3 +72,9 @@ Use: python -m RanPort.cli convert --client-root RanClient --out RanGodot/genera
 Then: python -m RanPort.cli verify --out RanGodot/generated
 
 Every hydrated CFG/BIN gets versioned source-aligned typed JSON under generated/animation/cfg and generated/animation/bin, with hashes, original source paths and explicit parity_verified=false. Unsupported effects remain PARTIAL; unhydrated Git LFS objects remain POINTER_BLOCKED. No original source bytes are altered. This is NOT complete Godot AnimationPlayer or skinned runtime conversion.
+
+## Original world and minimap metadata (not world geometry)
+
+Run python -m RanPort.cli convert --client-root RanClient --out RanGodot/generated --allow-world-metadata --allow-animation-cfg --allow-animation-bin --allow-rig-ir
+
+The world_metadata catalog contains exact source-derived WLD LAND.MAN header and MMP minimap coordinate records, preserving filename, source hash and explicit geometry blockers. WLD octree/object/terrain decode and MMP texture image parity remain pending. Generated JSON is verified through python -m RanPort.cli verify.
