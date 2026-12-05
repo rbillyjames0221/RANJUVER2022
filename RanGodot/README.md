@@ -13,6 +13,15 @@ For automated syntax/import/smoke:
     godot --headless --editor --path RanGodot --import --quit
     godot --headless --path RanGodot --quit-after 10
 
+The original-source diagnostic views are available in the preview:
+- F8: inspector listing all 36 source XML layouts and their original CONTROL
+  rectangle/UV metadata. This is not equivalent to the old interactive UI.
+- F9: optional visible 29-frame native X skeleton rest-position markers
+  when real Git LFS b_3lvl_f.x has been hydrated and converted using:
+  python -m RanPort.cli convert --client-root RanClient --out RanGodot/generated --allow-rig-ir
+  These are source bone/rest positions, not skinned/animated gameplay.
+  The optional original rig JSON is generated/rigs/b_3lvl_f.rig.json.
+
 The preview shows a clearly artificial grid, non-authoritative actor, WASD or
 touch buttons, mouse/right-drag or touchscreen world-drag orbit, portrait HUD scaling, HP/MP/SP HUD, calibration minimap, skill bar,
 inventory placeholders, quests, party, settings and UI-control/asset registry
