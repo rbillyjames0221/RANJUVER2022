@@ -1,0 +1,64 @@
+name: RanPort full-client asset conversion (source-aligned)
+
+on:
+  push:
+    branches: ["godot/full-client-assets"]
+    paths:
+      - "RanPort/Converters/**"
+      - "RanPort/tests/**"
+      - "RanPort/cli.py"
+      - ".github/workflows/ran-full-assets.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  config-corpus:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run all asset pipeline regressions
+        run: |
+          python -m unittest discover -s RanPort/tests -v
+      - name: Decode entire tracked original animation CFG corpus
+        run: |
+          python -m RanPort.Converters.animation_cfg \
+            --source-dir "RanClient/RAN EP7/data/animation" \
+            --out /tmp/ran-animation-cfg
+      - name: Audit original CFG states without mistaking metadata for playable animations
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from collections import Counter
+          import json
+          p = Path("/tmp/ran-animation-cfg/animation_cfg_catalog.json")
+          data = json.loads(p.read_text(encoding="utf-8"))
+          n = data["total_files"]
+          count = Counter(data["state_counts"])
+          statuses = data["state_counts"]
+          print("CFG_ORIGINAL_FILE_COUNT", n)
+          print("CFG_VERSION_DISTRIBUTION", data["versions"])
+          print("CFG_STATES", statuses)
+          assert n >= 6700, "Truncated original CFG corpus"
+          assert sum(statuses.values()) == n, "Missing or duplicate CFG record"
+          assert statuses.get("CFG_METADATA_DECODED_NO_ANIMATION", 0) > 0
+          assert data["parity_verified"] is False
+          for file in data["files"]:
+              assert file["state"] != "", "Silent missing disposition"
+          print("RAN_CFG_FULL_CORPUS_AUDIT_PASS")
+          PY
+      - name: Store extracted editable metadata for review (not approved runtime content)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: original-animation-cfg-metadata-unverified
+          path: /tmp/ran-animation-cfg/
+          retention-days: 7
+          if-no-files-found: warn
