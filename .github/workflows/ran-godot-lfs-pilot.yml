@@ -1,0 +1,142 @@
+name: RanGodot real LFS asset pilot
+
+on:
+  push:
+    branches: ["godot/ranclient-implementation"]
+    paths:
+      - ".github/workflows/ran-godot-lfs-pilot.yml"
+      - "RanPort/Converters/dependencies.py"
+      - "RanPort/Converters/pipeline.py"
+      - "RanPort/Converters/x_skeleton.py"
+      - "RanPort/cli.py"
+      - "RanGodot/scripts/legacy_rig_preview.gd"
+      - "RanGodot/scripts/test_real_assets.gd"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  real-asset-fixtures:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install open importers for experimental asset slice
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y git-lfs assimp-utils imagemagick
+          git lfs install --local
+      - name: Hydrate ONLY four original assets and one necessary shared sidecar (no blanket GB download)
+        run: |
+          git lfs pull --include="RanClient/RAN EP7/data/object/01_plane.x,RanClient/RAN EP7/data/skeleton/b_3lvl_f.x,RanClient/RAN EP7/textures/gui/11th_12th.dds,RanClient/RAN EP7/textures/effect/skill/sfx_003.tga" --exclude=""
+      - name: Byte-verify original LFS payloads against tracked OIDs
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib
+          expected = {
+              "RanClient/RAN EP7/data/object/01_plane.x":
+                  ("2cc75f3cf15745e7733def8096308bc8ee4a2a5bed2db621f8fe96f608fd77e5", 1540),
+              "RanClient/RAN EP7/data/skeleton/b_3lvl_f.x":
+                  ("13d5e5b46e3ac05aff476dc54d683f124623960856256df0ffdfb2f988fae738", 4460),
+              "RanClient/RAN EP7/textures/gui/11th_12th.dds":
+                  ("6ea6998151e58659f6198bf5aaabcabce6a8a4b558a81a060e3efda5816268aa", 349680),
+              "RanClient/RAN EP7/textures/effect/skill/sfx_003.tga":
+                  ("944ccf2317d7434450ae24e5f62a360c250938d74f05ff5bb6c8c60d9ebbfe97", 64790),
+          }
+          for name, (oid, size) in expected.items():
+              raw = Path(name).read_bytes()
+              measured = hashlib.sha256(raw).hexdigest()
+              print(name, "actual bytes=", len(raw), "SHA256 valid=", measured == oid)
+              if len(raw) != size or measured != oid:
+                  raise SystemExit("LFS object not hydrated or corrupted: " + name)
+          PY
+      - name: Export bounded DDS and DirectX X samples via RanPort
+        run: |
+          python -m RanPort.cli convert --client-root RanClient --out RanGodot/generated --allow-dds --allow-x --allow-rig-ir
+          python -m RanPort.cli verify --out RanGodot/generated
+      - name: Verify integrated original X frame IR and complete catalog
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          j=json.loads(Path("RanGodot/generated/asset_catalog.json").read_text())
+          rows=[r for r in j["rigs"] if r["legacy_source_path"].endswith("/data/skeleton/b_3lvl_f.x")]
+          assert len(rows)==1, "Original source rig must appear exactly once"
+          assert rows[0]["frame_count"]==29, "Original frame hierarchy regression"
+          assert rows[0]["source_sha256"]=="13d5e5b46e3ac05aff476dc54d683f124623960856256df0ffdfb2f988fae738"
+          assert rows[0]["state"]=="FRAME_HIERARCHY_EXTRACTED_UNVERIFIED"
+          assert not rows[0]["parity_verified"]
+          print("RAN_FULL_CLIENT_RIG_CATALOG_PASS: original 29-frame skeleton accounted, no mesh/clip parity")
+          PY
+      - name: Enforce exact scene texture sidecar provenance
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          data = json.loads(Path("RanGodot/generated/asset_catalog.json").read_text())
+          asset = next(x for x in data["assets"] if x["path"].endswith("/01_plane.glb"))
+          print("Original scene images:", asset.get("dependencies", []))
+          required = [x for x in asset.get("dependencies", []) if x["uri"].casefold() == "sfx_003.tga"]
+          if len(required) != 1 or required[0]["status"] != "STAGED_UNVERIFIED":
+              raise SystemExit("Original imported scene texture dependency is not hydrated/linked")
+          print("Original scene image SHA256 and expected Godot path confirmed")
+          PY
+      - name: Verify example conversion states without claiming game parity
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          rows = json.loads(Path("RanGodot/generated/conversion_report.json").read_text())["files"]
+          examples = {
+              "RanClient/RAN EP7/data/object/01_plane.x",
+              "RanClient/RAN EP7/data/skeleton/b_3lvl_f.x",
+              "RanClient/RAN EP7/textures/gui/11th_12th.dds",
+          }
+          for row in rows:
+              if row["source_path"] in examples:
+                  print(row["source_path"], row["state"], row.get("reason"),
+                        row.get("artifacts", []))
+          print("PASS only means bytes were staged and hash-checked; no visual or animation parity.")
+          PY
+      - name: Obtain pinned Godot 4.7.2 Linux standard editor
+        run: |
+          curl --retry 3 -fL -o /tmp/godot.zip https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_linux.x86_64.zip
+          unzip -q /tmp/godot.zip -d /tmp
+          chmod +x /tmp/Godot_v4.7.2-stable_linux.x86_64
+      - name: Import converted original mesh, skeleton and DDS into Godot
+        run: |
+          set -o pipefail
+          /tmp/Godot_v4.7.2-stable_linux.x86_64 --headless --editor --path RanGodot --import --quit 2>&1 | tee /tmp/godot-original-import.log
+          if grep -Ei 'SCRIPT ERROR|Parse Error|Failed to load script|Invalid call' /tmp/godot-original-import.log; then exit 2; fi
+      - name: Instantiate original mesh + skeleton and load original DDS in Godot
+        run: |
+          set -o pipefail
+          /tmp/Godot_v4.7.2-stable_linux.x86_64 --headless --path RanGodot --script res://scripts/test_real_assets.gd 2>&1 | tee /tmp/godot-original-smoke.log
+          if grep -Ei 'SCRIPT ERROR|Parse Error|Failed to load script|Invalid call|RAN_IMPORT_FAILURE' /tmp/godot-original-smoke.log; then exit 3; fi
+      - name: Instantiate exact original rig from full-conversion catalog
+        run: |
+          set -o pipefail
+          /tmp/Godot_v4.7.2-stable_linux.x86_64 --headless --path RanGodot --script res://scripts/test_original_x_rig.gd 2>&1 | tee /tmp/godot-full-catalog-rig.log
+          grep -q "RAN_RIG_IMPORT_PASS" /tmp/godot-full-catalog-rig.log
+          grep -q "RAN_RIG_VISUAL_PREVIEW_PASS" /tmp/godot-full-catalog-rig.log
+          if grep -Ei 'SCRIPT ERROR|Parse Error|Invalid call|RAN_RIG_IMPORT_FAILURE' /tmp/godot-full-catalog-rig.log; then exit 3; fi
+      - name: Upload small exported sample assets for original-model import review
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ran-original-asset-preview-not-verified
+          path: |
+            RanGodot/generated/assets/data/object/01_plane.glb
+            RanGodot/generated/assets/data/skeleton/b_3lvl_f.glb
+            RanGodot/generated/assets/textures/gui/11th_12th.png
+            RanGodot/generated/assets/data/object/sfx_003.tga
+            RanGodot/generated/rigs/b_3lvl_f.rig.json
+          retention-days: 7
+          if-no-files-found: warn

@@ -1,6 +1,6 @@
 # Executable roadmap and go/no-go gates (asset conversion first)
 
-**The request at this stage is documentation and exhaustive mapping, not code porting.** This roadmap is ordered by dependency. Every phase emits measurable evidence and can be blocked; no arbitrary completion estimates or unearned percentages.
+**Implementation has started on godot/ranclient-implementation.** See [20_IMPLEMENTATION_STATUS.md](20_IMPLEMENTATION_STATUS.md) for measured code/evidence; no full-client parity or release is claimed. This roadmap is ordered by dependency. Every phase emits measurable evidence and can be blocked; no arbitrary completion estimates or unearned percentages.
 
 | Gate | Work | Outputs | Blocker to proceeding |
 |---|---|---|---|
