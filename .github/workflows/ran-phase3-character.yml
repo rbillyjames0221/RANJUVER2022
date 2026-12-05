@@ -1,0 +1,55 @@
+name: RAN CHF-driven textured native character build
+on:
+  push:
+    branches: ["godot/full-client-assets"]
+    paths:
+      - "RanPort/Converters/character_build.py"
+      - "RanPort/Converters/batch_character_build.py"
+      - "RanPort/Converters/merge_character_clips.gd"
+      - ".github/workflows/ran-phase3-character.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  character:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          pip install Pillow==12.0.0
+          sudo apt-get update -qq
+          sudo apt-get install -y assimp-utils
+          curl -fsSL --retry 3 https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_linux.x86_64.zip -o /tmp/godot.zip
+          unzip -q /tmp/godot.zip -d /tmp/godot
+      - name: Build all referenced boss equipment and animations, using source LFS hashes
+        run: |
+          python -m RanPort.Converters.batch_character_build --runtime "RanClient/RAN EP7" --out /tmp/ran-character-batch --select data/skinobject/101_5F_enemy_BOSS.chf --max-characters 1 --max-bytes 134217728 --godot /tmp/godot/Godot_v4.7.2-stable_linux.x86_64 --hydrate-lfs
+      - name: Verify native saved scene and source dependencies
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from RanPort.Converters.character_build import invoke
+          p=Path("/tmp/ran-character-batch/data/skinobject/101_5F_enemy_BOSS")
+          r=json.loads((p/"character-build-report.json").read_text())
+          print("CHARACTER_BUILD_EVIDENCE",r)
+          assert r["status"]=="CHARACTER_PREVIEW_ASSEMBLED",r
+          assert len(r["slots"])==2 and len(r["animations"])==10
+          assert all(x["status"]=="TEXTURED_CPS_PREVIEW" for x in r["slots"]),r
+          assert all(x["status"]=="NATIVE_ANIMATION_PREVIEW_EXPORTED" for x in r["animations"]),r
+          assert all(x["git_verified"] for x in r["source_objects"].values())
+          print(invoke("/tmp/godot/Godot_v4.7.2-stable_linux.x86_64",p,Path("RanPort/Converters/test_character_preview.gd"),["res://generated/character.tscn"],"NATIVE_CHARACTER_WEIGHTED_MOTION_PASS"))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: chf-textured-native-character
+          path: /tmp/ran-character-batch/
+          if-no-files-found: warn
+          retention-days: 7

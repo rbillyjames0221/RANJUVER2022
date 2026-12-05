@@ -167,7 +167,9 @@ def prepare_piece(runtime,source,out,hydrate,cache):
 
 
 def invoke(godot,project,script,args,marker):
-    result=subprocess.run([godot,"--headless","--path",str(project),"--script",str(script),"--",*map(str,args)],capture_output=True,text=True,timeout=180)
+    local=Path(project)/Path(script).name
+    if Path(script).resolve()!=local.resolve():shutil.copyfile(script,local)
+    result=subprocess.run([godot,"--headless","--path",str(project),"--script","res://"+local.name,"--",*map(str,args)],capture_output=True,text=True,timeout=180)
     log=result.stdout+"\n"+result.stderr
     if result.returncode or marker not in log or re.search(r"SCRIPT ERROR|Parse Error|Invalid call|Failed to load script",log):
         raise PieceError("Godot conversion failed: "+log[-3000:])

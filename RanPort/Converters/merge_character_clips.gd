@@ -27,7 +27,7 @@ func _merge() -> void:
 		var src := scene.get_node("Skeleton3D") as Skeleton3D
 		var player := scene.get_node("AnimationPlayer") as AnimationPlayer
 		if base == null:
-			base = scene.duplicate() as Node3D
+			base = packed.instantiate() as Node3D
 			var clear_player := base.get_node("AnimationPlayer") as AnimationPlayer
 			for key in clear_player.get_animation_library_list():
 				clear_player.remove_animation_library(key)
