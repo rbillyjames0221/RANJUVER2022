@@ -8,6 +8,9 @@ KINDS={"Frame","Mesh","MeshMaterialList","Material","TextureFilename","TextureFi
 def source_slots(raw,container):
     if len(raw)<16 or len(raw)>MAX_INPUT_BYTES or raw[:4]!=b"xof ":
         raise PieceError("Unsupported X source")
+    if raw[8:12] in (b"bzip",b"tzip"):
+        from RanPort.Converters.x_compression import decompress_x
+        raw=decompress_x(raw,MAX_INPUT_BYTES)
     if raw[8:12]==b"txt ":ts=_tokens_text(raw[16:])
     elif raw[8:12]==b"bin " and raw[12:16] in (b"0032",b"0064"):
         ts=_tokens_binary(raw[16:],4 if raw[12:16]==b"0032" else 8)
