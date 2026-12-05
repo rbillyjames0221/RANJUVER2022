@@ -27,3 +27,7 @@ inverse-bind binding across data/skin and data/skeleton, material/texture graph,
 equipment attachments, actual data/animation cfg/bin version decoders, clip
 timings, events, original unit scale/axis validation, and golden DX9 comparison.
 Generated rigs are **preview-only** and cannot be approved as game content.
+
+## Full pipeline integration
+
+Use python -m RanPort.cli convert --client-root RanClient --out RanGodot/generated --allow-rig-ir --max-conversions 25. The conversion catalog has a separate rigs array (frame rest hierarchy only), with SHA256 integrity and per-file disposition. python -m RanPort.cli verify also checks the rig JSON records. Git LFS pointer rows are not converted.

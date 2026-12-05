@@ -24,6 +24,7 @@ from RanPort.Converters.localization import write_text_registry
 from RanPort.Converters.formats import HeaderError, inspect_header
 from RanPort.Converters.gltf_audit import inspect_glb, GLBError
 from RanPort.Converters.dependencies import image_index, stage_image_dependencies
+from RanPort.Converters.x_skeleton import convert_file as convert_skeleton_frames
 
 VERSION = "0.1.0"
 LFS_MAGIC = b"version https://git-lfs.github.com/spec/v1"
@@ -283,6 +284,7 @@ def convert(
     locale: str = "Common",
     allow_dds: bool = False,
     allow_x: bool = False,
+    allow_rig_ir: bool = False,
     max_conversions: int = 0,
 ) -> dict[str, Any]:
     """Stage verified byte copies and optional *experimental* converters.
@@ -299,6 +301,7 @@ def convert(
     if scan["casefold_collisions"]:
         raise ValueError("Input case collisions, stop conversion: " + str(scan["casefold_collisions"][:5]))
     entries: list[dict[str, Any]] = []
+    rig_exports: list[dict[str, Any]] = []
     seen_outputs: dict[str, str] = {}
     conversions = 0
     # Index all plausible original texture locations once. Never resolve a
@@ -312,7 +315,9 @@ def convert(
     for source, relative in list_files(client_root):
         suffix, family = relative.suffix.casefold(), classify(relative)
         should_try = family not in EXCLUDED | TOOL | {"GUI"} and (
-            suffix in STAGED or (allow_dds and suffix == ".dds") or (allow_x and suffix == ".x")
+            suffix in STAGED or (allow_dds and suffix == ".dds") or
+            (allow_x and suffix == ".x") or
+            (allow_rig_ir and family == "SKELETON" and suffix == ".x")
         )
         marker = pointer(source) if should_try else None
         if max_conversions and should_try and marker is None and conversions >= max_conversions:
@@ -320,6 +325,27 @@ def convert(
                             "state": "DEFERRED_BATCH", "artifacts": [], "reason": "max_conversions limit"})
             continue
         row = _convert_one(source, relative, dest_root, allow_dds=allow_dds, allow_x=allow_x, available_images=available_images, client_root=client_root)
+        # Native rest-frame IR is separate from the GLB mesh converter.
+        if allow_rig_ir and family == "SKELETON" and suffix == ".x" and marker is None:
+            skeleton_rel = pathlib.Path(*relative.parts[3:])
+            rig_target = dest_root / "rigs" / skeleton_rel.with_suffix(".rig.json")
+            native = convert_skeleton_frames(source, rig_target)
+            row["native_x_frame_ir"] = native
+            if native["state"] == "FRAME_HIERARCHY_EXTRACTED_UNVERIFIED":
+                rig_exports.append({
+                    "path": "res://generated/rigs/" + skeleton_rel.with_suffix(".rig.json").as_posix(),
+                    "sha256": native["sha256"],
+                    "legacy_source_path": row["source_path"],
+                    "source_sha256": native["source_sha256"],
+                    "frame_count": native["frame_count"],
+                    "state": native["state"],
+                    "parity_verified": False,
+                })
+                if not row["artifacts"]:
+                    row["state"] = native["state"]
+                    row["reason"] = "Only Frame hierarchy; mesh, skinning, clips and parity BLOCKED"
+            elif not row["artifacts"]:
+                row["reason"] = "Native X Frame import blocked: " + native.get("reason", "")
         # The limit counts *hydrated candidates*, never Git LFS pointer text.
         # Every unresolved LFS pointer remains an explicit POINTER_BLOCKED row.
         if should_try and marker is None:
@@ -380,7 +406,7 @@ def convert(
         "input_files": scan["total_files"], "lfs_pointer_count": scan["pointer_count"],
         "lfs_original_bytes_unavailable": scan["lfs_declared_bytes"],
         "state_counts": counts, "ui": ui_summary, "localization": text_summary,
-        "assets": export, "proven_parity": False,
+        "assets": export, "rigs": rig_exports, "proven_parity": False,
         "warning": "Staged only: DO NOT SHIP until all required content and protocol gates pass",
     }
     (dest_root / "asset_catalog.json").write_text(
@@ -419,6 +445,30 @@ def verify_catalog(dest_root: pathlib.Path) -> dict[str, Any]:
             issues.append("Missing staged artifact: " + url)
         elif digest(actual) != item["sha256"]:
             issues.append("Artifact hash mismatch: " + url)
+    rig_check_count = 0
+    for item in catalog.get("rigs", []):
+        path = str(item.get("path", ""))
+        prefix = "res://generated/rigs/"
+        if not path.startswith(prefix):
+            issues.append("Unapproved native rig URI: " + path)
+            continue
+        relative = pathlib.PurePosixPath(path.removeprefix("res://generated/"))
+        if relative.is_absolute() or ".." in relative.parts:
+            issues.append("Native rig traversal: " + path)
+            continue
+        actual = dest_root.joinpath(*relative.parts)
+        rig_check_count += 1
+        if not actual.is_file() or digest(actual) != item.get("sha256"):
+            issues.append("Native rig artifact hash mismatch: " + path)
+            continue
+        try:
+            raw = json.loads(actual.read_text(encoding="utf-8"))
+            if (raw.get("status") != "FRAME_HIERARCHY_EXTRACTED_UNVERIFIED" or
+                raw.get("frame_count") != item.get("frame_count") or
+                raw.get("source_sha256") != item.get("source_sha256")):
+                issues.append("Native rig IR provenance/record mismatch: " + path)
+        except (OSError, UnicodeError, json.JSONDecodeError, AttributeError):
+            issues.append("Native rig IR cannot be read: " + path)
     image_dependency_count = 0
     missing_dependency_count = 0
     for item in catalog["assets"]:
@@ -439,6 +489,7 @@ def verify_catalog(dest_root: pathlib.Path) -> dict[str, Any]:
             if not staged.is_file() or digest(staged) != dep["sha256"]:
                 issues.append("External image hash failure: " + external)
     return {
+        "rigs_checked": rig_check_count,
         "image_dependencies": image_dependency_count,
         "unresolved_image_dependencies": missing_dependency_count,
         "checked": len(catalog["assets"]),

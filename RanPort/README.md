@@ -22,6 +22,12 @@ remain immutable. **This is not a complete MMO port or verified server client.**
     python -m RanPort.cli convert --client-root RanClient --out RanGodot/generated
     python -m RanPort.cli verify --out RanGodot/generated
 
+For native X skeleton rest Frame hierarchy JSON, append --allow-rig-ir to convert.
+This adds generated/rigs/*.rig.json and a separate rig record catalog with
+source SHA256, without implying mesh/skin/animation conversion. Use the
+independent x_skeleton --source-dir command to account for each original .x
+and each unknown sidecar format.
+
 To *experiment* on selected hydrated DDS and DirectX .x files, append
 --allow-dds and/or --allow-x to the convert command. The safe default does not
 use these converters. For a bounded iteration, add --max-conversions 25; the

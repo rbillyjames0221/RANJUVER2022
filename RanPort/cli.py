@@ -31,6 +31,7 @@ def main(argv: list[str] | None = None) -> int:
     imp.add_argument("--locale", default="Common")
     imp.add_argument("--allow-dds", action="store_true", help="Experimental ImageMagick DDS to PNG")
     imp.add_argument("--allow-x", action="store_true", help="Experimental Assimp .x to glTF/GLB")
+    imp.add_argument("--allow-rig-ir", action="store_true", help="Native X skeleton rest hierarchy JSON, still unverified")
     imp.add_argument("--max-conversions", type=int, default=0)
     ui = sub.add_parser("ui", help="Convert 36 original UI XML layouts (41 XML incl 5 text files)")
     ui.add_argument("--source", type=pathlib.Path, default=pathlib.Path("RanClient/RAN EP7/data/gui"))
@@ -75,7 +76,8 @@ def main(argv: list[str] | None = None) -> int:
         return 0 if not result["blockers"] else 2
     if args.command == "convert":
         result = convert(args.client_root, args.out, locale=args.locale, allow_dds=args.allow_dds,
-                         allow_x=args.allow_x, max_conversions=args.max_conversions)
+                         allow_x=args.allow_x, allow_rig_ir=args.allow_rig_ir,
+                         max_conversions=args.max_conversions)
         print(json.dumps({k: v for k, v in result.items() if k != "assets"}, indent=2))
         return 0  # Blockers are reported, not hidden. Use release gates to reject shipping.
     if args.command == "verify":
