@@ -13,13 +13,16 @@ import tempfile
 
 from RanPort.Converters.skin_audit import inspect, SkinError
 from RanPort.Converters.skin_piece import decode, resolve, PieceError
+from RanPort.Converters.mxf import decode_x, MXFError, MAX_BYTES
 
 
 def checked_x(path):
-    raw = path.read_bytes()
-    if not raw.startswith(b'xof '):
-        raise PieceError('Not an original hydrated DirectX X stream: '+str(path))
-    return raw
+    if path.stat().st_size > MAX_BYTES:
+        raise PieceError('Mesh exceeds input size limit')
+    try:
+        return decode_x(path.read_bytes(), path.suffix)
+    except MXFError as exc:
+        raise PieceError(str(exc)+': '+str(path)) from exc
 
 
 def export_mesh(mesh, target, rig_names, *, tool=None, runner=subprocess.run):
@@ -27,7 +30,8 @@ def export_mesh(mesh, target, rig_names, *, tool=None, runner=subprocess.run):
     mesh, target = Path(mesh), Path(target)
     if target.suffix.lower() != '.glb' or target.exists():
         raise PieceError('Expected new GLB destination')
-    original = checked_x(mesh)
+    decoded = checked_x(mesh)
+    original_hash = hashlib.sha256(mesh.read_bytes()).hexdigest()
     if not rig_names:
         raise PieceError('Empty skeleton')
     tool = tool or shutil.which('assimp')
@@ -36,7 +40,11 @@ def export_mesh(mesh, target, rig_names, *, tool=None, runner=subprocess.run):
     target.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=target.parent) as d:
         temp = Path(d)/'converted.glb'
-        result = runner([tool, 'export', str(mesh.resolve()), str(temp.resolve()), '-fglb2'], capture_output=True, text=True, timeout=180)
+        source = mesh.resolve()
+        if mesh.suffix.casefold() == '.mxf':
+            source = Path(d)/'decoded.x'
+            source.write_bytes(decoded)
+        result = runner([tool, 'export', str(source.resolve()), str(temp.resolve()), '-fglb2'], capture_output=True, text=True, timeout=180)
         if result.returncode != 0 or not temp.is_file():
             raise PieceError('Assimp export failed: '+(result.stderr or result.stdout or '')[-2000:])
         report = inspect(temp.read_bytes())
@@ -44,14 +52,14 @@ def export_mesh(mesh, target, rig_names, *, tool=None, runner=subprocess.run):
         missing = sorted(names-set(rig_names))
         if missing:
             raise PieceError('Exported joint names absent from original skeleton: '+', '.join(missing[:20]))
-        if mesh.read_bytes() != original:
+        if hashlib.sha256(mesh.read_bytes()).hexdigest() != original_hash:
             raise PieceError('Original source changed during conversion')
         if target.exists():
             raise PieceError('Destination appeared during conversion')
         # No replacement of existing files, including concurrent writers.
         with target.open('xb') as out:
             out.write(temp.read_bytes())
-        report.update(source_path=mesh.as_posix(), source_sha256=hashlib.sha256(original).hexdigest(),
+        report.update(source_path=mesh.as_posix(), source_sha256=original_hash, decoded_x_sha256=hashlib.sha256(decoded).hexdigest(),
                       output_path=target.as_posix(), matching_joint_count=len(names),
                       status='SKIN_GLB_PREVIEW_EXPORTED', original_parity_verified=False)
         return report
@@ -67,7 +75,7 @@ def convert_piece(source, data_root, target):
     rig = resolve(data_root, piece['skeleton']['text'], 'skeleton')
     rig_data = decode_rig(checked_x(rig), source=rig.as_posix())
     report = export_mesh(mesh, target, {f['name'] for f in rig_data['frames']})
-    report.update(piece_source_sha256=piece['source_sha256'], rig_source_sha256=rig_data['source_sha256'],
+    report.update(piece_source_sha256=piece['source_sha256'], rig_source_sha256=hashlib.sha256(rig.read_bytes()).hexdigest(), rig_decoded_x_sha256=rig_data['source_sha256'],
                   original_mesh_container=piece['mesh']['text'], piece_materials=piece['materials'],
                   unresolved=['CPS mesh-container selection','CPS material overrides','texture staging','bind/rest numerical parity','animation binding','user slots, traces and VFX'])
     return report
