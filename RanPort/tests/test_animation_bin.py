@@ -8,7 +8,7 @@ from RanPort.Converters.bytecrypt import OriginalByteCrypt
 
 def example_0200() -> bytes:
     track = struct.pack("<I", 0x103)
-    track += struct.pack("<I", 6) + b"root\0\0"  # original std::string len+1
+    track += struct.pack("<I", 5) + b"root\0"  # original std::string len+1
     track += struct.pack("<I", 1)  # rotation
     track += struct.pack("<I4f", 2400, 0, 0, 0, 1)
     track += struct.pack("<I", 4)  # marker
