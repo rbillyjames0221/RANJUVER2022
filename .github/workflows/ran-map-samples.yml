@@ -1,0 +1,65 @@
+name: RanPort real original RAN world and minimap asset fixtures
+
+on:
+  push:
+    branches: ["godot/full-client-assets"]
+    paths:
+      - "RanPort/Converters/world_metadata.py"
+      - "RanPort/tests/test_world_metadata.py"
+      - ".github/workflows/ran-map-samples.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  real-map-samples:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 22
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify source-aligned minimap and WLD metadata parser
+        run: python -m unittest RanPort.tests.test_world_metadata -v
+      - name: Hydrate exactly three small original map fixture files
+        run: |
+          git lfs install --local
+          git lfs pull --include="RanClient/RAN EP7/data/map/2010_228.mmp,RanClient/RAN EP7/data/map/MarketPlace.mmp,RanClient/RAN EP7/data/map/Lead01_waitingroom.wld" --exclude=""
+      - name: Validate LFS hashes and inspect actual RAN map records
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from RanPort.Converters.world_metadata import convert_file
+          import hashlib,json,struct
+          files={
+            "2010_228.mmp":("172e59462d948f1c70adfb81fbef770dd5c68034402330cbf6c761414bac834",126),
+            "MarketPlace.mmp":("21672a1b2b265e794f41f0375f8a9988bd2929305f2c4a67ae41a80bc1a7839a6",125),
+            "Lead01_waitingroom.wld":("dc8c41e4d9d99eddd10a296c8198be61eb42dc20e7989baeb62df07abf73a2f7",65476),
+          }
+          source=Path("RanClient/RAN EP7/data/map")
+          for name,(oid,count) in files.items():
+              p=source/name
+              b=p.read_bytes()
+              assert len(b)==count and hashlib.sha256(b).hexdigest()==oid,(name,len(b),hashlib.sha256(b).hexdigest())
+              print("REAL_MAP_HASH_OK",name,len(b))
+              if name.endswith(".mmp"):
+                  print("ORIGINAL_MMP_TEXT",name,repr(b[:250]))
+              else:
+                  print("ORIGINAL_WLD_HEADER",b[:15],struct.unpack_from("<I",b,128)[0])
+              target=Path("/tmp/ran-original-maps")/(name+".json")
+              result=convert_file(p,target)
+              print("ORIGINAL_MAP_IMPORT_STATE",name,json.dumps(result))
+              assert result["state"] != "BLOCKED", "Byte-level decoder error is a blocker: "+str(result)
+          print("RAN_REAL_MAP_METADATA_PASS_NO_WORLD_GEOMETRY_PARITY")
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: original-ran-minimap-and-world-metadata-unverified
+          path: /tmp/ran-original-maps/
+          retention-days: 7
+          if-no-files-found: warn
