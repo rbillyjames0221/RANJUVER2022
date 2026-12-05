@@ -7,6 +7,9 @@ on:
       - ".github/workflows/ran-godot-lfs-pilot.yml"
       - "RanPort/Converters/dependencies.py"
       - "RanPort/Converters/pipeline.py"
+      - "RanPort/Converters/x_skeleton.py"
+      - "RanPort/cli.py"
+      - "RanGodot/scripts/legacy_rig_preview.gd"
       - "RanGodot/scripts/test_real_assets.gd"
   workflow_dispatch:
 
@@ -56,8 +59,22 @@ jobs:
           PY
       - name: Export bounded DDS and DirectX X samples via RanPort
         run: |
-          python -m RanPort.cli convert --client-root RanClient --out RanGodot/generated --allow-dds --allow-x
+          python -m RanPort.cli convert --client-root RanClient --out RanGodot/generated --allow-dds --allow-x --allow-rig-ir
           python -m RanPort.cli verify --out RanGodot/generated
+      - name: Verify integrated original X frame IR and complete catalog
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          j=json.loads(Path("RanGodot/generated/asset_catalog.json").read_text())
+          rows=[r for r in j["rigs"] if r["legacy_source_path"].endswith("/data/skeleton/b_3lvl_f.x")]
+          assert len(rows)==1, "Original source rig must appear exactly once"
+          assert rows[0]["frame_count"]==29, "Original frame hierarchy regression"
+          assert rows[0]["source_sha256"]=="13d5e5b46e3ac05aff476dc54d683f124623960856256df0ffdfb2f988fae738"
+          assert rows[0]["state"]=="FRAME_HIERARCHY_EXTRACTED_UNVERIFIED"
+          assert not rows[0]["parity_verified"]
+          print("RAN_FULL_CLIENT_RIG_CATALOG_PASS: original 29-frame skeleton accounted, no mesh/clip parity")
+          PY
       - name: Enforce exact scene texture sidecar provenance
         run: |
           python - <<'PY'
@@ -103,6 +120,13 @@ jobs:
           set -o pipefail
           /tmp/Godot_v4.7.2-stable_linux.x86_64 --headless --path RanGodot --script res://scripts/test_real_assets.gd 2>&1 | tee /tmp/godot-original-smoke.log
           if grep -Ei 'SCRIPT ERROR|Parse Error|Failed to load script|Invalid call|RAN_IMPORT_FAILURE' /tmp/godot-original-smoke.log; then exit 3; fi
+      - name: Instantiate exact original rig from full-conversion catalog
+        run: |
+          set -o pipefail
+          /tmp/Godot_v4.7.2-stable_linux.x86_64 --headless --path RanGodot --script res://scripts/test_original_x_rig.gd 2>&1 | tee /tmp/godot-full-catalog-rig.log
+          grep -q "RAN_RIG_IMPORT_PASS" /tmp/godot-full-catalog-rig.log
+          grep -q "RAN_RIG_VISUAL_PREVIEW_PASS" /tmp/godot-full-catalog-rig.log
+          if grep -Ei 'SCRIPT ERROR|Parse Error|Invalid call|RAN_RIG_IMPORT_FAILURE' /tmp/godot-full-catalog-rig.log; then exit 3; fi
       - name: Upload small exported sample assets for original-model import review
         if: always()
         uses: actions/upload-artifact@v4
@@ -113,5 +137,6 @@ jobs:
             RanGodot/generated/assets/data/skeleton/b_3lvl_f.glb
             RanGodot/generated/assets/textures/gui/11th_12th.png
             RanGodot/generated/assets/data/object/sfx_003.tga
+            RanGodot/generated/rigs/b_3lvl_f.rig.json
           retention-days: 7
           if-no-files-found: warn
