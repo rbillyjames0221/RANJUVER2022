@@ -1,0 +1,63 @@
+name: RAN phase 3 original asset conversion
+on:
+  push:
+    branches: ["godot/full-client-assets"]
+    paths:
+      - "RanPort/Converters/character_config.py"
+      - "RanPort/Converters/texture_material.py"
+      - "RanPort/Converters/egp.py"
+      - "RanPort/Converters/world_geometry.py"
+      - "RanPort/Converters/asset_batch.py"
+      - "RanPort/tests/test_asset_phase3.py"
+      - ".github/workflows/ran-asset-phase3.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  phase3:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install Pillow==12.0.0
+      - name: Regression suite
+        run: python -m unittest discover -s RanPort/tests -v
+      - name: Hydrate bounded original asset fixtures and verify original LFS hashes
+        run: |
+          python - <<'PY'
+          import subprocess,hashlib,re
+          from pathlib import Path
+          root=Path("RanClient/RAN EP7")
+          paths=["data/skinobject/101_5F_enemy_BOSS.chf","data/skinobject/2011_npc_art.chf","data/skinobject/101_5F_enemy_BOSS_1.cps","data/skinobject/101_5F_enemy_BOSS_2.cps","data/skinobject/2011_npc_art.cps","data/map/Lead01_waitingroom.wld0","data/effect/001_shock.egp","data/effect/101_5f_boss_attack1_01.egp","textures/char/2011cos_m01_d_a.mtf","data/animation/101_5f_enemy_boss_attack.bin"]
+          subprocess.run(["git","lfs","pull","--include="+",".join((root/p).as_posix() for p in paths),"--exclude="],check=True)
+          for rel in paths:
+              p=root/rel
+              pointer=subprocess.check_output(["git","show","HEAD:"+p.as_posix()])
+              oid=re.search(rb"^oid sha256:([0-9a-f]{64})$",pointer,re.M)
+              size=re.search(rb"^size ([0-9]+)$",pointer,re.M)
+              raw=p.read_bytes()
+              assert oid and size and len(raw)==int(size[1]) and hashlib.sha256(raw).hexdigest()==oid[1].decode(),p
+              print("ORIGINAL_LFS_PASS",rel,len(raw))
+          from RanPort.Converters.asset_batch import run
+          out=Path("/tmp/ran-phase3")
+          report=run(root,out,set(paths),len(paths),64*1024*1024)
+          for r in report["files"]:
+              if r["source"] in paths:print("PHASE3_DISPOSITION",r)
+          print("PHASE3_COUNTS",report["states"])
+          # Audit each family independently in artifacts, even if world decode is blocked.
+          for family in ("character","piece","effect","texture","animation","world"):
+              rows=[r for r in report["files"] if r["source"] in paths and r["family"]==family]
+              assert rows and all(r.get("output") for r in rows),(family,rows)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: phase3-original-conversion-evidence
+          path: /tmp/ran-phase3/
+          if-no-files-found: warn
+          retention-days: 7
