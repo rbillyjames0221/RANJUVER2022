@@ -54,6 +54,25 @@ jobs:
               assert file["state"] != "", "Silent missing disposition"
           print("RAN_CFG_FULL_CORPUS_AUDIT_PASS")
           PY
+      - name: Diagnose incomplete original CFG format branches from real bytes
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from collections import Counter
+          import json
+          catalog=json.loads(Path("/tmp/ran-animation-cfg/animation_cfg_catalog.json").read_text(encoding="utf-8"))
+          versions=Counter()
+          tails=Counter()
+          for entry in catalog["files"]:
+              if entry["state"]!="PARTIAL_CFG_TRAILING_BYTES_BLOCKED":
+                  continue
+              parsed=json.loads(Path(entry["path"]).read_text(encoding="utf-8"))
+              ver="0x%04x" % parsed["version"]
+              versions[ver]+=1
+              tails[(ver,parsed.get("trailing_bytes",0))]+=1
+          print("RAN_CFG_PARTIAL_BY_VERSION",dict(versions.most_common()))
+          print("RAN_CFG_PARTIAL_TRAILING_TOP",tails.most_common(35))
+          PY
       - name: Store extracted editable metadata for review (not approved runtime content)
         if: always()
         uses: actions/upload-artifact@v4
