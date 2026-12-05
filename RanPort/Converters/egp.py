@@ -31,7 +31,7 @@ def decode_egp(raw,source="",cipher=None):
             node["color"]=p.floats(4)
             node["preview_supported"]=True
         # Particle v107 property is an all-4-byte x86 structure plus three 256-byte strings.
-        if kind==2 and version==0x107 and size==1096:
+        if kind==2 and version==0x107 and size==1128:
             p=Reader(block)
             node["matrix"]=p.floats(16);node["move"]=p.flag()
             node["begin"],node["lifetime"]=p.floats(2)
