@@ -30,6 +30,9 @@
 | 19 | [Measured coverage and all observed suffixes](19_MEASURED_COVERAGE_AND_FORMAT_VARIANTS.md) | Full 59,351-file registry results, anomalies, remaining proof obligations |
 
 | 20 | [Implementation checkpoint and verified blockers](20_IMPLEMENTATION_STATUS.md) | Actual RanPort and RanGodot code, tests and open conversion gates |
+| 21 | [Native original DirectX X Frame hierarchy importer](21_NATIVE_X_FRAME_IMPORT.md) | Text/binary parser, source SHA, Godot rest-pose Skeleton3D; no skin/animation parity |
+| 22 | [F8 original XML layout rectangle inspector](22_ORIGINAL_XML_LAYOUT_INSPECTOR.md) | Browse and inspect raw original CONTROL rectangles, not functioning event handlers |
+| 23 | [F9 live original skeleton rest gizmo](23_RIG_VISUAL_PREVIEW.md) | See native-source frame hierarchy debug markers in offline client |
 
 ## Canonical baseline
 

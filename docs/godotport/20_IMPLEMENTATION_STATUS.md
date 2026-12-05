@@ -110,3 +110,45 @@ NOT satisfied by per-file row counts.
    screenshot/rule/physics/net golden tests and security review.
 
 Do not merge as a production client while any required gate is blocked.
+
+
+## P1 native X hierarchy + original XML inspection increment (Dec 5, 2026)
+
+**Checked in:** x_skeleton.py extracts bounded uncompressed DirectX X
+0302/0303 txt/bin Frame and FrameTransformMatrix blocks into lossless
+named original rest-matrix JSON and proposed Godot transform IR. It writes
+source SHA256, every parent index and explicit BLOCKED states for pointer,
+unsupported encoding and corrupt records. Original source and four servers
+remain unmodified. The standalone tool and RanPort.cli convert
+--allow-rig-ir now share this converter, and normal conversion reports
+contain a separate rigs array, including SHA256/provenance verification.
+This is not a full skinned character decoder and does not port any clip.
+
+**Proof already passed:** real Git LFS b_3lvl_f.x (4,460 bytes, SHA256
+13d5e5b46e3ac05aff476dc54d683f124623960856256df0ffdfb2f988fae738)
+was parsed into 29 named native Frame rest entries and instantiated as
+a Skeleton3D in pinned Godot 4.7.2, source:
+https://github.com/rbillyjames0221/RANJUVER2022/actions/runs/47460575683
+Subsequent real-source Godot headless job also instantiated the 29 original
+rest frames with visible debug joint markers (NOT skinned animated mesh):
+https://github.com/rbillyjames0221/RANJUVER2022/actions/runs/47460994606
+
+**Godot UI increment:** F8 browses all 36 decoded XMLList source layouts,
+draws bounded raw CONTROL rectangles, filters source control IDs and exposes
+recorded UV/texture metadata, without pretending parent alignment and
+handler parity. F9 toggles the optional real-source 29-frame rest gizmo when
+the generated JSON exists (otherwise reports missing hydrated IR). The
+7-panel offline HUD remains preview-only. GDScript headless UI/scene
+validation passed after fixing an unsupported OptionButton method:
+https://github.com/rbillyjames0221/RANJUVER2022/actions/runs/47460853060
+Subsequent source-rig preview and 55,950 source-path corpus also passed:
+https://github.com/rbillyjames0221/RANJUVER2022/actions/runs/47461000613
+https://github.com/rbillyjames0221/RANJUVER2022/actions/runs/47461000812
+
+**Current blockers remain:** binary X skinned mesh-to-Skeleton3D weights,
+inverse bind, original animation clips and timing; verified WLD/LEV/WLD0/MMP
+terrain/objects; EGP VFX; C++ UI event handlers and parent-relative anchors;
+login/lobby/field protocol/auth including encryption and compression;
+server-authoritative gameplay, RAN Studio editor/GM feature parity,
+device exports and original-vs-Godot visual/combat golden tests. These remain
+unverified regardless of clean headless boot or count-perfect source audit.
