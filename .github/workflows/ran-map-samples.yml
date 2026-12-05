@@ -59,7 +59,10 @@ jobs:
               model=json.loads(target.read_text(encoding="utf-8"))
               assert model["source_sha256"]==oid and model["parity_verified"] is False
               if name.endswith(".wld"):
-                  assert model["world_version"]==0x0114 and model["map_name"]
+                  assert model["world_version"]==0x0114
+                  assert model["filemark_version"] in (0x0100,0x0101)
+                  assert set(model["section_marks"])=={"navi","weather","gate","collision"}
+                  print("ORIGINAL_WLD_METADATA",json.dumps({"id":model["map_id_u32"],"name":model["map_name"],"marks":model["section_marks"]}))
           print("RAN_REAL_MAP_METADATA_PASS_NO_WORLD_GEOMETRY_PARITY")
           PY
       - uses: actions/upload-artifact@v4
