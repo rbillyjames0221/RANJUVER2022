@@ -53,7 +53,13 @@ jobs:
               target=Path("/tmp/ran-original-maps")/(name+".json")
               result=convert_file(p,target)
               print("ORIGINAL_MAP_IMPORT_STATE",name,json.dumps(result))
-              assert result["state"] != "BLOCKED", "Byte-level decoder error is a blocker: "+str(result)
+              expected_state = ("MINIMAP_AXES_EXTRACTED_UNVERIFIED" if name.endswith(".mmp")
+                                else "WLD_HEADER_EXTRACTED_WORLD_GEOMETRY_BLOCKED")
+              assert result["state"] == expected_state, "Original map metadata failed exact format evidence: "+str(result)
+              model=json.loads(target.read_text(encoding="utf-8"))
+              assert model["source_sha256"]==oid and model["parity_verified"] is False
+              if name.endswith(".wld"):
+                  assert model["world_version"]==0x0114 and model["map_name"]
           print("RAN_REAL_MAP_METADATA_PASS_NO_WORLD_GEOMETRY_PARITY")
           PY
       - uses: actions/upload-artifact@v4
