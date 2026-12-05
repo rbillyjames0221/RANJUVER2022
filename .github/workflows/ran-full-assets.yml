@@ -62,3 +62,51 @@ jobs:
           path: /tmp/ran-animation-cfg/
           retention-days: 7
           if-no-files-found: warn
+
+  original-bin-keys:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Hydrate three original binary animation key fixtures only
+        run: |
+          git lfs install --local
+          git lfs pull --include="RanClient/RAN EP7/data/animation/101_5f_enemy_boss_attack.bin,RanClient/RAN EP7/data/animation/101_5f_enemy_boss_wait.bin,RanClient/RAN EP7/data/animation/101_5f_enemy_boss_attack3.bin" --exclude=""
+      - name: Verify exact original Git-LFS binary animation SHA256 and decode bones
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from RanPort.Converters.animation_bin import convert_file
+          import hashlib, json
+          base=Path("RanClient/RAN EP7/data/animation")
+          samples={
+            "101_5f_enemy_boss_attack.bin":("380df2d3b29e9e91beab1948b6a0f2acf477842ed04f7ad65a0a709de41e254e",78491),
+            "101_5f_enemy_boss_wait.bin":("693d4506279e9fab9a382e3c8e2e53b42d41a106ac561a2de328aa4a195536fa",1072091),
+            "101_5f_enemy_boss_attack3.bin":("3a62c3a02de385d7aa850e1800d248038963aa95ed7d6096efdd30a8b9e26e9c",354971),
+          }
+          for name,(oid,length) in samples.items():
+            path=base/name
+            raw=path.read_bytes()
+            assert len(raw)==length and hashlib.sha256(raw).hexdigest()==oid,"Original LFS payload mismatched: "+name
+            print("ORIGINAL_BIN_HASH_PASS",name,"bytes",length)
+            output=Path("/tmp/ran-bin-real")/(name+".json")
+            result=convert_file(path,output)
+            print("ORIGINAL_BIN_DECODE_RESULT",name,json.dumps(result))
+            assert result["state"]=="ANIMATION_KEYS_IR_DECODED_UNVERIFIED",result
+            decoded=json.loads(output.read_text(encoding="utf-8"))
+            assert decoded["track_count"]>0 and decoded["key_count"]>0
+            assert decoded["godot_animation_player_parity_verified"] is False
+          print("RAN_ORIGINAL_ANIMATION_BIN_IMPORT_PASS")
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: original-lfs-animation-curves-unverified
+          path: /tmp/ran-bin-real/
+          retention-days: 7
+          if-no-files-found: warn
