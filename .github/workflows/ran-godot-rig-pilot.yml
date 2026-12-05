@@ -1,0 +1,66 @@
+name: RanGodot original DirectX frame hierarchy pilot
+
+on:
+  push:
+    branches: ["godot/ranclient-implementation"]
+    paths:
+      - "RanPort/Converters/x_skeleton.py"
+      - "RanPort/tests/test_x_skeleton.py"
+      - "RanGodot/scripts/legacy_x_skeleton.gd"
+      - "RanGodot/scripts/test_original_x_rig.gd"
+      - ".github/workflows/ran-godot-rig-pilot.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  original-skeleton:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest RanPort.tests.test_x_skeleton -v
+      - name: Hydrate only the original known skeleton source
+        run: |
+          git lfs install --local
+          git lfs pull --include="RanClient/RAN EP7/data/skeleton/b_3lvl_f.x" --exclude=""
+      - name: Check actual legacy bytes and derive bounded skeleton hierarchy
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib
+          p=Path("RanClient/RAN EP7/data/skeleton/b_3lvl_f.x")
+          raw=p.read_bytes()
+          assert len(raw)==4460
+          assert hashlib.sha256(raw).hexdigest()=="13d5e5b46e3ac05aff476dc54d683f124623960856256df0ffdfb2f988fae738"
+          print("Original X source SHA256 and size PASS")
+          PY
+          python -m RanPort.Converters.x_skeleton \
+            --source "RanClient/RAN EP7/data/skeleton/b_3lvl_f.x" \
+            --out RanGodot/generated/rigs --expected-frames-min 2
+      - name: Get pinned Godot 4.7.2 Linux standard build
+        run: |
+          curl --retry 3 -fL -o /tmp/godot.zip https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_linux.x86_64.zip
+          unzip -q /tmp/godot.zip -d /tmp
+          chmod +x /tmp/Godot_v4.7.2-stable_linux.x86_64
+      - name: Import Godot scripts and create actual Skeleton3D from original frame hierarchy
+        run: |
+          set -o pipefail
+          /tmp/Godot_v4.7.2-stable_linux.x86_64 --headless --editor --path RanGodot --import --quit 2>&1 | tee /tmp/rig-import.log
+          if grep -Ei 'SCRIPT ERROR|Parse Error|Failed to load script|Invalid call' /tmp/rig-import.log; then exit 2; fi
+          /tmp/Godot_v4.7.2-stable_linux.x86_64 --headless --path RanGodot --script res://scripts/test_original_x_rig.gd 2>&1 | tee /tmp/rig-smoke.log
+          grep -q "RAN_RIG_IMPORT_PASS" /tmp/rig-smoke.log
+          if grep -Ei 'SCRIPT ERROR|Parse Error|Invalid call|RAN_RIG_IMPORT_FAILURE' /tmp/rig-smoke.log; then exit 3; fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: original-ran-x-rest-hierarchy-unverified
+          path: RanGodot/generated/rigs/*.rig.json
+          retention-days: 7
+          if-no-files-found: warn
