@@ -72,6 +72,27 @@ jobs:
               tails[(ver,parsed.get("trailing_bytes",0))]+=1
           print("RAN_CFG_PARTIAL_BY_VERSION",dict(versions.most_common()))
           print("RAN_CFG_PARTIAL_TRAILING_TOP",tails.most_common(35))
+          samples={}
+          for entry in catalog["files"]:
+              if entry["state"]!="PARTIAL_CFG_TRAILING_BYTES_BLOCKED":
+                  continue
+              meta=json.loads(Path(entry["path"]).read_text(encoding="utf-8"))
+              ver="0x%04x" % meta["version"]
+              if ver not in samples:
+                  raw=Path(entry["source_path"]).read_bytes()
+                  n=meta.get("trailing_bytes",0)
+                  samples[ver]={
+                      "path":entry["source_path"],
+                      "trailing":n,
+                      "last_16_before_tail_hex":raw[max(132,len(raw)-n-16):len(raw)-n].hex(),
+                      "tail_first_110_hex":raw[len(raw)-n:len(raw)-n+110].hex(),
+                      "tail_first_110_repr":repr(raw[len(raw)-n:len(raw)-n+110]),
+                      "core_references":meta.get("core",{}).get("references",{}),
+                      "effects":meta.get("effect_count"),
+                      "bone_scale_count":len(meta.get("bone_scale",[])),
+                      "sound_count":meta.get("sound",{}).get("count"),
+                  }
+          print("RAN_CFG_TRAILING_REAL_FIXTURES",json.dumps(samples))
           PY
       - name: Store extracted editable metadata for review (not approved runtime content)
         if: always()
