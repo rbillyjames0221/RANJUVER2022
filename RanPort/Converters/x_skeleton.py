@@ -281,7 +281,10 @@ def decode_rig(raw: bytes, *, source: str, unit_scale: float = 1.0) -> dict[str,
     decoded=raw
     if encoding in (b"bzip",b"tzip"):
         from RanPort.Converters.x_compression import decompress_x
-        decoded=decompress_x(raw,MAX_INPUT_BYTES)
+        try:
+            decoded=decompress_x(raw,MAX_INPUT_BYTES)
+        except ValueError as exc:
+            raise RigDecodeError('X_COMPRESSED_OR_UNKNOWN_ENCODING_INVALID: '+str(exc)) from exc
     if decoded[8:12] == b"txt ":
         tokens = _tokens_text(decoded[16:])
     elif decoded[8:12] == b"bin ":
