@@ -119,42 +119,53 @@ def prepare_piece(runtime,source,out,hydrate,cache):
     report["selected_primitives"]=len(primitives)
     report["texture_results"]=[]
     report["material_blockers"]=[]
-    original_images=list(model.get("images",[]))
-    image_records={}
-    for index,image in enumerate(original_images):
-        if "uri" not in image:continue
-        try:
-            rec=texture_stage(runtime,image["uri"],out/"textures",hydrate,cache)
-            image_record(model,binary,index,Path(rec["png"]).read_bytes(),rec)
-            image_records[index]=rec
-            report["texture_results"].append(rec)
-        except Exception as exc:
-            report["material_blockers"].append({"texture":image.get("uri"),"reason":str(exc)})
     mats=piece["materials"]
-    # Original draw path uses CPS override when nonempty, otherwise native mesh material.
-    # Multi-slot nonempty overrides need independent original slot-name mapping.
+    active={i:m for i,m in enumerate(mats) if m.get("texture",{}).get("text")}
+    overridden=set()
+    if active:
+        try:
+            if len(mats)==1 and len(primitives)==1:
+                mapping={0:0}
+            else:
+                from RanPort.Converters.material_slots import source_slots,primitive_slots
+                native=source_slots(checked_x(skin),piece["mesh"]["text"])
+                if len(native)!=len(mats):raise PieceError("CPS/native material count mismatch")
+                mapping=primitive_slots(model,meshidx,native)
+            report["primitive_to_native_material_slot"]=mapping
+            for idx,slot in mapping.items():
+                if slot not in active:continue
+                mat=active[slot]
+                try:
+                    rec=texture_stage(runtime,mat["texture"]["text"],out/"textures",hydrate,cache)
+                    embed_override(model,binary,meshidx,idx,Path(rec["png"]).read_bytes(),dict(rec,zbias_native=mat.get("zbias_native")))
+                    report["texture_results"].append(rec)
+                    report.setdefault("override_slots",[]).append(slot)
+                    overridden.add(idx)
+                except Exception as exc:report["material_blockers"].append({"slot":slot,"reason":str(exc)})
+            for slot in set(active)-set(mapping.values()):
+                report["material_blockers"].append({"slot":slot,"reason":"Active override has no proved primitive"})
+        except Exception as exc:report["material_blockers"].append({"slots":list(active),"reason":str(exc)})
+    # Load only original material references that remain active after overrides.
+    image_records={}
     for idx,primitive in enumerate(primitives):
-        material_index=primitive.get("material")
-        material=model.get("materials",[])[material_index] if material_index is not None else {}
+        if idx in overridden:continue
+        if "material" not in primitive:continue
+        material=model["materials"][primitive["material"]]
         tex=material.get("pbrMetallicRoughness",{}).get("baseColorTexture")
-        image_idx=model["textures"][tex["index"]]["source"] if tex else None
+        if not tex:continue
+        image_idx=model["textures"][tex["index"]]["source"]
+        image=model["images"][image_idx]
+        if "uri" in image:
+            try:
+                rec=texture_stage(runtime,image["uri"],out/"textures",hydrate,cache)
+                image_record(model,binary,image_idx,Path(rec["png"]).read_bytes(),rec)
+                image_records[image_idx]=rec
+                report["texture_results"].append(rec)
+            except Exception as exc:
+                report["material_blockers"].append({"texture":image.get("uri"),"reason":str(exc)})
         if image_idx in image_records:
             mode=image_records[image_idx]["native_alpha_mode"];material["alphaMode"]=mode
             if mode=="MASK":material["alphaCutoff"]=0.5
-    active=[(i,m) for i,m in enumerate(mats) if m.get("texture",{}).get("text")]
-    if active:
-        if len(mats)==1 and len(primitives)==1:
-            slot,mat=active[0]
-            try:
-                rec=texture_stage(runtime,mat["texture"]["text"],out/"textures",hydrate,cache)
-                override=dict(rec,zbias_native=mat.get("zbias_native"))
-                embed_override(model,binary,meshidx,0,Path(rec["png"]).read_bytes(),override)
-                report["texture_results"].append(rec)
-                report["override_slots"]=[slot]
-            except Exception as exc:
-                report["material_blockers"].append({"slot":slot,"reason":str(exc)})
-        else:
-            report["material_blockers"].append({"slots":[i for i,_ in active],"reason":"Multi-material native slot identity not yet proven"})
     if any(m.get("status")!="MATERIAL_METADATA_DECODED" for m in mats):
         report["material_blockers"].append({"reason":"Unsupported CPS material metadata"})
     result=out/"piece.glb"
