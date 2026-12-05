@@ -25,6 +25,9 @@ from RanPort.Converters.formats import HeaderError, inspect_header
 from RanPort.Converters.gltf_audit import inspect_glb, GLBError
 from RanPort.Converters.dependencies import image_index, stage_image_dependencies
 from RanPort.Converters.x_skeleton import convert_file as convert_skeleton_frames
+from RanPort.Converters.animation_cfg import convert_file as convert_animation_config
+from RanPort.Converters.animation_bin import convert_file as convert_animation_tracks
+from RanPort.Converters.world_metadata import convert_file as convert_map_metadata
 
 VERSION = "0.1.0"
 LFS_MAGIC = b"version https://git-lfs.github.com/spec/v1"
@@ -285,6 +288,10 @@ def convert(
     allow_dds: bool = False,
     allow_x: bool = False,
     allow_rig_ir: bool = False,
+    allow_animation_cfg: bool = False,
+    allow_animation_bin: bool = False,
+    allow_world_metadata: bool = False,
+    selected_paths: set[str] | None = None,
     max_conversions: int = 0,
 ) -> dict[str, Any]:
     """Stage verified byte copies and optional *experimental* converters.
@@ -302,8 +309,12 @@ def convert(
         raise ValueError("Input case collisions, stop conversion: " + str(scan["casefold_collisions"][:5]))
     entries: list[dict[str, Any]] = []
     rig_exports: list[dict[str, Any]] = []
+    animation_configs: list[dict[str, Any]] = []
+    animation_curves: list[dict[str, Any]] = []
+    world_metadata: list[dict[str, Any]] = []
     seen_outputs: dict[str, str] = {}
     conversions = 0
+    selected_seen: set[str] = set()
     # Index all plausible original texture locations once. Never resolve a
     # bare filename by guesswork when multiple source families share it.
     all_image_files = [
@@ -314,10 +325,27 @@ def convert(
     available_images = image_index(all_image_files)
     for source, relative in list_files(client_root):
         suffix, family = relative.suffix.casefold(), classify(relative)
+        full_name = "RanClient/" + relative.as_posix()
+        # Chunking never silently removes paths. All unselected original paths
+        # retain explicit deferred dispositions in this full-client ledger.
+        if selected_paths is not None and full_name not in selected_paths and (
+                family not in EXCLUDED | TOOL | {"GUI"}):
+            entries.append({
+                "source_path": full_name, "family": family,
+                "state": "DEFERRED_NOT_SELECTED_IN_LFS_BATCH",
+                "reason": "Exact bounded batch excludes this source",
+                "artifacts": [], "parity_verified": False,
+            })
+            continue
+        if selected_paths is not None and full_name in selected_paths:
+            selected_seen.add(full_name)
         should_try = family not in EXCLUDED | TOOL | {"GUI"} and (
             suffix in STAGED or (allow_dds and suffix == ".dds") or
             (allow_x and suffix == ".x") or
-            (allow_rig_ir and family == "SKELETON" and suffix == ".x")
+            (allow_rig_ir and family == "SKELETON" and suffix == ".x") or
+            (allow_animation_cfg and family == "ANIMATION" and suffix == ".cfg") or
+            (allow_animation_bin and family == "ANIMATION" and suffix == ".bin") or
+            (allow_world_metadata and family == "WORLD" and suffix in {".mmp", ".wld"})
         )
         marker = pointer(source) if should_try else None
         if max_conversions and should_try and marker is None and conversions >= max_conversions:
@@ -346,6 +374,55 @@ def convert(
                     row["reason"] = "Only Frame hierarchy; mesh, skinning, clips and parity BLOCKED"
             elif not row["artifacts"]:
                 row["reason"] = "Native X Frame import blocked: " + native.get("reason", "")
+        # Asset-only: preserve metadata and keyframes as unverified typed IR.
+        # LFS pointers remain blocked; C++ effect payloads remain explicitly partial.
+        is_cfg = allow_animation_cfg and family == "ANIMATION" and suffix == ".cfg"
+        is_bin = allow_animation_bin and family == "ANIMATION" and suffix == ".bin"
+        if (is_cfg or is_bin) and marker is None:
+            anim_source_rel = pathlib.Path(*relative.parts[3:])
+            output_suffix = ".anim.cfg.json" if is_cfg else ".anim.bin.json"
+            section = "cfg" if is_cfg else "bin"
+            output_rel = pathlib.Path("animation") / section / anim_source_rel.with_suffix(output_suffix)
+            target = dest_root / output_rel
+            native = (convert_animation_config if is_cfg else convert_animation_tracks)(source, target)
+            row["native_animation_inspection"] = native
+            row["state"] = native["state"]
+            row["reason"] = native.get("reason", "")
+            row["evidence"] = "E3_CPP_SERIALIZER_STRUCTURAL_ONLY"
+            if native.get("sha256") and target.is_file():
+                entry = {
+                    "path": "res://generated/" + output_rel.as_posix(),
+                    "sha256": native["sha256"],
+                    "source_sha256": native["source_sha256"],
+                    "legacy_source_path": row["source_path"],
+                    "state": native["state"], "version": native.get("version"),
+                    "parity_verified": False,
+                }
+                if is_cfg:
+                    animation_configs.append(entry)
+                else:
+                    animation_curves.append(entry)
+        # Original RAN world/minimap metadata (not a fabricated terrain scene).
+        if (allow_world_metadata and family == "WORLD" and
+            suffix in {".mmp", ".wld"} and marker is None):
+            map_source_rel = pathlib.Path(*relative.parts[3:])
+            output_rel = pathlib.Path("world") / map_source_rel.with_suffix(
+                map_source_rel.suffix.lower() + ".map.json")
+            target = dest_root / output_rel
+            native = convert_map_metadata(source, target)
+            row["native_world_metadata_inspection"] = native
+            row["state"] = native["state"]
+            row["reason"] = native.get("reason", "")
+            row["evidence"] = "E3_PARTIAL_ORIGINAL_MAP_METADATA_NO_TERRAIN"
+            if native.get("sha256") and target.is_file():
+                world_metadata.append({
+                    "path": "res://generated/" + output_rel.as_posix(),
+                    "sha256": native["sha256"],
+                    "source_sha256": native["source_sha256"],
+                    "legacy_source_path": row["source_path"],
+                    "version": native.get("version"),
+                    "state": native["state"], "parity_verified": False,
+                })
         # The limit counts *hydrated candidates*, never Git LFS pointer text.
         # Every unresolved LFS pointer remains an explicit POINTER_BLOCKED row.
         if should_try and marker is None:
@@ -356,6 +433,12 @@ def convert(
                 raise ValueError("Output collision: %s versus %s" % (seen_outputs[k], row["source_path"]))
             seen_outputs[k] = row["source_path"]
         entries.append(row)
+    if selected_paths is not None:
+        missing_selection = sorted(selected_paths - selected_seen)
+        if missing_selection:
+            raise ValueError(
+                "Selected original assets missing from current client tree or excluded: "
+                + str(missing_selection[:12]))
     # Treat RAN UI as one ordered set; each source file retains a separate row.
     ui_root = client_root / "RAN EP7" / "data" / "gui"
     if ui_root.is_dir() and (ui_root / "XMLList.ini").exists():
@@ -403,10 +486,14 @@ def convert(
     catalog = {
         "schema_version": 1, "converter_version": VERSION,
         "source_root": "RanClient/RAN EP7", "files_visited": len(entries),
+        "selected_batch_sources": len(selected_seen) if selected_paths is not None else None,
         "input_files": scan["total_files"], "lfs_pointer_count": scan["pointer_count"],
         "lfs_original_bytes_unavailable": scan["lfs_declared_bytes"],
         "state_counts": counts, "ui": ui_summary, "localization": text_summary,
-        "assets": export, "rigs": rig_exports, "proven_parity": False,
+        "assets": export, "rigs": rig_exports,
+        "animation_configs": animation_configs, "animation_curves": animation_curves,
+        "world_metadata": world_metadata,
+        "proven_parity": False,
         "warning": "Staged only: DO NOT SHIP until all required content and protocol gates pass",
     }
     (dest_root / "asset_catalog.json").write_text(
@@ -469,6 +556,70 @@ def verify_catalog(dest_root: pathlib.Path) -> dict[str, Any]:
                 issues.append("Native rig IR provenance/record mismatch: " + path)
         except (OSError, UnicodeError, json.JSONDecodeError, AttributeError):
             issues.append("Native rig IR cannot be read: " + path)
+    animation_checked = 0
+    for collection, prefix in (
+        ("animation_configs", "res://generated/animation/cfg/"),
+        ("animation_curves", "res://generated/animation/bin/"),
+    ):
+        for entry in catalog.get(collection, []):
+            uri = str(entry.get("path", ""))
+            if not uri.startswith(prefix):
+                issues.append("Unapproved animation IR path: " + uri)
+                continue
+            rel = pathlib.PurePosixPath(uri.removeprefix("res://generated/"))
+            if rel.is_absolute() or ".." in rel.parts:
+                issues.append("Animation IR path traversal: " + uri)
+                continue
+            if uri.casefold() in seen:
+                issues.append("Duplicate artifact URI: " + uri)
+            seen.add(uri.casefold())
+            actual = dest_root.joinpath(*rel.parts)
+            animation_checked += 1
+            if not actual.is_file() or digest(actual) != entry.get("sha256"):
+                issues.append("Animation IR hash mismatch: " + uri)
+                continue
+            try:
+                model = json.loads(actual.read_text(encoding="utf-8"))
+                if (not isinstance(model, dict) or
+                    model.get("status") != entry.get("state") or
+                    model.get("source_sha256") != entry.get("source_sha256") or
+                    model.get("version") != entry.get("version") or
+                    model.get("source_was_modified") is not False):
+                    issues.append("Animation IR source provenance mismatch: " + uri)
+                if entry.get("parity_verified") is not False:
+                    issues.append("Unverified animation marked production parity: " + uri)
+            except (OSError, UnicodeError, json.JSONDecodeError, AttributeError):
+                issues.append("Unparseable animation IR: " + uri)
+    world_checked = 0
+    for entry in catalog.get("world_metadata", []):
+        uri = str(entry.get("path", ""))
+        if not uri.startswith("res://generated/world/"):
+            issues.append("Unapproved world metadata URI: " + uri)
+            continue
+        rel = pathlib.PurePosixPath(uri.removeprefix("res://generated/"))
+        if rel.is_absolute() or ".." in rel.parts:
+            issues.append("World metadata path traversal: " + uri)
+            continue
+        if uri.casefold() in seen:
+            issues.append("Duplicate world metadata destination: " + uri)
+        seen.add(uri.casefold())
+        output = dest_root.joinpath(*rel.parts)
+        world_checked += 1
+        if not output.is_file() or digest(output) != entry.get("sha256"):
+            issues.append("World metadata SHA256 mismatch: " + uri)
+            continue
+        try:
+            model = json.loads(output.read_text(encoding="utf-8"))
+            if (not isinstance(model, dict) or
+                model.get("status") != entry.get("state") or
+                model.get("source_sha256") != entry.get("source_sha256") or
+                model.get("world_version") != entry.get("version") or
+                model.get("source_was_modified") is not False or
+                model.get("parity_verified") is not False or
+                entry.get("parity_verified") is not False):
+                issues.append("World metadata source/version parity mismatch: " + uri)
+        except (OSError, UnicodeError, json.JSONDecodeError, AttributeError):
+            issues.append("Unparseable world metadata IR: " + uri)
     image_dependency_count = 0
     missing_dependency_count = 0
     for item in catalog["assets"]:
@@ -490,6 +641,8 @@ def verify_catalog(dest_root: pathlib.Path) -> dict[str, Any]:
                 issues.append("External image hash failure: " + external)
     return {
         "rigs_checked": rig_check_count,
+        "animation_ir_checked": animation_checked,
+        "world_metadata_checked": world_checked,
         "image_dependencies": image_dependency_count,
         "unresolved_image_dependencies": missing_dependency_count,
         "checked": len(catalog["assets"]),

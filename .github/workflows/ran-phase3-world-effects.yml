@@ -1,0 +1,74 @@
+name: RAN textured static world and native effect previews
+on:
+  push:
+    branches: ["godot/full-client-assets"]
+    paths:
+      - "RanPort/Converters/world_build.py"
+      - "RanPort/Converters/import_native_world.gd"
+      - "RanPort/Converters/effect_build.py"
+      - "RanPort/Converters/export_effect_preview.gd"
+      - "RanPort/Converters/egp.py"
+      - ".github/workflows/ran-phase3-world-effects.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  world-effects:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          pip install Pillow==12.0.0
+          sudo apt-get update -qq
+          sudo apt-get install -y assimp-utils
+          curl -fsSL --retry 3 https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_linux.x86_64.zip -o /tmp/godot.zip
+          unzip -q /tmp/godot.zip -d /tmp/godot
+      - name: Textured original waitingroom geometry and Godot native import
+        run: |
+          python -m RanPort.Converters.world_build --runtime "RanClient/RAN EP7" --source "RanClient/RAN EP7/data/map/Lead01_waitingroom.wld0" --out /tmp/ran-native/world --godot /tmp/godot/Godot_v4.7.2-stable_linux.x86_64 --hydrate-lfs
+          cat /tmp/ran-native/world/import.log
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          r=json.loads(Path("/tmp/ran-native/world/world-report.json").read_text())
+          assert r["vertices"]==14234 and r["triangles"]==10264,r
+          assert r["textures"] and not r["texture_blockers"],r
+          print("WORLD_TEXTURE_PASS",len(r["textures"]))
+          PY
+      - name: Original X object conversion and native scene import
+        if: always()
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from RanPort.Converters.character_build import Hydrator,invoke
+          import subprocess
+          r=Path("RanClient/RAN EP7")
+          p=Hydrator(r,True)(r/"data/object/01_plane.x")
+          out=Path("/tmp/ran-native/object");out.mkdir(parents=True);(out/"generated").mkdir()
+          (out/"project.godot").write_text('config_version=5\n[rendering]\nrenderer/rendering_method="gl_compatibility"\n')
+          subprocess.run(["assimp","export",str(p),str(out/"object.glb"),"-fglb2"],check=True)
+          print(invoke("/tmp/godot/Godot_v4.7.2-stable_linux.x86_64",out,Path("RanPort/Converters/import_native_world.gd"),[out/"object.glb","res://generated/object.tscn"],"NATIVE_WORLD_IMPORT_PASS"))
+          PY
+      - name: Original EGP particle preview
+        if: always()
+        run: |
+          python -m RanPort.Converters.effect_build --runtime "RanClient/RAN EP7" --source "RanClient/RAN EP7/data/effect/001_shock.egp" --out /tmp/ran-native/shock --godot /tmp/godot/Godot_v4.7.2-stable_linux.x86_64 --hydrate-lfs
+          cat /tmp/ran-native/shock/import.log
+      - name: Original EGP ground preview
+        if: always()
+        run: |
+          python -m RanPort.Converters.effect_build --runtime "RanClient/RAN EP7" --source "RanClient/RAN EP7/data/effect/101_5f_boss_attack1_01.egp" --out /tmp/ran-native/boss_attack --godot /tmp/godot/Godot_v4.7.2-stable_linux.x86_64 --hydrate-lfs
+          cat /tmp/ran-native/boss_attack/import.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-world-object-effect-evidence
+          path: /tmp/ran-native/
+          if-no-files-found: warn
+          retention-days: 7
