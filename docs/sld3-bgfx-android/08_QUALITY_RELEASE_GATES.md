@@ -1,4 +1,9 @@
 # Mobile quality, calculation proof, CI and release gate policy
+
+## Required SDL baseline
+
+All new Android/iOS build and device evidence must identify **SDL 3.4.22**, tag `release-3.4.22`, and the selected source/package hash from [the vendor pins](REFERENCES.md). Verify matching headers and linked runtime; include the Android AAR or Apple framework provenance. A different SDL version does not satisfy this baseline. Dependency installation, automated enforcement, compilation, and device validation remain pending; historical static-audit results do not establish SDL runtime compatibility.
+
 ## Target matrix and status
 **None of the following device tests have been run by this documentation effort.** Build stage numbers reflect required exit evidence, not measured compatibility.
 

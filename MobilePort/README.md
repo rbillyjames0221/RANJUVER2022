@@ -1,4 +1,4 @@
-# Native RAN Mobile bootstrap — SDL3 / bgfx / Android Studio
+# Native RAN Mobile bootstrap — SDL 3.4.22 / bgfx / Android Studio
 
 **Status: implementation scaffold, NOT a fully working RAN client or a verified APK.** The original D3D9 rendering, asset converters, protocol adapters, four-server integration, mobile UI and editors are specified in the documentation but **are not implemented by this bootstrap**.
 
@@ -7,12 +7,12 @@ This repository keeps the original source untouched. Android Studio project: **`
 ## Reproducible toolchain baseline
 - Android Studio, **JDK 17**, Gradle **8.13**, Android Gradle Plugin **8.13.2**, Android SDK **36**, NDK **28.2.13676358 (r28c)**, CMake **3.22.1** (a project starting point, verify packages).
 - Native ABI **arm64-v8a**, API min 26 (product decision), target SDK 36.
-- **SDL3 Android AAR** with Prefab enabled, obtained from a version-locked trusted SDL3 build or release, copied to `MobilePort/android/app/libs/SDL3.aar`. It is **not** committed because upstream SDK redistribution/version must be handled explicitly. Record the exact AAR SHA256 and version in build evidence. See [SDL official Android guide](https://wiki.libsdl.org/SDL3/README-android).
+- **SDL 3.4.22** is the required SDL3 baseline for Android and the iOS sibling, pinned to [`release-3.4.22`](https://github.com/libsdl-org/SDL/releases/tag/release-3.4.22). For Android, obtain the official [`SDL3-devel-3.4.22-android.zip`](https://github.com/libsdl-org/SDL/releases/download/release-3.4.22/SDL3-devel-3.4.22-android.zip), extract `SDL3-3.4.22.aar`, and copy/rename it to `MobilePort/android/app/libs/SDL3.aar`; Prefab must be enabled. A source-built AAR must use the same release tag. Keep SDLActivity, headers, and native libraries version-matched. Verify the release archive against the [recorded upstream digest](../docs/sld3-bgfx-android/REFERENCES.md), then record the extracted AAR SHA256 and SDL version separately. The AAR remains an external dependency. See the [SDL 3.4.22 Android guide](https://github.com/libsdl-org/SDL/blob/release-3.4.22/docs/README-android.md).
 - **bgfx** integration is opt-in while vendors are pinned: configure `-DRAN_ENABLE_BGFX=ON` and paths `RAN_BGFX_LIB`, `RAN_BX_LIB`, `RAN_BIMG_LIB`, `RAN_BGFX_INCLUDE_DIR`, `RAN_BX_INCLUDE_DIR`, `RAN_BIMG_INCLUDE_DIR` using Android **arm64** builds of the same bgfx commit and dependencies. By default a **non-rendering SDL3 window** is provided solely to get the Java/NDK/SDL3 toolchain bootstrapped. Rendering on real devices is **NOT** tested; the bgfx path clears the window and does NOT yet render game scenes. A pinned bgfx source build, surface recreation and EGL/Vulkan renderer fallback remain pending.
 
 ## Open in Android Studio
 1. Install the SDK, NDK r28c, CMake 3.22.1 and JDK17. Open the **MobilePort/android** directory.
-2. Place an SDL3 **Android AAR that includes SDLActivity and Prefab** in `app/libs/SDL3.aar`. Do not place a desktop SDL DLL there.
+2. Place the **SDL 3.4.22 Android AAR**, including SDLActivity and Prefab, in `app/libs/SDL3.aar` as described above. Verify the version and AAR checksum; the stable local filename alone does not enforce the SDL version. Do not place a desktop SDL DLL there.
 3. Sync Gradle, build `:app:assembleDebug` for a connected arm64-v8a Android device. The repository includes Gradle build scripts but **no Gradle wrapper executable/JAR**; generate a wrapper using an installed Gradle 8.13 (`gradle wrapper --gradle-version 8.13`) or use IDE-provided Gradle configuration. Absence of the external SDL3 AAR blocks the native build.
 4. When Android SDL3-only baseline works, build matching bgfx/bx/bimg Android static libraries, add the CMake cache paths and enable `RAN_ENABLE_BGFX=ON`; test ANativeWindow availability and renderer init on-device. Remove default-off before production release. Further work needs native surface lifecycle handling, Vulkan→GLES fallback and shaderc backend outputs.
 5. Do not publish game builds until format/codec/UI/server/R2 gates are green.
@@ -33,7 +33,7 @@ This repository keeps the original source untouched. Android Studio project: **`
 - Original 4 server roles retained; proven server-authoritative validation and managed IPv6/TLS gateway when needed.
 - Signed R2 pack manifest, hash-verified partial download, atomic activate and rollback; no executable code downloaded.
 - Unified browser/mobile Studio: typed MobNpc/ItemEdit/TextEdit/Effect/CharEffect/Character/World/Skill/Quest/GM etc editors + independent original format readback and auth/RBAC.
-- iOS Metal sibling CMake/Xcode project + physical Apple device evidence.
+- iOS Metal sibling CMake/Xcode project using **SDL 3.4.22** (`SDL3.xcframework` from that release or the same source tag) + physical Apple device evidence.
 
 ## Source of truth
 [Android spec](../docs/sld3-bgfx-android/README.md) · [iOS spec](../docs/sdl3-bgdx-ios/README.md) · [original codebase](../docs/codebase/README.md) · [all-file registry](../docs/godotport/generated/manifest/README.md).

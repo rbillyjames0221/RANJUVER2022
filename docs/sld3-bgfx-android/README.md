@@ -1,5 +1,11 @@
-# SDL3 + bgfx RAN Online Android port — architecture and implementation contract
+# SDL 3.4.22 + bgfx RAN Online Android port — architecture and implementation contract
 **Status:** DESIGN / SOURCE-INDEXED; **not** a compiled, converted, or on-device-tested Android client. **Snapshot:** 2026-12-05, repository main at 5995eab961ed1a690191bc8dac398880782bb5e2. **Directory spelling:** `sld3` is intentionally retained because this is the exact requested path; the technology is **SDL3**, not "sld3". iOS companion is [../sdl3-bgdx-ios](../sdl3-bgdx-ios/README.md) (requested `bgdx` spelling; technology **bgfx**).
+
+## SDL version baseline — updated 2026-12-14
+
+Use **SDL 3.4.22** for Android, the shared native mobile platform layer, and the iOS sibling. The required upstream tag is [`release-3.4.22`](https://github.com/libsdl-org/SDL/releases/tag/release-3.4.22). SDL Java classes, native libraries, headers, and Apple frameworks must all come from this same release; do not resolve a floating `main`, `release-3.4.x`, or `latest` dependency.
+
+The [Android build guide](01_ANDROID_STUDIO_CMAKE.md), [iOS build guide](../sdl3-bgdx-ios/01_IOS_XCODE_CMAKE.md), and [vendor references](REFERENCES.md) specify the matching packages and source pin. This is the documented dependency baseline; supplying the dependency, enforcing it in build configuration, and proving Android/iOS builds remain implementation gates.
 
 ## Nonnegotiable objectives
 1. Preserve gameplay and original IDs while replacing **Windows/D3D9-only client runtime** with a native SDL3 C++ application, bgfx renderer, native Android host, and portable, separately versioned content/codec layers.

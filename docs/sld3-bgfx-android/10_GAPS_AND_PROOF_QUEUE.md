@@ -18,14 +18,14 @@
 | P11 | Original packet IDs, ABI, encryption and handshake | `Lib_Network`, GL*Msg, captures | full opcode + byte fixtures and fuzz pass |
 | P12 | Which client gameplay checks require moving to Field | `GLCharacter` vs `GLChar/GLGaeaServer` | authority matrix and server-side protection tests |
 | P13 | Correct 4-server socket and session routing | stage/NetClient/Server*Msg and configs | real traces + reconnect and duplicate login |
-| P14 | Android Vulkan surface/renderer fallback and frame pacing | pinned SDL3/bgfx revision | ARM64 APK with real GPU device captures |
-| P15 | iOS UIKit→Metal drawable and distribution signing | SDL3+iOS bgfx project | Xcode device archive + physical iPhone/iPad smoke |
+| P14 | Android Vulkan surface/renderer fallback and frame pacing | SDL 3.4.22 (`release-3.4.22`) + separately pinned bgfx revision | ARM64 APK with real GPU device captures |
+| P15 | iOS UIKit→Metal drawable and distribution signing | SDL 3.4.22 + iOS bgfx project | Xcode device archive + physical iPhone/iPad smoke |
 | P16 | Mobile shader, GPU texture cap, thermal and memory targets | mobile builds + converted asset packs | tier-specific sustained 15+ minute profiling |
 | P17 | Full tool menu/dialog command discovery | all Editor*.rc, `GMTool.rc`, resource.h, view handlers | one-to-one recorded UI action ledger |
 | P18 | Does standalone "Effect Tool/CharEffect Tool" exist in imported tree? | root `RanSource` has no named standalone EffectTool/CharEffectTool project; check code & external artifacts | evidence-based provenance; implement functions regardless |
 | P19 | Safe old-format edit/write-back (not just view) | every legacy Save*/Load* | independent import→modify→write→reopen in old tool |
 | P20 | GM/DB authority and audit | `GMTool/Logic/*` + original server | whitelisted RBAC API, MFA, no raw ODBC, rollback |
-| P21 | SDL3 Android Studio CMake and pinned dependencies | official SDL template, bgfx upstream build | reproducible Gradle/native build without hand edit |
+| P21 | SDL 3.4.22 Android Studio CMake integration and dependency enforcement | official `release-3.4.22` template/AAR, separately pinned bgfx build | verified SDL 3.4.22 artifacts/header/runtime + reproducible Gradle/native build without hand edit |
 | P22 | Remote content signing and cache/integrity, rollback | R2 manifest/gateway code | real staged R2 test with malicious artifact cases |
 | P23 | App Store/Play Store policies, age/privacy, content rights | mobile releases | current policy review + approval |
 | P24 | iOS IPv6/NAT64 and dual-stack protocol payloads | original wire and edge | physical IPv6-only network acceptance |

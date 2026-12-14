@@ -1,4 +1,7 @@
 # iOS/Android consistency, Metal QA and App Store release gates
+
+**SDL baseline:** all iOS archives and device evidence must use **SDL 3.4.22** (`release-3.4.22`), matching Android. Record framework/source provenance, extracted dependency hashes, and actual header/runtime versions using the [shared vendor pins](../sld3-bgfx-android/REFERENCES.md). This requirement does not mark any iOS build or device gate as passed.
+
 iOS intentionally shares original source catalog, protocol codec, gameplay snapshots, data IR and editor web service. Android-first renderer Vulkan/GLES and iOS Metal require separate shader outputs and GPU certification. Master [QA gates](../sld3-bgfx-android/08_QUALITY_RELEASE_GATES.md) and [unknown queue](../sld3-bgfx-android/10_GAPS_AND_PROOF_QUEUE.md).
 
 ## Matrix

@@ -8,9 +8,12 @@ This is an actionable, gate-driven execution spec, **not** a forecast or a claim
 - Write provenance/license/secrets policy; never run unreviewed original binaries on public endpoints or commit keys.
 
 ## P1 — portable foundations (can parallelize)
+
+**SDL baseline:** use **3.4.22** (`release-3.4.22`) for both mobile platforms, with matching headers/runtime/Java or framework artifacts. Record the [source and package pins](REFERENCES.md) in build evidence; dependency acquisition and version enforcement must be implemented before claiming reproducible builds.
+
 1. `RanMobileCore`: exact legacy ID wrappers, typed event/message queues, coordinate and numeric test fixtures, bounded stream readers, localization, Unicode paths and casefold reference resolution. Build desktop host first for fast tests.
 2. `FormatLab`: hydrate LFS fixture set; implement versioned decoders/writers → canonical IR with strict unknown field retention and dependency graph. All source assets classification must remain visible.
-3. `MobileShell`: Android Studio Gradle + SDL3 host + CMake, bgfx Vulkan/GLES, input/SDL lifecycle; iOS Xcode + SDL3 + bgfx Metal. Minimal explicit geometry/present and platform checks before game content.
+3. `MobileShell`: Android Studio Gradle + SDL 3.4.22 host + CMake, bgfx Vulkan/GLES, input/SDL lifecycle; iOS Xcode + SDL 3.4.22 + bgfx Metal. Minimal explicit geometry/present and platform checks before game content.
 4. `ShaderLab`: shaderc backend targets, fixed-function state adapters, material variants and GPU texture compression; software reflection/texel tests.
 5. `R2Patcher`: signed manifest library, verified chunk downloader, interrupted-download journal, atomic pack activate/rollback, cache and mobile consent UI.
 6. `ProtocolLab`: original byte capture corpus, replayable decoder, fuzz and stage FSM; coordinate server/gateway test environment.

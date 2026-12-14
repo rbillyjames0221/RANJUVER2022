@@ -1,7 +1,7 @@
-# iOS platform integration: SDL3 + bgfx Metal, Xcode, CMake
+# iOS platform integration: SDL 3.4.22 + bgfx Metal, Xcode, CMake
 ## Toolchain and deployment policy
 - Build on a **Mac with supported Xcode**; iOS arm64 device target, optional iOS simulator separately. CMake Xcode generator `-DCMAKE_SYSTEM_NAME=iOS` and `-DCMAKE_OSX_ARCHITECTURES=arm64` for device; set signing team/profile/bundle ID/entitlements in Xcode and pipeline (never repo secrets). Store archives, dSYMs, symbol maps and toolchain versions.
-- SDL3: prefer official `SDL3.xcframework` (or pinned CMake integration once verified), include `SDL3/SDL_main.h` in the app entrypoint. UIKit/UIWindow integration and lifecycle callbacks; do not use Android SDLActivity or Linux GLX.
+- **SDL 3.4.22:** use `SDL3.xcframework` from the official [`SDL3-3.4.22.dmg`](https://github.com/libsdl-org/SDL/releases/download/release-3.4.22/SDL3-3.4.22.dmg) or build from [`release-3.4.22`](https://github.com/libsdl-org/SDL/releases/tag/release-3.4.22) (CMake integration still needs verification). Match Android's SDL version and keep headers/runtime aligned. Verify and record package/source identifiers using the [shared vendor pins](../sld3-bgfx-android/REFERENCES.md); include `SDL3/SDL_main.h` in the app entrypoint. UIKit/UIWindow integration and lifecycle callbacks; do not use Android SDLActivity or Linux GLX.
 - bgfx: build pins for **Metal** using matching bx/bimg and shaderc toolchain; current bgfx supports iOS 16+. Validate native window handle / Metal layer requirements against the exact revision. A `UIWindow*` from `SDL_PROP_WINDOW_UIKIT_WINDOW_POINTER` is **not automatically** a CAMetalLayer; implement a tested UIView/CAMetalLayer bridge and make bgfx platform data match the backend's expected type.
 - iOS packaging: embed/link architecture-compatible frameworks; no exposed mutable .app bundle writes. Bundle bootstrap assets/shaders, move downloaded data to Application Support or Caches. Avoid relying on JIT, downloading dylibs or loading unsigned plugins.
 
@@ -11,7 +11,8 @@ cmake_minimum_required(VERSION 3.27)
 project(RanMobileIOS LANGUAGES C CXX OBJCXX)
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_OSX_DEPLOYMENT_TARGET "16.0" CACHE STRING "Minimum iOS")
-# find_package(SDL3 CONFIG REQUIRED) after verified xcframework/CMake package.
+# SDL version required: 3.4.22, pinned by verified framework/source provenance.
+# find_package(SDL3 CONFIG REQUIRED) after verified xcframework/CMake integration.
 # Define imported bgfx::bgfx from a tested Metal-capable build.
 add_executable(RanMobileIOS MACOSX_BUNDLE
   client/App.cpp ios/PlatformSurface.mm ios/AppLifecycle.mm)
@@ -32,4 +33,4 @@ This describes required target edges. It is **not copy-paste complete** before `
 ## Source compatibility checks
 Portable C++ must have **no** Win32 `HANDLE/WNDPROC/OVERLAPPED`, MSVC-only packing assumptions, MFC `CString/CWnd`, D3DX types, old desktop Lua DLL runtime, ODBC/SQL Server native driver, Hackshield/DLL binary dependency or C++ ABI-dependent packet serialization. Keep server-side portions on Windows. For legacy packet layouts use bounded protocol-specific readers; no raw `reinterpret_cast` struct deserialization across architectures.
 
-Upstream docs: https://wiki.libsdl.org/SDL3/README-ios · https://wiki.libsdl.org/SDL3/README-cmake · https://wiki.libsdl.org/SDL3/SDL_GetWindowProperties · https://github.com/bkaradzic/bgfx · https://developer.apple.com/app-store/review/guidelines/.
+Upstream docs: https://github.com/libsdl-org/SDL/blob/release-3.4.22/docs/README-ios.md · https://github.com/libsdl-org/SDL/blob/release-3.4.22/docs/README-cmake.md · https://wiki.libsdl.org/SDL3/SDL_GetWindowProperties · https://github.com/bkaradzic/bgfx · https://developer.apple.com/app-store/review/guidelines/.
