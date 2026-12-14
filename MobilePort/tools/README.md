@@ -1,5 +1,13 @@
 # Original source coverage and content developer commands
 
+## Native Android agent tools
+
+Run `python MobilePort/tools/android_devtools.py status` and `doctor` to inspect the checked-in Gradle/CMake configuration and installed native prerequisites. Use `plan --task :app:externalNativeBuildDebug` before requesting a native build, or `gradle --task :app:assembleDebug` to execute the debug APK task when preflight passes.
+
+`configure_mcp.py --client android-studio|codex|cursor|claude` prints configuration for one selected client and the current host's paths; replace the alternatives with the client name. It never overwrites client settings. See [the local MCP server](../mcp/README.md) and [the Android Studio integration guide](../../docs/sld3-bgfx-android/13_ANDROID_STUDIO_MCP.md) for installation, transport selection, and device diagnostics.
+
+## Source inventory and developer content packs
+
     python MobilePort/tools/generate_mobile_ledger.py
     python MobilePort/tools/generate_mobile_ledger.py --validate-only
     python MobilePort/tools/generate_editor_ledger.py

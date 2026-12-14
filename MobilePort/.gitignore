@@ -12,3 +12,9 @@
 *.apk
 *.aab
 *.ipa
+
+# Local agent runtimes, generated configs, and diagnostics
+/.venv/
+/mcp/generated/
+__pycache__/
+*.pyc

@@ -37,6 +37,7 @@ The [Android build guide](01_ANDROID_STUDIO_CMAKE.md), [iOS build guide](../sdl3
 | [10_GAPS_AND_PROOF_QUEUE.md](10_GAPS_AND_PROOF_QUEUE.md) | Fail-closed unknowns and audit ledger |
 | [11_IMPLEMENTATION_SEQUENCE.md](11_IMPLEMENTATION_SEQUENCE.md) | Dependency-ordered engineering execution contracts |
 | [12_MEASURED_STATIC_AUDIT.md](12_MEASURED_STATIC_AUDIT.md) | Verified 59,351-path dispositions, 3,709 editor resource-ID candidates, Python CI evidence and unknowns |
+| [13_ANDROID_STUDIO_MCP.md](13_ANDROID_STUDIO_MCP.md) | Repo MCP/CLI tools, Android Studio connections, Gradle/CMake prerequisites, agent workflow and validation boundaries |
 | [REFERENCES.md](REFERENCES.md) | Upstream specifications, licenses and retrieval date |
 
 ## Checked-in implementation starting point

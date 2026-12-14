@@ -17,6 +17,12 @@ This repository keeps the original source untouched. Android Studio project: **`
 4. When Android SDL3-only baseline works, build matching bgfx/bx/bimg Android static libraries, add the CMake cache paths and enable `RAN_ENABLE_BGFX=ON`; test ANativeWindow availability and renderer init on-device. Remove default-off before production release. Further work needs native surface lifecycle handling, Vulkan→GLES fallback and shaderc backend outputs.
 5. Do not publish game builds until format/codec/UI/server/R2 gates are green.
 
+## Android Studio and agent tooling
+
+The [repo MCP server](mcp/README.md) and [native Android CLI](tools/android_devtools.py) inspect the actual Gradle/CMake configuration, report missing prerequisites, plan/run supported Gradle tasks, and read ADB diagnostics. External agents use stdio; Gemini inside Android Studio uses the server's loopback Streamable HTTP endpoint. See the [complete setup guide](../docs/sld3-bgfx-android/13_ANDROID_STUDIO_MCP.md) and [agent workflow](AGENTS.md).
+
+This tooling does not supply an SDK, complete the missing wrapper, or convert the starter into a playable game. Its protocol tests and build/device evidence are tracked separately.
+
 ## Implemented developer tools
 - `python MobilePort/tools/generate_mobile_ledger.py`: **reads all 71** checked-in source/client registry shards, validates all paths and emits one mobile-specific disposition row per original game file (expected baseline **59,351**) and JSON counts; no real conversion is claimed. Output goes into ignored `MobilePort/generated/`.
 - `python MobilePort/tools/generate_editor_ledger.py`: creates one row per discovered Editor/GMTool source resource identifier and C++ command-handler candidate (with unverified status); compiles source file existence into an editor/feature coverage starter. This **does not implement or validate** editing behavior or map command routing.
