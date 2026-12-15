@@ -3,6 +3,10 @@ extends Node3D
 ## Imported models remain optional in a source-only checkout.
 signal appearance_changed
 var roster: Array = []
+var maps: Array = []
+var map_index := 0
+var _world: Node3D
+signal world_changed
 var selected := -1
 var walking := false
 var _zoom := 4.9
@@ -33,6 +37,12 @@ const GRAVITY := 22.0
 
 
 func _ready() -> void:
+    const MANIFEST := "res://generated/roster.json"
+    if FileAccess.file_exists(MANIFEST):
+        var data: Variant = JSON.parse_string(FileAccess.get_file_as_string(MANIFEST))
+        if data is Dictionary and data.get("roster") is Array:
+            roster = data.roster
+            maps = data.get("maps", [])
     _build_environment()
     _build_actor()
     _build_camera()
@@ -56,7 +66,9 @@ func _build_environment() -> void:
 
     var sun := DirectionalLight3D.new()
     sun.rotation_degrees = Vector3(-56, -24, 0)
-    sun.light_energy = 1.15
+    sun.light_energy = 1.05
+    sun.shadow_enabled = true
+    sun.directional_shadow_max_distance = 24.0
     add_child(sun)
 
     if _load_world():
@@ -102,11 +114,27 @@ func _build_environment() -> void:
         add_child(x_mark)
 
 
-func _load_world() -> bool:
-    const SOURCE := "res://generated/world.tscn"
-    if not ResourceLoader.exists(SOURCE):
+func switch_world(index: int) -> bool:
+    if index < 0 or index >= maps.size() or GameState.stage != GameState.Stage.OFFLINE:
         return false
-    var scene := load(SOURCE) as PackedScene
+    if not _load_world(maps[index].scene):
+        return false
+    map_index = index
+    _route.clear()
+    _actor.global_position = _spawn
+    _actor.velocity = Vector3.ZERO
+    _camera.global_position = _spawn + _camera_offset()
+    world_changed.emit()
+    return true
+
+
+func _load_world(file := "world.tscn") -> bool:
+    if file != file.get_file() or not file.ends_with(".tscn"):
+        return false
+    var source := "res://generated/" + file
+    if not ResourceLoader.exists(source):
+        return false
+    var scene := load(source) as PackedScene
     if not scene:
         return false
     var map := scene.instantiate() as Node3D
@@ -134,6 +162,10 @@ func _load_world() -> bool:
     if not is_finite(distance):
         map.free()
         return false
+    if _world:
+        remove_child(_world)
+        _world.queue_free()
+    _world = map
     _region = nav
     add_child(map)
     return true
@@ -188,11 +220,6 @@ func _build_actor() -> void:
     hitbox.shape = capsule
     _actor.add_child(hitbox)
     _fallback = mesh_instance
-    const MANIFEST := "res://generated/roster.json"
-    if FileAccess.file_exists(MANIFEST):
-        var data: Variant = JSON.parse_string(FileAccess.get_file_as_string(MANIFEST))
-        if data is Dictionary and data.get("roster") is Array:
-            roster = data.roster
     if not roster.is_empty() and select_character(0):
         return
     _install("character.tscn", 1.0)

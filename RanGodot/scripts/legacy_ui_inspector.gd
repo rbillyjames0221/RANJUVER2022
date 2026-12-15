@@ -1,5 +1,5 @@
 extends CanvasLayer
-## Read-only renderer of source CONTROL rectangle records, not functional RAN UI.
+## Read-only preview of original atlas regions and raw CONTROL records.
 ## F8 toggles the layout inspector. Source geometry is displayed as RAW values:
 ## original parent alignment, texture state and C++ handler parity are blocked.
 
@@ -213,7 +213,14 @@ func _add_control(record: Dictionary, location: Vector2, dimensions: Vector2) ->
     style.border_color = Color(0.45, 0.76, 0.91, 0.75)
     style.set_border_width_all(1)
     style.set_corner_radius_all(2)
-    element.add_theme_stylebox_override("normal", style)
+    var crop := AssetCatalog.atlas(record)
+    if crop:
+        var image := StyleBoxTexture.new()
+        image.texture = crop
+        element.text = ""
+        element.add_theme_stylebox_override("normal", image)
+    else:
+        element.add_theme_stylebox_override("normal", style)
     element.pressed.connect(_inspect.bind(record))
     _canvas.add_child(element)
 

@@ -1,0 +1,192 @@
+extends Control
+## Live player controls using original XML crops. All action slots are local poses.
+const MENU := {
+    "Inventory": "INVENTORY", "Character": "CHARACTER", "Skills": "SKILL",
+    "Map": "LARGEMAP", "Quests": "QUEST", "Party": "PARTY", "Run": "RUN"
+}
+const HOTKEYS := {KEY_I: "Inventory", KEY_C: "Character", KEY_K: "Skills",
+    KEY_M: "Map", KEY_Q: "Quests", KEY_P: "Party", KEY_R: "Run", KEY_O: "Settings"}
+const ACTION_NAMES := ["Strike 1", "Strike 2", "Strike 3", "Recoil", "Rest"]
+var field: Node
+var hud: CanvasLayer
+var _bars := {}
+var _actions := []
+var _controls := {}
+var _profile: PanelContainer
+var _name_label: Label
+var _tray: PanelContainer
+var _menu: PanelContainer
+
+
+func _card() -> PanelContainer:
+    var card := PanelContainer.new()
+    var style := StyleBoxFlat.new()
+    style.bg_color = Color("10151ee8")
+    style.border_color = Color("91a4b879")
+    style.set_border_width_all(1)
+    style.set_corner_radius_all(6)
+    style.set_content_margin_all(8)
+    card.add_theme_stylebox_override("panel", style)
+    add_child(card)
+    return card
+
+
+func _make_vitals() -> void:
+    _profile = _card()
+    var content := VBoxContainer.new()
+    _profile.add_child(content)
+    var header := HBoxContainer.new()
+    content.add_child(header)
+    _name_label = hud._label("", 14)
+    _name_label.size_flags_horizontal = SIZE_EXPAND_FILL
+    _name_label.add_theme_color_override("font_color", Color("ffdd9e"))
+    header.add_child(_name_label)
+    header.add_child(hud._label("OFFLINE", 11))
+    var gauges := Control.new()
+    gauges.custom_minimum_size = Vector2(162, 71)
+    content.add_child(gauges)
+    for key in ["hp", "mp", "sp", "exp", "cp"]:
+        var id := "BASIC_INFO_VIEW_" + String(key).to_upper()
+        var rect: Dictionary = AssetCatalog.ui_controls[id].position
+        var over: Dictionary = AssetCatalog.ui_controls[id + "_OVERIMAGE"].position
+        var bg := TextureRect.new()
+        bg.name = id
+        bg.texture = AssetCatalog.icon(id)
+        bg.position = Vector2(rect.x, rect.y)
+        bg.size = Vector2(rect.w, rect.h)
+        gauges.add_child(bg)
+        var fill := TextureProgressBar.new()
+        fill.texture_progress = AssetCatalog.icon(id + "_OVERIMAGE")
+        fill.position = Vector2(over.x, over.y)
+        fill.size = Vector2(over.w, over.h)
+        bg.add_child(fill)
+        var text: Label = hud._label("", 10)
+        text.add_theme_constant_override("outline_size", 3)
+        text.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+        text.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+        text.set_anchors_and_offsets_preset(PRESET_FULL_RECT)
+        text.mouse_filter = MOUSE_FILTER_IGNORE
+        fill.add_child(text)
+        _bars[key] = [fill, text]
+    GameState.stats_changed.connect(_stats)
+    _stats(GameState.stats)
+
+
+func _stats(data: Dictionary) -> void:
+    for key in _bars:
+        var widgets: Array = _bars[key]
+        var maximum := float(data.get("max_" + key, 0))
+        var amount := clampf(data.get(key, 0), 0.0, maxf(0, maximum))
+        widgets[0].max_value = maxf(1.0, maximum)
+        widgets[0].value = amount
+        widgets[1].text = "%d / %d" % [amount, maximum] if maximum > 0 else "—"
+
+
+func _make_menu() -> void:
+    _menu = _card()
+    var row := HBoxContainer.new()
+    _menu.add_child(row)
+    for title in MENU:
+        var id := "MENU_" + str(MENU[title]) + "_BUTTON"
+        var button := Button.new()
+        button.name = id
+        button.icon = AssetCatalog.icon(id)
+        button.custom_minimum_size = Vector2(39, 40)
+        button.tooltip_text = title + "  [" + OS.get_keycode_string(HOTKEYS.find_key(title)) + "]"
+        button.pressed.connect(open.bind(title))
+        row.add_child(button)
+        _controls[title] = button
+    var options := Button.new()
+    options.text = "Menu"
+    options.pressed.connect(open.bind("Menu"))
+    row.add_child(options)
+
+
+func _make_actions() -> void:
+    _tray = _card()
+    var row := HBoxContainer.new()
+    _tray.add_child(row)
+    for index in ACTION_NAMES.size():
+        var button := Button.new()
+        button.custom_minimum_size = Vector2(69, 48)
+        button.text = "%d\n%s" % [index + 1, ACTION_NAMES[index]]
+        button.add_theme_font_size_override("font_size", 13)
+        button.tooltip_text = "Play animation locally"
+        button.pressed.connect(_play.bind(index))
+        row.add_child(button)
+        _actions.append(button)
+    for step in [0.5, -0.5]:
+        var button := Button.new()
+        button.text = "−" if step > 0 else "+"
+        button.custom_minimum_size = Vector2(38, 48)
+        button.pressed.connect(field.zoom_by.bind(step))
+        row.add_child(button)
+
+
+func build(client: Node, layer: CanvasLayer) -> void:
+    field = client
+    hud = layer
+    mouse_filter = MOUSE_FILTER_IGNORE
+    set_anchors_and_offsets_preset(PRESET_FULL_RECT)
+    _make_vitals()
+    _make_menu()
+    _make_actions()
+    field.appearance_changed.connect(refresh)
+    refresh()
+    resized.connect(layout)
+    layout.call_deferred()
+
+
+func refresh() -> void:
+    _name_label.text = String(field.roster[field.selected].source).get_basename().to_upper() + "   •   Lv. " + str(GameState.stats.level)
+    for i in _actions.size():
+        _actions[i].disabled = field._playback.find_clip(field.ACTIONS[i]).is_empty()
+        if _actions[i].disabled:
+            _actions[i].tooltip_text = "Unavailable in this CHF"
+    _controls.Run.modulate = Color("ffdf94") if field.walking else Color.WHITE
+
+
+func open(title: String) -> void:
+    if title == "Run":
+        field.walking = not field.walking
+        refresh()
+        hud.notify("Walk" if field.walking else "Run")
+    else:
+        hud._open_panel(title)
+
+
+func _play(index: int) -> void:
+    if field.play_action(index):
+        hud.notify("Animation   •   " + str(ACTION_NAMES[index]))
+
+
+func _unhandled_key_input(event: InputEvent) -> void:
+    if not event is InputEventKey or not event.pressed or event.echo or LegacyUIInspector.visible:
+        return
+    if get_viewport().gui_get_focus_owner() is LineEdit:
+        return
+    if HOTKEYS.has(event.keycode):
+        open(HOTKEYS[event.keycode])
+    elif event.keycode >= KEY_1 and event.keycode <= KEY_5:
+        _play(event.keycode - KEY_1)
+    else:
+        return
+    get_viewport().set_input_as_handled()
+
+
+func layout() -> void:
+    if size.x < 1:
+        return
+    for card in [_profile, _menu, _tray]:
+        card.reset_size()
+    var gap := 15.0
+    _profile.position = Vector2(gap, gap)
+    _profile.scale = Vector2.ONE * minf(1.35, (size.x - 2 * gap) / _profile.size.x)
+    _menu.scale = Vector2.ONE * minf(1, (size.x - 2 * gap) / _menu.size.x)
+    _tray.scale = Vector2.ONE * minf(1, (size.x - 2 * gap) / _tray.size.x)
+    var bottom := size.y - gap
+    var menu_size := _menu.size * _menu.scale
+    var tray_size := _tray.size * _tray.scale
+    _tray.position = Vector2((size.x - tray_size.x) * 0.5, bottom - tray_size.y)
+    var stack := size.x < 2.0 * (menu_size.x + 2 * gap) + tray_size.x
+    _menu.position = Vector2(size.x - gap - menu_size.x, bottom - menu_size.y - (tray_size.y + 6 if stack else 0))

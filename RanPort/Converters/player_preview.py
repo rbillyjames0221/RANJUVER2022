@@ -113,6 +113,61 @@ def players(runtime, work, output, godot):
     return dict(roster=roster, blocked=blocked, scene_count=len(builds))
 
 
+def interface(runtime, output, registry):
+    """Resolve original atlas records, including the actual GUI DDS behind a PNG alias."""
+    records = json.loads(registry.read_text())["controls"]
+    textures = {}
+    dest = output / "ui"
+    dest.mkdir()
+    for source in sorted((runtime / "textures").rglob("*")):
+        if not source.is_file() or (source.relative_to(runtime / "textures").parts[0] != "gui"
+                                    and source.stem.lower() != "outgui_character_lga"):
+            continue
+        key = source.stem.lower()
+        if key in textures:
+            raise ValueError("Ambiguous atlas " + key)
+        png = dest / (key + ".png")
+        result = stage_texture(source, png)
+        textures[key] = result["dimensions"]
+    missing = {}
+    valid = 0
+    outside = []
+    for record in records:
+        if "texture" not in record:
+            continue
+        tex = record["texture"]
+        name = tex["name"].lower()
+        key = Path(name).stem
+        if key not in textures:
+            missing[name] = missing.get(name, 0) + 1
+            continue
+        a = record.get("atlas", {})
+        if (not a or min(a["x"], a["y"]) < 0 or min(a["w"], a["h"]) <= 0
+                or a["x"] + a["w"] > tex["width"] or a["y"] + a["h"] > tex["height"]):
+            outside.append(record["id"])
+        else:
+            valid += 1
+    return dict(sheets=len(textures), resolved=valid, missing=missing, invalid=outside)
+
+
+MAPS = ("Lead01_waitingroom", "MarketPlace", "wedding_zone", "event_trick", "base_zone", "clubwar_inzone")
+
+
+def worlds(runtime, work, output, godot):
+    maps = []
+    for name in MAPS:
+        source = runtime / "data/map" / (name + ".wld0")
+        out = work / ("map_" + name)
+        result = world_build.build(runtime, source, out, character_build.Hydrator(runtime), godot)
+        if not result["textures"] or result["texture_blockers"] or not result.get("derived_navigation_polygons"):
+            raise ValueError(result.get("native_scene_blocker", f"Incomplete map {name}: {result['texture_blockers']}"))
+        scene = name + ".tscn" if maps else "world.tscn"
+        shutil.copyfile(out / "generated/world.tscn", output / scene)
+        maps.append(dict(source=source.name, scene=scene, triangles=result["collision_triangles"],
+                         textures=len(result["textures"]), polygons=result["derived_navigation_polygons"]))
+    return maps
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--work", type=Path, required=True)
@@ -129,14 +184,10 @@ def main():
     output = work / "package"
     output.mkdir()
     report = players(runtime, work, output, args.godot)
-    world = runtime / "data/map/Lead01_waitingroom.wld0"
-    result = world_build.build(runtime, world, work / "map", character_build.Hydrator(runtime), args.godot)
-    if len(result["textures"]) != 11 or result["texture_blockers"] or not result.get("derived_navigation_polygons"):
-        raise ValueError(result.get("native_scene_blocker", "Incomplete map"))
-    shutil.copyfile(work / "map/generated/world.tscn", output / "world.tscn")
-    for source in (runtime / "textures/gui").glob("*.dds"):
-        stage_texture(source, output / (source.stem + ".png"))
-    report["world"] = world.name
+    report["maps"] = worlds(runtime, work, output, args.godot)
+    print("WORLD_SCENES", report["maps"])
+    report["interface"] = interface(runtime, output, GENERATED / "ui_registry.json")
+    print("UI_ATLASES", report["interface"])
     (output / "roster.json").write_text(json.dumps(report, indent=2))
     shutil.copytree(output, GENERATED, dirs_exist_ok=True)
     print("PLAYER_PREVIEW_STAGED", len(report["roster"]), report["scene_count"], report["blocked"])

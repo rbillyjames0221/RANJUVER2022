@@ -38,15 +38,22 @@ jobs:
           mkdir -p "$dir"
           unzip -qj /tmp/templates.tpz 'templates/linux*86_64*' 'templates/windows*86_64*' 'templates/android*.apk' -d "$dir"
           ls -lh "$dir"
-      - name: Verify a textured character and a walkable original map
+      - name: Verify player assembly, original interface controls and field travel
         run: |
           python -m unittest discover -s RanPort/tests
           python -m RanPort.cli convert --client-root RanClient --out RanGodot/generated --max-conversions 10
           python -m RanPort.cli verify --out RanGodot/generated
           python -m RanPort.Converters.player_preview --work /tmp/players --fetch
           godot --headless --editor --path RanGodot --import --quit
-          timeout 45 godot --headless --path RanGodot --script res://scripts/test_world.gd -- --require-avatar | tee /tmp/walk.log
-          grep -F WORLD_WALK_PASS /tmp/walk.log
+          set -eo pipefail
+          for map in 0 1 2 3 4 5; do
+            timeout 90 godot --headless --path RanGodot --script res://scripts/test_world.gd -- --require-avatar --map "$map" 2>&1 | tee /tmp/walk.log
+            grep -F WORLD_WALK_PASS /tmp/walk.log
+            if grep -E 'SCRIPT ERROR|ERROR:|Navigation region synchronization had' /tmp/walk.log; then exit 1; fi
+          done
+          timeout 90 godot --headless --path RanGodot --script res://scripts/test_player_ui.gd 2>&1 | tee /tmp/ui.log
+          grep -F PLAYER_UI_PASS /tmp/ui.log
+          if grep -E 'SCRIPT ERROR|ERROR:' /tmp/ui.log; then exit 1; fi
           timeout 90 godot --headless --path RanGodot --script res://scripts/test_player_rig.gd | tee /tmp/rig.log
           grep -F PLAYER_RIG_PASS /tmp/rig.log
           timeout 45 godot --headless --path RanGodot --script res://scripts/test_ui_smoke.gd
@@ -55,7 +62,7 @@ jobs:
           LIBGL_ALWAYS_SOFTWARE: '1'
         run: |
           mkdir -p /tmp/frames
-          timeout 120 xvfb-run -a -s '-screen 0 1280x720x24' godot --path RanGodot --audio-driver Dummy --resolution 1280x720 --script res://scripts/test_player_render.gd -- /tmp/frames 2>&1 | tee /tmp/render.log
+          timeout 210 xvfb-run -a -s '-screen 0 1280x720x24' godot --path RanGodot --audio-driver Dummy --resolution 1280x720 --script res://scripts/test_player_render.gd -- /tmp/frames 2>&1 | tee /tmp/render.log
           grep -F PLAYER_RENDER_PASS /tmp/render.log
           if grep -E 'SCRIPT ERROR|ERROR:' /tmp/render.log; then exit 1; fi
       - uses: actions/upload-artifact@v4

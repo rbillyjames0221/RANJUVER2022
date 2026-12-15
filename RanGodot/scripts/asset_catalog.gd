@@ -94,3 +94,32 @@ func legacy_text(native_id: String, index: int = 0) -> String:
     if index >= 0 and index < choices.size():
         return str(choices[index].get("value", ""))
     return native_id
+
+
+func atlas(record: Dictionary) -> AtlasTexture:
+    var spec: Dictionary = record.get("texture", {})
+    var rect: Dictionary = record.get("atlas", {})
+    if spec.is_empty() or rect.is_empty():
+        return null
+    var sheet := String(spec.name).get_basename().to_lower()
+    if sheet.is_empty() or sheet != sheet.get_file() or ".." in sheet or ":" in sheet:
+        return null
+    var uri := "res://generated/ui/" + sheet + ".png"
+    if not ResourceLoader.exists(uri) or minf(spec.width, spec.height) <= 0:
+        return null
+    var texture := load(uri) as Texture2D
+    if not texture:
+        return null
+    var ratio := texture.get_size() / Vector2(spec.width, spec.height)
+    var crop := Rect2(Vector2(rect.x, rect.y) * ratio, Vector2(rect.w, rect.h) * ratio)
+    if not crop.has_area() or not Rect2(Vector2.ZERO, texture.get_size()).encloses(crop):
+        return null
+    var result := AtlasTexture.new()
+    result.atlas = texture
+    result.region = crop
+    result.filter_clip = true
+    return result
+
+
+func icon(id: String) -> AtlasTexture:
+    return atlas(ui_controls.get(id, {}))

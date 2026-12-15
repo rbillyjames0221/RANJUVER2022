@@ -51,6 +51,7 @@ func _add_collision(world: Node3D, path: String) -> int:
 	nav.agent_radius = 0.5
 	nav.agent_max_climb = 0.375
 	nav.agent_max_slope = 45
+	nav.filter_ledge_spans = true
 	# Avoid allocating oversized voxel fields on large maps. They need tiling.
 	var bounds := source.get_bounds()
 	if bounds.size.x * bounds.size.z <= 250000.0 and bounds.size.y < 1000.0:

@@ -18,7 +18,14 @@ func _capture() -> void:
     root.add_child(main)
     for i in range(35):
         await physics_frame
+    main.get("_hud")._toast_card.hide()
     await _save_frame("field")
+    main.get("_hud")._open_panel("Inventory")
+    await _save_frame("wardrobe")
+    main.get("_hud").close_panel()
+    main.get("_hud")._open_panel("Map")
+    await _save_frame("map")
+    main.get("_hud").close_panel()
     main.set_physics_process(false)
     var hud: CanvasLayer = main.get("_hud")
     hud.visible = false
@@ -27,8 +34,8 @@ func _capture() -> void:
     var camera: Camera3D = main.get("_camera")
     var origin := actor.global_position - Vector3.UP * 0.9
     camera.global_position = origin + Vector3(0, 1.18, 3.1)
-    camera.fov = 41.0
-    camera.look_at(origin + Vector3.UP)
+    camera.fov = 46.0
+    camera.look_at(origin + Vector3.UP * 0.92)
     var actors := []
     for scene in ["character", "o_w1"]:
         var body := (load("res://generated/" + scene + ".tscn") as PackedScene).instantiate() as Node3D
@@ -43,5 +50,17 @@ func _capture() -> void:
     for body in actors:
         body.rotate_y(PI)
     await _save_frame("back")
+    for body in actors:
+        body.free()
+    actor.visible = true
+    hud.visible = true
+    main.set_physics_process(true)
+    if not main.call("switch_world", 1) or not main.call("select_character", 8) or not main.call("wear", "badschoollook"):
+        push_error("Could not switch map and outfit")
+        quit(2)
+        return
+    for i in range(35):
+        await physics_frame
+    await _save_frame("player")
     print("PLAYER_RENDER_PASS")
     quit(0)

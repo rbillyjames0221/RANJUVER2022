@@ -6,6 +6,13 @@ func _initialize() -> void:
 func _run() -> void:
     var main := (load("res://scenes/main.tscn") as PackedScene).instantiate()
     root.add_child(main)
+    var args := OS.get_cmdline_user_args()
+    if "--map" in args:
+        var index := int(args[args.find("--map") + 1])
+        if not main.call("switch_world", index):
+            push_error("Failed to load requested map")
+            quit(2)
+            return
     for i in range(30):
         await physics_frame
     var actor: CharacterBody3D = main.get("_actor")

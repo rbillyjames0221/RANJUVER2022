@@ -4,6 +4,12 @@ extends CanvasLayer
 
 signal model_requested(path: String)
 
+const PlayerHUD := preload("res://scripts/player_hud.gd")
+const Wardrobe := preload("res://scripts/wardrobe.gd")
+var live: PlayerHUD
+var _toast_timer: Timer
+var _field: Node
+
 const MAP_SCRIPT = preload("res://scripts/minimap.gd")
 const PANEL_BG := Color(0.07, 0.105, 0.16, 0.95)
 const BORDER := Color(0.31, 0.42, 0.55, 0.62)
@@ -25,6 +31,7 @@ var _network_label: Label
 var _hp: ProgressBar
 var _mp: ProgressBar
 var _sp: ProgressBar
+var _map_title: Label
 var _minimap: Control
 var _dialog: PanelContainer
 var _dialog_mode: String = ""
@@ -38,6 +45,7 @@ func _ready() -> void:
     _canvas.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
     _canvas.mouse_filter = Control.MOUSE_FILTER_IGNORE
     add_child(_canvas)
+    _field = get_parent()
     _make_profile()
     _make_map()
     _make_side_panels()
@@ -45,6 +53,17 @@ func _ready() -> void:
     _make_menu()
     _make_touch_controls()
     _make_toast()
+    _refresh_map()
+    _field.world_changed.connect(_refresh_map)
+    _minimap.travel.connect(_field.navigate_to)
+    if _field.selected >= 0 and AssetCatalog.icon("BASIC_INFO_VIEW_HP"):
+        live = PlayerHUD.new()
+        _canvas.add_child(live)
+        live.build(_field, self)
+        _toast_timer = Timer.new()
+        _toast_timer.one_shot = true
+        _toast_timer.timeout.connect(_toast_card.hide)
+        add_child(_toast_timer)
     _layout()
     get_viewport().size_changed.connect(_layout)
     GameState.stats_changed.connect(_on_stats)
@@ -52,7 +71,7 @@ func _ready() -> void:
     NetworkClient.state_changed.connect(_on_network)
     _on_stats(GameState.stats)
     _on_network(NetworkClient.status_text)
-    notify("OFFLINE PREVIEW — WASD to move, right-drag to orbit")
+    notify("WASD  Move      C  Character      I  Outfit      M  Map")
 
 
 func _style(bg: Color = PANEL_BG) -> StyleBoxFlat:
@@ -149,12 +168,32 @@ func _make_profile() -> void:
 func _make_map() -> void:
     _map_card = _card(Vector2(190, 201))
     var box := _content(_map_card)
-    box.add_child(_label("MINIMAP  /  PREVIEW", 13))
+    _map_title = _label("", 13)
+    box.add_child(_map_title)
     _minimap = MAP_SCRIPT.new()
     _minimap.custom_minimum_size = Vector2(164, 130)
     _minimap.size = Vector2(164, 130)
     box.add_child(_minimap)
-    box.add_child(_label("No legacy .MMP imported", 10))
+    box.add_child(_label("Select floor to move" if _field._region else "No map installed", 11))
+
+
+func _map_name(index: int) -> String:
+    if _field.maps.is_empty():
+        return "Waiting room" if _field._region else "Offline"
+    return String(_field.maps[index].source).get_basename().replace("Lead01_", "").replace("waitingroom", "Waiting Room").capitalize()
+
+
+func _refresh_map() -> void:
+    _map_title.text = _map_name(_field.map_index).to_upper()
+    _minimap.configure(_field._region)
+
+
+func _travel(index: int) -> void:
+    if _field.switch_world(index):
+        close_panel()
+        notify(_map_name(index))
+    else:
+        notify("Unable to load the selected map")
 
 
 func _make_side_panels() -> void:
@@ -251,6 +290,9 @@ func _make_toast() -> void:
 func notify(message: String) -> void:
     if _toast_label != null:
         _toast_label.text = message
+        if _toast_timer:
+            _toast_card.show()
+            _toast_timer.start(3.0)
 
 
 func _on_stats(data: Dictionary) -> void:
@@ -310,6 +352,13 @@ func _layout() -> void:
     _toast_card.scale = Vector2.ONE * toast_scale
     _toast_card.position = Vector2(margin, maxf(146.0, view.y - 260.0))
 
+    if live:
+        for card in [_profile, _quest_card, _party_card, _skill_card, _menu_card]:
+            card.hide()
+        _toast_card.position = Vector2((view.x - 330 * toast_scale) * 0.5, margin)
+        if view.x < 900:
+            _toast_card.position.y = view.y * 0.53
+        live.layout()
     if _dialog != null:
         var fitted_scale := minf(1.0,
             minf((view.x - margin * 2.0) / _dialog.size.x,
@@ -337,12 +386,16 @@ func _open_panel(mode: String) -> void:
     close_panel()
     _dialog_mode = mode
     var panel_size := Vector2(430, 465) if mode == "Settings" else Vector2(430, 354)
+    if live and mode in ["Character", "Inventory"]:
+        panel_size = Vector2(514, 432)
+    if mode == "Map":
+        panel_size = Vector2(482, 526)
     _dialog = _card(panel_size)
     _dialog.size = panel_size
     var body := _content(_dialog)
     var header := HBoxContainer.new()
     body.add_child(header)
-    header.add_child(_label(mode.to_upper() + "  /  MIGRATION", 17))
+    header.add_child(_label(mode.to_upper() + "   /   OFFLINE", 17))
     var spacer := Control.new()
     spacer.size_flags_horizontal = Control.SIZE_EXPAND_FILL
     header.add_child(spacer)
@@ -364,6 +417,43 @@ func _open_panel(mode: String) -> void:
         _list_info.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
         body.add_child(_list_info)
         _populate_list("")
+    elif live and mode in ["Inventory", "Character"]:
+        var wardrobe := Wardrobe.new()
+        wardrobe.name = "Equipment"
+        body.add_child(wardrobe)
+        wardrobe.setup(_field, mode == "Inventory")
+    elif mode == "Map":
+        var large := MAP_SCRIPT.new()
+        if not _field.maps.is_empty():
+            var picker := OptionButton.new()
+            picker.name = "WorldSelector"
+            for index in _field.maps.size():
+                picker.add_item(_map_name(index))
+            picker.select(_field.map_index)
+            picker.item_selected.connect(_travel)
+            body.add_child(picker)
+        large.custom_minimum_size = Vector2(452, 380)
+        body.add_child(large)
+        large.configure(_field._region)
+        large.set_actor_world_position(GameState.actor_position)
+        GameState.position_changed.connect(large.set_actor_world_position)
+        large.travel.connect(func(point: Vector3) -> void:
+            if _field.navigate_to(point):
+                close_panel()
+        )
+        body.add_child(_label("Select a walkable point to travel there.", 13))
+    elif mode == "Menu":
+        for option in ["Character", "Inventory", "Map", "Settings", "Assets", "Controls"]:
+            var item := _button(option)
+            item.pressed.connect(_open_panel.bind(option))
+            body.add_child(item)
+    elif live and mode == "Skills":
+        body.add_child(_label("Animation playback only. No combat or damage is sent."))
+        for index in PlayerHUD.ACTION_NAMES.size():
+            var button := _button(PlayerHUD.ACTION_NAMES[index])
+            button.disabled = live._actions[index].disabled
+            button.pressed.connect(live._play.bind(index))
+            body.add_child(button)
     elif mode == "Inventory":
         body.add_child(_label("Preview grid only; no item grants or client inventory mutations."))
         var grid := GridContainer.new()
