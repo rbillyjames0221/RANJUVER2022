@@ -15,7 +15,7 @@ def export_command(source, target, tool=None):
     return [sys.executable, str(Path(__file__).resolve()), source, target]
 
 
-def export(source, target):
+def export(source, target, limit_weights=False):
     library = find_library("assimp")
     if not library:
         raise RuntimeError("Install assimp-utils or libassimp")
@@ -29,7 +29,10 @@ def export(source, target):
     lib.aiGetErrorString.restype = ct.c_char_p
     if Path(target).exists() or Path(target).suffix != ".glb":
         raise ValueError("Expected a new GLB path")
-    scene = lib.aiImportFile(os.fsencode(source), 0x8)  # aiProcess_Triangulate
+    # aiProcess_Triangulate, plus aiProcess_LimitBoneWeights when the
+    # glTF exporter dropped influences without renormalizing its four slots.
+    flags = 0x8 | (0x200 if limit_weights else 0)
+    scene = lib.aiImportFile(os.fsencode(source), flags)
     if not scene:
         raise RuntimeError(lib.aiGetErrorString())
     try:
@@ -40,4 +43,4 @@ def export(source, target):
 
 
 if __name__ == "__main__":
-    export(*sys.argv[1:])
+    export(*sys.argv[1:3], limit_weights=sys.argv[3:] == ["--limit-weights"])

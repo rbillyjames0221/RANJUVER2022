@@ -30,6 +30,13 @@ func _assemble() -> void:
 	if target == null or player == null:
 		fail("Missing native rig or animation player")
 		return
+	var wardrobe: Array = []
+	if args[1] == "res://generated/dressed.tscn":
+		var data: Variant = JSON.parse_string(FileAccess.get_file_as_string("res://wardrobe.json"))
+		if not data is Array or data.size() != args.size() - 2:
+			fail("Missing or inconsistent slot metadata")
+			return
+		wardrobe = data
 	var total_meshes := 0
 	var total_binds := 0
 	var corrections := 0
@@ -86,6 +93,12 @@ func _assemble() -> void:
 				total_binds += 1
 			var mesh := MeshInstance3D.new()
 			mesh.name = "Piece_%d_%d" % [i - 2, found]
+			if not wardrobe.is_empty():
+				var entry: Dictionary = wardrobe[i - 2]
+				mesh.set_meta("slot", int(entry.slot))
+				mesh.set_meta("style", entry.style)
+				mesh.set_meta("cps", entry.source)
+				mesh.visible = entry.style == ("vestschoollook" if int(entry.slot) in [1, 2, 6] else "base")
 			mesh.mesh = old.mesh
 			mesh.skin = binds
 			mesh.material_override = old.material_override
@@ -100,6 +113,9 @@ func _assemble() -> void:
 			total_meshes += 1
 			found += 1
 		source.free()
+		if not wardrobe.is_empty() and found != 1:
+			fail("Expected exactly one selected mesh per CPS")
+			return
 		if found == 0:
 			fail("Input contained no skinned meshes: " + args[i])
 			return

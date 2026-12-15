@@ -10,6 +10,7 @@ from pathlib import Path
 from RanPort.Converters.assimp_glb import export_command
 import subprocess
 import tempfile
+import sys
 
 from RanPort.Converters.skin_audit import inspect, SkinError
 from RanPort.Converters.skin_piece import decode, resolve, PieceError
@@ -46,7 +47,21 @@ def export_mesh(mesh, target, rig_names, *, tool=None, runner=subprocess.run):
         result = runner(export_command(source, temp, tool), capture_output=True, text=True, timeout=180)
         if result.returncode != 0 or not temp.is_file():
             raise PieceError('Assimp export failed: '+(result.stderr or result.stdout or '')[-2000:])
-        report = inspect(temp.read_bytes())
+        try:
+            report = inspect(temp.read_bytes())
+        except SkinError as exc:
+            if str(exc) != "Weights do not sum to one" or tool is not None:
+                raise
+            # Re-import the original X. Do not modify a damaged GLB or relax
+            # the audit. Assimp ranks the native influences before truncation.
+            temp = Path(d) / "four_weights.glb"
+            command = [sys.executable, str(Path(__file__).with_name("assimp_glb.py").resolve()),
+                       str(source), str(temp), "--limit-weights"]
+            retry = runner(command, capture_output=True, text=True, timeout=180)
+            if retry.returncode or not temp.is_file():
+                raise PieceError("Four-influence reimport failed: " + retry.stderr[-512:]) from exc
+            report = inspect(temp.read_bytes())
+            report["limited_influences"] = 4
         names = {n for s in report['skinned_meshes'] for n in s['joint_names']}
         missing = sorted(names-set(rig_names))
         if missing:

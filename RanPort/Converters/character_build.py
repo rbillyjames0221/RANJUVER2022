@@ -239,7 +239,53 @@ def invoke(godot,project,script,args,marker):
     return log
 
 
-def build(runtime,source,out,hydrate,godot=None,max_clips=0):
+def playback_groups(groups, frames):
+    """Build a full pose from disjoint BIN partitions without changing the source IR."""
+    names = {frame["name"] for frame in frames}
+    omitted = []
+    parts = {}
+    for group in groups:
+        name = group["name"]
+        if name in parts:
+            raise PieceError("Duplicate BIN group " + name)
+        tracks = {}
+        for track in group["tracks"]:
+            bone = track["bone_name"]
+            if bone not in names:
+                # Terminal Max biped markers may be absent in the shipped rig.
+                # No weighted joint is excused (the skin binder checks every one).
+                if (re.fullmatch(r"Bip01_(?:Head|[LR]_Finger[0-9]+|[LR]_Toe[0-9]+)Nub", bone)
+                        and bone[:-3] in names):
+                    omitted.append(bone)
+                    continue
+                raise PieceError("Unmapped animation bone " + bone)
+            if bone in tracks:
+                raise PieceError("Duplicate BIN track " + bone)
+            tracks[bone] = track
+        parts[name] = tracks
+    upper = parts.get("upper_body", {})
+    whole = parts.get("whole_body", {})
+    if upper and whole:
+        if upper.keys() & whole.keys():
+            raise PieceError("Overlapping upper and whole body tracks")
+        whole.update(upper)
+    return [{"name": name, "tracks": list(tracks.values())}
+            for name, tracks in parts.items()], omitted
+
+
+def clip_selection(animations, requested):
+    """Resolve a preview subset against native CHF references, retaining CHF order."""
+    wanted = {name.casefold() for name in requested}
+    if len(wanted) != len(requested):
+        raise PieceError("Duplicate clip requested")
+    names = [entry["reference"].casefold() for entry in animations]
+    for name in wanted:
+        if not name or names.count(name) != 1:
+            raise PieceError("Missing or ambiguous CHF animation: " + name)
+    return {i for i, name in enumerate(names) if not wanted or name in wanted}
+
+
+def build(runtime,source,out,hydrate,godot=None,max_clips=0,requested=()):
     runtime,out=Path(runtime).resolve(),Path(out).resolve()
     if out.is_relative_to(runtime) or out.exists():raise PieceError("Expected new isolated output")
     out.mkdir(parents=True)
@@ -264,8 +310,9 @@ def build(runtime,source,out,hydrate,godot=None,max_clips=0):
             pieces.append(mesh)
             row.update(status=info["status"],output=mesh.as_posix(),material_blockers=info["material_blockers"])
         except Exception as exc:row["reason"]=str(exc)
+    selected = clip_selection(chf["animations"], requested)
     for i,ref in enumerate(chf["animations"]):
-        row=dict(ref,status="DEFERRED" if max_clips and i>=max_clips else "BLOCKED")
+        row=dict(ref,status="DEFERRED" if i not in selected or (max_clips and i>=max_clips) else "BLOCKED")
         report["animations"].append(row)
         if row["status"]=="DEFERRED":continue
         try:
@@ -281,7 +328,12 @@ def build(runtime,source,out,hydrate,godot=None,max_clips=0):
             binout=out/("clip_%03d.bin.json"%i);write_json(binout,decoded)
             row.update(status=decoded["status"],cfg_status=meta["status"])
             if godot and decoded["status"]=="ANIMATION_KEYS_IR_DECODED_UNVERIFIED":
+                groups, omitted = playback_groups(decoded["groups"], rig["frames"])
+                row["omitted_terminal_markers"] = omitted
                 name="clip_%03d"%i
+                if groups != decoded["groups"]:
+                    binout = out / (name + ".playback.json")
+                    write_json(binout, dict(decoded, groups=groups))
                 uri="res://generated/"+name+".tscn"
                 log=invoke(godot,out,scripts/"export_animation.gd",[out/"rig.json",binout,uri],"NATIVE_ANIMATION_PREVIEW_EXPORTED")
                 (out/(name+".log")).write_text(log)
@@ -306,11 +358,13 @@ def build(runtime,source,out,hydrate,godot=None,max_clips=0):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--runtime",required=True,type=Path);p.add_argument("--character",required=True,type=Path)
-    p.add_argument("--out",required=True,type=Path);p.add_argument("--godot");p.add_argument("--max-clips",type=int,default=0)
+    p.add_argument("--out",required=True,type=Path);p.add_argument("--godot");subset = p.add_mutually_exclusive_group()
+    subset.add_argument("--max-clips", type=int, default=0)
+    subset.add_argument("--clip", action="append", default=[], help="Exact CHF animation reference, repeatable")
     p.add_argument("--hydrate-lfs",action="store_true");p.add_argument("--max-bytes",type=int,default=128*1024*1024)
     a=p.parse_args()
     h=Hydrator(a.runtime,a.hydrate_lfs,a.max_bytes)
-    r=build(a.runtime,a.character,a.out,h,a.godot,a.max_clips)
+    r=build(a.runtime,a.character,a.out,h,a.godot,a.max_clips,a.clip)
     print(json.dumps({k:r[k] for k in ("status","slots","animations")},indent=2))
     if r["status"]=="CHARACTER_ASSEMBLY_BLOCKED":raise SystemExit(2)
 

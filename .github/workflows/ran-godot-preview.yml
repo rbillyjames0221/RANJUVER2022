@@ -24,7 +24,7 @@ jobs:
       - name: Prepare pinned Godot and export templates
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y assimp-utils
+          sudo apt-get install -y assimp-utils xvfb xauth libgl1-mesa-dri
           python -m pip install Pillow==12.0.0
           base=https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable
           curl --retry 3 -fsSL "${base}_linux.x86_64.zip" -o /tmp/godot.zip
@@ -43,25 +43,24 @@ jobs:
           python -m unittest discover -s RanPort/tests
           python -m RanPort.cli convert --client-root RanClient --out RanGodot/generated --max-conversions 10
           python -m RanPort.cli verify --out RanGodot/generated
-          root="RanClient/RAN EP7"
-          git lfs pull --include="$root/data/map/Lead01_waitingroom.wld0,$root/textures/map/metal*.dds,$root/textures/map/hbeamset01_d.dds,$root/data/skinobject/mob_egg.*,$root/data/skin/s_mob_egg.x,$root/data/skeleton/b_mob_egg.x,$root/data/animation/a_mob_egg_*.bin,$root/textures/mob/mob_egg.dds" --exclude=''
-          python -m RanPort.Converters.character_build --runtime "$root" --character "$root/data/skinobject/mob_egg.chf" --out /tmp/avatar --godot godot --hydrate-lfs
-          python -m RanPort.Converters.world_build --runtime "$root" --source "$root/data/map/Lead01_waitingroom.wld0" --out /tmp/map --godot godot --hydrate-lfs
-          python - <<'PY'
-          import json
-          from pathlib import Path
-          c=json.loads(Path('/tmp/avatar/character-build-report.json').read_text())
-          w=json.loads(Path('/tmp/map/world-report.json').read_text())
-          assert c['status']=='CHARACTER_PREVIEW_ASSEMBLED' and c['slots'] and all(x['status']=='TEXTURED_CPS_PREVIEW' for x in c['slots'])
-          assert len(c['animations'])==7 and all(x['status']=='NATIVE_ANIMATION_PREVIEW_EXPORTED' for x in c['animations'])
-          assert len(w['textures'])==11 and not w['texture_blockers'] and w['derived_navigation_polygons']>0
-          assert all(s['git_verified'] for r in [c,w] for s in r['source_objects'].values())
-          PY
-          cp /tmp/avatar/generated/character.tscn /tmp/map/generated/world.tscn RanGodot/generated/
+          python -m RanPort.Converters.player_preview --work /tmp/players --fetch
           godot --headless --editor --path RanGodot --import --quit
           timeout 45 godot --headless --path RanGodot --script res://scripts/test_world.gd -- --require-avatar | tee /tmp/walk.log
           grep -F WORLD_WALK_PASS /tmp/walk.log
           timeout 45 godot --headless --path RanGodot --script res://scripts/test_ui_smoke.gd
+      - name: Capture player rigs and the converted world on Mesa
+        env:
+          LIBGL_ALWAYS_SOFTWARE: '1'
+        run: |
+          mkdir -p /tmp/frames
+          timeout 120 xvfb-run -a -s '-screen 0 1280x720x24' godot --path RanGodot --audio-driver Dummy --resolution 1280x720 --script res://scripts/test_player_render.gd -- /tmp/frames 2>&1 | tee /tmp/render.log
+          grep -F PLAYER_RENDER_PASS /tmp/render.log
+          if grep -E 'SCRIPT ERROR|ERROR:' /tmp/render.log; then exit 1; fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: player-frames
+          path: /tmp/frames/
+          retention-days: 14
       - name: Export and boot Linux, then package Windows
         run: |
           mkdir -p /tmp/builds
