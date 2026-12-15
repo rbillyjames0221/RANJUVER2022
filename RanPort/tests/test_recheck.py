@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 from RanPort.Converters.recheck import select
 from RanPort.Converters.pipeline import digest
-from RanPort.Converters.skin_frames import complete_frames, inverse_bind, token
+from RanPort.Converters.skin_frames import is_rigid_binary, complete_frames, inverse_bind, token
 from RanPort.Converters.skin_piece import PieceError
 from RanPort.Converters.texture_material import unpack_image
 from RanPort.Converters.world_geometry import decode_wld0
@@ -32,6 +32,21 @@ class RecoveryTests(unittest.TestCase):
             complete_frames(raw, {"other"})
         with self.assertRaises(PieceError):
             inverse_bind([0]*16)
+
+    def test_decldata_preserves_normals_uv_and_unweighted_status(self):
+        raw = b"xof 0303bin 0032" + token("Mesh") + b"\x0a\x00"
+        raw += struct.pack("<HI",3,3) + struct.pack("<HI9f",7,9,0,0,0,1,0,0,0,1,0)
+        raw += struct.pack("<HI5I",6,5,1,3,0,1,2)
+        raw += token("DeclData") + b"\x0a\x00"
+        raw += struct.pack("<HI10I",6,25,2,2,0,3,0,1,0,5,0,15)
+        raw += struct.pack("<15f",*(0,1,0,.5,.25)*3) + b"\x0b\0\x0b\0"
+        updated, names = complete_frames(raw)
+        self.assertEqual(names, [])
+        self.assertTrue(is_rigid_binary(updated))
+        self.assertFalse(is_rigid_binary(updated + token("SkinWeights")))
+        self.assertIn(token("MeshNormals"),updated)
+        self.assertIn(token("MeshTextureCoords"),updated)
+        self.assertIn(struct.pack("<6f", *(.5,.25)*3),updated)
 
     def test_declared_dds_can_contain_png(self):
         self.assertEqual(unpack_image(b"\x89PNG\r\n\x1a\n", ".dds")[1], ".png")

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>RAN Studio · Asset review</title>
+<link rel="stylesheet" href="studio.css"><script defer src="studio.js"></script>
+</head><body>
+<header><strong>RAN <span>Studio</span></strong><small>Asset review</small>
+<label class="open">Open report<input type="file" id="file" accept=".json"></label></header>
+<main>
+<section class="lead"><div><p class="tag">LOCAL WORKSPACE</p><h1 id="heading">Inspect converted assets</h1>
+<p id="caption" role="status">Open roster.json or corpus.json. Your files stay on this device.</p></div>
+<button id="download" disabled>Save review list (0)</button></section>
+<section class="filters"><input type="search" id="search" aria-label="Search assets" placeholder="Search asset paths or missing references">
+<select id="state" aria-label="Filter by state"><option value="">All states</option></select>
+<label><input id="issues" type="checkbox"> Needs review</label><label><input id="selected" type="checkbox"> Saved</label></section>
+<section class="workspace">
+<div class="list"><nav><span id="count">No files loaded</span><button id="prev" disabled aria-label="Previous page">‹</button><button id="next" disabled aria-label="Next page">›</button></nav>
+<div id="rows"></div></div>
+<article id="details"><h2>Source and dependency details</h2><p>Select a row to review its conversion result and mark it for follow-up.</p></article>
+</section>
+</main></body></html>

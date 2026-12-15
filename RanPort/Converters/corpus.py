@@ -121,10 +121,14 @@ def convert(source, rel, family, target):
                 data = inspect_glb(glb)
                 if not data["mesh_count"]:
                     raise ValueError("GLB has no meshes")
+                data["status"] = family + "_GLB_PREVIEW"
                 if family == "SKIN":
                     from .skin_audit import inspect
-                    data["weights"] = inspect(glb.read_bytes())
-                data["status"] = family + "_GLB_PREVIEW"
+                    from .skin_frames import is_rigid_binary
+                    if not data["skin_count"] and data["index_triangle_count"] and is_rigid_binary(raw):
+                        data["status"] = "RIGID_GLB_PREVIEW_ATTACHMENT_PENDING"
+                    else:
+                        data["weights"] = inspect(glb.read_bytes())
                 if restored:
                     data["bind_frames_from_offsets"] = restored
                     data["status"] += "_DERIVED_BINDS"

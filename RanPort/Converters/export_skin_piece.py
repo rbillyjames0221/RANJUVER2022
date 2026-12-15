@@ -40,7 +40,7 @@ def export_mesh(mesh, target, rig_names, *, tool=None, runner=subprocess.run):
     with tempfile.TemporaryDirectory(dir=target.parent) as d:
         temp = Path(d)/'converted.glb'
         source = mesh.resolve()
-        if restored or mesh.suffix.casefold() == '.mxf':
+        if prepared != decoded or mesh.suffix.casefold() == '.mxf':
             source = Path(d)/'decoded.x'
             source.write_bytes(prepared)
         result = runner(export_command(source, temp, tool), capture_output=True, text=True, timeout=180)

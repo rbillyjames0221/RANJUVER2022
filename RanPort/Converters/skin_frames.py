@@ -42,6 +42,79 @@ def token(name):
     return struct.pack("<HI", 1, len(data)) + data
 
 
+
+def expand_declarations(data, tokens):
+    """Expand D3DDECLTYPE_FLOAT3 NORMAL0 and FLOAT2 TEXCOORD0 for Assimp."""
+    if data[12:16] != b"0032":
+        return data
+    marker = token("DeclData") + b"\x0a\0"
+    if marker not in data:
+        return data
+    edits = []
+    mesh = None
+    depth = 0
+    for i, item in enumerate(tokens):
+        if item == ("symbol", "}"):
+            if mesh and depth == mesh["depth"]:
+                mesh = None
+            depth -= 1
+        if item == ("symbol", "{"):
+            depth += 1
+            named = i >= 2 and tokens[i-2] == ("name", "Mesh") and tokens[i-1][0] == "name"
+            if (named or (i and tokens[i-1] == ("name", "Mesh"))) and i+1 < len(tokens) and tokens[i+1][0]=="number":
+                mesh = {"depth":depth, "start":i+1, "explicit":False}
+        if not mesh or depth != mesh["depth"]:
+            continue
+        if item in (("name","MeshNormals"), ("name","MeshTextureCoords")):
+            mesh["explicit"] = True
+        if item != ("name","DeclData") or mesh["explicit"]:
+            continue
+        if [v for k,v in tokens[i+2:i+11] if k=="number"] != [2,2,0,3,0,1,0,5,0]:
+            continue
+        start = mesh["start"]
+        n = tokens[start][1]
+        if type(n) is not int or n < 1 or n > 200000 or tokens[i+11] != ("number",5*n):
+            raise PieceError("Mismatched D3D declaration vertex count")
+        pos = start + 1 + n*3
+        if pos >= i or tokens[pos][0] != "number":
+            raise PieceError("Missing mesh face list")
+        count = tokens[pos][1]
+        if type(count) is not int or not 0 < count <= 500000:
+            raise PieceError("Invalid face count")
+        face_data = [count]
+        pos += 1
+        for _ in range(count):
+            if pos >= i or tokens[pos] != ("number",3):
+                raise PieceError("Expected triangular mesh")
+            face = [v for k,v in tokens[pos+1:pos+4] if k=="number" and type(v) is int and v < n]
+            if len(face) != 3:
+                raise PieceError("Bad declaration face indices")
+            face_data.extend([3, *face])
+            pos += 4
+        words = [v for k,v in tokens[i+2:i+12+5*n] if k=="number" and type(v) is int]
+        if len(words) != 10 + n*5:
+            raise PieceError("Truncated declaration")
+        binary = struct.pack("<%dI" % len(words), *words)
+        old = marker + struct.pack("<HI",6,len(words)) + binary + b"\x0b\0"
+        at = data.find(old)
+        if at < 0 or data.find(old, at+1) != -1:
+            raise PieceError("Ambiguous declaration byte range")
+        normals, uvs = bytearray(), bytearray()
+        for offset in range(40,len(binary),20):
+            if not all(math.isfinite(x) for x in struct.unpack_from("<5f",binary,offset)):
+                raise PieceError("Invalid vertex data")
+            normals.extend(binary[offset:offset+12])
+            uvs.extend(binary[offset+12:offset+20])
+        header = struct.pack("<HHI",10,3,n)
+        new = token("MeshNormals") + header + struct.pack("<HI",7,n*3) + normals
+        new += struct.pack("<HI%dI" % len(face_data),6,len(face_data),*face_data) + b"\x0b\0"
+        new += token("MeshTextureCoords") + header + struct.pack("<HI",7,n*2) + uvs + b"\x0b\0"
+        edits.append((at, at+len(old), new))
+    for start,end,replacement in reversed(edits):
+        data = data[:start] + replacement + data[end:]
+    return data
+
+
 def complete_frames(raw, rig_names=None):
     if raw[8:12] not in (b"bin ", b"bzip"):
         return raw, []
@@ -74,12 +147,30 @@ def complete_frames(raw, rig_names=None):
         missing[name] = rest
         if len(missing) > MAX_FRAMES:
             raise PieceError("Too many missing joints")
+    expanded = expand_declarations(data, tokens)
     if not missing:
-        return raw, []
-    output = bytearray(data)
+        return (raw if expanded is data else expanded), []
+    output = bytearray(expanded)
     for name, rest in missing.items():
         output.extend(token("Frame") + token(name) + b"\x0a\0")
         output.extend(token("FrameTransformMatrix") + b"\x0a\0")
         output.extend(struct.pack("<HI16" + ("f" if width == 4 else "d"), 7, 16, *rest))
         output.extend(b"\x0b\0\x0b\0")
     return bytes(output), list(missing)
+
+
+def is_rigid_binary(raw):
+    """An exported mesh without a skin is acceptable only for an unweighted source."""
+    if raw[8:12] not in (b"bin ", b"bzip"):
+        return False
+    data = decompress_x(raw, MAX_INPUT_BYTES) if raw[8:12] == b"bzip" else raw
+    tokens = _tokens_binary(data[16:], 4 if data[12:16] == b"0032" else 8)
+    has_mesh = False
+    for i, item in enumerate(tokens):
+        if i and tokens[i-1] == ("name", "template"):
+            continue
+        if item == ("name", "SkinWeights"):
+            return False
+        if item == ("name", "Mesh"):
+            has_mesh = True
+    return has_mesh

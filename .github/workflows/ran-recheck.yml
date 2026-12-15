@@ -46,8 +46,14 @@ jobs:
         run: |
           git lfs install --local
           python -m RanPort.Converters.recheck --baseline /tmp/baseline/corpus.json --fetch --out /tmp/recheck
-          git lfs fetch --include='RanClient/RAN EP7/data/skinobject/*.chf' --exclude='' origin HEAD
+          git lfs fetch --include='RanClient/RAN EP7/data/skinobject/*.[cC][hH][fF]' --exclude='' origin HEAD
           python -m RanStudio.roster --objects .git/lfs/objects --out /tmp/recheck/roster.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          roster = json.loads(Path('/tmp/recheck/roster.json').read_bytes())
+          assert roster["total"] == 1154 and not roster["states"].get("LFS_MISSING")
+          PY
           python - <<'PY'
           from pathlib import Path
           import json
