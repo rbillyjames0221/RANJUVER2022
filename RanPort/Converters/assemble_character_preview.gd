@@ -106,7 +106,9 @@ func _assemble() -> void:
 				mesh.set_surface_override_material(surface, old.get_surface_override_material(surface))
 			preview.add_child(mesh)
 			mesh.owner = preview
-			mesh.global_transform = old.global_transform
+			# The native skin matrix already maps mesh-local points into the
+			# animated skeleton. Applying the import node again doubles its offset.
+			mesh.transform = Transform3D.IDENTITY
 			mesh.skeleton = mesh.get_path_to(target)
 			mesh.set_meta("source_glb_name", args[i].get_file())
 			mesh.set_meta("source_mesh_name", String(old.name))

@@ -11,6 +11,7 @@ var _length := 0.0
 var _rate := 4800.0
 var _loop := false
 var _running := false
+var _action := false
 
 
 func _init(target: AnimationPlayer) -> void:
@@ -63,11 +64,33 @@ func advance(delta: float) -> void:
     _emit_through(_time)
 
 
-func locomotion(moving: bool) -> void:
-    var suffixes := ["_run", "_walk"] if moving else ["_wait", "_idle", "_stay"]
+func find_clip(suffix: String) -> StringName:
+    for name in player.get_animation_list():
+        if String(name).ends_with("/whole_body") and String(name).get_slice("/", 0).to_lower().ends_with(suffix):
+            return name
+    return &""
+
+
+func action(suffix: String) -> bool:
+    var name := find_clip(suffix)
+    if name.is_empty() or not play(name, 0.09):
+        return false
+    _action = true
+    return true
+
+
+func locomotion(moving: bool, walking := false) -> void:
+    if _action and _running and not moving and _time < _length and not _loop:
+        return
+    if _action and _running and _loop and not moving:
+        return
+    _action = false
+    var suffixes := ["_walk", "_run"] if walking else ["_run", "_walk"]
+    if not moving:
+        suffixes = ["_wait", "_idle", "_stay"]
     for suffix in suffixes:
-        for name in player.get_animation_list():
-            if String(name).ends_with("/whole_body") and String(name).get_slice("/", 0).to_lower().ends_with(suffix):
-                if current != name:
-                    play(name)
-                return
+        var name := find_clip(suffix)
+        if not name.is_empty():
+            if current != name or not _running:
+                play(name)
+            return

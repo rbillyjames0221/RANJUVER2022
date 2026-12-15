@@ -5,7 +5,7 @@ from RanPort.Converters.skin_piece import PieceError
 
 KINDS={"Frame","Mesh","MeshMaterialList","Material","TextureFilename","TextureFileName"}
 
-def source_slots(raw,container):
+def _parse_mesh(raw,container,spans=None):
     if len(raw)<16 or len(raw)>MAX_INPUT_BYTES or raw[:4]!=b"xof ":
         raise PieceError("Unsupported X source")
     if raw[8:12] in (b"bzip",b"tzip"):
@@ -13,7 +13,7 @@ def source_slots(raw,container):
         raw=decompress_x(raw,MAX_INPUT_BYTES)
     if raw[8:12]==b"txt ":ts=_tokens_text(raw[16:])
     elif raw[8:12]==b"bin " and raw[12:16] in (b"0032",b"0064"):
-        ts=_tokens_binary(raw[16:],4 if raw[12:16]==b"0032" else 8)
+        ts=_tokens_binary(raw[16:],4 if raw[12:16]==b"0032" else 8, spans=spans)
     else:raise PieceError("Unsupported X material encoding")
     blocks=[];stack=[]
     for i,(kind,val) in enumerate(ts):
@@ -32,18 +32,6 @@ def source_slots(raw,container):
             if not stack:raise PieceError("Unbalanced X material block")
             blocks[stack.pop()]["end"]=i
     if stack:raise PieceError("Truncated X material block")
-    material_defs={}
-    def material(b):
-        textures=[]
-        for j in b["children"]:
-            k=blocks[j]
-            if k["type"] in ("TextureFilename","TextureFileName"):
-                textures.extend(v for t,v in ts[k["start"]+1:k["end"]] if t=="string")
-        if len(textures)>1:raise PieceError("Multiple native textures in slot")
-        return {"name":b["name"],"texture":textures[0] if textures else None}
-    for b in blocks:
-        if b["type"]=="Material" and b["name"] and not b["template"]:
-            material_defs.setdefault(b["name"],[]).append(b)
     candidates=[]
     for b in blocks:
         if b["type"]!="Mesh" or b["template"]:continue
@@ -57,7 +45,50 @@ def source_slots(raw,container):
         if b["name"]==container or (not b["name"] and frame==container):
             candidates.append(b)
     if len(candidates)!=1:raise PieceError("Native X material container not unique: "+container)
-    lists=[blocks[j] for j in candidates[0]["children"] if blocks[j]["type"]=="MeshMaterialList"]
+    return raw, ts, blocks, candidates[0]
+
+
+def isolate_mesh(raw, container):
+    """Keep each CPS mesh's own inverse binds before Assimp merges skins by name."""
+    if raw[8:12] not in (b"bin ", b"bzip"):
+        return raw
+    spans = {}
+    data, _, blocks, selected = _parse_mesh(raw, container, spans)
+    remove = []
+    for block in blocks:
+        if block["type"] != "Mesh" or block["template"] or block is selected:
+            continue
+        first = block["start"] - (2 if block["name"] is not None else 1)
+        remove.append((16 + spans[first], 18 + spans[block["end"]]))
+    if not remove:
+        return raw
+    result = bytearray()
+    cursor = 0
+    for begin, end in remove:
+        if begin < cursor or end <= begin:
+            raise PieceError("Overlapping mesh blocks")
+        result.extend(data[cursor:begin])
+        cursor = end
+    result.extend(data[cursor:])
+    _parse_mesh(result, container)
+    return bytes(result)
+
+
+def source_slots(raw,container):
+    _, ts, blocks, selected = _parse_mesh(raw, container)
+    material_defs={}
+    def material(b):
+        textures=[]
+        for j in b["children"]:
+            k=blocks[j]
+            if k["type"] in ("TextureFilename","TextureFileName"):
+                textures.extend(v for t,v in ts[k["start"]+1:k["end"]] if t=="string")
+        if len(textures)>1:raise PieceError("Multiple native textures in slot")
+        return {"name":b["name"],"texture":textures[0] if textures else None}
+    for b in blocks:
+        if b["type"]=="Material" and b["name"] and not b["template"]:
+            material_defs.setdefault(b["name"],[]).append(b)
+    lists=[blocks[j] for j in selected["children"] if blocks[j]["type"]=="MeshMaterialList"]
     if len(lists)!=1:raise PieceError("Native mesh material list not unique")
     ml=lists[0];children=[blocks[j] for j in ml["children"]]
     limit=children[0]["start"] if children else ml["end"]

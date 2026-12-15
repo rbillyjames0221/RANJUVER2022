@@ -26,14 +26,16 @@ def checked_x(path):
         raise PieceError(str(exc)+': '+str(path)) from exc
 
 
-def export_mesh(mesh, target, rig_names, *, tool=None, runner=subprocess.run):
+def export_mesh(mesh, target, rig_names, *, tool=None, runner=subprocess.run, container=None):
     """Publish output only after strict binary skin audit and rig-name matching."""
     mesh, target = Path(mesh), Path(target)
     if target.suffix.lower() != '.glb' or target.exists():
         raise PieceError('Expected new GLB destination')
     decoded = checked_x(mesh)
     from RanPort.Converters.skin_frames import complete_frames
-    prepared, restored = complete_frames(decoded, rig_names)
+    from RanPort.Converters.material_slots import isolate_mesh
+    selected = isolate_mesh(decoded, container) if container else decoded
+    prepared, restored = complete_frames(selected, rig_names)
     original_hash = hashlib.sha256(mesh.read_bytes()).hexdigest()
     if not rig_names:
         raise PieceError('Empty skeleton')
@@ -73,7 +75,7 @@ def export_mesh(mesh, target, rig_names, *, tool=None, runner=subprocess.run):
         # No replacement of existing files, including concurrent writers.
         with target.open('xb') as out:
             out.write(temp.read_bytes())
-        report.update(bind_frames_from_offsets=restored, source_path=mesh.as_posix(), source_sha256=original_hash, decoded_x_sha256=hashlib.sha256(decoded).hexdigest(),
+        report.update(mesh_isolated=selected != decoded, bind_frames_from_offsets=restored, source_path=mesh.as_posix(), source_sha256=original_hash, decoded_x_sha256=hashlib.sha256(decoded).hexdigest(),
                       output_path=target.as_posix(), matching_joint_count=len(names),
                       status='SKIN_GLB_PREVIEW_EXPORTED', original_parity_verified=False)
         return report
@@ -88,7 +90,7 @@ def convert_piece(source, data_root, target):
     mesh = resolve(data_root, piece['skin']['text'], 'skin')
     rig = resolve(data_root, piece['skeleton']['text'], 'skeleton')
     rig_data = decode_rig(checked_x(rig), source=rig.as_posix())
-    report = export_mesh(mesh, target, {f['name'] for f in rig_data['frames']})
+    report = export_mesh(mesh, target, {f['name'] for f in rig_data['frames']}, container=piece['mesh']['text'])
     report.update(piece_source_sha256=piece['source_sha256'], rig_source_sha256=hashlib.sha256(rig.read_bytes()).hexdigest(), rig_decoded_x_sha256=rig_data['source_sha256'],
                   original_mesh_container=piece['mesh']['text'], piece_materials=piece['materials'],
                   unresolved=['CPS mesh-container selection','CPS material overrides','texture staging','bind/rest numerical parity','animation binding','user slots, traces and VFX'])

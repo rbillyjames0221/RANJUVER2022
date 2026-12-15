@@ -74,7 +74,7 @@ def _tokens_text(payload: bytes) -> list[tuple[str, Any]]:
     return tokens
 
 
-def _tokens_binary(payload: bytes, width: int) -> list[tuple[str, Any]]:
+def _tokens_binary(payload: bytes, width: int, *, spans=None) -> list[tuple[str, Any]]:
     """Little-endian, WORD token types. Numeric-list tokens expand boundedly."""
     tokens: list[tuple[str, Any]] = []
     pos, end = 0, len(payload)
@@ -83,6 +83,8 @@ def _tokens_binary(payload: bytes, width: int) -> list[tuple[str, Any]]:
             raise RigDecodeError("X_TRUNCATED_BINARY_TOKEN")
         kind = struct.unpack_from("<H", payload, pos)[0]
         pos += 2
+        if spans is not None and kind in (1, 11):
+            spans[len(tokens)] = pos - 2
         if kind in BIN_PUNCT:
             tokens.append(_tok("symbol", BIN_PUNCT[kind]))
         elif kind in BIN_TYPES:

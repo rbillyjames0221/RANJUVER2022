@@ -47,6 +47,8 @@ jobs:
           godot --headless --editor --path RanGodot --import --quit
           timeout 45 godot --headless --path RanGodot --script res://scripts/test_world.gd -- --require-avatar | tee /tmp/walk.log
           grep -F WORLD_WALK_PASS /tmp/walk.log
+          timeout 90 godot --headless --path RanGodot --script res://scripts/test_player_rig.gd | tee /tmp/rig.log
+          grep -F PLAYER_RIG_PASS /tmp/rig.log
           timeout 45 godot --headless --path RanGodot --script res://scripts/test_ui_smoke.gd
       - name: Capture player rigs and the converted world on Mesa
         env:

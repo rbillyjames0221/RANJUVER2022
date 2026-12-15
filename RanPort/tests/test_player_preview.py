@@ -30,3 +30,21 @@ class PlayerClips(unittest.TestCase):
                        [group("whole_body", "Bip01", "Bip01")], [group("whole_body", "Missing")]):
             with self.assertRaises(PieceError):
                 playback_groups(groups, [{"name": "Bip01"}])
+
+
+class PerMeshSkin(unittest.TestCase):
+    def test_isolation_keeps_frames_and_exact_container(self):
+        from RanPort.Converters.material_slots import isolate_mesh
+        from RanPort.Converters.skin_frames import token
+        begin, end = b"\x0a\0", b"\x0b\0"
+        def obj(kind, name, content=b""):
+            return token(kind) + (token(name) if name else b"") + begin + content + end
+        face = obj("Frame", "Face", obj("Frame", "", obj("Mesh", "")))
+        leg = obj("Frame", "Leg", obj("Mesh", "Trousers"))
+        header = b"xof 0303bin 0032"
+        self.assertEqual(isolate_mesh(header + face + leg, "Face[Mesh]"),
+                         header + face + obj("Frame", "Leg"))
+        self.assertEqual(isolate_mesh(header + face + leg, "Trousers"),
+                         header + obj("Frame", "Face", obj("Frame", "")) + leg)
+        with self.assertRaises(PieceError):
+            isolate_mesh(header + face * 2, "Face[Mesh]")

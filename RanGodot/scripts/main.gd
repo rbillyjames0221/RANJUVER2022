@@ -1,6 +1,16 @@
 extends Node3D
 ## Executable offline 3D/client UI slice, NOT the original RAN gameplay.
-## Imported models remain optional until RanClient .x + animation parity is proven.
+## Imported models remain optional in a source-only checkout.
+signal appearance_changed
+var roster: Array = []
+var selected := -1
+var walking := false
+var _zoom := 4.9
+var _pitch := 0.29
+var _fallback: MeshInstance3D
+const OUTFITS := ["vestschoollook", "badschoollook"]
+const ACTIONS := ["_att01", "_att02", "_att03", "_strock", "_stemina"]
+
 
 const HUD_SCRIPT = preload("res://scripts/hud.gd")
 const RIG_PREVIEW_SCRIPT = preload("res://scripts/legacy_rig_preview.gd")
@@ -177,33 +187,110 @@ func _build_actor() -> void:
     capsule.height = 1.8
     hitbox.shape = capsule
     _actor.add_child(hitbox)
-    const AVATAR := "res://generated/character.tscn"
-    if ResourceLoader.exists(AVATAR):
-        var scene := load(AVATAR) as PackedScene
-        if scene:
-            var model := scene.instantiate() as Node3D
-            var player := model.get_node_or_null("AnimationPlayer") as AnimationPlayer
-            if player and model.has_node("Skeleton3D"):
-                _playback = Playback.new(player)
-                _playback.locomotion(false)
-                if not _playback.current.is_empty():
-                    _avatar = model
-                    model.scale = Vector3.ONE * 0.1
-                    model.position.y = -0.9
-                    _actor.add_child(model)
-                    mesh_instance.visible = false
-                    return
-                _playback = null
-            model.free()
+    _fallback = mesh_instance
+    const MANIFEST := "res://generated/roster.json"
+    if FileAccess.file_exists(MANIFEST):
+        var data: Variant = JSON.parse_string(FileAccess.get_file_as_string(MANIFEST))
+        if data is Dictionary and data.get("roster") is Array:
+            roster = data.roster
+    if not roster.is_empty() and select_character(0):
+        return
+    _install("character.tscn", 1.0)
+
+
+func _install(file: String, factor: float) -> bool:
+    if file != file.get_file() or not file.ends_with(".tscn") or factor < 0.5 or factor > 2.0:
+        return false
+    var path := "res://generated/" + file
+    if not ResourceLoader.exists(path):
+        return false
+    var scene := load(path) as PackedScene
+    if scene == null:
+        return false
+    var model := scene.instantiate() as Node3D
+    var player := model.get_node_or_null("AnimationPlayer") as AnimationPlayer
+    if not player or not model.has_node("Skeleton3D"):
+        model.free()
+        return false
+    var driver := Playback.new(player)
+    model.scale = Vector3.ONE * 0.1 * factor
+    model.position.y = -0.9
+    _actor.add_child(model)
+    driver.locomotion(false)
+    if driver.current.is_empty():
+        model.free()
+        return false
+    if _avatar:
+        model.rotation.y = _avatar.rotation.y
+        _avatar.visible = false
+        _avatar.queue_free()
+    _avatar = model
+    _playback = driver
+    _fallback.visible = false
+    return true
+
+
+func select_character(index: int) -> bool:
+    if GameState.stage != GameState.Stage.OFFLINE or index < 0 or index >= roster.size():
+        return false
+    var entry: Dictionary = roster[index]
+    if not _install(entry.scene, entry.scale):
+        return false
+    selected = index
+    appearance_changed.emit()
+    return true
+
+
+func garment(slot: int) -> String:
+    if _avatar:
+        for part in _avatar.get_children():
+            if part is MeshInstance3D and part.visible and part.get_meta("slot", -1) == slot:
+                return part.get_meta("style")
+    return ""
+
+
+func wear(style: String, slot := -1) -> bool:
+    if selected < 0 or not style in OUTFITS or GameState.stage != GameState.Stage.OFFLINE:
+        return false
+    var slots := [1, 2, 6] if slot == -1 else [slot]
+    var matches := {}
+    for part in _avatar.get_children():
+        if part is MeshInstance3D and part.get_meta("slot", -2) in slots and part.get_meta("style") == style:
+            matches[part.get_meta("slot")] = part
+    if matches.size() != slots.size():
+        return false
+    for part in _avatar.get_children():
+        if part is MeshInstance3D and part.get_meta("slot", -2) in slots:
+            part.visible = matches[part.get_meta("slot")] == part
+    appearance_changed.emit()
+    return true
+
+
+func play_action(index: int) -> bool:
+    if selected < 0 or index < 0 or index >= ACTIONS.size() or GameState.stage != GameState.Stage.OFFLINE:
+        return false
+    _route.clear()
+    if index == 4 and String(_playback.current).ends_with("_stemina/whole_body"):
+        _playback.play(_playback.find_clip("_stay"))
+        return true
+    return _playback.action(ACTIONS[index])
+
+
+func zoom_by(amount: float) -> void:
+    _zoom = clampf(_zoom + amount, 2.5, 13.0)
+
+
+func _camera_offset() -> Vector3:
+    return Vector3(0, sin(_pitch), cos(_pitch)).rotated(Vector3.UP, _camera_angle) * _zoom
 
 
 func _build_camera() -> void:
     _camera = Camera3D.new()
     _camera.current = true
-    _camera.fov = 65.0
+    _camera.fov = 49.0
     _camera.near = 0.05
     _camera.far = 800.0
-    _camera.position = _spawn + Vector3(0, 5.8, 9.0)
+    _camera.position = _spawn + _camera_offset()
     add_child(_camera)
     _camera.look_at(_actor.global_position + Vector3(0, 0.4, 0))
 
@@ -237,8 +324,9 @@ func _physics_process(delta: float) -> void:
             dir = _route_direction()
         else:
             _route.clear()
-        _actor.velocity.x = dir.x * MOVE_SPEED
-        _actor.velocity.z = dir.z * MOVE_SPEED
+        var speed := MOVE_SPEED * (0.46 if walking else 1.0)
+        _actor.velocity.x = dir.x * speed
+        _actor.velocity.z = dir.z * speed
         if not _actor.is_on_floor():
             _actor.velocity.y -= GRAVITY * delta
         else:
@@ -247,22 +335,24 @@ func _physics_process(delta: float) -> void:
         if _playback:
             var moving := not dir.is_zero_approx()
             if moving:
-                _avatar.rotation.y = atan2(-dir.x, -dir.z)
-            _playback.locomotion(moving)
+                _avatar.rotation.y = atan2(dir.x, dir.z) if selected >= 0 else atan2(-dir.x, -dir.z)
+            _playback.locomotion(moving, walking)
             _playback.advance(delta)
         if _actor.global_position.y < _spawn.y - 200:
             _actor.global_position = _spawn
             _actor.velocity = Vector3.ZERO
             _route.clear()
         GameState.set_preview_position(_actor.global_position)
-    var offset := Vector3(0, 5.8, 9.0).rotated(Vector3.UP, _camera_angle)
+    var offset := _camera_offset()
     _camera.global_position = _camera.global_position.lerp(
         _actor.global_position + offset, minf(delta * 6.0, 1.0))
-    _camera.look_at(_actor.global_position + Vector3(0, 0.35, 0), Vector3.UP)
+    _camera.look_at(_actor.global_position + Vector3(0, 0.03, 0), Vector3.UP)
 
 
 func _unhandled_input(event: InputEvent) -> void:
-    if _region != null and event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
+    if event is InputEventMouseButton and event.pressed and event.button_index in [MOUSE_BUTTON_WHEEL_UP, MOUSE_BUTTON_WHEEL_DOWN]:
+        zoom_by(-0.5 if event.button_index == MOUSE_BUTTON_WHEEL_UP else 0.5)
+    elif _region != null and event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
         var start := _camera.project_ray_origin(event.position)
         var end := start + _camera.project_ray_normal(event.position) * _camera.far
         var query := PhysicsRayQueryParameters3D.create(start, end, 1, [_actor.get_rid()])
@@ -271,6 +361,7 @@ func _unhandled_input(event: InputEvent) -> void:
             navigate_to(hit.position)
     elif event is InputEventMouseMotion and Input.is_mouse_button_pressed(MOUSE_BUTTON_RIGHT):
         _camera_angle -= event.relative.x * 0.006
+        _pitch = clampf(_pitch + event.relative.y * 0.004, 0.06, 1.23)
     elif event is InputEventScreenDrag:
         _camera_angle -= event.relative.x * 0.005
     elif event is InputEventKey and event.pressed and not event.echo and event.keycode == KEY_F9:
