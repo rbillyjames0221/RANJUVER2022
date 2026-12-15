@@ -17,7 +17,13 @@ import subprocess
 import tempfile
 
 from . import animation_bin, animation_cfg, attachment, character_config, egp, skin_piece
-from . import texture_material, world_geometry, world_metadata, x_skeleton
+from . import texture_material, world_geometry, world_metadata, world_navigation, x_skeleton
+from .game_data import decode_items
+from .skill_data import decode_skills
+from .crow_data import decode_crows
+from .quest_data import decode_quest
+from .dialogue_data import decode_dialogue
+from .world_catalog import decode_mst, decode_level
 from .assimp_glb import export_command
 from .formats import inspect_header
 from .gltf_audit import inspect_glb
@@ -27,6 +33,13 @@ from .pipeline import AUDIO, EXCLUDED, IMAGES, TOOL, classify, digest, list_file
 from .ui import write_registry
 
 DECODERS = {
+    ("GAME_DATA", ".isf"): decode_items,
+    ("GAME_DATA", ".ssf"): decode_skills,
+    ("GAME_DATA", ".mnsf"): decode_crows,
+    ("GAME_DATA", ".mst"): decode_mst,
+    ("LEVEL", ".lev"): decode_level,
+    ("QUEST", ".qst"): decode_quest,
+    ("NPC_TALK", ".ntk"): decode_dialogue,
     ("ANIMATION", ".cfg"): animation_cfg.decode_cfg,
     ("ANIMATION", ".bin"): animation_bin.decode_bin,
     ("SKINOBJECT", ".chf"): character_config.decode_chf,
@@ -35,7 +48,7 @@ DECODERS = {
     ("SKINOBJECT", ".abf"): attachment.decode_abf,
     ("SKINOBJECT", ".aps"): attachment.decode_aps,
     ("VFX", ".egp"): egp.decode_egp,
-    ("WORLD", ".wld"): world_metadata.decode_wld,
+    ("WORLD", ".wld"): world_navigation.decode_world,
     ("WORLD", ".mmp"): world_metadata.decode_mmp,
 }
 

@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/ran-godot-preview.yml', 'RanGodot/export_presets.cfg', 'RanGodot/project.godot']
+    paths: ['.github/workflows/ran-godot-preview.yml', 'RanGodot/**', 'RanPort/**']
 permissions:
   contents: read
 jobs:
@@ -25,7 +25,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y assimp-utils xvfb xauth libgl1-mesa-dri
-          python -m pip install Pillow==12.0.0
+          python -m pip install -r RanPort/requirements.txt
           base=https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable
           curl --retry 3 -fsSL "${base}_linux.x86_64.zip" -o /tmp/godot.zip
           curl --retry 3 -fsSL "${base}_export_templates.tpz" -o /tmp/templates.tpz
@@ -44,12 +44,25 @@ jobs:
           python -m RanPort.cli convert --client-root RanClient --out RanGodot/generated --max-conversions 10
           python -m RanPort.cli verify --out RanGodot/generated
           python -m RanPort.Converters.player_preview --work /tmp/players --fetch
+          python -m RanPort.Converters.accessory_preview --work /tmp/accessories --fetch
+          python -m RanPort.Converters.game_catalog --fetch
+          python -m RanPort.Converters.world_catalog --registry 'RanClient/RAN EP7/data/glogic/mapslist.mst' --out RanGodot/generated/world_catalog.json --fetch
+          python -m RanPort.Converters.crow_catalog --fetch
+          python -m RanPort.Converters.crow_preview --work /tmp/crows --fetch
+          python -m RanPort.Converters.campus_preview --work /tmp/campuses --fetch --exteriors
+          python -m RanPort.Converters.narrative_catalog --fetch
+          python RanPort/Protocol/native_fixture.py
           godot --headless --editor --path RanGodot --import --quit
           set -eo pipefail
-          for map in 0 1 2 3 4 5; do
-            timeout 90 godot --headless --path RanGodot --script res://scripts/test_world.gd -- --require-avatar --map "$map" 2>&1 | tee /tmp/walk.log
-            grep -F WORLD_WALK_PASS /tmp/walk.log
-            if grep -E 'SCRIPT ERROR|ERROR:|Navigation region synchronization had' /tmp/walk.log; then exit 1; fi
+          for world in innerzone_01 innerzone_21 innerzone_31 w_school_01 w_school_02 w_school_03; do
+            timeout 150 godot --headless --path "/tmp/campuses/$world" --script "$PWD/RanPort/Converters/validate_world_navigation.gd" -- res://generated/world.tscn "/tmp/nav-$world.json" 2>&1 | tee "/tmp/nav-$world.log"
+            grep -F NATIVE_WORLD_NAVIGATION_PASS "/tmp/nav-$world.log"
+            if grep -E 'SCRIPT ERROR|ERROR:|Navigation region synchronization had' "/tmp/nav-$world.log"; then exit 1; fi
+          done
+          for map in 0 1 2 3 4 5 6 7 8 9 10 11; do
+            timeout 120 godot --headless --path RanGodot --script res://scripts/test_world.gd -- --require-avatar --map "$map" 2>&1 | tee "/tmp/world-$map.log"
+            grep -F WORLD_WALK_PASS "/tmp/world-$map.log"
+            if grep -E 'SCRIPT ERROR|ERROR:|Navigation region synchronization had' "/tmp/world-$map.log"; then exit 1; fi
           done
           timeout 90 godot --headless --path RanGodot --script res://scripts/test_player_ui.gd 2>&1 | tee /tmp/ui.log
           grep -F PLAYER_UI_PASS /tmp/ui.log
@@ -58,6 +71,21 @@ jobs:
           grep -F PLAYER_RIG_PASS /tmp/rig.log
           if grep -E 'ERROR:|SCRIPT ERROR' /tmp/rig.log; then exit 1; fi
           timeout 45 godot --headless --path RanGodot --script res://scripts/test_ui_smoke.gd
+          for test in test_ui_state test_native_protocol test_accessory_rig test_accessory_integration test_data_bound_ui test_world_catalog_ui test_world_stream test_crow_previews test_crow_layout test_crow_pick test_native_narrative; do
+            timeout 150 godot --headless --path RanGodot --script "res://scripts/$test.gd" 2>&1 | tee "/tmp/$test.log"
+            if grep -E 'SCRIPT ERROR|ERROR:|FAILED|FAILURE' "/tmp/$test.log"; then exit 1; fi
+          done
+          grep -F RAN_UI_STATE_OK /tmp/test_ui_state.log
+          grep -F NATIVE_PROTOCOL_PASS /tmp/test_native_protocol.log
+          grep -F ACCESSORY_RIG_PASS /tmp/test_accessory_rig.log
+          grep -F ACCESSORY_INTEGRATION_PASS /tmp/test_accessory_integration.log
+          grep -F DATA_BOUND_UI_PASS /tmp/test_data_bound_ui.log
+          grep -F WORLD_STREAM_PASS /tmp/test_world_stream.log
+          grep -F WORLD_CATALOG_UI_PASS /tmp/test_world_catalog_ui.log
+          grep -F CROW_PREVIEW_PASS /tmp/test_crow_previews.log
+          grep -F CROW_LAYOUT_PASS /tmp/test_crow_layout.log
+          grep -F CROW_PICK_PASS /tmp/test_crow_pick.log
+          grep -F NATIVE_NARRATIVE_PASS /tmp/test_native_narrative.log
       - name: Capture player rigs and the converted world on Mesa
         env:
           LIBGL_ALWAYS_SOFTWARE: '1'
@@ -66,6 +94,21 @@ jobs:
           timeout 210 xvfb-run -a -s '-screen 0 1280x720x24' godot --path RanGodot --audio-driver Dummy --resolution 1280x720 --script res://scripts/test_player_render.gd -- /tmp/frames 2>&1 | tee /tmp/render.log
           grep -F PLAYER_RENDER_PASS /tmp/render.log
           if grep -E 'SCRIPT ERROR|ERROR:' /tmp/render.log; then exit 1; fi
+          timeout 210 xvfb-run -a -s '-screen 0 1280x720x24' godot --path RanGodot --audio-driver Dummy --resolution 1280x720 --script res://scripts/test_accessory_render.gd -- /tmp/frames 2>&1 | tee /tmp/accessory-render.log
+          grep -F ACCESSORY_RENDER_PASS /tmp/accessory-render.log
+          if grep -E 'SCRIPT ERROR|ERROR:' /tmp/accessory-render.log; then exit 1; fi
+          timeout 210 xvfb-run -a -s '-screen 0 1280x900x24' godot --path RanGodot --audio-driver Dummy --resolution 1280x720 --script res://scripts/test_data_bound_render.gd -- /tmp/frames 2>&1 | tee /tmp/ui-render.log
+          grep -F UI_RENDER_PASS /tmp/ui-render.log
+          if grep -E 'SCRIPT ERROR|ERROR:' /tmp/ui-render.log; then exit 1; fi
+          timeout 210 xvfb-run -a -s '-screen 0 1280x720x24' godot --path RanGodot --audio-driver Dummy --resolution 1280x720 --script res://scripts/test_crow_render.gd -- /tmp/frames 2>&1 | tee /tmp/crow-render.log
+          grep -F CROW_RENDER_PASS /tmp/crow-render.log
+          if grep -E 'SCRIPT ERROR|ERROR:' /tmp/crow-render.log; then exit 1; fi
+          timeout 300 xvfb-run -a -s '-screen 0 1280x720x24' godot --path RanGodot --audio-driver Dummy --resolution 1280x720 --script res://scripts/test_campus_render.gd -- /tmp/frames 2>&1 | tee /tmp/campus-render.log
+          grep -F CAMPUS_RENDER_PASS /tmp/campus-render.log
+          if grep -E 'SCRIPT ERROR|ERROR:|Navigation region synchronization had' /tmp/campus-render.log; then exit 1; fi
+          timeout 300 xvfb-run -a -s '-screen 0 1280x900x24' godot --path RanGodot --audio-driver Dummy --resolution 1280x720 --script res://scripts/test_narrative_render.gd -- /tmp/frames 2>&1 | tee /tmp/narrative-render.log
+          grep -F NARRATIVE_RENDER_PASS /tmp/narrative-render.log
+          if grep -E 'SCRIPT ERROR|ERROR:' /tmp/narrative-render.log; then exit 1; fi
       - uses: actions/upload-artifact@v4
         with:
           name: player-frames
@@ -114,4 +157,45 @@ jobs:
           path: |
             /tmp/builds/*.apk
             /tmp/builds/android.sha256
+          retention-days: 14
+      - name: Record the exact source and package hashes
+        run: |
+          python - <<'PY'
+          import hashlib, json, os
+          from pathlib import Path
+          files = sorted(p for p in Path('/tmp/builds').iterdir() if p.suffix in {'.apk', '.exe', '.x86_64'})
+          result = dict(source_commit=os.environ['GITHUB_SHA'], godot='4.7.2', original_runtime_parity_verified=False,
+                        validation_scope='Offline original-asset preview; native protocol checked against local C++ fixtures',
+                        physical_devices_tested=False, packages=[])
+          for path in files:
+              h = hashlib.sha256()
+              with path.open('rb') as stream:
+                  for chunk in iter(lambda: stream.read(1024 * 1024), b''):
+                      h.update(chunk)
+              result['packages'].append(dict(filename=path.name, bytes=path.stat().st_size, sha256=h.hexdigest()))
+          Path('/tmp/build-evidence.json').write_text(json.dumps(result, indent=2) + '\n')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: RanGodot-validation-evidence
+          path: |
+            /tmp/build-evidence.json
+            /tmp/test_*.log
+            /tmp/world-*.log
+            /tmp/nav-*.json
+            /tmp/nav-*.log
+            /tmp/*render.log
+            /tmp/campuses/*/world-report.json
+            RanGodot/generated/roster.json
+            RanGodot/generated/accessories.json
+            RanGodot/generated/game_catalog_report.json
+            RanGodot/generated/world_catalog.json
+            RanGodot/generated/campus_report.json
+            RanGodot/generated/crow_catalog.json
+            RanGodot/generated/crow_previews.json
+            RanGodot/generated/crow_placements.json
+            RanGodot/generated/narrative_report.json
+            RanGodot/generated/quest_catalog.json
+            RanGodot/generated/dialogue_catalog.json
           retention-days: 14

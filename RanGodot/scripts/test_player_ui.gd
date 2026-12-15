@@ -41,12 +41,15 @@ func _run() -> void:
     await process_frame
     hud.live._controls.Map.pressed.emit()
     var selector: OptionButton = hud._dialog.find_child("WorldSelector", true, false)
-    if not selector or selector.item_count != 6:
+    if not selector or selector.item_count != main.maps.size() or selector.item_count < 6:
         push_error("Map count")
         quit(2)
         return
     selector.item_selected.emit(1)
     await process_frame
+    var travel_deadline := Time.get_ticks_msec() + 30000
+    while main.world_loading and Time.get_ticks_msec() < travel_deadline:
+        await process_frame
     hud.live._actions[0].pressed.emit()
     if main.map_index != 1 or hud._dialog or hud._minimap._region != main._region or not str(main._playback.current).ends_with("_att01/whole_body"):
         push_error("Travel or animation command failed")

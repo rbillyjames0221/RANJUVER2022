@@ -1,0 +1,25 @@
+{
+  "source": "RanClient/RAN EP7/data/glogic/crow.mnsf",
+  "source_sha256": "3a33ff8014ccebab518c8e6f26cee4bcc97e942ae34fb89f314f25b80a52c03e",
+  "source_bytes": 1636847,
+  "native_header_base64": "R0xDUk9XAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAA",
+  "original_payload_prefix_base64": "AKIAAPtBAAA=",
+  "records": [
+    {
+      "native_id": 0,
+      "original_file_offset": 140,
+      "bytes": 1583,
+      "source_record_sha256": "40a94c37054aa45f20f5d5090cabaa7b004358a3aecc6d9b8c43d76e75d9474c",
+      "encrypted_record_sha256": "f9e8aea38a41709d9e94acbee211b8b25f43cfafd00651bb38fdbb18703242ab",
+      "encrypted_record_zlib_base64": "eNr78IGBAYgY2BcxMKxngIBFSHTge6vs7GwQZsABFjGIguk9DI87OmRBGMiRY2BIBot2MUDMh4Nq7xoGfECE5RuCE7EH5o4PQKIJSDuiKC6BWMKwMvkeQxyQNjFNsdJaZZX9eoPWKl2EvR8IEzCQAQQo2hhEfUHkQRj/EdRFFWDJMLCGNCALZD2jVYVx3YatkzzE/SeZMOQARfYbZyMEgCD5A8QHQAOuOCKsdgSy9jDEg0MQ4gKEoy4A7e8E+rM5HcRzBuK9VhB/7hX3sNrr7w/07QuI0ilAlXATYX4oyUEN4K8/cXjdEYzvMXA3VmA4AhUgOwLkgr1aU7PloY7ouo7NEZfThqcjPjCQCEZtHLVxiNpoDwQAn9fFZA=="
+    },
+    {
+      "native_id": 196616,
+      "original_file_offset": 102938,
+      "bytes": 1570,
+      "source_record_sha256": "5399248fe425ecb24af77ff2d5cd6472d31c790433342e8256d55ed910be221d",
+      "encrypted_record_sha256": "5e0b35b1e1d263086887dcf608c40274896b377f033fa32fc9222dc1d9da82a6",
+      "encrypted_record_zlib_base64": "eNr78IGBAYgY2BcxMKwH0nsYHoH5IAAUYgh8b5WdLQTE8gw4wAeGRCD5n8GZ4XFHhywIA7lyDAybgPodMZVXe9cw4AMiLN8QnIg9MHd8ABIPGRjgboOArmQIvcfXkQFkrIeBlpXJ1g1aq3QZQqDc11Zsq0wNXm/w8J8KdS4K4QzE4h7GkzxeW2VbyW/QumQazrZ3/yRU8dc4xOsQ4ijuygACRPCAgKgviD4I4z+CeqsCTQPCXUCQ/AESfkB1/kgB6QjG9xi4GytkIfo+4IwZksDXnx8w3DBqI6U2YqS4URtHbRwqNtoDAQD2sbBv"
+    }
+  ]
+}

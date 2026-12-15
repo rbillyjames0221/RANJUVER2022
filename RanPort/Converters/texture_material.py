@@ -96,24 +96,118 @@ def stage_texture(path,out,*,original_name=None):
     return {"source":path.as_posix(),"source_sha256":hashlib.sha256(original).hexdigest(),"decoded_sha256":hashlib.sha256(raw).hexdigest(),"png_sha256":hashlib.sha256(png).hexdigest(),"png":out.as_posix(),"dimensions":size,"payload_type":suffix,"unpremultiplied":premultiplied,"alpha_range":extrema,"native_alpha_mode":mode,"status":"TEXTURE_PNG_PREVIEW","original_parity_verified":False}
 
 
-def resolve_texture(runtime,ref):
-    runtime=Path(runtime)
-    ref=ref.replace("\\","/")
-    parts=ref.split("/")
-    if not ref or any(p in ("",".","..") for p in parts) or ":" in ref:
-        raise TextureError("Unsafe texture reference")
-    candidates=[]
-    for root in (runtime/"textures",runtime/"data"/"textures"):
-        for p in root.rglob("*"):
-            if p.is_file() and not p.is_symlink() and p.resolve().is_relative_to(root.resolve()):
-                relative=p.relative_to(root).as_posix().casefold()
-                if relative==ref.casefold() or (len(parts)==1 and p.name.casefold()==ref.casefold()):
-                    candidates.append(p)
-    if not candidates and Path(ref).suffix.casefold()!=".mtf":
-        return resolve_texture(runtime,str(Path(ref).with_suffix(".mtf")))
-    if len(candidates)!=1:
-        raise TextureError("Missing or ambiguous texture: "+ref)
-    return candidates[0]
+class TextureResolver:
+    """One conversion's immutable input-directory index.
+
+    Building this once avoids walking the complete texture corpus for every
+    material. Do not reuse it after adding/removing input files. Ambiguous
+    basenames remain errors, including duplicates in the two source roots.
+    """
+    def __init__(self, runtime, *, identical_duplicates=False):
+        runtime = Path(runtime)
+        self._relative, self._basenames = {}, {}
+        self.identical_duplicates = identical_duplicates
+        self.equivalent_sources = {}
+        self.fallback_sources = {}
+        base = runtime.resolve()
+        for root in (runtime / "textures", runtime / "data/textures"):
+            resolved_root = root.resolve()
+            if root.is_symlink() or not resolved_root.is_relative_to(base):
+                continue
+            for path in root.rglob("*"):
+                if not path.is_file() or path.is_symlink() or not path.resolve().is_relative_to(resolved_root):
+                    continue
+                record = (path, resolved_root)
+                relative = path.relative_to(root).as_posix().casefold()
+                self._relative.setdefault(relative, []).append(record)
+                self._basenames.setdefault(path.name.casefold(), []).append(record)
+
+    def _candidates(self, reference):
+        reference = reference.replace("\\", "/")
+        parts = reference.split("/")
+        if not reference or any(p in ("", ".", "..") for p in parts) or ":" in reference or "\0" in reference:
+            raise TextureError("Unsafe texture reference")
+        table = self._basenames if len(parts) == 1 else self._relative
+        # TextureContainer::GetTextureFilePath checks the encrypted MTF first.
+        packed = str(Path(reference).with_suffix(".mtf"))
+        candidates = table.get(packed.casefold(), []) or table.get(reference.casefold(), [])
+        if not candidates and "." in reference:
+            # CFileFindTree::FindPathNameNoExtension removes the final suffix
+            # and searches the filename keys for that literal substring.
+            # The native map picks its first match. Retain ambiguity here so
+            # a conversion never guesses between different source contents.
+            fragment = reference.rsplit(".", 1)[0].casefold()
+            if fragment:
+                candidates = [record for name in sorted(table) if fragment in name for record in table[name]]
+                if candidates:
+                    self.fallback_sources[reference] = dict(rule="NATIVE_FILENAME_SUBSTRING_FALLBACK",
+                        fragment=fragment, candidates=[path.as_posix() for path, _root in candidates])
+        for path, root in candidates:
+            if not path.is_file() or path.is_symlink() or not path.resolve().is_relative_to(root):
+                raise TextureError("Texture changed or escaped its source root: " + reference)
+        return candidates
+
+    def candidates(self, reference):
+        """Return safe candidates for explicit content-equivalence verification."""
+        return [path for path, _root in self._candidates(reference)]
+
+    def resolve(self, reference):
+        candidates = self._candidates(reference)
+        if len(candidates) > 1 and self.identical_duplicates:
+            from .pipeline import pointer, digest
+            fingerprints = []
+            for path, root in candidates:
+                if not path.is_file() or path.is_symlink() or not path.resolve().is_relative_to(root):
+                    raise TextureError("Texture changed or escaped its source root: " + reference)
+                metadata = pointer(path)
+                if metadata:
+                    fingerprint = (metadata.get("oid"), metadata.get("declared_size"))
+                    if not fingerprint[0] or not fingerprint[1]:
+                        raise TextureError("Malformed duplicate texture pointer")
+                else:
+                    fingerprint = (digest(path), path.stat().st_size)
+                fingerprints.append(fingerprint)
+            if len(set(fingerprints)) == 1:
+                candidates = sorted(candidates, key=lambda row: row[0].as_posix())
+                self.equivalent_sources[reference] = dict(
+                    paths=[path.as_posix() for path, _root in candidates],
+                    sha256=fingerprints[0][0], bytes=fingerprints[0][1])
+                candidates = candidates[:1]
+        if len(candidates) != 1:
+            raise TextureError("Missing or ambiguous texture: " + reference)
+        path, root = candidates[0]
+        if not path.is_file() or path.is_symlink() or not path.resolve().is_relative_to(root):
+            raise TextureError("Texture changed or escaped its source root: " + reference)
+        return path
+
+
+def resolve_texture(runtime, ref):
+    return TextureResolver(runtime).resolve(ref)
+
+
+def uniform_image_evidence(path, *, original_name=None):
+    """Prove the actual source's entire decoded RGBA image is one color."""
+    from PIL import Image
+    path = Path(path)
+    if path.stat().st_size > 128 * 1024 * 1024:
+        raise TextureError("Oversized uniform-image candidate")
+    original = path.read_bytes()
+    raw, suffix = unpack_image(original, Path(original_name or path.name).suffix)
+    premultiplied = suffix == ".dds" and raw[84:88] in (b"DXT2", b"DXT4")
+    if premultiplied:
+        raw = raw[:84] + (b"DXT3" if raw[84:88] == b"DXT2" else b"DXT5") + raw[88:]
+    with Image.open(io.BytesIO(raw)) as image:
+        if image.width * image.height > 16777216:
+            raise TextureError("Uniform-image pixel budget exceeded")
+        rgba = image.convert("RGBA")
+        if premultiplied:
+            rgba = Image.frombytes("RGBa", rgba.size, rgba.tobytes()).convert("RGBA")
+        extrema = rgba.getextrema()
+        if any(low != high for low, high in extrema):
+            raise TextureError("Duplicate texture is not uniform RGBA")
+        return dict(source_sha256=hashlib.sha256(original).hexdigest(), bytes=len(original),
+                    dimensions=list(rgba.size), rgba=[low for low, _high in extrema],
+                    decoded_rgba_sha256=hashlib.sha256(rgba.tobytes()).hexdigest())
 
 
 def read_glb(raw):

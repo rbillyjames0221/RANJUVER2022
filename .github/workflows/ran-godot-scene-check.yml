@@ -33,7 +33,7 @@ jobs:
           python-version: "3.12"
       - name: Test converters, attachment chains and offline report tools
         run: |
-          python -m pip install Pillow==12.0.0
+          python -m pip install -r RanPort/requirements.txt
           python -m unittest discover -s RanPort/tests
           node --check RanStudio/studio.js
       - name: Generate UI, localization and bounded staged assets
@@ -81,3 +81,17 @@ jobs:
           timeout 30 /tmp/Godot_v4.7.2-stable_linux.x86_64 --headless --path RanGodot --script res://scripts/test_legacy_messages.gd 2>&1 | tee /tmp/messages.log
           grep -F LEGACY_MESSAGES_PASS /tmp/messages.log
           if grep -E 'ERROR:|SCRIPT ERROR' /tmp/messages.log; then exit 7; fi
+
+      - name: Verify native crypto and request ABI with original C++ sources
+        run: python RanPort/Protocol/native_fixture.py
+
+      - name: Exercise authoritative UI state and native TCP loopback sessions
+        run: |
+          set -eo pipefail
+          for test in test_ui_state test_native_protocol test_native_narrative; do
+            timeout 90 /tmp/Godot_v4.7.2-stable_linux.x86_64 --headless --path RanGodot --script "res://scripts/$test.gd" 2>&1 | tee "/tmp/$test.log"
+            if grep -E 'SCRIPT ERROR|ERROR:|FAILED|FAILURE' "/tmp/$test.log"; then exit 8; fi
+          done
+          grep -F RAN_UI_STATE_OK /tmp/test_ui_state.log
+          grep -F NATIVE_PROTOCOL_PASS /tmp/test_native_protocol.log
+          grep -F NATIVE_NARRATIVE_PASS /tmp/test_native_narrative.log

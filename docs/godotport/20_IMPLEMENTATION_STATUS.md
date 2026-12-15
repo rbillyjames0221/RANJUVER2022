@@ -1,4 +1,6 @@
-# Active implementation checkpoint (RanClient → Godot)
+# Initial implementation checkpoint (historical)
+
+**Current work is on `main`. See [the integrated port checkpoint](33_INTEGRATED_PORT_CHECKPOINT.md) for the latest implemented scope, evidence and remaining work.** The material below preserves the first implementation milestone; its blocked-state tables are historical.
 
 Status: **IMPLEMENTATION STARTED, NOT COMPLETE; NOT RELEASABLE**.
 

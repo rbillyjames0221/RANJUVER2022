@@ -107,7 +107,7 @@ def players(runtime, work, output, godot):
             scene = "character.tscn" if not builds else path.stem + ".tscn"
             shutil.copyfile(folder / "generated/dressed.tscn", output / scene)
             builds[key] = dict(scene=scene, pieces=meta, clips=refs)
-        roster.append(dict(source=path.name, scale=chf["scale"], height=chf["height"],
+        roster.append(dict(source=path.name, skeleton=chf["skeleton"], scale=chf["scale"], height=chf["height"],
                            clip_count=len(chf["animations"]), **builds[key]))
     if not roster:
         raise ValueError("Empty roster")

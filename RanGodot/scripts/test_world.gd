@@ -22,8 +22,13 @@ func _run() -> void:
         quit(2)
         return
     var floor_body := actor.get_slide_collision(0).get_collider() as StaticBody3D
-    if not floor_body or floor_body.name != "SourceCollision":
-        push_error("Player did not land on source collision")
+    var world: Node3D = main.get("_world")
+    var original_static := floor_body != null and floor_body == world.get_node_or_null("SourceCollision")
+    var original_walk := floor_body != null and floor_body == world.get_node_or_null("NativeWalkSurface")
+    var evidence: Dictionary = world.get_meta("navigation_report", {})
+    original_walk = original_walk and evidence.get("state") == "IMPORTED_NATIVE" and evidence.get("original_cell_and_neighbor_graph_preserved", false)
+    if not original_static and not original_walk:
+        push_error("Player did not land on original static collision or the exact native walk cells")
         quit(2)
         return
     var origin := actor.global_position

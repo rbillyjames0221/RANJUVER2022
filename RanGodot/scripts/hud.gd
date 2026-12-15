@@ -6,6 +6,16 @@ signal model_requested(path: String)
 
 const PlayerHUD := preload("res://scripts/player_hud.gd")
 const Wardrobe := preload("res://scripts/wardrobe.gd")
+const InventoryPanel := preload("res://scripts/inventory_panel.gd")
+const CharacterPanel := preload("res://scripts/character_panel.gd")
+const SkillsPanel := preload("res://scripts/skills_panel.gd")
+const WorldCatalogBrowser := preload("res://scripts/world_catalog_browser.gd")
+const NarrativeCatalog := preload("res://scripts/narrative_catalog.gd")
+const NarrativeBrowser := preload("res://scripts/narrative_browser.gd")
+const NativeDialoguePanel := preload("res://scripts/native_dialogue_panel.gd")
+var ui_state: RefCounted
+var narrative_catalog := NarrativeCatalog.new()
+var _narrative_view: Control
 var live: PlayerHUD
 var _toast_timer: Timer
 var _field: Node
@@ -46,6 +56,10 @@ func _ready() -> void:
     _canvas.mouse_filter = Control.MOUSE_FILTER_IGNORE
     add_child(_canvas)
     _field = get_parent()
+    # GameState validates and owns this model before notifying any UI. Gauges
+    # and windows must observe the same accepted revision and reset boundary.
+    ui_state = GameState.ui_state
+    GameState.stage_changed.connect(_on_ui_stage)
     _make_profile()
     _make_map()
     _make_side_panels()
@@ -55,6 +69,8 @@ func _ready() -> void:
     _make_toast()
     _refresh_map()
     _field.world_changed.connect(_refresh_map)
+    if _field.has_signal("world_loading_changed"):
+        _field.connect("world_loading_changed", _on_world_loading)
     _minimap.travel.connect(_field.navigate_to)
     if _field.selected >= 0 and AssetCatalog.icon("BASIC_INFO_VIEW_HP"):
         live = PlayerHUD.new()
@@ -71,7 +87,17 @@ func _ready() -> void:
     NetworkClient.state_changed.connect(_on_network)
     _on_stats(GameState.stats)
     _on_network(NetworkClient.status_text)
-    notify("WASD  Move      C  Character      I  Outfit      M  Map")
+    notify("WASD  Move      C  Character      I  Inventory      M  Map")
+
+
+func _on_ui_stage(_stage: String) -> void:
+    _set_travel_enabled(_field.get("world_loading") != true)
+    if _dialog_mode == "Dialogue" and GameState.stage != GameState.Stage.OFFLINE:
+        close_panel()
+    elif _dialog != null:
+        var caption := _dialog.find_child("DialogStageCaption", true, false) as Label
+        if caption != null:
+            caption.text = _dialog_mode.to_upper() + "   /   " + GameState.stage_name()
 
 
 func _style(bg: Color = PANEL_BG) -> StyleBoxFlat:
@@ -180,6 +206,9 @@ func _make_map() -> void:
 func _map_name(index: int) -> String:
     if _field.maps.is_empty():
         return "Waiting room" if _field._region else "Offline"
+    var label := str(_field.maps[index].get("label", "")).strip_edges()
+    if not label.is_empty():
+        return label
     return String(_field.maps[index].source).get_basename().replace("Lead01_", "").replace("waitingroom", "Waiting Room").capitalize()
 
 
@@ -189,11 +218,39 @@ func _refresh_map() -> void:
 
 
 func _travel(index: int) -> void:
-    if _field.switch_world(index):
-        close_panel()
+    if GameState.stage != GameState.Stage.OFFLINE:
+        notify("Map previews are available in offline mode.")
+        return
+    if index < 0 or index >= _field.maps.size():
+        notify("The selected map preview is not installed.")
+        return
+    if _field.get("world_loading") == true:
+        return
+    _set_travel_enabled(false)
+    notify("Loading " + _map_name(index) + "…")
+    var loaded: bool = await _field.travel_world(index) if _field.has_method("travel_world") else _field.switch_world(index)
+    _set_travel_enabled(true)
+    if loaded:
+        if _dialog_mode == "Map":
+            close_panel()
         notify(_map_name(index))
     else:
         notify("Unable to load the selected map")
+
+
+func _set_travel_enabled(enabled: bool) -> void:
+    if not is_instance_valid(_dialog) or _dialog_mode != "Map":
+        return
+    for control_name: String in ["WorldSelector", "TravelButton"]:
+        var button := _dialog.find_child(control_name, true, false) as BaseButton
+        if button:
+            button.disabled = not enabled or GameState.stage != GameState.Stage.OFFLINE
+
+
+func _on_world_loading(index: int, progress: float) -> void:
+    _set_travel_enabled(not bool(_field.get("world_loading")))
+    if progress >= 0 and progress < 1:
+        notify("Loading %s   %d%%" % [_map_name(index), int(progress * 100)])
 
 
 func _make_side_panels() -> void:
@@ -360,6 +417,13 @@ func _layout() -> void:
             _toast_card.position.y = view.y * 0.53
         live.layout()
     if _dialog != null:
+        if is_instance_valid(_narrative_view):
+            var available := Vector2(minf(666, view.x - margin * 2), minf(740 if portrait else 640, view.y - margin * 2))
+            _dialog.custom_minimum_size = available
+            _narrative_view.fit_viewport(available)
+        # Wrapped labels settle after Container layout. Remove their transient
+        # first-frame height instead of permanently scaling a tall empty modal.
+        _dialog.reset_size()
         var fitted_scale := minf(1.0,
             minf((view.x - margin * 2.0) / _dialog.size.x,
                  (view.y - margin * 2.0) / _dialog.size.y))
@@ -377,6 +441,46 @@ func close_panel() -> void:
     _dialog_mode = ""
     _list = null
     _list_info = null
+    _narrative_view = null
+
+
+func open_native_dialogue(native_id: int) -> bool:
+    # This is a catalog crow ID, never a live spawned-entity/network identity.
+    if GameState.stage != GameState.Stage.OFFLINE:
+        return false
+    narrative_catalog.ensure_loaded()
+    var original := narrative_catalog.dialogue_for_npc(native_id)
+    if original.is_empty():
+        return false
+    return _show_native_dialogue(int(original.index), original.data, native_id)
+
+
+func open_native_dialogue_definition(index: int) -> bool:
+    if GameState.stage != GameState.Stage.OFFLINE:
+        return false
+    narrative_catalog.ensure_loaded()
+    var data := narrative_catalog.document(NarrativeCatalog.DIALOGUES, index)
+    if data.is_empty() or NarrativeCatalog.page(data, 1).get("cases", []).is_empty():
+        return false
+    return _show_native_dialogue(index, data)
+
+
+func _show_native_dialogue(index: int, data: Dictionary, native_id: int = -1) -> bool:
+    close_panel()
+    _open_panel("Dialogue")
+    var opened: bool = _narrative_view.open_document(index, data, native_id)
+    if not opened:
+        close_panel()
+    return opened
+
+
+func open_native_quest(native_id: int) -> bool:
+    narrative_catalog.ensure_loaded()
+    if narrative_catalog.native_index(NarrativeCatalog.QUESTS, native_id) < 0:
+        return false
+    if _dialog_mode != "Quests" or not is_instance_valid(_narrative_view):
+        _open_panel("Quests")
+    return _narrative_view.inspect_quest(native_id)
 
 
 func _open_panel(mode: String) -> void:
@@ -386,16 +490,20 @@ func _open_panel(mode: String) -> void:
     close_panel()
     _dialog_mode = mode
     var panel_size := Vector2(430, 465) if mode == "Settings" else Vector2(430, 354)
-    if live and mode in ["Character", "Inventory"]:
-        panel_size = Vector2(514, 432)
+    if mode in ["Character", "Inventory", "Skills"]:
+        panel_size = Vector2(568, 544)
     if mode == "Map":
-        panel_size = Vector2(482, 526)
+        panel_size = Vector2(568, 562)
     _dialog = _card(panel_size)
     _dialog.size = panel_size
+    _dialog.resized.connect(_layout, CONNECT_DEFERRED)
+    _dialog.minimum_size_changed.connect(_layout, CONNECT_DEFERRED)
     var body := _content(_dialog)
     var header := HBoxContainer.new()
     body.add_child(header)
-    header.add_child(_label(mode.to_upper() + "   /   OFFLINE", 17))
+    var caption := _label(mode.to_upper() + "   /   " + GameState.stage_name(), 17)
+    caption.name = "DialogStageCaption"
+    header.add_child(caption)
     var spacer := Control.new()
     spacer.size_flags_horizontal = Control.SIZE_EXPAND_FILL
     header.add_child(spacer)
@@ -417,23 +525,51 @@ func _open_panel(mode: String) -> void:
         _list_info.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
         body.add_child(_list_info)
         _populate_list("")
-    elif live and mode in ["Inventory", "Character"]:
-        var wardrobe := Wardrobe.new()
-        wardrobe.name = "Equipment"
-        body.add_child(wardrobe)
-        wardrobe.setup(_field, mode == "Inventory")
+    elif mode == "Inventory":
+        var inventory := InventoryPanel.new()
+        inventory.name = "InventoryPanel"
+        body.add_child(inventory)
+        inventory.setup(_field, ui_state, self)
+    elif mode == "Character":
+        var character := CharacterPanel.new()
+        character.name = "CharacterPanel"
+        body.add_child(character)
+        character.setup(_field, ui_state, self)
+    elif mode == "Skills":
+        var skills := SkillsPanel.new()
+        skills.name = "SkillsPanel"
+        body.add_child(skills)
+        skills.setup(_field, ui_state, self)
     elif mode == "Map":
+        var map_tabs := TabContainer.new()
+        map_tabs.name = "MapTabs"
+        map_tabs.custom_minimum_size = Vector2(536, 486)
+        body.add_child(map_tabs)
+        var navigation := VBoxContainer.new()
+        navigation.name = "Navigation"
+        navigation.add_theme_constant_override("separation", 7)
+        map_tabs.add_child(navigation)
         var large := MAP_SCRIPT.new()
         if not _field.maps.is_empty():
+            var destination := HBoxContainer.new()
+            navigation.add_child(destination)
             var picker := OptionButton.new()
             picker.name = "WorldSelector"
+            picker.size_flags_horizontal = Control.SIZE_EXPAND_FILL
             for index in _field.maps.size():
                 picker.add_item(_map_name(index))
             picker.select(_field.map_index)
             picker.item_selected.connect(_travel)
-            body.add_child(picker)
-        large.custom_minimum_size = Vector2(452, 380)
-        body.add_child(large)
+            destination.add_child(picker)
+            var travel := _button("Travel")
+            travel.name = "TravelButton"
+            travel.custom_minimum_size = Vector2(82, 32)
+            travel.pressed.connect(func() -> void: _travel(picker.selected))
+            destination.add_child(travel)
+            _set_travel_enabled(_field.get("world_loading") != true)
+        large.custom_minimum_size = Vector2(524, 364)
+        large.size_flags_vertical = Control.SIZE_EXPAND_FILL
+        navigation.add_child(large)
         large.configure(_field._region)
         large.set_actor_world_position(GameState.actor_position)
         GameState.position_changed.connect(large.set_actor_world_position)
@@ -441,9 +577,14 @@ func _open_panel(mode: String) -> void:
             if _field.navigate_to(point):
                 close_panel()
         )
-        body.add_child(_label("Select a walkable point to travel there.", 13))
+        navigation.add_child(_label("Select a walkable point to travel there.", 13))
+        var catalog_browser := WorldCatalogBrowser.new()
+        catalog_browser.name = "WorldCatalogBrowser"
+        map_tabs.add_child(catalog_browser)
+        map_tabs.set_tab_title(1, "World catalog")
+        catalog_browser.setup(_field, self)
     elif mode == "Menu":
-        for option in ["Character", "Inventory", "Map", "Environment", "Settings", "Assets", "Controls"]:
+        for option in ["Character", "Inventory", "Quests", "Map", "Environment", "Settings", "Assets", "Controls"]:
             var item := _button(option)
             item.pressed.connect(_open_panel.bind(option))
             body.add_child(item)
@@ -475,34 +616,6 @@ func _open_panel(mode: String) -> void:
             preset.custom_minimum_size = Vector2(91, 38)
             preset.pressed.connect(hour.set_value.bind(entry[1]))
             row.add_child(preset)
-    elif live and mode == "Skills":
-        body.add_child(_label("Local animation shortcuts", 15))
-        for index in PlayerHUD.ACTION_NAMES.size():
-            var row := HBoxContainer.new()
-            body.add_child(row)
-            var button := _button(PlayerHUD.ACTION_NAMES[index])
-            button.custom_minimum_size = Vector2(216, 36)
-            button.disabled = _field._playback.find_clip(_field.ACTIONS[index]).is_empty()
-            button.pressed.connect(live._play.bind(index))
-            row.add_child(button)
-            var assign := _button("Assign slot")
-            assign.custom_minimum_size = Vector2(172, 36)
-            assign.disabled = button.disabled
-            assign.pressed.connect(live.assign.bind(index))
-            row.add_child(assign)
-        var clear := _button("Clear a slot")
-        clear.pressed.connect(live.assign.bind(PlayerHUD.ACTION_NAMES.size()))
-        body.add_child(clear)
-    elif mode == "Inventory":
-        body.add_child(_label("Preview grid only; no item grants or client inventory mutations."))
-        var grid := GridContainer.new()
-        grid.columns = 8
-        body.add_child(grid)
-        for i in range(40):
-            var slot := _button("")
-            slot.custom_minimum_size = Vector2(43, 35)
-            slot.disabled = true
-            grid.add_child(slot)
     elif mode == "Settings":
         body.add_child(_label("Display and audio preferences apply locally."))
         var music := _label("Master volume", 12)
@@ -540,12 +653,18 @@ func _open_panel(mode: String) -> void:
         var disconnect_probe := _button("Disconnect test probe")
         disconnect_probe.pressed.connect(NetworkClient.disconnect_transport)
         body.add_child(disconnect_probe)
-    elif mode == "Character":
-        body.add_child(_label("Offline calibration avatar — not a real character.", 12))
-        body.add_child(_label("Level / HP / MP / SP are mock display values only."))
     elif mode == "Quests":
-        body.add_child(_label("Quest data import and live quest sync pending.", 12))
-        body.add_child(_label("See docs/godotport/09 and the .qst format blocker."))
+        var browser := NarrativeBrowser.new()
+        browser.name = "NarrativeBrowser"
+        body.add_child(browser)
+        browser.setup(narrative_catalog, self)
+        _narrative_view = browser
+    elif mode == "Dialogue":
+        var dialogue := NativeDialoguePanel.new()
+        dialogue.name = "NativeDialoguePanel"
+        body.add_child(dialogue)
+        dialogue.setup(narrative_catalog, self)
+        _narrative_view = dialogue
     else:
         body.add_child(_label("Original ServerField connectivity is not implemented.", 12))
         body.add_child(_label("Party/chat/shops require protocol fixtures."))

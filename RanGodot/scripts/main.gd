@@ -13,11 +13,19 @@ var maps: Array = []
 var map_index := 0
 var _world: Node3D
 signal world_changed
+signal world_loading_changed(index: int, progress: float)
+var world_loading := false
 var selected := -1
 var walking := false
 var _zoom := 4.9
 var _pitch := 0.29
 var _fallback: MeshInstance3D
+var _accessories: Array = []
+var _accessory_rig: Node3D
+var _garments: Dictionary = {}
+const AccessoryRig := preload("res://scripts/accessory_rig.gd")
+const CrowPreview := preload("res://scripts/native_crow_preview.gd")
+var _crow_preview: Node3D
 const OUTFITS := ["vestschoollook", "badschoollook"]
 const ACTIONS := ["_att01", "_att02", "_att03", "_strock", "_stemina"]
 
@@ -49,6 +57,11 @@ func _ready() -> void:
         if data is Dictionary and data.get("roster") is Array:
             roster = data.roster
             maps = data.get("maps", [])
+    const ACCESSORIES := "res://generated/accessories.json"
+    if FileAccess.file_exists(ACCESSORIES):
+        var data: Variant = JSON.parse_string(FileAccess.get_file_as_string(ACCESSORIES))
+        if data is Dictionary and data.get("entries") is Array:
+            _accessories = data.entries
     _build_environment()
     _build_actor()
     _build_camera()
@@ -57,6 +70,7 @@ func _ready() -> void:
     add_child(_hud)
     _hud.model_requested.connect(_show_model)
     GameState.reset_offline()
+    _place_crows(map_index)
 
 
 func _build_environment() -> void:
@@ -142,7 +156,7 @@ func set_lighting(clock: float, fog: float) -> void:
 
 
 func switch_world(index: int) -> bool:
-    if index < 0 or index >= maps.size() or GameState.stage != GameState.Stage.OFFLINE:
+    if world_loading or index < 0 or index >= maps.size() or GameState.stage != GameState.Stage.OFFLINE:
         return false
     if not _load_world(maps[index].scene):
         return false
@@ -151,8 +165,80 @@ func switch_world(index: int) -> bool:
     _actor.global_position = _spawn
     _actor.velocity = Vector3.ZERO
     _camera.global_position = _spawn + _camera_offset()
+    _place_crows(index)
     world_changed.emit()
     return true
+
+
+func travel_world(index: int) -> bool:
+    if world_loading or index < 0 or index >= maps.size() or GameState.stage != GameState.Stage.OFFLINE:
+        return false
+    var file := String(maps[index].get("scene", ""))
+    if file != file.get_file() or not file.ends_with(".tscn"):
+        return false
+    var path := "res://generated/" + file
+    if not ResourceLoader.exists(path):
+        return false
+    var error := ResourceLoader.load_threaded_request(path, "PackedScene", true)
+    if error not in [OK, ERR_BUSY]:
+        return false
+    world_loading = true
+    world_loading_changed.emit(index, 0.0)
+    var progress := []
+    var cancelled := false
+    while is_inside_tree():
+        if GameState.stage != GameState.Stage.OFFLINE:
+            cancelled = true
+        var status := ResourceLoader.load_threaded_get_status(path, progress)
+        if status == ResourceLoader.THREAD_LOAD_LOADED:
+            var packed := ResourceLoader.load_threaded_get(path) as PackedScene
+            # Always collect the completed request, even after a session
+            # transition. Keep the previous world until validation succeeds.
+            var mounted := not cancelled and _mount_world(packed)
+            world_loading = false
+            if mounted:
+                map_index = index
+                _route.clear()
+                _actor.global_position = _spawn
+                _actor.velocity = Vector3.ZERO
+                _camera.global_position = _spawn + _camera_offset()
+                _place_crows(index)
+                world_changed.emit()
+            world_loading_changed.emit(index, 1.0 if mounted else -1.0)
+            return mounted
+        if status != ResourceLoader.THREAD_LOAD_IN_PROGRESS:
+            world_loading = false
+            world_loading_changed.emit(index, -1.0)
+            return false
+        world_loading_changed.emit(index, float(progress[0]) if not progress.is_empty() else 0.0)
+        await get_tree().process_frame
+    world_loading = false
+    return false
+
+
+func _place_crows(index: int) -> void:
+    if is_instance_valid(_crow_preview):
+        _crow_preview.free()
+    _crow_preview = null
+    if not _world or index < 0 or index >= maps.size():
+        return
+    var ids: Variant = maps[index].get("native_map_ids", [])
+    # Shared WLD geometry can represent different native levels. Do not choose
+    # an NPC layout until the selected level has one unambiguous identity.
+    if not ids is Array or ids.size() != 1:
+        return
+    var native_id: Variant = ids[0]
+    if (not (native_id is int or native_id is float) or not is_finite(float(native_id))
+            or float(native_id) != floorf(float(native_id)) or float(native_id) < 0 or float(native_id) > 4294967295.0):
+        return
+    var preview := CrowPreview.new()
+    if not preview.load_catalogs():
+        preview.free()
+        return
+    _world.add_child(preview)
+    preview.name = "OriginalCrowLayoutPreview"
+    preview.populate(int(native_id))
+    _crow_preview = preview
 
 
 func _load_world(file := "world.tscn") -> bool:
@@ -162,9 +248,17 @@ func _load_world(file := "world.tscn") -> bool:
     if not ResourceLoader.exists(source):
         return false
     var scene := load(source) as PackedScene
+    return _mount_world(scene)
+
+
+func _mount_world(scene: PackedScene) -> bool:
     if not scene:
         return false
-    var map := scene.instantiate() as Node3D
+    var instance := scene.instantiate()
+    if not instance is Node3D:
+        instance.free()
+        return false
+    var map := instance as Node3D
     var body := map.get_node_or_null("SourceCollision/TreeFaces") as CollisionShape3D
     var nav := map.get_node_or_null("DerivedNavigation") as NavigationRegion3D
     if not body or not body.shape is ConcavePolygonShape3D or not nav or not nav.navigation_mesh:
@@ -194,6 +288,13 @@ func _load_world(file := "world.tscn") -> bool:
         _world.queue_free()
     _world = map
     _region = nav
+    var navigation_map := get_world_3d().navigation_map
+    NavigationServer3D.map_set_cell_size(navigation_map, mesh.cell_size)
+    NavigationServer3D.map_set_cell_height(navigation_map, mesh.cell_height)
+    # Preserve distinct nearby source/derived edges; do not let the default
+    # navigation merge raster collapse small contours into one edge bucket.
+    NavigationServer3D.map_set_merge_rasterizer_cell_scale(navigation_map, 0.001)
+    NavigationServer3D.map_set_use_edge_connections(navigation_map, false)
     add_child(map)
     return true
 
@@ -252,7 +353,7 @@ func _build_actor() -> void:
     _install("character.tscn", 1.0)
 
 
-func _install(file: String, factor: float) -> bool:
+func _install(file: String, factor: float, skeleton_name := "") -> bool:
     if file != file.get_file() or not file.ends_with(".tscn") or factor < 0.5 or factor > 2.0:
         return false
     var path := "res://generated/" + file
@@ -283,6 +384,18 @@ func _install(file: String, factor: float) -> bool:
         voice.stop()
     _avatar = model
     _playback = driver
+    _garments.clear()
+    for part in model.get_children():
+        if part is MeshInstance3D and part.visible and part.has_meta("slot"):
+            _garments[int(part.get_meta("slot"))] = String(part.get_meta("style", "base"))
+    _accessory_rig = null
+    if not skeleton_name.is_empty():
+        var rig := AccessoryRig.new()
+        if rig.setup(model, skeleton_name):
+            _accessory_rig = rig
+            rig.cue.connect(func(_id: String, kind: String, data: Dictionary) -> void: _on_cue(kind, data))
+        else:
+            rig.queue_free()
     _fallback.visible = false
     return true
 
@@ -313,14 +426,65 @@ func select_character(index: int) -> bool:
     if GameState.stage != GameState.Stage.OFFLINE or index < 0 or index >= roster.size():
         return false
     var entry: Dictionary = roster[index]
-    if not _install(entry.scene, entry.scale):
+    if not _install(entry.scene, entry.scale, _original_skeleton(entry)):
         return false
     selected = index
     appearance_changed.emit()
     return true
 
 
+func _original_skeleton(entry: Dictionary) -> String:
+    return String(entry.get("skeleton", "b_" + String(entry.source).substr(2, 1) + ".x"))
+
+
+func accessory_options() -> Array:
+    if selected < 0:
+        return []
+    var skeleton := _original_skeleton(roster[selected]).to_lower()
+    return _accessories.filter(func(entry: Dictionary) -> bool: return String(entry.get("host_skeleton", "")).to_lower() == skeleton)
+
+
+func equip_accessory(index: int) -> bool:
+    var options := accessory_options()
+    if GameState.stage != GameState.Stage.OFFLINE or _accessory_rig == null or index < 0 or index >= options.size():
+        return false
+    if not _accessory_rig.equip(options[index]):
+        if _hud:
+            _hud.notify(_accessory_rig.last_error)
+        return false
+    appearance_changed.emit()
+    return true
+
+
+func unequip_accessory(slot: int) -> bool:
+    if GameState.stage != GameState.Stage.OFFLINE or _accessory_rig == null:
+        return false
+    _accessory_rig.unequip(slot)
+    appearance_changed.emit()
+    return true
+
+
+func dress_preview(model: Node3D) -> Node3D:
+    if selected < 0 or _accessory_rig == null:
+        return null
+    var rig := AccessoryRig.new()
+    if not rig.setup(model, _original_skeleton(roster[selected])):
+        rig.free()
+        return null
+    for entry in _accessory_rig.entries():
+        if not rig.equip(entry):
+            rig.free()
+            return null
+    return rig
+
+
 func garment(slot: int) -> String:
+    if _accessory_rig:
+        var underlying := String(_accessory_rig.base_style(slot))
+        if not underlying.is_empty():
+            return underlying
+    if _garments.has(slot):
+        return _garments[slot]
     if _avatar:
         for part in _avatar.get_children():
             if part is MeshInstance3D and part.visible and part.get_meta("slot", -1) == slot:
@@ -338,9 +502,13 @@ func wear(style: String, slot := -1) -> bool:
             matches[part.get_meta("slot")] = part
     if matches.size() != slots.size():
         return false
+    for changed_slot in slots:
+        _garments[changed_slot] = style
     for part in _avatar.get_children():
         if part is MeshInstance3D and part.get_meta("slot", -2) in slots:
             part.visible = matches[part.get_meta("slot")] == part
+    if _accessory_rig:
+        _accessory_rig.refresh_base_visibility(slots)
     appearance_changed.emit()
     return true
 
@@ -352,7 +520,10 @@ func play_action(index: int) -> bool:
     if index == 4 and String(_playback.current).ends_with("_stemina/whole_body"):
         _playback.play(_playback.find_clip("_stay"))
         return true
-    return _playback.action(ACTIONS[index])
+    var played := _playback.action(ACTIONS[index])
+    if played and index < 4 and _accessory_rig:
+        _accessory_rig.select_animation(1)
+    return played
 
 
 func zoom_by(amount: float) -> void:
@@ -394,6 +565,9 @@ func _physics_process(delta: float) -> void:
     if Input.is_key_pressed(KEY_D) or Input.is_key_pressed(KEY_RIGHT):
         movement.x += 1.0
     movement += _hud.touch_direction
+    var focused := get_viewport().gui_get_focus_owner()
+    if focused is LineEdit or focused is TextEdit:
+        movement = Vector2.ZERO
     movement = movement.limit_length(1.0)
 
     if GameState.stage == GameState.Stage.OFFLINE:
@@ -417,6 +591,10 @@ func _physics_process(delta: float) -> void:
                 _avatar.rotation.y = atan2(dir.x, dir.z) if selected >= 0 else atan2(-dir.x, -dir.z)
             _playback.locomotion(moving, walking)
             _playback.advance(delta)
+            if _accessory_rig:
+                var attacking := String(_playback.current).contains("_att") or String(_playback.current).contains("_strock")
+                _accessory_rig.set_attack_mode(attacking)
+                _accessory_rig.advance(delta)
         if _actor.global_position.y < _spawn.y - 200:
             _actor.global_position = _spawn
             _actor.velocity = Vector3.ZERO
@@ -428,10 +606,30 @@ func _physics_process(delta: float) -> void:
     _camera.look_at(_actor.global_position + Vector3(0, 0.03, 0), Vector3.UP)
 
 
+func inspect_crow_at(screen_position: Vector2) -> bool:
+    if GameState.stage != GameState.Stage.OFFLINE or world_loading or not is_instance_valid(_crow_preview):
+        return false
+    if _camera == null or _hud == null or not _hud.has_method("open_native_dialogue") or not screen_position.is_finite():
+        return false
+    var start := _camera.project_ray_origin(screen_position)
+    var end := start + _camera.project_ray_normal(screen_position) * minf(_camera.far, 100.0)
+    var query := PhysicsRayQueryParameters3D.create(start, end, CrowPreview.DIALOGUE_PICK_LAYER | 1, [_actor.get_rid()])
+    query.collide_with_areas = true
+    var hit := get_world_3d().direct_space_state.intersect_ray(query)
+    if hit.is_empty() or not hit.collider is Area3D or not _crow_preview.is_ancestor_of(hit.collider):
+        return false
+    if not hit.collider.has_meta("dialogue_native_id"):
+        return false
+    return bool(_hud.call("open_native_dialogue", int(hit.collider.get_meta("dialogue_native_id"))))
+
+
 func _unhandled_input(event: InputEvent) -> void:
     if event is InputEventMouseButton and event.pressed and event.button_index in [MOUSE_BUTTON_WHEEL_UP, MOUSE_BUTTON_WHEEL_DOWN]:
         zoom_by(-0.5 if event.button_index == MOUSE_BUTTON_WHEEL_UP else 0.5)
     elif _region != null and event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
+        if inspect_crow_at(event.position):
+            get_viewport().set_input_as_handled()
+            return
         var start := _camera.project_ray_origin(event.position)
         var end := start + _camera.project_ray_normal(event.position) * _camera.far
         var query := PhysicsRayQueryParameters3D.create(start, end, 1, [_actor.get_rid()])

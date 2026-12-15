@@ -7,16 +7,19 @@ const MENU := {
 const HOTKEYS := {KEY_I: "Inventory", KEY_C: "Character", KEY_K: "Skills",
     KEY_M: "Map", KEY_Q: "Quests", KEY_P: "Party", KEY_R: "Run", KEY_O: "Settings"}
 const ACTION_NAMES := ["Strike 1", "Strike 2", "Strike 3", "Recoil", "Rest"]
+const QuickSlot := preload("res://scripts/ui_quick_slot.gd")
 var field: Node
 var hud: CanvasLayer
 var _bars := {}
 var _actions := []
 var bindings := [0, 1, 2, 3, 4, -1, -1, -1, -1, -1]
 var pending := -1
+var _skill_bindings := {}
 var _zoom_controls: PanelContainer
 var _controls := {}
 var _profile: PanelContainer
 var _name_label: Label
+var _stage_label: Label
 var _tray: PanelContainer
 var _menu: PanelContainer
 
@@ -44,7 +47,9 @@ func _make_vitals() -> void:
     _name_label.size_flags_horizontal = SIZE_EXPAND_FILL
     _name_label.add_theme_color_override("font_color", Color("ffdd9e"))
     header.add_child(_name_label)
-    header.add_child(hud._label("OFFLINE", 11))
+    _stage_label = hud._label(GameState.stage_name(), 11)
+    header.add_child(_stage_label)
+    GameState.stage_changed.connect(_stage_changed)
     var gauges := Control.new()
     gauges.custom_minimum_size = Vector2(162, 71)
     content.add_child(gauges)
@@ -78,11 +83,17 @@ func _make_vitals() -> void:
 func _stats(data: Dictionary) -> void:
     for key in _bars:
         var widgets: Array = _bars[key]
-        var maximum := float(data.get("max_" + key, 0))
-        var amount := clampf(data.get(key, 0), 0.0, maxf(0, maximum))
+        var amount_key: String = "experience" if key == "exp" and data.has("experience") else key
+        var maximum_key: String = "max_experience" if key == "exp" and data.has("max_experience") else "max_" + key
+        var maximum := float(data.get(maximum_key, 0))
+        var amount := clampf(data.get(amount_key, 0), 0.0, maxf(0, maximum))
         widgets[0].max_value = maxf(1.0, maximum)
         widgets[0].value = amount
         widgets[1].text = "%d / %d" % [amount, maximum] if maximum > 0 else "—"
+
+
+func _stage_changed(value: String) -> void:
+    _stage_label.text = value
 
 
 func _make_menu() -> void:
@@ -111,7 +122,9 @@ func _make_actions() -> void:
     _tray.add_child(row)
     row.add_theme_constant_override("separation", 2)
     for index in bindings.size():
-        var button := Button.new()
+        var button := QuickSlot.new()
+        button.tray = self
+        button.slot_index = index
         button.custom_minimum_size = Vector2(46, 48)
         button.add_theme_font_size_override("font_size", 12)
         button.add_theme_constant_override("outline_size", 3)
@@ -140,22 +153,34 @@ func build(client: Node, layer: CanvasLayer) -> void:
     set_anchors_and_offsets_preset(PRESET_FULL_RECT)
     _make_vitals()
     _make_menu()
+    load_bindings()
     _make_actions()
     field.appearance_changed.connect(refresh)
+    hud.ui_state.changed.connect(refresh)
     refresh()
     resized.connect(layout)
     layout.call_deferred()
 
 
 func refresh() -> void:
-    _name_label.text = String(field.roster[field.selected].source).get_basename().to_upper() + "   •   Lv. " + str(GameState.stats.level)
+    var level: Variant = GameState.stats.get("level", 1 if GameState.stage == GameState.Stage.OFFLINE else "—")
+    _name_label.text = String(field.roster[field.selected].source).get_basename().to_upper() + "   •   Lv. " + str(level)
     for i in _actions.size():
+        if _skill_bindings.has(i):
+            var skill := _find_skill(int(_skill_bindings[i]))
+            if skill.is_empty() or not hud.ui_state.is_active_skill(int(_skill_bindings[i])):
+                _skill_bindings.erase(i)
+            else:
+                _actions[i].text = "%d\n%s" % [(i + 1) % 10, skill.name]
+                _actions[i].tooltip_text = "%s  •  Level %d\nDrag to swap slots. Right-click to clear." % [skill.name, skill.level]
+                _actions[i].modulate = Color.WHITE if hud.ui_state.command_available("use_skill") else Color("909ca8")
+                continue
         var index: int = bindings[i]
         var label := "·" if index < 0 else str(ACTION_NAMES[index])
         var missing: bool = index >= 0 and field._playback.find_clip(field.ACTIONS[index]).is_empty()
         _actions[i].text = "%d\n%s" % [(i + 1) % 10, label]
         _actions[i].modulate = Color("909ca8") if missing else Color.WHITE
-        _actions[i].tooltip_text = "Assign a pose with K" if missing or index < 0 else label + "   /   Right-click to clear"
+        _actions[i].tooltip_text = "Assign an animation or learned skill with K" if missing or index < 0 else "Local animation: " + label + "\nDrag to swap slots. Right-click to clear."
     _controls.Run.modulate = Color("ffdf94") if field.walking else Color.WHITE
 
 
@@ -169,6 +194,8 @@ func open(title: String) -> void:
 
 
 func assign(index: int) -> void:
+    if index < 0 or index > ACTION_NAMES.size():
+        return
     pending = index
     hud.close_panel()
     hud.notify("Select a quick slot from 1 to 0. Escape cancels.")
@@ -177,6 +204,8 @@ func assign(index: int) -> void:
 func _slot_event(event: InputEvent, slot: int) -> void:
     if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_RIGHT and event.pressed:
         bindings[slot] = -1
+        _skill_bindings.erase(slot)
+        save_bindings()
         refresh()
         get_viewport().set_input_as_handled()
 
@@ -184,9 +213,15 @@ func _slot_event(event: InputEvent, slot: int) -> void:
 func _use(slot: int) -> void:
     if pending >= 0:
         bindings[slot] = pending if pending < ACTION_NAMES.size() else -1
+        _skill_bindings.erase(slot)
         pending = -1
+        save_bindings()
         refresh()
         hud.notify("Quick slot %d updated" % ((slot + 1) % 10))
+        return
+    if _skill_bindings.has(slot):
+        if not hud.ui_state.request_command("use_skill", {"native_id": int(_skill_bindings[slot])}):
+            hud.notify(hud.ui_state.last_error)
         return
     var index: int = bindings[slot]
     if index < 0 or field._playback.find_clip(field.ACTIONS[index]).is_empty():
@@ -200,10 +235,86 @@ func _play(index: int) -> void:
         hud.notify("Animation   •   " + str(ACTION_NAMES[index]))
 
 
+func _find_skill(native_id: int) -> Dictionary:
+    for skill: Dictionary in hud.ui_state.skills():
+        if skill.native_id == native_id:
+            return skill
+    return {}
+
+
+func drag_data(slot: int) -> Dictionary:
+    if slot < 0 or slot >= bindings.size():
+        return {}
+    var data := {}
+    if _skill_bindings.has(slot):
+        data = {"ran_skill": int(_skill_bindings[slot]), "model": hud.ui_state.get_instance_id(), "revision": hud.ui_state.revision}
+    elif bindings[slot] >= 0:
+        data = {"ran_pose": bindings[slot], "owner": get_instance_id()}
+    if not data.is_empty():
+        data["quick_slot"] = slot
+        data["tray"] = get_instance_id()
+    return data
+
+
+func accepts_binding(data: Variant) -> bool:
+    if not data is Dictionary:
+        return false
+    if data.has("quick_slot") and (data.get("tray") != get_instance_id() or not data.quick_slot is int or data.quick_slot < 0 or data.quick_slot >= bindings.size()):
+        return false
+    if data.get("owner") == get_instance_id() and data.get("ran_pose") is int:
+        return data.ran_pose >= 0 and data.ran_pose < ACTION_NAMES.size() and not field._playback.find_clip(field.ACTIONS[data.ran_pose]).is_empty()
+    if data.get("model") == hud.ui_state.get_instance_id() and data.get("revision") == hud.ui_state.revision and data.get("ran_skill") is int:
+        var skill := _find_skill(data.ran_skill)
+        return not skill.is_empty() and hud.ui_state.is_active_skill(data.ran_skill)
+    return false
+
+
+func drop_binding(slot: int, data: Variant) -> bool:
+    if slot < 0 or slot >= bindings.size() or not accepts_binding(data):
+        return false
+    var old_pose: int = bindings[slot]
+    var old_skill: int = int(_skill_bindings.get(slot, -1))
+    _skill_bindings.erase(slot)
+    bindings[slot] = int(data.ran_pose) if data.has("ran_pose") else -1
+    if data.has("ran_skill"):
+        _skill_bindings[slot] = int(data.ran_skill)
+    var source: int = int(data.get("quick_slot", -1))
+    if source >= 0 and source != slot:
+        bindings[source] = old_pose
+        _skill_bindings.erase(source)
+        if old_skill >= 0:
+            _skill_bindings[source] = old_skill
+    pending = -1
+    save_bindings()
+    refresh()
+    hud.notify("Quick slot %d updated" % ((slot + 1) % 10))
+    return true
+
+
+func save_bindings(path: String = "user://quick_slots.cfg") -> bool:
+    var config := ConfigFile.new()
+    config.set_value("local_animations", "slots", bindings.duplicate())
+    return config.save(path) == OK
+
+
+func load_bindings(path: String = "user://quick_slots.cfg") -> bool:
+    var config := ConfigFile.new()
+    if config.load(path) != OK:
+        return false
+    var saved: Variant = config.get_value("local_animations", "slots", [])
+    if not saved is Array or saved.size() != 10:
+        return false
+    for value: Variant in saved:
+        if not value is int or value < -1 or value >= ACTION_NAMES.size():
+            return false
+    bindings = saved.duplicate()
+    return true
+
+
 func _unhandled_key_input(event: InputEvent) -> void:
     if not event is InputEventKey or not event.pressed or event.echo or LegacyUIInspector.visible:
         return
-    if get_viewport().gui_get_focus_owner() is LineEdit:
+    if get_viewport().gui_get_focus_owner() is LineEdit or get_viewport().gui_get_focus_owner() is TextEdit:
         return
     if HOTKEYS.has(event.keycode):
         open(HOTKEYS[event.keycode])
@@ -212,6 +323,8 @@ func _unhandled_key_input(event: InputEvent) -> void:
     elif event.keycode == KEY_ESCAPE and pending >= 0:
         pending = -1
         hud.notify("Assignment cancelled")
+    elif event.keycode == KEY_ESCAPE and hud._dialog:
+        hud.close_panel()
     else:
         return
     get_viewport().set_input_as_handled()

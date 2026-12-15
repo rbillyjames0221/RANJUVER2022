@@ -34,8 +34,10 @@ def export_mesh(mesh, target, rig_names, *, tool=None, runner=subprocess.run, co
     decoded = checked_x(mesh)
     from RanPort.Converters.skin_frames import complete_frames
     from RanPort.Converters.material_slots import isolate_mesh
+    from RanPort.Converters.vertex_declarations import expand_decldata
     selected = isolate_mesh(decoded, container) if container else decoded
-    prepared, restored = complete_frames(selected, rig_names)
+    declared, attributes = expand_decldata(selected, container)
+    prepared, restored = complete_frames(declared, rig_names)
     original_hash = hashlib.sha256(mesh.read_bytes()).hexdigest()
     if not rig_names:
         raise PieceError('Empty skeleton')
@@ -75,7 +77,7 @@ def export_mesh(mesh, target, rig_names, *, tool=None, runner=subprocess.run, co
         # No replacement of existing files, including concurrent writers.
         with target.open('xb') as out:
             out.write(temp.read_bytes())
-        report.update(mesh_isolated=selected != decoded, bind_frames_from_offsets=restored, source_path=mesh.as_posix(), source_sha256=original_hash, decoded_x_sha256=hashlib.sha256(decoded).hexdigest(),
+        report.update(mesh_isolated=selected != decoded, expanded_vertex_declarations=attributes, bind_frames_from_offsets=restored, source_path=mesh.as_posix(), source_sha256=original_hash, decoded_x_sha256=hashlib.sha256(decoded).hexdigest(),
                       output_path=target.as_posix(), matching_joint_count=len(names),
                       status='SKIN_GLB_PREVIEW_EXPORTED', original_parity_verified=False)
         return report

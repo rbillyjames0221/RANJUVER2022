@@ -1,0 +1,173 @@
+{
+  "description": "Exact original navigation cell records and referenced FLOAT32 vertices from four blocked WLDs. Source file offsets and hashes retained; no remapped IDs or synthetic geometry.",
+  "records": [
+    {
+      "source": "data/map/Sea_Death.wld",
+      "source_sha256": "d252f1752605e2eae99a49ed455dc2b9adc0b433cabe27e3eef461dcda61fd80",
+      "source_bytes": 7151800,
+      "cell_index": 20,
+      "record_file_offset": 7014894,
+      "record_sha256": "a8d63c3c53c23b2537eae6726b5a0adda5017279b037780d0fad3347c4d76baf",
+      "record_base64": "FAAAADwAAAA+AAAAPQAAACpcfMJ1kzBBc2g6wqjGmkFadeY+wJlkvwEAAABzaDrCqMaaQYbr8MGiRd1B4H3mPpmXZL8BAAAAhuvwwaJF3UEqXHzCdZMwQZ555r6tmGQ/AQAAAG8cbT6/ZEu/WbYPvypcfMJZOTQ9dZMwQVi2pkHLaDrCl/yCv1fHmkFOYlvCvp/6vmIQc0EbbxnCx0vHvyUGvEH2aDrCDQKDv67HmkFi9ZNBx/UTQf70E0E=",
+      "vertices": [
+        {
+          "index": 60,
+          "file_offset": 6987910,
+          "raw_base64": "Klx8wlk5ND11kzBB"
+        },
+        {
+          "index": 62,
+          "file_offset": 6987934,
+          "raw_base64": "c2g6wqrxgr+oxppB"
+        },
+        {
+          "index": 61,
+          "file_offset": 6987922,
+          "raw_base64": "huvwwfLSBcCiRd1B"
+        }
+      ],
+      "expected_classification": "REVERSED_HEIGHTFIELD_WINDING",
+      "expected_area3d": 0.01563241054824727
+    },
+    {
+      "source": "data/map/ctf2018.wld",
+      "source_sha256": "6ac2a58d3c61cd632426a89c7ad4c256c0fd4c1b15d7b36e70365a66318d1b75",
+      "source_bytes": 9654203,
+      "cell_index": 8365,
+      "record_file_offset": 4599485,
+      "record_sha256": "c741ec30b8494d59bf228c276195d00a29c0855e5074eac0d6ce612dfcb4648c",
+      "record_base64": "rSAAAAdiAAAIYgAACWIAANEKB8QJrIfB7tQOxAmsh8EAAAAAAACAPwEAAADu1A7ECayHwe7UDsQJrIfBAAAAAAAAAIABAAAA7tQOxAmsh8HRCgfECayHwQAAAAAAAIC/AQAAAAAAAIAAAAAAAACAv9EKB8REi8w/CayHwQmsh8E6PAzE2FyIPwmsh8Hg7wrERItMPwmsh8Hu1A7ERItMPwmsh8Hg7wrERIvMPwmsh8GAQ3lBXpd5QUSLTD8=",
+      "vertices": [
+        {
+          "index": 25095,
+          "file_offset": 2199545,
+          "raw_base64": "0QoHxESLzD8JrIfB"
+        },
+        {
+          "index": 25096,
+          "file_offset": 2199557,
+          "raw_base64": "7tQOxAAAAAAJrIfB"
+        },
+        {
+          "index": 25097,
+          "file_offset": 2199569,
+          "raw_base64": "7tQOxESLzD8JrIfB"
+        }
+      ],
+      "expected_classification": "VERTICAL_HEIGHTFIELD",
+      "expected_area3d": 24.89525876818516
+    },
+    {
+      "source": "data/map/ctf2018.wld",
+      "source_sha256": "6ac2a58d3c61cd632426a89c7ad4c256c0fd4c1b15d7b36e70365a66318d1b75",
+      "source_bytes": 9654203,
+      "cell_index": 24765,
+      "record_file_offset": 7682685,
+      "record_sha256": "699e4fb1f170e5ed0392802b672d18676c518999028f9f6a88048c2df7ef1a91",
+      "record_base64": "vWAAADciAQA4IgEAOSIBAMNVNMOznWXEnq8vw0S7bMTcpny/yhIlvgEAAACery/DRLtsxJ6vL8M0u2zE//9/PwAAAIABAAAAnq8vwzS7bMTDVTTDs51lxM2mfD8zFCU+AQAAAMumfL9Hes64MhQlvsNVNMMAAAAAs51lxFYFo8NVPDHDsXIIPw9casSwAjLDCaxMP3wsacSery/DCaxMPzy7bMSwAjLDAAAAAHQsacSAtGZBMRFnQQysTD8=",
+      "vertices": [
+        {
+          "index": 74295,
+          "file_offset": 2789945,
+          "raw_base64": "w1U0wwAAAACznWXE"
+        },
+        {
+          "index": 74296,
+          "file_offset": 2789957,
+          "raw_base64": "nq8vwwmszD9Eu2zE"
+        },
+        {
+          "index": 74297,
+          "file_offset": 2789969,
+          "raw_base64": "nq8vwwAAAAA0u2zE"
+        }
+      ],
+      "expected_classification": "REVERSED_HEIGHTFIELD_WINDING",
+      "expected_area3d": 23.056140718803686
+    },
+    {
+      "source": "data/map/dg_02.wld",
+      "source_sha256": "5f203f9ca5406ce3821dd4052bb3f9bd3170a44d8abd0d4256d62123ae2ed321",
+      "source_bytes": 1554691,
+      "cell_index": 2008,
+      "record_file_offset": 1468404,
+      "record_sha256": "2d4978c82e943d876be85aa7306c3fee96130eae2b8509a8275d1b24ba4f39a1",
+      "record_base64": "2AcAAD0GAAA+BgAAGwAAAPtefEN1Mz/DYUV+Q4ZLOsMBuW4/vOe4vgH09b9hRX5Dhks6w+BvfEMf5TbDsk9hPwgS8z4Bf4i/4G98Qx/lNsP7XnxDdTM/w+79f79BLAI8AfqNPTblTj66XHq/w05WPftefEOA6kpCdTM/w0kACkG/Bn1DaGZMQgnMOsMuUn1D3DlMQn6/PMOgWn1DWyRNQlKYOMNuZ3xD/9RLQkoMO8NBGoVAVqcpQImP9z8=",
+      "vertices": [
+        {
+          "index": 1597,
+          "file_offset": 1086996,
+          "raw_base64": "+158Q4DqSkJ1Mz/D"
+        },
+        {
+          "index": 1598,
+          "file_offset": 1087008,
+          "raw_base64": "YUV+QziJTUKGSzrD"
+        },
+        {
+          "index": 27,
+          "file_offset": 1068156,
+          "raw_base64": "4G98Q36/TEIf5TbD"
+        }
+      ],
+      "expected_classification": "REVERSED_HEIGHTFIELD_WINDING",
+      "expected_area3d": 7.902831677753257
+    },
+    {
+      "source": "data/map/rwt2018.wld",
+      "source_sha256": "5dc6ec2ea407a4a2aa70081d4287566b43f6a79a376f3a92fa07e712c10b517c",
+      "source_bytes": 3668881,
+      "cell_index": 13,
+      "record_file_offset": 3605971,
+      "record_sha256": "09dd728bd4d09d307e8664c9a5ea61f1db6e4dfcd14d0eb738ad11b84ea117c3",
+      "record_base64": "DQAAACcAAAAoAAAAKQAAAOjbJEM8X5pCDy2aQubwJEO6ADU/LQk1PwEkFCQPLZpC5vAkQ11PmkJ93yRDUl02v/+pM78BJDMkXU+aQn3fJEPo2yRDPF+aQnQANb9xCTW/ASRcJHQANT8PI/y4cQk1P+jbJENSOANCPF+aQkckK8MUvNRCUjgLQquqB0Nw8vFCUjgPQoQg8kI2PppCUjgPQjLoJEOWA/JCUjgDQhsP8kJVCnhCa4V4QjgGQEA=",
+      "vertices": [
+        {
+          "index": 39,
+          "file_offset": 3592831,
+          "raw_base64": "6NskQ1I4A0I8X5pC"
+        },
+        {
+          "index": 40,
+          "file_offset": 3592843,
+          "raw_base64": "Dy2aQlI4G0Lm8CRD"
+        },
+        {
+          "index": 41,
+          "file_offset": 3592855,
+          "raw_base64": "XU+aQlI4A0J93yRD"
+        }
+      ],
+      "expected_classification": "REVERSED_HEIGHTFIELD_WINDING",
+      "expected_area3d": 372.0604983551957
+    },
+    {
+      "source": "data/map/rwt2018.wld",
+      "source_sha256": "5dc6ec2ea407a4a2aa70081d4287566b43f6a79a376f3a92fa07e712c10b517c",
+      "source_bytes": 3668881,
+      "cell_index": 32,
+      "record_file_offset": 3609543,
+      "record_sha256": "3c787aad9c7d488c866128c3bb91127604dd0add9ff5fbddaff66a44b154a8ca",
+      "record_base64": "IAAAAGAAAABhAAAAYgAAAJZjcEPBCh5DlmNwQwFAcEMAAIA/AAAAgAHLRsGWY3BDAUBwQ5ZjcEPBCh5DAACAvwAAAIABAAAAlmNwQ8EKHkOWY3BDwQoeQwAAAAAAAACAAQAAAAAAgD8AAAAAAAAAAJZjcENSOANCwQoeQ5ZjcMOWY3BDWx0xQddxOUOWY3BDKweEQWElR0OWY3BDF9lOPmElR0OWY3BDKweEQcEKHkN5aYJBxd8wQoBqJEI=",
+      "vertices": [
+        {
+          "index": 96,
+          "file_offset": 3593515,
+          "raw_base64": "lmNwQ1I4A0LBCh5D"
+        },
+        {
+          "index": 97,
+          "file_offset": 3593527,
+          "raw_base64": "lmNwQxfZTj4BQHBD"
+        },
+        {
+          "index": 98,
+          "file_offset": 3593539,
+          "raw_base64": "lmNwQxfZTj7BCh5D"
+        }
+      ],
+      "expected_classification": "VERTICAL_HEIGHTFIELD",
+      "expected_area3d": 1340.1138516103165
+    }
+  ]
+}

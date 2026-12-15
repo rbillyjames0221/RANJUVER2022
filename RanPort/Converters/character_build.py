@@ -285,11 +285,12 @@ def clip_selection(animations, requested):
     return {i for i, name in enumerate(names) if not wanted or name in wanted}
 
 
-def build(runtime,source,out,hydrate,godot=None,max_clips=0,requested=()):
+def build(runtime,source,out,hydrate,godot=None,max_clips=0,requested=(),
+          *, composition_decoder=decode_chf, piece_extensions=(".cps",)):
     runtime,out=Path(runtime).resolve(),Path(out).resolve()
     if out.is_relative_to(runtime) or out.exists():raise PieceError("Expected new isolated output")
     out.mkdir(parents=True)
-    source=hydrate(source);chf=decode_chf(source.read_bytes(),source.as_posix())
+    source=hydrate(source);chf=composition_decoder(source.read_bytes(),source.as_posix())
     write_json(out/"character.json",chf)
     report={"source":source.as_posix(),"source_sha256":chf["sha256"],"slots":[],"animations":[],"parity_verified":False}
     rig_path=hydrate(resolve(runtime/"data",chf["skeleton"],"skeleton"))
@@ -303,7 +304,8 @@ def build(runtime,source,out,hydrate,godot=None,max_clips=0,requested=()):
         row=dict(s,status="BLOCKED")
         report["slots"].append(row)
         try:
-            if Path(s["reference"]).suffix.casefold()!=".cps":raise PieceError("Non-CPS attachment/vehicle converter required")
+            if Path(s["reference"]).suffix.casefold() not in piece_extensions:
+                raise PieceError("Composition references an unsupported piece family")
             p=exact_ref(runtime/"data"/"skinobject",s["reference"])
             folder=out/("slot_%03d"%s["slot"]);folder.mkdir()
             mesh,info=prepare_piece(runtime,p,folder,hydrate,cache)

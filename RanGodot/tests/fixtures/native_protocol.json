@@ -1,0 +1,79 @@
+{
+  "profile": "PH",
+  "tea_fields": [
+    {
+      "plain_hex": "",
+      "capacity": 21,
+      "native_return": true,
+      "encrypted_hex": "58e544e8fa2274ae00000000000000000000000000"
+    },
+    {
+      "plain_hex": "61",
+      "capacity": 21,
+      "native_return": true,
+      "encrypted_hex": "07c585176eed22fc00000000000000000000000000"
+    },
+    {
+      "plain_hex": "6162636465",
+      "capacity": 21,
+      "native_return": true,
+      "encrypted_hex": "a90ee924fdb5d1ea00000000000000000000000000"
+    },
+    {
+      "plain_hex": "6669787475726575736572",
+      "capacity": 21,
+      "native_return": true,
+      "encrypted_hex": "cd5f080c64e2cb46b259aa90000000000000000000"
+    },
+    {
+      "plain_hex": "666978747572657077",
+      "capacity": 21,
+      "native_return": true,
+      "encrypted_hex": "73a93b01580f8de955bb0edd000000000000000000"
+    },
+    {
+      "plain_hex": "6162636465666768696a6b6c6d6e6f7071727374",
+      "capacity": 21,
+      "native_return": true,
+      "encrypted_hex": "739cda9ec8aa0df83277987f797cced66655b00000"
+    },
+    {
+      "plain_hex": "313233343536",
+      "capacity": 7,
+      "native_return": false,
+      "encrypted_hex": "31323334353600"
+    },
+    {
+      "plain_hex": "6162636465666768696a6b6c",
+      "capacity": 13,
+      "native_return": true,
+      "encrypted_hex": "8c05e84a3c107ac9719a816400"
+    }
+  ],
+  "login_hex": "4c0000001a080000030000003132333435360073a93b01580f8de955bb0edd000000000000000000cd5f080c64e2cb46b259aa900000000000000000008c05e84a3c107ac9719a8164000000",
+  "heartbeat_first_hex": "18000000a10000008c05e84a3c107ac9719a816400000000",
+  "heartbeat_second_hex": "18000000a10000006603b18725b30e79e3b4b2b000000000",
+  "identity_hex": "1800000050090000000000004d0000001300000001000100",
+  "version_hex": "100000006e000000070000009b010000",
+  "layouts": {
+    "NET_MSG_GENERIC": 8,
+    "CRYPT_KEY": 4,
+    "NET_CRYPT_KEY": 12,
+    "NET_RANDOMPASS_NUMBER": 12,
+    "NET_LOGIN_DATA": 76,
+    "NET_CLIENT_VERSION": 16,
+    "NET_ENCRYPT_KEY": 24,
+    "NET_HEARTBEAT_CLIENT_REQ": 8,
+    "NET_HEARTBEAT_CLIENT_ANS": 24,
+    "G_SERVER_CUR_INFO_LOGIN": 48,
+    "NET_CUR_INFO_LOGIN": 56,
+    "NET_GAME_JOIN": 12,
+    "NET_GAME_JOIN_FIELD_IDENTITY": 24,
+    "NET_CONNECT_CLIENT_TO_FIELD": 48,
+    "NET_CHA_REQ_BA_INFO": 8,
+    "NET_CHA_BBA_INFO": 76,
+    "NET_CHA_BA_INFO": 12,
+    "NET_LOGIN_FEEDBACK_DATA": 56,
+    "NET_LOGIN_FEEDBACK_DATA_WIDE": 76
+  }
+}
