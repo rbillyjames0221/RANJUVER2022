@@ -92,7 +92,7 @@ def _track(cursor: Cursor) -> dict[str, Any]:
     data: dict[str, Any] = {"track_version": version}
     if version in (0x0102, 0x0103):
         bone = cursor.c_string()
-        if not bone or len(bone) > 256:
+        if len(bone) > 256 or "\0" in bone:
             raise ClipDecodeError("INVALID_BONE_NAME")
         data["bone_name"] = bone
         data["rotation"] = _read_keys(cursor, key_type="rotation")
@@ -115,9 +115,15 @@ def _track(cursor: Cursor) -> dict[str, Any]:
         data["matrix"] = _read_keys(cursor, key_type="matrix")
         data["quatpos"] = _read_keys(cursor, key_type="quatpos") if version == 0x0101 else []
         bone = cursor.c_string()
-        if not bone or len(bone) > 256:
+        if len(bone) > 256 or "\0" in bone:
             raise ClipDecodeError("INVALID_BONE_NAME")
         data["bone_name"] = bone
+    if not bone:
+        if not data["matrix"] or any(data[k] for k in ("rotation", "translation", "quatpos", "scale")):
+            raise ClipDecodeError("INVALID_BONE_NAME")
+        # Preserve unnamed matrix channels for root-motion research. A blank
+        # name is not evidence that the channel belongs on the rig root.
+        data["binding"] = "UNBOUND_MATRIX"
     data["key_counts"] = {
         name: len(data[name]) for name in ("rotation", "translation", "scale", "matrix", "quatpos")
     }
@@ -194,6 +200,13 @@ def decode_bin(raw: bytes, source: str = "<bytes>",
                       opaque_tail_bytes=len(payload) - cursor.pos,
                       opaque_tail_sha256=hashlib.sha256(payload[cursor.pos:]).hexdigest(),
                       reason="Unexpected bytes at end of native animated key stream")
+        return result
+    unbound = [{"group": group["name"], "index": index, "keys": len(track["matrix"])}
+               for group in groups for index, track in enumerate(group["tracks"])
+               if track.get("binding") == "UNBOUND_MATRIX"]
+    if unbound:
+        result.update(status="PARTIAL_BIN_UNBOUND_MATRIX_TRACK", unbound_tracks=unbound,
+                      decoded_payload_bytes=cursor.pos, reason="Matrix track has no native bone name")
         return result
     result.update(status="ANIMATION_KEYS_IR_DECODED_UNVERIFIED",
                   decoded_payload_bytes=cursor.pos,

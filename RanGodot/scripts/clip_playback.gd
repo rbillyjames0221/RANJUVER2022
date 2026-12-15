@@ -31,8 +31,14 @@ func play(name: StringName, blend_seconds := 0.15) -> bool:
     current = name
     _rate = float(info.ticks_per_second)
     _length = clip.length
-    _loop = clip.loop_mode == Animation.LOOP_LINEAR
     _events = info.events
+    _loop = clip.loop_mode == Animation.LOOP_LINEAR
+    # A BIN can contain more than one gait cycle. DxSkinAniControl uses
+    # m_dwETime, not the last stored key. Never discard a late event.
+    var end := float(info.get("end", 0)) / _rate
+    if _loop and info.get("start", 0) == 0 and end > 0.0 and end < _length:
+        if _events.is_empty() or _events[-1].tick <= info.end:
+            _length = end
     _cursor = 0
     _time = 0.0
     _running = true
@@ -61,6 +67,8 @@ func advance(delta: float) -> void:
             return
         _time = maxf(0.0, _time - _length)
         _cursor = 0
+        if _length < player.get_animation(current).length:
+            player.seek(fmod(_time, _length), true)
     _emit_through(_time)
 
 

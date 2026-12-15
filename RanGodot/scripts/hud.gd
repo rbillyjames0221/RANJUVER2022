@@ -443,17 +443,56 @@ func _open_panel(mode: String) -> void:
         )
         body.add_child(_label("Select a walkable point to travel there.", 13))
     elif mode == "Menu":
-        for option in ["Character", "Inventory", "Map", "Settings", "Assets", "Controls"]:
+        for option in ["Character", "Inventory", "Map", "Environment", "Settings", "Assets", "Controls"]:
             var item := _button(option)
             item.pressed.connect(_open_panel.bind(option))
             body.add_child(item)
+    elif mode == "Environment":
+        body.add_child(_label("Local lighting preview", 15))
+        var readout := _label("", 14)
+        body.add_child(readout)
+        var hour := HSlider.new()
+        hour.max_value = 24
+        hour.step = 0.25
+        hour.value = _field.hour
+        body.add_child(hour)
+        body.add_child(_label("Fog", 14))
+        var fog := HSlider.new()
+        fog.max_value = 1.0
+        fog.step = 0.02
+        fog.value = _field.mist
+        body.add_child(fog)
+        var change := func(_value: float) -> void:
+            _field.set_lighting(hour.value, fog.value)
+            readout.text = "%02d:%02d" % [int(hour.value) % 24, int(hour.value * 60) % 60]
+        hour.value_changed.connect(change)
+        fog.value_changed.connect(change)
+        change.call(hour.value)
+        var row := HBoxContainer.new()
+        body.add_child(row)
+        for entry in [["Dawn", 6.0], ["Day", 12.0], ["Dusk", 18.0], ["Night", 0.0]]:
+            var preset := _button(entry[0])
+            preset.custom_minimum_size = Vector2(91, 38)
+            preset.pressed.connect(hour.set_value.bind(entry[1]))
+            row.add_child(preset)
     elif live and mode == "Skills":
-        body.add_child(_label("Animation playback only. No combat or damage is sent."))
+        body.add_child(_label("Local animation shortcuts", 15))
         for index in PlayerHUD.ACTION_NAMES.size():
+            var row := HBoxContainer.new()
+            body.add_child(row)
             var button := _button(PlayerHUD.ACTION_NAMES[index])
-            button.disabled = live._actions[index].disabled
+            button.custom_minimum_size = Vector2(216, 36)
+            button.disabled = _field._playback.find_clip(_field.ACTIONS[index]).is_empty()
             button.pressed.connect(live._play.bind(index))
-            body.add_child(button)
+            row.add_child(button)
+            var assign := _button("Assign slot")
+            assign.custom_minimum_size = Vector2(172, 36)
+            assign.disabled = button.disabled
+            assign.pressed.connect(live.assign.bind(index))
+            row.add_child(assign)
+        var clear := _button("Clear a slot")
+        clear.pressed.connect(live.assign.bind(PlayerHUD.ACTION_NAMES.size()))
+        body.add_child(clear)
     elif mode == "Inventory":
         body.add_child(_label("Preview grid only; no item grants or client inventory mutations."))
         var grid := GridContainer.new()

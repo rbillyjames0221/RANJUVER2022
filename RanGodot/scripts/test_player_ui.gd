@@ -57,5 +57,30 @@ func _run() -> void:
         push_error("Invalid selection or movement mode")
         quit(2)
         return
-    print("PLAYER_UI_PASS wardrobe, map change, run, attack, vitals")
+    hud.live._controls.Skills.pressed.emit()
+    hud.live.assign(3)
+    hud.live._actions[9].pressed.emit()
+    if hud.live.bindings[9] != 3:
+        push_error("Cannot assign quick slot 0")
+        quit(2)
+        return
+    var click := InputEventMouseButton.new()
+    click.button_index = MOUSE_BUTTON_RIGHT
+    click.pressed = true
+    hud.live._actions[9].gui_input.emit(click)
+    if hud.live.bindings[9] != -1:
+        push_error("Cannot clear quick slot 0")
+        quit(2)
+        return
+    hud._open_panel("Environment")
+    main.set_lighting(18, 0.35)
+    if not main._environment.fog_enabled or main.hour != 18:
+        push_error("Lighting controls failed")
+        quit(2)
+        return
+    hud.close_panel()
+    print("PLAYER_UI_PASS wardrobe, map change, run, attack, vitals, quick slots, lighting")
+    main.queue_free()
+    await process_frame
+    await create_timer(0.25).timeout
     quit(0)

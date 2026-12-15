@@ -67,3 +67,10 @@ jobs:
           timeout 30 /tmp/Godot_v4.7.2-stable_linux.x86_64 --headless --path RanGodot --script res://scripts/test_compression.gd 2>&1 | tee /tmp/compression.log
           grep -F RAN_COMPRESSION_PASS /tmp/compression.log
           if grep -E 'ERROR:|SCRIPT ERROR' /tmp/compression.log; then exit 6; fi
+
+      - name: Check original client-bound message fixtures without opening a connection
+        run: |
+          set -eo pipefail
+          timeout 30 /tmp/Godot_v4.7.2-stable_linux.x86_64 --headless --path RanGodot --script res://scripts/test_legacy_messages.gd 2>&1 | tee /tmp/messages.log
+          grep -F LEGACY_MESSAGES_PASS /tmp/messages.log
+          if grep -E 'ERROR:|SCRIPT ERROR' /tmp/messages.log; then exit 7; fi

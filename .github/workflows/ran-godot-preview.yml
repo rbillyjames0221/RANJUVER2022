@@ -54,8 +54,9 @@ jobs:
           timeout 90 godot --headless --path RanGodot --script res://scripts/test_player_ui.gd 2>&1 | tee /tmp/ui.log
           grep -F PLAYER_UI_PASS /tmp/ui.log
           if grep -E 'SCRIPT ERROR|ERROR:' /tmp/ui.log; then exit 1; fi
-          timeout 90 godot --headless --path RanGodot --script res://scripts/test_player_rig.gd | tee /tmp/rig.log
+          timeout 90 godot --headless --path RanGodot --script res://scripts/test_player_rig.gd 2>&1 | tee /tmp/rig.log
           grep -F PLAYER_RIG_PASS /tmp/rig.log
+          if grep -E 'ERROR:|SCRIPT ERROR' /tmp/rig.log; then exit 1; fi
           timeout 45 godot --headless --path RanGodot --script res://scripts/test_ui_smoke.gd
       - name: Capture player rigs and the converted world on Mesa
         env:
@@ -104,7 +105,7 @@ jobs:
           tools=$(find "$ANDROID_HOME/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -1)
           "$tools/apksigner" verify --verbose RanGodot-preview.apk
           "$tools/aapt" dump badging RanGodot-preview.apk > /tmp/badging.txt
-          grep -F "package: name='com.ranjuver.godot.preview'" /tmp/badging.txt
+          grep -F "package: name='com.ranjuver.godot.playerpreview'" /tmp/badging.txt
           grep -F 'arm64-v8a' /tmp/badging.txt | grep -F 'x86_64'
           sha256sum RanGodot-preview.apk > android.sha256
       - uses: actions/upload-artifact@v4

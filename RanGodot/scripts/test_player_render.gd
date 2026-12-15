@@ -62,5 +62,7 @@ func _capture() -> void:
     for i in range(35):
         await physics_frame
     await _save_frame("player")
+    main.call("set_lighting", 17.75, 0.27)
+    await _save_frame("dusk")
     print("PLAYER_RENDER_PASS")
     quit(0)

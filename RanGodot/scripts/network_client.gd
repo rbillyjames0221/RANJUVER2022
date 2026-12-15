@@ -5,6 +5,7 @@ extends Node
 signal state_changed(value: String)
 signal header_observed(opcode: int, byte_length: int)
 
+const Messages := preload("res://scripts/legacy_messages.gd")
 const LZO := preload("res://scripts/lzo1x.gd")
 const HEADER_LENGTH: int = 8
 const MAX_FRAME: int = 6144
@@ -75,10 +76,10 @@ func _poll_frames() -> void:
         _pending = _pending.slice(frame_size, _pending.size())
 
 
-func _composite_headers(frame: PackedByteArray) -> Array[Vector2i]:
+func _composite_frames(frame: PackedByteArray) -> Array[PackedByteArray]:
     # Validate the whole batch before notifying any listeners. The original
     # NET_COMPRESS wrapper is 8 bytes of header, one flag and three pad bytes.
-    var headers: Array[Vector2i] = []
+    var packets: Array[PackedByteArray] = []
     if frame.size() < 12 or frame.size() > MAX_FRAME or frame[8] > 1:
         return []
     if frame.decode_u32(0) != frame.size() or frame.decode_u32(4) != NET_MSG_COMPRESS:
@@ -97,9 +98,33 @@ func _composite_headers(frame: PackedByteArray) -> Array[Vector2i]:
         var opcode := body.decode_u32(offset + 4)
         if length < HEADER_LENGTH or length > body.size() - offset or opcode == NET_MSG_COMPRESS or opcode > 0x7fffffff:
             return []
-        headers.append(Vector2i(opcode, length))
+        packets.append(body.slice(offset, offset + length))
         offset += length
+    return packets
+
+
+func _composite_headers(frame: PackedByteArray) -> Array[Vector2i]:
+    var headers: Array[Vector2i] = []
+    for packet in _composite_frames(frame):
+        headers.append(Vector2i(packet.decode_u32(4), packet.size()))
     return headers
+
+
+func decode_fixture(frame: PackedByteArray, profile: String, slots: int, char_width: int) -> Array[Dictionary]:
+    # Only accept an explicitly selected wire layout. Reject an unsupported
+    # composite atomically, without emitting events or modifying GameState.
+    if frame.size() < HEADER_LENGTH or frame.size() > MAX_FRAME:
+        return []
+    var packets: Array[PackedByteArray] = [frame]
+    if frame.decode_u32(4) == NET_MSG_COMPRESS:
+        packets = _composite_frames(frame)
+    var records: Array[Dictionary] = []
+    for packet in packets:
+        var message := Messages.decode(packet, profile, slots, char_width)
+        if message.is_empty():
+            return []
+        records.append(message)
+    return records
 
 
 func _abort_invalid_frame() -> void:

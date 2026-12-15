@@ -51,3 +51,17 @@ class AnimationBinTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class AnonymousMatrix(unittest.TestCase):
+    def test_unbound_matrix_preserved_and_never_promoted(self):
+        matrix = struct.pack("<16f", *(float(i % 5 == 0) for i in range(16)))
+        track = struct.pack("<III", 0x100, 0, 0) + struct.pack("<II", 0, 1)
+        track += struct.pack("<I", 480) + bytes(12) + matrix + struct.pack("<I", 1) + b"\0"
+        raw = b"AnimContainer".ljust(128, b"\0") + struct.pack("<II", 0x100, 1) + track
+        result = decode_bin(raw)
+        self.assertEqual(result["status"], "PARTIAL_BIN_UNBOUND_MATRIX_TRACK")
+        self.assertEqual(result["unbound_tracks"], [{"group": "whole_body", "index": 0, "keys": 1}])
+        self.assertEqual(result["groups"][0]["tracks"][0]["matrix"][0]["time_key"], 480)
+        with self.assertRaisesRegex(ClipDecodeError, "INVALID_BONE_NAME"):
+            decode_bin(raw[:152] + bytes(4) + raw[-5:])

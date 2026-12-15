@@ -79,6 +79,17 @@ func _run() -> void:
             push_error("Walk transition failed")
             quit(2)
             return
+        var footfall := "02000624.wav" if row.source.begins_with("o_w") else "02000632.wav"
+        main._playback.advance(0.25)
+        if not main._voices.has(footfall) or not main._voices[footfall].stream is AudioStreamWAV:
+            push_error("No imported footstep " + footfall)
+            quit(2)
+            return
+        main._playback.advance(0.8)
+        if main._playback.player.current_animation_position > 0.2:
+            push_error("Walk cycle exceeded its source CFG boundary")
+            quit(2)
+            return
         scenes[row.scene] = true
         await process_frame
     if scenes.size() < 4 or main.roster.size() < 17:
@@ -86,4 +97,7 @@ func _run() -> void:
         quit(2)
         return
     print("PLAYER_RIG_PASS scenes=", scenes.size(), " roster=", main.roster.size())
+    main.queue_free()
+    await process_frame
+    await create_timer(0.25).timeout
     quit(0)

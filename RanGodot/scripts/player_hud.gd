@@ -11,6 +11,9 @@ var field: Node
 var hud: CanvasLayer
 var _bars := {}
 var _actions := []
+var bindings := [0, 1, 2, 3, 4, -1, -1, -1, -1, -1]
+var pending := -1
+var _zoom_controls: PanelContainer
 var _controls := {}
 var _profile: PanelContainer
 var _name_label: Label
@@ -106,15 +109,22 @@ func _make_actions() -> void:
     _tray = _card()
     var row := HBoxContainer.new()
     _tray.add_child(row)
-    for index in ACTION_NAMES.size():
+    row.add_theme_constant_override("separation", 2)
+    for index in bindings.size():
         var button := Button.new()
-        button.custom_minimum_size = Vector2(69, 48)
-        button.text = "%d\n%s" % [index + 1, ACTION_NAMES[index]]
-        button.add_theme_font_size_override("font_size", 13)
-        button.tooltip_text = "Play animation locally"
-        button.pressed.connect(_play.bind(index))
+        button.custom_minimum_size = Vector2(46, 48)
+        button.add_theme_font_size_override("font_size", 12)
+        button.add_theme_constant_override("outline_size", 3)
+        var image := StyleBoxTexture.new()
+        image.texture = AssetCatalog.icon("BASIC_QUICK_SKILL_TRAY_SLOT" + str(index))
+        button.add_theme_stylebox_override("normal", image)
+        button.pressed.connect(_use.bind(index))
+        button.gui_input.connect(_slot_event.bind(index))
         row.add_child(button)
         _actions.append(button)
+    _zoom_controls = _card()
+    row = HBoxContainer.new()
+    _zoom_controls.add_child(row)
     for step in [0.5, -0.5]:
         var button := Button.new()
         button.text = "−" if step > 0 else "+"
@@ -140,9 +150,12 @@ func build(client: Node, layer: CanvasLayer) -> void:
 func refresh() -> void:
     _name_label.text = String(field.roster[field.selected].source).get_basename().to_upper() + "   •   Lv. " + str(GameState.stats.level)
     for i in _actions.size():
-        _actions[i].disabled = field._playback.find_clip(field.ACTIONS[i]).is_empty()
-        if _actions[i].disabled:
-            _actions[i].tooltip_text = "Unavailable in this CHF"
+        var index: int = bindings[i]
+        var label := "·" if index < 0 else str(ACTION_NAMES[index])
+        var missing: bool = index >= 0 and field._playback.find_clip(field.ACTIONS[index]).is_empty()
+        _actions[i].text = "%d\n%s" % [(i + 1) % 10, label]
+        _actions[i].modulate = Color("909ca8") if missing else Color.WHITE
+        _actions[i].tooltip_text = "Assign a pose with K" if missing or index < 0 else label + "   /   Right-click to clear"
     _controls.Run.modulate = Color("ffdf94") if field.walking else Color.WHITE
 
 
@@ -153,6 +166,33 @@ func open(title: String) -> void:
         hud.notify("Walk" if field.walking else "Run")
     else:
         hud._open_panel(title)
+
+
+func assign(index: int) -> void:
+    pending = index
+    hud.close_panel()
+    hud.notify("Select a quick slot from 1 to 0. Escape cancels.")
+
+
+func _slot_event(event: InputEvent, slot: int) -> void:
+    if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_RIGHT and event.pressed:
+        bindings[slot] = -1
+        refresh()
+        get_viewport().set_input_as_handled()
+
+
+func _use(slot: int) -> void:
+    if pending >= 0:
+        bindings[slot] = pending if pending < ACTION_NAMES.size() else -1
+        pending = -1
+        refresh()
+        hud.notify("Quick slot %d updated" % ((slot + 1) % 10))
+        return
+    var index: int = bindings[slot]
+    if index < 0 or field._playback.find_clip(field.ACTIONS[index]).is_empty():
+        open("Skills")
+        return
+    _play(index)
 
 
 func _play(index: int) -> void:
@@ -167,8 +207,11 @@ func _unhandled_key_input(event: InputEvent) -> void:
         return
     if HOTKEYS.has(event.keycode):
         open(HOTKEYS[event.keycode])
-    elif event.keycode >= KEY_1 and event.keycode <= KEY_5:
-        _play(event.keycode - KEY_1)
+    elif event.keycode >= KEY_0 and event.keycode <= KEY_9:
+        _use(9 if event.keycode == KEY_0 else event.keycode - KEY_1)
+    elif event.keycode == KEY_ESCAPE and pending >= 0:
+        pending = -1
+        hud.notify("Assignment cancelled")
     else:
         return
     get_viewport().set_input_as_handled()
@@ -180,6 +223,9 @@ func layout() -> void:
     for card in [_profile, _menu, _tray]:
         card.reset_size()
     var gap := 15.0
+    _zoom_controls.reset_size()
+    _zoom_controls.position = Vector2(size.x - gap - _zoom_controls.size.x, 228 if size.x >= 600 else gap)
+    _zoom_controls.visible = size.x >= 365
     _profile.position = Vector2(gap, gap)
     _profile.scale = Vector2.ONE * minf(1.35, (size.x - 2 * gap) / _profile.size.x)
     _menu.scale = Vector2.ONE * minf(1, (size.x - 2 * gap) / _menu.size.x)

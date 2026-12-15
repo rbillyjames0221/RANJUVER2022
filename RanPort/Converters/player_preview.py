@@ -9,6 +9,7 @@ from RanPort.Converters import character_build, world_build
 from RanPort.Converters.character_config import decode_chf
 from RanPort.Converters.corpus import source_for, safe_file
 from RanPort.Converters.pipeline import digest
+from RanPort.Converters.formats import inspect_header
 from RanPort.Converters.skin_piece import decode
 from RanPort.Converters.texture_material import stage_texture
 
@@ -184,6 +185,10 @@ def main():
     output = work / "package"
     output.mkdir()
     report = players(runtime, work, output, args.godot)
+    (output / "sfx").mkdir()
+    for sound in sorted((runtime / "sounds/sfx").glob("*.wav")):
+        inspect_header(sound)
+        shutil.copyfile(sound, output / "sfx" / sound.name)
     report["maps"] = worlds(runtime, work, output, args.godot)
     print("WORLD_SCENES", report["maps"])
     report["interface"] = interface(runtime, output, GENERATED / "ui_registry.json")

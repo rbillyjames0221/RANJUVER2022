@@ -96,6 +96,15 @@ data/skinobject/w_bs_hand.cps
 data/skinobject/w_bs_leg.cps
 data/skinobject/w_face00.cps
 data/skinobject/w_hair00.cps
+sounds/sfx/01000382.wav
+sounds/sfx/02000254.wav
+sounds/sfx/02000601.wav
+sounds/sfx/02000624.wav
+sounds/sfx/02000632.wav
+sounds/sfx/06000535.wav
+sounds/sfx/07000417.wav
+sounds/sfx/07000419.wav
+sounds/sfx/07000457.wav
 textures/char/m2_bs_body.dds
 textures/char/m2_bs_foot.dds
 textures/char/m2_bs_hand.dds

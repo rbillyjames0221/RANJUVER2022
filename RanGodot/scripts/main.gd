@@ -2,6 +2,12 @@ extends Node3D
 ## Executable offline 3D/client UI slice, NOT the original RAN gameplay.
 ## Imported models remain optional in a source-only checkout.
 signal appearance_changed
+var _voices := {}
+var hour := 12.0
+var mist := 0.0
+var _environment: Environment
+var _sun: DirectionalLight3D
+var _sky: ProceduralSkyMaterial
 var roster: Array = []
 var maps: Array = []
 var map_index := 0
@@ -54,22 +60,21 @@ func _ready() -> void:
 
 
 func _build_environment() -> void:
-    var env := Environment.new()
-    env.background_mode = Environment.BG_COLOR
-    env.background_color = Color(0.065, 0.093, 0.14)
-    env.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
-    env.ambient_light_color = Color(0.64, 0.75, 0.95)
-    env.ambient_light_energy = 0.85
+    _environment = Environment.new()
+    _environment.background_mode = Environment.BG_SKY
+    _environment.sky = Sky.new()
+    _sky = ProceduralSkyMaterial.new()
+    _environment.sky.sky_material = _sky
+    _environment.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
+    _environment.reflected_light_source = Environment.REFLECTION_SOURCE_DISABLED
     var world_env := WorldEnvironment.new()
-    world_env.environment = env
+    world_env.environment = _environment
     add_child(world_env)
-
-    var sun := DirectionalLight3D.new()
-    sun.rotation_degrees = Vector3(-56, -24, 0)
-    sun.light_energy = 1.05
-    sun.shadow_enabled = true
-    sun.directional_shadow_max_distance = 24.0
-    add_child(sun)
+    _sun = DirectionalLight3D.new()
+    _sun.shadow_enabled = true
+    _sun.directional_shadow_max_distance = 24.0
+    add_child(_sun)
+    set_lighting(hour, mist)
 
     if _load_world():
         return
@@ -112,6 +117,28 @@ func _build_environment() -> void:
         x_mark.position = Vector3(0.0, 0.009, float(n) * 2.0)
         x_mark.material_override = grid_material
         add_child(x_mark)
+
+
+func set_lighting(clock: float, fog: float) -> void:
+    if not is_finite(clock) or not is_finite(fog):
+        return
+    hour = clampf(clock, 0, 24)
+    mist = clampf(fog, 0.0, 1.0)
+    var elevation := sin((hour - 6) * PI / 12)
+    var daylight := smoothstep(-0.23, 0.5, elevation)
+    var twilight := 1.0 - smoothstep(0.0, 0.42, absf(elevation))
+    _sky.sky_top_color = Color("101731").lerp(Color("3975b4"), daylight)
+    _sky.sky_horizon_color = Color("263650").lerp(Color("c4e0f0"), daylight).lerp(Color("f09863"), twilight)
+    _sky.ground_horizon_color = _sky.sky_horizon_color
+    _sky.ground_bottom_color = Color("233045")
+    _environment.ambient_light_color = Color("7a91ca").lerp(Color("c1cde2"), daylight)
+    _environment.ambient_light_energy = lerpf(0.28, 0.57, daylight)
+    _environment.fog_enabled = mist > 0.0
+    _environment.fog_density = mist * 0.012
+    _environment.fog_light_color = _sky.sky_horizon_color
+    _sun.rotation_degrees = Vector3(-12.0 - 44.0 * absf(elevation), -24.0 + (hour - 12) * 12, 0)
+    _sun.light_color = Color("a6bafb").lerp(Color("fff5e7"), daylight).lerp(Color("ff9c62"), twilight)
+    _sun.light_energy = lerpf(0.16, 0.63, daylight) * (1.0 - mist * 0.45)
 
 
 func switch_world(index: int) -> bool:
@@ -240,6 +267,7 @@ func _install(file: String, factor: float) -> bool:
         model.free()
         return false
     var driver := Playback.new(player)
+    driver.cue.connect(_on_cue)
     model.scale = Vector3.ONE * 0.1 * factor
     model.position.y = -0.9
     _actor.add_child(model)
@@ -251,10 +279,34 @@ func _install(file: String, factor: float) -> bool:
         model.rotation.y = _avatar.rotation.y
         _avatar.visible = false
         _avatar.queue_free()
+    for voice in _voices.values():
+        voice.stop()
     _avatar = model
     _playback = driver
     _fallback.visible = false
     return true
+
+
+func _on_cue(kind: String, data: Dictionary) -> void:
+    if kind != "sound" or data.get("loop", false):
+        return
+    var file := String(data.get("file", "")).to_lower()
+    if file.length() != 12 or not file.ends_with(".wav") or not file.left(8).is_valid_int():
+        return
+    if not _voices.has(file):
+        var path := "res://generated/sfx/" + file
+        if not ResourceLoader.exists(path):
+            return
+        var stream := load(path) as AudioStreamWAV
+        if not stream:
+            return
+        var audio := AudioStreamPlayer.new()
+        audio.max_polyphony = 3
+        audio.stream = stream
+        audio.volume_db = -8
+        add_child(audio)
+        _voices[file] = audio
+    _voices[file].play()
 
 
 func select_character(index: int) -> bool:
