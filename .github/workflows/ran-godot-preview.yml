@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/ran-godot-preview.yml', 'RanGodot/export_presets.cfg']
+    paths: ['.github/workflows/ran-godot-preview.yml', 'RanGodot/export_presets.cfg', 'RanGodot/project.godot']
 permissions:
   contents: read
 jobs:
