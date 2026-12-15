@@ -1,0 +1,212 @@
+name: RanPort full-client asset conversion (source-aligned)
+
+on:
+  push:
+    branches: ["godot/full-client-assets"]
+    paths:
+      - "RanPort/Converters/**"
+      - "RanPort/tests/**"
+      - "RanPort/cli.py"
+      - ".github/workflows/ran-full-assets.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  config-corpus:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run all asset pipeline regressions
+        run: |
+          python -m unittest discover -s RanPort/tests -v
+      - name: Decode entire tracked original animation CFG corpus
+        run: |
+          python -m RanPort.Converters.animation_cfg \
+            --source-dir "RanClient/RAN EP7/data/animation" \
+            --out /tmp/ran-animation-cfg
+      - name: Audit original CFG states without mistaking metadata for playable animations
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from collections import Counter
+          import json
+          p = Path("/tmp/ran-animation-cfg/animation_cfg_catalog.json")
+          data = json.loads(p.read_text(encoding="utf-8"))
+          n = data["total_files"]
+          count = Counter(data["state_counts"])
+          statuses = data["state_counts"]
+          print("CFG_ORIGINAL_FILE_COUNT", n)
+          print("CFG_VERSION_DISTRIBUTION", data["versions"])
+          print("CFG_STATES", statuses)
+          assert n >= 6700, "Truncated original CFG corpus"
+          assert sum(statuses.values()) == n, "Missing or duplicate CFG record"
+          assert statuses.get("CFG_METADATA_DECODED_NO_ANIMATION", 0) > 0
+          assert data["parity_verified"] is False
+          for file in data["files"]:
+              assert file["state"] != "", "Silent missing disposition"
+          print("RAN_CFG_FULL_CORPUS_AUDIT_PASS")
+          PY
+      - name: Diagnose incomplete original CFG format branches from real bytes
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from collections import Counter
+          import json
+          catalog=json.loads(Path("/tmp/ran-animation-cfg/animation_cfg_catalog.json").read_text(encoding="utf-8"))
+          versions=Counter()
+          tails=Counter()
+          for entry in catalog["files"]:
+              if entry["state"]!="PARTIAL_CFG_TRAILING_BYTES_BLOCKED":
+                  continue
+              parsed=json.loads(Path(entry["path"]).read_text(encoding="utf-8"))
+              ver="0x%04x" % parsed["version"]
+              versions[ver]+=1
+              tails[(ver,parsed.get("trailing_bytes",0))]+=1
+          print("RAN_CFG_PARTIAL_BY_VERSION",dict(versions.most_common()))
+          print("RAN_CFG_PARTIAL_TRAILING_TOP",tails.most_common(35))
+          samples={}
+          for entry in catalog["files"]:
+              if entry["state"]!="PARTIAL_CFG_TRAILING_BYTES_BLOCKED":
+                  continue
+              meta=json.loads(Path(entry["path"]).read_text(encoding="utf-8"))
+              ver="0x%04x" % meta["version"]
+              if ver not in samples:
+                  raw=Path(entry["source_path"]).read_bytes()
+                  n=meta.get("trailing_bytes",0)
+                  samples[ver]={
+                      "path":entry["source_path"],
+                      "trailing":n,
+                      "last_16_before_tail_hex":raw[max(132,len(raw)-n-16):len(raw)-n].hex(),
+                      "tail_first_110_hex":raw[len(raw)-n:len(raw)-n+110].hex(),
+                      "tail_first_110_repr":repr(raw[len(raw)-n:len(raw)-n+110]),
+                      "core_references":meta.get("core",{}).get("references",{}),
+                      "effects":meta.get("effect_count"),
+                      "bone_scale_count":len(meta.get("bone_scale",[])),
+                      "sound_count":meta.get("sound",{}).get("count"),
+                  }
+          print("RAN_CFG_TRAILING_REAL_FIXTURES",json.dumps(samples))
+          PY
+      - name: Store extracted editable metadata for review (not approved runtime content)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: original-animation-cfg-metadata-unverified
+          path: /tmp/ran-animation-cfg/
+          retention-days: 7
+          if-no-files-found: warn
+
+  original-bin-keys:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Hydrate three original binary animation key fixtures only
+        run: |
+          git lfs install --local
+          git lfs pull --include="RanClient/RAN EP7/data/animation/101_5f_enemy_boss_attack.bin,RanClient/RAN EP7/data/animation/101_5f_enemy_boss_wait.bin,RanClient/RAN EP7/data/animation/101_5f_enemy_boss_attack3.bin" --exclude=""
+      - name: Verify exact original Git-LFS binary animation SHA256 and decode bones
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from RanPort.Converters.animation_bin import convert_file
+          import hashlib, json
+          base=Path("RanClient/RAN EP7/data/animation")
+          samples={
+            "101_5f_enemy_boss_attack.bin":("380df2d3b29e9e91beab1948b6a0f2acf477842ed04f7ad65a0a709de41e254e",78491),
+            "101_5f_enemy_boss_wait.bin":("693d4506279e9fab9a382e3c8e2e53b42d41a106ac561a2de328aa4a195536fa",1072091),
+            "101_5f_enemy_boss_attack3.bin":("3a62c3a02de385d7aa850e1800d248038963aa95ed7d6096efdd30a8b9e26e9c",354971),
+          }
+          for name,(oid,length) in samples.items():
+            path=base/name
+            raw=path.read_bytes()
+            assert len(raw)==length and hashlib.sha256(raw).hexdigest()==oid,"Original LFS payload mismatched: "+name
+            print("ORIGINAL_BIN_HASH_PASS",name,"bytes",length)
+            output=Path("/tmp/ran-bin-real")/(name+".json")
+            result=convert_file(path,output)
+            print("ORIGINAL_BIN_DECODE_RESULT",name,json.dumps(result))
+            assert result["state"]=="ANIMATION_KEYS_IR_DECODED_UNVERIFIED",result
+            decoded=json.loads(output.read_text(encoding="utf-8"))
+            assert decoded["track_count"]>0 and decoded["key_count"]>0
+            assert decoded["godot_animation_player_parity_verified"] is False
+          print("RAN_ORIGINAL_ANIMATION_BIN_IMPORT_PASS")
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: original-lfs-animation-curves-unverified
+          path: /tmp/ran-bin-real/
+          retention-days: 7
+          if-no-files-found: warn
+
+  full-client-asset-ledger:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Plan bounded Git LFS hydration of all 55,950 original client paths
+        run: |
+          python -m RanPort.Converters.full_asset_batches \
+            --client-root RanClient \
+            --max-batch-bytes 67108864 \
+            --max-batch-files 150 \
+            --out /tmp/ran-full-lfs-plan.json
+      - name: Run all hydrated safe converters and native source metadata import
+        run: |
+          python -m RanPort.cli convert \
+            --client-root RanClient --out /tmp/ran-godot-full-assets \
+            --allow-animation-cfg --allow-animation-bin --allow-world-metadata --allow-rig-ir
+      - name: Verify complete catalog artifact hashes, original pointer accounting and no false parity
+        run: |
+          python -m RanPort.cli verify --out /tmp/ran-godot-full-assets
+          python - <<'PY'
+          from pathlib import Path
+          import json
+          plan=json.loads(Path("/tmp/ran-full-lfs-plan.json").read_text(encoding="utf-8"))
+          cat=json.loads(Path("/tmp/ran-godot-full-assets/asset_catalog.json").read_text(encoding="utf-8"))
+          report=json.loads(Path("/tmp/ran-godot-full-assets/conversion_report.json").read_text(encoding="utf-8"))
+          assert plan["full_client_total_files"]==55950, "Original full client LFS path coverage mismatch"
+          assert sum(plan["state_counts"].values())==55950
+          assert cat["files_visited"]==55950==report["total_files"]
+          assert sum(cat["state_counts"].values())==55950, "Missing original asset row"
+          assert cat["proven_parity"] is False and report["unverified"] is True
+          assert len(cat["animation_configs"])==6734, "Original CFG metadata output count incomplete"
+          assert len(cat["animation_curves"])==0, "Unhydrated Git LFS objects must remain blocked"
+          assert report["casefold_collisions"]==[]
+          print("RAN_ASSET_LEDGER_FULL_CLIENT_PASS files=",cat["files_visited"],
+                " cfg_outputs=",len(cat["animation_configs"]),
+                " LFS_batches=",plan["batch_count"],
+                " LFS_planned_bytes=",plan["planned_original_bytes"],
+                " LFS_deferred=",cat["state_counts"].get("POINTER_BLOCKED",0))
+          print("RAN_ASSET_LEDGER_CONVERSION_STATES",cat["state_counts"])
+          print("RAN_ASSET_RELEASE_NOT_APPROVED: original art/animation/world/parity BLOCKED")
+          PY
+      - name: Publish complete source-to-output proof and all decoded source CFG JSON
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ran-all-client-asset-ledger-and-cfg-ir-unverified
+          path: |
+            /tmp/ran-full-lfs-plan.json
+            /tmp/ran-godot-full-assets/asset_catalog.json
+            /tmp/ran-godot-full-assets/conversion_report.json
+            /tmp/ran-godot-full-assets/animation/cfg/
+          retention-days: 7
+          if-no-files-found: warn

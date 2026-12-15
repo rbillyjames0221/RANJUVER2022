@@ -32,7 +32,12 @@ def main(argv: list[str] | None = None) -> int:
     imp.add_argument("--allow-dds", action="store_true", help="Experimental ImageMagick DDS to PNG")
     imp.add_argument("--allow-x", action="store_true", help="Experimental Assimp .x to glTF/GLB")
     imp.add_argument("--allow-rig-ir", action="store_true", help="Native X skeleton rest hierarchy JSON, still unverified")
+    imp.add_argument("--allow-animation-cfg", action="store_true", help="Original animated CFG metadata IR only")
+    imp.add_argument("--allow-animation-bin", action="store_true", help="Hydrated original BIN animated track-key IR")
+    imp.add_argument("--allow-world-metadata", action="store_true", help="Original WLD header and MMP minimap metadata IR only")
     imp.add_argument("--max-conversions", type=int, default=0)
+    imp.add_argument("--lfs-batch-plan", type=pathlib.Path, help="Use previously generated full_asset_batches JSON")
+    imp.add_argument("--lfs-batch-index", type=int, help="Zero-based bounded LFS batch to convert")
     ui = sub.add_parser("ui", help="Convert 36 original UI XML layouts (41 XML incl 5 text files)")
     ui.add_argument("--source", type=pathlib.Path, default=pathlib.Path("RanClient/RAN EP7/data/gui"))
     ui.add_argument("--out", type=pathlib.Path, default=pathlib.Path("RanGodot/generated/ui_registry.json"))
@@ -75,10 +80,41 @@ def main(argv: list[str] | None = None) -> int:
             return 3
         return 0 if not result["blockers"] else 2
     if args.command == "convert":
+        selected_paths = None
+        if (args.lfs_batch_plan is None) != (args.lfs_batch_index is None):
+            p.error("--lfs-batch-plan and --lfs-batch-index must be provided together")
+        if args.lfs_batch_plan is not None:
+            plan = json.loads(args.lfs_batch_plan.read_text(encoding="utf-8"))
+            batches = plan.get("batches", [])
+            if (plan.get("schema_version") != 1 or
+                plan.get("source_scope") != "RanClient/**" or
+                not isinstance(batches, list) or
+                args.lfs_batch_index < 0 or args.lfs_batch_index >= len(batches)):
+                p.error("Malformed/unsupported LFS batch plan or batch index")
+            selected_paths = set()
+            for row in batches[args.lfs_batch_index]["files"]:
+                source = str(row.get("source_path", ""))
+                source_rel = pathlib.PurePosixPath(source)
+                if (not source.startswith("RanClient/RAN EP7/") or
+                    source_rel.is_absolute() or ".." in source_rel.parts or
+                    source in selected_paths):
+                    p.error("Unsafe or duplicate input path in batch plan")
+                selected_paths.add(source)
+            if len(selected_paths) != batches[args.lfs_batch_index].get("file_count"):
+                p.error("LFS batch count does not match planned paths")
         result = convert(args.client_root, args.out, locale=args.locale, allow_dds=args.allow_dds,
                          allow_x=args.allow_x, allow_rig_ir=args.allow_rig_ir,
+                         allow_animation_cfg=args.allow_animation_cfg,
+                         allow_animation_bin=args.allow_animation_bin,
+                         allow_world_metadata=args.allow_world_metadata,
+                         selected_paths=selected_paths,
                          max_conversions=args.max_conversions)
-        print(json.dumps({k: v for k, v in result.items() if k != "assets"}, indent=2))
+        report = {k: v for k, v in result.items()
+                  if k not in {"assets", "rigs", "animation_configs",
+                               "animation_curves", "world_metadata"}}
+        report["artifact_counts"] = {key: len(result.get(key, [])) for key in (
+            "assets", "rigs", "animation_configs", "animation_curves", "world_metadata")}
+        print(json.dumps(report, indent=2))
         return 0  # Blockers are reported, not hidden. Use release gates to reject shipping.
     if args.command == "verify":
         result = verify_catalog(args.out)

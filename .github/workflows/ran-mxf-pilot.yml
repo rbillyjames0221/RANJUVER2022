@@ -1,0 +1,53 @@
+name: RAN original MXF encrypted skeleton pilot
+on:
+  push:
+    branches: ["godot/full-client-assets"]
+    paths:
+      - "RanPort/Converters/mxf.py"
+      - "RanPort/tests/test_mxf.py"
+      - ".github/workflows/ran-mxf-pilot.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  encrypted-skeleton:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run local-format regression suite
+        run: python -m unittest discover -s RanPort/tests -v
+      - name: Verify original encrypted skeleton and byte-exact decode
+        run: |
+          git lfs pull --include="RanClient/RAN EP7/data/skeleton/b_blackcatyb_motordr.mxf" --exclude=""
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,json
+          from RanPort.Converters.mxf import decode_x
+          from RanPort.Converters.x_skeleton import decode_rig
+          path=Path("RanClient/RAN EP7/data/skeleton/b_blackcatyb_motordr.mxf")
+          raw=path.read_bytes()
+          assert len(raw)==1904 and hashlib.sha256(raw).hexdigest()=="e163ba0f1b678ed60d807fde48639564db9614370b81c266f3b54a402974070d"
+          decoded=decode_x(raw,path.suffix)
+          assert raw[12:]==decoded.translate(bytes(((v^0x48)-4)&255 for v in range(256)))
+          rig=decode_rig(decoded,source=path.as_posix())
+          assert rig["frame_count"]>0
+          output=Path("/tmp/ran-mxf-original")
+          output.mkdir(exist_ok=True)
+          (output/"rig.json").write_text(json.dumps(rig,indent=2))
+          report={"source":path.as_posix(),"source_sha256":hashlib.sha256(raw).hexdigest(),"decoded_x_sha256":hashlib.sha256(decoded).hexdigest(),"frames":rig["frame_count"],"roundtrip":True,"original_parity_verified":False}
+          (output/"evidence.json").write_text(json.dumps(report,indent=2))
+          print("ORIGINAL_MXF_ROUNDTRIP_PASS",json.dumps(report))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: original-mxf-skeleton-evidence
+          path: /tmp/ran-mxf-original/
+          retention-days: 7
+          if-no-files-found: warn

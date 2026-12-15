@@ -278,10 +278,17 @@ def decode_rig(raw: bytes, *, source: str, unit_scale: float = 1.0) -> dict[str,
         raise RigDecodeError("X_UNSUPPORTED_FLOAT_PRECISION")
     if not math.isfinite(unit_scale) or unit_scale <= 0.0:
         raise RigDecodeError("UNIT_SCALE_MUST_BE_FINITE_POSITIVE")
-    if encoding == b"txt ":
-        tokens = _tokens_text(raw[16:])
-    elif encoding == b"bin ":
-        tokens = _tokens_binary(raw[16:], 4 if precision == b"0032" else 8)
+    decoded=raw
+    if encoding in (b"bzip",b"tzip"):
+        from RanPort.Converters.x_compression import decompress_x
+        try:
+            decoded=decompress_x(raw,MAX_INPUT_BYTES)
+        except ValueError as exc:
+            raise RigDecodeError('X_COMPRESSED_OR_UNKNOWN_ENCODING_INVALID: '+str(exc)) from exc
+    if decoded[8:12] == b"txt ":
+        tokens = _tokens_text(decoded[16:])
+    elif decoded[8:12] == b"bin ":
+        tokens = _tokens_binary(decoded[16:], 4 if precision == b"0032" else 8)
     else:
         raise RigDecodeError("X_COMPRESSED_OR_UNKNOWN_ENCODING_" +
                              encoding.decode("ascii", "replace"))
@@ -294,6 +301,7 @@ def decode_rig(raw: bytes, *, source: str, unit_scale: float = 1.0) -> dict[str,
         "source_bytes": len(raw),
         "x_version": version.decode("ascii"),
         "encoding": encoding.strip().decode("ascii"),
+        "decompressed_x_sha256": hashlib.sha256(decoded).hexdigest(),
         "precision": precision.decode("ascii"),
         "unit_scale": unit_scale,
         "frame_count": len(frames),

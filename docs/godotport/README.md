@@ -33,6 +33,7 @@
 | 21 | [Native original DirectX X Frame hierarchy importer](21_NATIVE_X_FRAME_IMPORT.md) | Text/binary parser, source SHA, Godot rest-pose Skeleton3D; no skin/animation parity |
 | 22 | [F8 original XML layout rectangle inspector](22_ORIGINAL_XML_LAYOUT_INSPECTOR.md) | Browse and inspect raw original CONTROL rectangles, not functioning event handlers |
 | 23 | [F9 live original skeleton rest gizmo](23_RIG_VISUAL_PREVIEW.md) | See native-source frame hierarchy debug markers in offline client |
+| 24 | [Asset-only original full-client conversion execution](24_FULL_CLIENT_ASSET_EXECUTION.md) | Actual 55,950-file scan, bounded LFS plan, original animation/key/map parsers and measured blockers |
 
 ## Canonical baseline
 
