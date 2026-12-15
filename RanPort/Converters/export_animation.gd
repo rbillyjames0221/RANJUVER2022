@@ -137,6 +137,11 @@ func _initialize() -> void:
 		if anim.get_track_count() == 0:
 			continue
 		anim.length = maxf(duration, 1.0 / 4800.0)
+		if clip.has("timeline"):
+			var timeline: Dictionary = clip["timeline"]
+			anim.set_meta("ran_timeline", timeline)
+			if timeline.get("loop", false):
+				anim.loop_mode = Animation.LOOP_LINEAR
 		anim.set_meta("source_sha256", clip["source_sha256"])
 		anim.set_meta("original_parity_verified", false)
 		if library.add_animation(StringName(group["name"]), anim) != OK:

@@ -7,7 +7,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
-import shutil
+from RanPort.Converters.assimp_glb import export_command
 import subprocess
 import tempfile
 
@@ -34,9 +34,6 @@ def export_mesh(mesh, target, rig_names, *, tool=None, runner=subprocess.run):
     original_hash = hashlib.sha256(mesh.read_bytes()).hexdigest()
     if not rig_names:
         raise PieceError('Empty skeleton')
-    tool = tool or shutil.which('assimp')
-    if not tool:
-        raise PieceError('Assimp CLI unavailable')
     target.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=target.parent) as d:
         temp = Path(d)/'converted.glb'
@@ -44,7 +41,7 @@ def export_mesh(mesh, target, rig_names, *, tool=None, runner=subprocess.run):
         if mesh.suffix.casefold() == '.mxf':
             source = Path(d)/'decoded.x'
             source.write_bytes(decoded)
-        result = runner([tool, 'export', str(source.resolve()), str(temp.resolve()), '-fglb2'], capture_output=True, text=True, timeout=180)
+        result = runner(export_command(source, temp, tool), capture_output=True, text=True, timeout=180)
         if result.returncode != 0 or not temp.is_file():
             raise PieceError('Assimp export failed: '+(result.stderr or result.stdout or '')[-2000:])
         report = inspect(temp.read_bytes())

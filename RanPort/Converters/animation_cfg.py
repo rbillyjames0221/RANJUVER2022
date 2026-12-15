@@ -281,7 +281,14 @@ def timeline(cfg: dict[str, Any]) -> dict[str, Any]:
                        ("strike", core["strikes"]), ("effect", cfg.get("effects", []))):
         for row in rows:
             if "frame_key" in row:
-                events.append({"kind": kind, "tick": row["frame_key"], "data": row})
+                # DxSkinAniControl::GETCURKEYTIME divides the playback clock
+                # by m_UNITTIME before passing frame numbers to CheckCreateEff.
+                unit = core["unit_time_raw"] if kind == "effect" else 1
+                if unit <= 0:
+                    raise CfgDecodeError("INVALID_EFFECT_FRAME_DURATION")
+                events.append({"kind": kind, "tick": row["frame_key"] * unit, "data": row})
+                if kind == "effect" and "end_key" in row:
+                    events.append({"kind": "effect_end", "tick": row["end_key"] * unit, "data": row})
     return {"source_sha256": cfg["source_sha256"], "status": cfg["status"],
             "start": core["start_key"], "end": core["end_key"], "loop": core["loop_flag"],
             "ticks_per_second": 4800, "events": sorted(events, key=lambda event: event["tick"])}

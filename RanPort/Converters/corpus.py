@@ -18,6 +18,7 @@ import tempfile
 
 from . import animation_bin, animation_cfg, character_config, egp, skin_piece
 from . import texture_material, world_geometry, world_metadata, x_skeleton
+from .assimp_glb import export_command
 from .formats import inspect_header
 from .gltf_audit import inspect_glb
 from .localization import write_text_registry
@@ -111,7 +112,7 @@ def convert(source, rel, family, target):
                 x = Path(tmp) / "input.x"
                 x.write_bytes(raw)
                 glb = target / "model.glb"
-                subprocess.run(["assimp", "export", str(x), str(glb), "-fglb2"],
+                subprocess.run(export_command(x, glb),
                                check=True, timeout=120, capture_output=True, cwd=tmp)
                 data = inspect_glb(glb)
                 if not data["mesh_count"]:

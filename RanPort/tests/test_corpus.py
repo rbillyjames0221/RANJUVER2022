@@ -60,7 +60,8 @@ class CorpusTests(unittest.TestCase):
         raw += u(3, 3, 0x100, 32) + b"face.dds".ljust(32, b"\0") + u(0)
         cfg = animation_cfg.decode_cfg(raw)
         self.assertEqual(cfg["effects"][1]["texture"], "face.dds")
-        self.assertEqual(animation_cfg.timeline(cfg)["events"][0]["tick"], 16)
+        self.assertEqual([(e["kind"], e["tick"]) for e in animation_cfg.timeline(cfg)["events"]],
+                         [("sound", 128), ("strike", 2080), ("effect", 2560), ("effect_end", 12800)])
         broken = prefix + u(1, 2) + raw[len(prefix)+8:]
         self.assertEqual(animation_cfg.decode_cfg(broken)["status"], "PARTIAL_CFG_METADATA_EFFECTS_BLOCKED")
 

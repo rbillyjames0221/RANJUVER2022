@@ -1,9 +1,13 @@
 name: RAN CHF-driven textured native character build
 on:
   push:
-    branches: ["godot/full-client-assets"]
+    branches: ["main", "godot/full-client-assets"]
     paths:
       - "RanPort/Converters/character_build.py"
+      - "RanPort/Converters/animation_cfg.py"
+      - "RanPort/Converters/export_animation.gd"
+      - "RanGodot/scripts/clip_playback.gd"
+      - "RanGodot/scripts/test_clip_playback.gd"
       - "RanPort/Converters/x_compression.py"
       - "RanPort/Converters/x_skeleton.py"
       - "RanPort/Converters/material_slots.py"
@@ -58,6 +62,12 @@ jobs:
           assert all(x["git_verified"] for x in r["source_objects"].values())
           print(invoke("/tmp/godot/Godot_v4.7.2-stable_linux.x86_64",p,Path("RanPort/Converters/test_character_preview.gd"),["res://generated/character.tscn"],"NATIVE_CHARACTER_WEIGHTED_MOTION_PASS"))
           PY
+      - name: Check transitions and timed animation events on the assembled character
+        run: |
+          mkdir -p RanGodot/generated
+          cp /tmp/ran-character-batch/data/skinobject/101_5F_enemy_BOSS/generated/character.tscn RanGodot/generated/
+          timeout 45s /tmp/godot/Godot_v4.7.2-stable_linux.x86_64 --headless --path RanGodot --script res://scripts/test_clip_playback.gd | tee /tmp/playback.log
+          grep -F RAN_CLIP_PLAYBACK_PASS /tmp/playback.log
       - name: Build additional original characters with available texture names
         if: always()
         run: |

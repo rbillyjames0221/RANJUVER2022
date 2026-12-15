@@ -5,6 +5,9 @@ extends Node3D
 const HUD_SCRIPT = preload("res://scripts/hud.gd")
 const RIG_PREVIEW_SCRIPT = preload("res://scripts/legacy_rig_preview.gd")
 
+const Playback := preload("res://scripts/clip_playback.gd")
+var _playback: Playback
+var _avatar: Node3D
 var _region: NavigationRegion3D
 var _spawn := Vector3(0, 1, 0)
 var _route := PackedVector3Array()
@@ -174,6 +177,24 @@ func _build_actor() -> void:
     capsule.height = 1.8
     hitbox.shape = capsule
     _actor.add_child(hitbox)
+    const AVATAR := "res://generated/character.tscn"
+    if ResourceLoader.exists(AVATAR):
+        var scene := load(AVATAR) as PackedScene
+        if scene:
+            var model := scene.instantiate() as Node3D
+            var player := model.get_node_or_null("AnimationPlayer") as AnimationPlayer
+            if player and model.has_node("Skeleton3D"):
+                _playback = Playback.new(player)
+                _playback.locomotion(false)
+                if not _playback.current.is_empty():
+                    _avatar = model
+                    model.scale = Vector3.ONE * 0.1
+                    model.position.y = -0.9
+                    _actor.add_child(model)
+                    mesh_instance.visible = false
+                    return
+                _playback = null
+            model.free()
 
 
 func _build_camera() -> void:
@@ -223,6 +244,12 @@ func _physics_process(delta: float) -> void:
         else:
             _actor.velocity.y = -0.2
         _actor.move_and_slide()
+        if _playback:
+            var moving := not dir.is_zero_approx()
+            if moving:
+                _avatar.rotation.y = atan2(-dir.x, -dir.z)
+            _playback.locomotion(moving)
+            _playback.advance(delta)
         if _actor.global_position.y < _spawn.y - 200:
             _actor.global_position = _spawn
             _actor.velocity = Vector3.ZERO

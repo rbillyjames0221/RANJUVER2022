@@ -19,7 +19,7 @@ from RanPort.Converters.export_skin_piece import convert_piece,checked_x
 from RanPort.Converters.texture_material import read_glb,glb_bytes,stage_texture,resolve_texture,TextureError,embed_override
 from RanPort.Converters.asset_batch import write_json
 from RanPort.Converters.animation_bin import decode_bin
-from RanPort.Converters.animation_cfg import decode_cfg
+from RanPort.Converters.animation_cfg import decode_cfg, timeline
 from RanPort.Converters.x_skeleton import decode_rig
 
 LFS=b"version https://git-lfs.github.com/spec/v1"
@@ -224,6 +224,7 @@ def build(runtime,source,out,hydrate,godot=None,max_clips=0):
                 raise PieceError("CFG references a different skeleton")
             clip=hydrate(exact_ref(runtime/"data"/"animation",ref["bin_candidate"]))
             decoded=decode_bin(clip.read_bytes(),clip.as_posix())
+            decoded["timeline"]=timeline(meta)
             cfgout=out/("clip_%03d.cfg.json"%i);write_json(cfgout,meta)
             binout=out/("clip_%03d.bin.json"%i);write_json(binout,decoded)
             row.update(status=decoded["status"],cfg_status=meta["status"])

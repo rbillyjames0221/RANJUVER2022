@@ -1,0 +1,73 @@
+extends RefCounted
+## Offline visual playback. Signals cannot apply game state or damage.
+signal cue(kind: String, data: Dictionary)
+
+var player: AnimationPlayer
+var current: StringName
+var _events: Array
+var _cursor := 0
+var _time := 0.0
+var _length := 0.0
+var _rate := 4800.0
+var _loop := false
+var _running := false
+
+
+func _init(target: AnimationPlayer) -> void:
+    player = target
+    player.callback_mode_process = AnimationMixer.ANIMATION_CALLBACK_MODE_PROCESS_MANUAL
+
+
+func play(name: StringName, blend_seconds := 0.15) -> bool:
+    if not player.has_animation(name) or blend_seconds < 0.0 or not is_finite(blend_seconds):
+        return false
+    var clip := player.get_animation(name)
+    if not clip.has_meta("ran_timeline") or clip.length <= 0:
+        return false
+    var info: Dictionary = clip.get_meta("ran_timeline")
+    if info.get("ticks_per_second", 0) <= 0 or not info.get("events") is Array:
+        return false
+    current = name
+    _rate = float(info.ticks_per_second)
+    _length = clip.length
+    _loop = clip.loop_mode == Animation.LOOP_LINEAR
+    _events = info.events
+    _cursor = 0
+    _time = 0.0
+    _running = true
+    player.play(name, blend_seconds)
+    player.seek(0.0, true)
+    _emit_through(0.0)
+    return true
+
+
+func _emit_through(seconds: float) -> void:
+    while _cursor < _events.size() and _events[_cursor].tick <= seconds * _rate + 0.001:
+        var entry: Dictionary = _events[_cursor]
+        _cursor += 1
+        cue.emit(entry.kind, entry.data.duplicate(true))
+
+
+func advance(delta: float) -> void:
+    if not _running or not is_finite(delta) or delta <= 0:
+        return
+    player.advance(delta)
+    _time += delta
+    while _time + 0.0000001 >= _length:
+        _emit_through(_length)
+        if not _loop:
+            _running = false
+            return
+        _time = maxf(0.0, _time - _length)
+        _cursor = 0
+    _emit_through(_time)
+
+
+func locomotion(moving: bool) -> void:
+    var suffixes := ["_run", "_walk"] if moving else ["_wait", "_idle"]
+    for suffix in suffixes:
+        for name in player.get_animation_list():
+            if String(name).get_slice("/", 0).to_lower().ends_with(suffix):
+                if current != name:
+                    play(name)
+                return
