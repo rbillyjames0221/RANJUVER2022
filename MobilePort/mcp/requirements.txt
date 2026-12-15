@@ -1,0 +1,2 @@
+# Official SDK; Python 3.10 or newer. No Android build dependencies are installed here.
+mcp==1.29.0

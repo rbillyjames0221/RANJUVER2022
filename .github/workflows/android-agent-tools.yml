@@ -1,0 +1,42 @@
+name: Android agent tooling and MCP transports
+
+on:
+  push:
+    paths:
+      - 'MobilePort/**'
+      - 'docs/sld3-bgfx-android/13_ANDROID_STUDIO_MCP.md'
+      - '.github/workflows/android-agent-tools.yml'
+  pull_request:
+    paths:
+      - 'MobilePort/**'
+      - 'docs/sld3-bgfx-android/13_ANDROID_STUDIO_MCP.md'
+      - '.github/workflows/android-agent-tools.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  agent-tools:
+    name: CLI and MCP protocol checks (not an APK build)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+          persist-credentials: false
+          sparse-checkout: MobilePort
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: MobilePort/mcp/requirements.txt
+      - name: Install pinned MCP SDK
+        run: python -m pip install -r MobilePort/mcp/requirements.txt
+      - name: Run developer tool tests
+        run: python -m unittest discover -s MobilePort/tests -v
+      - name: Check actual stdio MCP connection
+        run: python MobilePort/mcp/smoke_test.py
+      - name: Check actual loopback HTTP MCP connection
+        run: python MobilePort/mcp/smoke_test.py --transport streamable-http
