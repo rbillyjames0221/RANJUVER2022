@@ -1,7 +1,7 @@
 import unittest
 from RanPort.Converters.material_slots import source_slots,primitive_slots
 from RanPort.Converters.skin_piece import PieceError
-from RanPort.Converters.character_build import select_mesh
+from RanPort.Converters.character_build import select_mesh, remove_external_images
 
 class MaterialSlotsTests(unittest.TestCase):
     def fixture(self):
@@ -25,3 +25,14 @@ class MaterialSlotsTests(unittest.TestCase):
         model={"nodes":[{"name":"Body","mesh":0,"skin":0}],"meshes":[{}]}
         with self.assertRaises(PieceError):select_mesh(model,"Body[Mesh]",self.fixture())
         self.assertEqual(select_mesh(model,"Body[Mesh]",native),0)
+
+    def test_external_image_removal_preserves_override(self):
+        model={"images":[{"uri":"unused.dds"},{"bufferView":4,"mimeType":"image/png"}],
+               "textures":[{"source":0},{"source":1}],
+               "materials":[{"pbrMetallicRoughness":{"baseColorTexture":{"index":1}},
+                             "normalTexture":{"index":0}}]}
+        self.assertEqual(remove_external_images(model),["unused.dds"])
+        self.assertNotIn("normalTexture",model["materials"][0])
+        self.assertEqual(model["materials"][0]["pbrMetallicRoughness"]["baseColorTexture"]["index"],0)
+        self.assertEqual(model["textures"],[{"source":0}])
+        self.assertEqual(model["images"][0]["bufferView"],4)

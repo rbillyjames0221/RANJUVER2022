@@ -113,6 +113,49 @@ def texture_stage(runtime,ref,out,hydrate,cache):
     return cache[p]
 
 
+def remove_external_images(model):
+    """Preserve embedded images and remove dangling external lookups in the preview."""
+    if not any("uri" in image for image in model.get("images", [])):
+        return []
+    images = []
+    textures = []
+    image_map = {}
+    texture_map = {}
+    removed = []
+    for i, image in enumerate(model.get("images", [])):
+        if "uri" in image:
+            removed.append(image["uri"])
+            continue
+        image_map[i] = len(images)
+        images.append(image)
+    for i, texture in enumerate(model.get("textures", [])):
+        if texture.get("source") in image_map:
+            texture_map[i] = len(textures)
+            textures.append(dict(texture, source=image_map[texture["source"]]))
+
+    def rewrite(node):
+        if isinstance(node, list):
+            for item in node:
+                rewrite(item)
+        elif isinstance(node, dict):
+            for key, item in list(node.items()):
+                if key.endswith("Texture") and isinstance(item, dict) and "index" in item:
+                    if item["index"] in texture_map:
+                        item["index"] = texture_map[item["index"]]
+                    else:
+                        del node[key]
+                else:
+                    rewrite(item)
+
+    rewrite(model.get("materials", []))
+    for key, entries in (("textures", textures), ("images", images)):
+        if entries:
+            model[key] = entries
+        else:
+            model.pop(key, None)
+    return removed
+
+
 def prepare_piece(runtime,source,out,hydrate,cache):
     data_root=Path(runtime)/"data"
     source=hydrate(source);piece=decode(source.read_bytes(),source.as_posix())
@@ -176,6 +219,7 @@ def prepare_piece(runtime,source,out,hydrate,cache):
             if mode=="MASK":material["alphaCutoff"]=0.5
     if any(m.get("status")!="MATERIAL_METADATA_DECODED" for m in mats):
         report["material_blockers"].append({"reason":"Unsupported CPS material metadata"})
+    report["removed_external_images"]=remove_external_images(model)
     result=out/"piece.glb"
     result.write_bytes(glb_bytes(model,binary))
     from RanPort.Converters.skin_audit import inspect
