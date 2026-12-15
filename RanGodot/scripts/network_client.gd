@@ -5,6 +5,7 @@ extends Node
 signal state_changed(value: String)
 signal header_observed(opcode: int, byte_length: int)
 
+const LZO := preload("res://scripts/lzo1x.gd")
 const HEADER_LENGTH: int = 8
 const MAX_FRAME: int = 6144
 const MAX_PENDING: int = 16384
@@ -61,41 +62,44 @@ func _poll_frames() -> void:
         if _pending.size() < frame_size:
             break
         var frame_bytes: PackedByteArray = _pending.slice(0, frame_size)
-        frame_count += 1
-        header_observed.emit(opcode, frame_size)
+        var children: Array[Vector2i] = []
         if opcode == NET_MSG_COMPRESS:
-            if not _inspect_composite(frame_bytes):
+            children = _composite_headers(frame_bytes)
+            if children.is_empty():
                 _abort_invalid_frame()
                 return
+        frame_count += 1
+        header_observed.emit(opcode, frame_size)
+        for header in children:
+            header_observed.emit(header.x, header.y)
         _pending = _pending.slice(frame_size, _pending.size())
 
 
-
-
-func _inspect_composite(frame: PackedByteArray) -> bool:
-    # The native C++ NET_COMPRESS has 8-byte NET_MSG_GENERIC, a bool at offset
-    # 8 and 3 bytes of struct padding (sizeof=12). No LZO decode is attempted.
-    if frame.size() < 12:
-        return false
-    var compression_flag: int = frame[8]
-    if compression_flag == 1:
-        return true  # Opaque, blocked LZO mode. Never interpret as plaintext.
-    if compression_flag != 0:
-        return false
-    var offset := 12
-    var subframe_count := 0
-    while offset + 8 <= frame.size():
-        var child_length := frame.decode_u32(offset)
-        var child_opcode := frame.decode_u32(offset + 4)
-        if child_length < HEADER_LENGTH or child_length > MAX_FRAME:
-            return false
-        if child_length > frame.size() - offset or child_opcode == NET_MSG_COMPRESS:
-            return false  # no nesting or incomplete fragments
-        offset += child_length
-        subframe_count += 1
-        # Source-enveloped packet metadata only: never expose client credentials.
-        header_observed.emit(child_opcode, child_length)
-    return offset == frame.size() and subframe_count > 0
+func _composite_headers(frame: PackedByteArray) -> Array[Vector2i]:
+    # Validate the whole batch before notifying any listeners. The original
+    # NET_COMPRESS wrapper is 8 bytes of header, one flag and three pad bytes.
+    var headers: Array[Vector2i] = []
+    if frame.size() < 12 or frame.size() > MAX_FRAME or frame[8] > 1:
+        return []
+    if frame.decode_u32(0) != frame.size() or frame.decode_u32(4) != NET_MSG_COMPRESS:
+        return []
+    var body := frame.slice(12)
+    if frame[8] == 1:
+        var compressed_length := body.size()
+        body = LZO.decode(body)
+        if body.size() < compressed_length:
+            return []
+    var offset := 0
+    while offset < body.size():
+        if body.size() - offset < HEADER_LENGTH:
+            return []
+        var length := body.decode_u32(offset)
+        var opcode := body.decode_u32(offset + 4)
+        if length < HEADER_LENGTH or length > body.size() - offset or opcode == NET_MSG_COMPRESS or opcode > 0x7fffffff:
+            return []
+        headers.append(Vector2i(opcode, length))
+        offset += length
+    return headers
 
 
 func _abort_invalid_frame() -> void:

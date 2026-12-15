@@ -2,7 +2,7 @@ name: RanGodot executable GDScript scene validation
 
 on:
   push:
-    branches: ["godot/ranclient-implementation"]
+    branches: ["main", "godot/ranclient-implementation"]
     paths:
       - "RanGodot/**"
       - "RanPort/**"
@@ -61,3 +61,9 @@ jobs:
           /tmp/Godot_v4.7.2-stable_linux.x86_64 --headless --path RanGodot --script res://scripts/test_legacy_layouts.gd 2>&1 | tee /tmp/godot-layout-smoke.log
           grep -q "RAN_LAYOUT_PREVIEW_PASS" /tmp/godot-layout-smoke.log
           if grep -Ei 'SCRIPT ERROR|Parse Error|Invalid call|RAN_LAYOUT_PREVIEW_FAILURE' /tmp/godot-layout-smoke.log; then exit 5; fi
+
+      - name: Check bounded LZO1X compression and legacy packet boundaries offline
+        run: |
+          timeout 30 /tmp/Godot_v4.7.2-stable_linux.x86_64 --headless --path RanGodot --script res://scripts/test_compression.gd 2>&1 | tee /tmp/compression.log
+          grep -F RAN_COMPRESSION_PASS /tmp/compression.log
+          if grep -E 'ERROR:|SCRIPT ERROR' /tmp/compression.log; then exit 6; fi
