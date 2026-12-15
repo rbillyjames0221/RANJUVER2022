@@ -1,6 +1,6 @@
 # RANJUVER2022 → Godot: engineering migration dossier
 
-**Status: implementation in progress, NOT complete or production-ready.** See [implementation checkpoint](20_IMPLEMENTATION_STATUS.md) for actual code and verified evidence. All migration/parity gates remain binding; no functioning server-authenticated client is claimed.
+**The offline Godot preview is available.** See the [December 15 conversion audit and playable builds](27_CORPUS_AND_OFFLINE_PREVIEW.md) for current results. Server login, full client parity and production release remain open.
 
 **Primary objective (P1):** account for and make every shipped RanClient asset either (a) reproducibly convertible into Godot-consumable, versioned content, (b) server/tool-only and intentionally excluded from the Godot export, (c) an intentionally retired legacy runtime binary, or (d) explicitly BLOCKED with an owner, decoder investigation and fixture. No silently dropped file. Next: preserve a compatible authoritative RAN server and port client networking and presentation; next: unify every existing editor and GM/admin workflow in RAN Studio.
 
@@ -28,14 +28,16 @@
 | 17 | [Open questions and audit backlog](17_GAPS_AND_PROOF_QUEUE.md) | Unknowns must stay visible |
 | 18 | [References](18_REFERENCE_INDEX.md) | Exact codebase and upstream technical documentation |
 | 19 | [Measured coverage and all observed suffixes](19_MEASURED_COVERAGE_AND_FORMAT_VARIANTS.md) | Full 59,351-file registry results, anomalies, remaining proof obligations |
-
 | 20 | [Implementation checkpoint and verified blockers](20_IMPLEMENTATION_STATUS.md) | Actual RanPort and RanGodot code, tests and open conversion gates |
 | 21 | [Native original DirectX X Frame hierarchy importer](21_NATIVE_X_FRAME_IMPORT.md) | Text/binary parser, source SHA, Godot rest-pose Skeleton3D; no skin/animation parity |
 | 22 | [F8 original XML layout rectangle inspector](22_ORIGINAL_XML_LAYOUT_INSPECTOR.md) | Browse and inspect raw original CONTROL rectangles, not functioning event handlers |
 | 23 | [F9 live original skeleton rest gizmo](23_RIG_VISUAL_PREVIEW.md) | See native-source frame hierarchy debug markers in offline client |
 | 24 | [Asset-only original full-client conversion execution](24_FULL_CLIENT_ASSET_EXECUTION.md) | Actual 55,950-file scan, bounded LFS plan, original animation/key/map parsers and measured blockers |
+| 25 | [Skin and animation validation](25_ORIGINAL_SKIN_ANIMATION_VALIDATION.md) | Bind and weighted vertex checks |
+| 26 | [Asset conversion phase 3](26_PHASE3_ASSET_CONVERSION.md) | Character, world and effect importers |
+| 27 | [Full audit and offline preview](27_CORPUS_AND_OFFLINE_PREVIEW.md) | Current measured progress, downloads, reproduction and remaining work |
 
-## Canonical baseline
+## Original inventory baseline
 
 - Source snapshot: **e1ba48e55d97cf692338888fc7eaf463ac257d2e**.
 - Git source tree: **0038b0e7b9381a767991bdd5c8160e18401e13df**; **3,401** tracked files.

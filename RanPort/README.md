@@ -4,6 +4,13 @@ This folder implements conservative offline import and measured discovery for th
 original client, guided by docs/godotport. The original RanClient and RanSource
 remain immutable. **This is not a complete MMO port or verified server client.**
 
+## Current full-client audit
+
+Start with the [measured conversion results and runbook](../docs/godotport/27_CORPUS_AND_OFFLINE_PREVIEW.md).
+Use `python -m RanPort.Converters.corpus` for all supported families against a pointer
+checkout with a verified LFS cache. The smaller `RanPort.cli convert` command below
+is for staging the Godot pilot and UI registries.
+
 ## Requirements
 
 - Python 3.12+, a full Git checkout and Git LFS if source assets are needed.
