@@ -138,14 +138,16 @@ def decode_wld0(raw,cipher=None):
             key=c.text()
             if ver==0x104:c.u32()
             meshver=c.u32();meta=block(c,16*1024*1024)
-            if meshver not in (0x101,0x102,0x103,0x104):
+            if meshver not in (0x100,0x101,0x102,0x103,0x104):
                 raise PieceError("Unsupported texture mesh version %x"%meshver)
-            if meshver==0x101:
+            if meshver==0x100:
+                flags,tex=0,meta.text()
+            elif meshver==0x101:
                 flags,tex=meta.u32(),meta.text()
             else:
                 tex,flags=meta.text(),meta.u32()
             if meshver in (0x103,0x104):meta.flag()
-            effects=meta.count(10000)
+            effects=0 if meshver==0x100 else meta.count(10000)
             record={"map_key":key,"texture":tex,"flags":flags,"mode":mode,"texture_effects":effects,"effect_tail_sha256":hashlib.sha256(meta.data[meta.pos:]).hexdigest()}
             report["materials"].append(record)
             if c.flag():

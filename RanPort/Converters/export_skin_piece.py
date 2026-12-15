@@ -31,6 +31,8 @@ def export_mesh(mesh, target, rig_names, *, tool=None, runner=subprocess.run):
     if target.suffix.lower() != '.glb' or target.exists():
         raise PieceError('Expected new GLB destination')
     decoded = checked_x(mesh)
+    from RanPort.Converters.skin_frames import complete_frames
+    prepared, restored = complete_frames(decoded, rig_names)
     original_hash = hashlib.sha256(mesh.read_bytes()).hexdigest()
     if not rig_names:
         raise PieceError('Empty skeleton')
@@ -38,9 +40,9 @@ def export_mesh(mesh, target, rig_names, *, tool=None, runner=subprocess.run):
     with tempfile.TemporaryDirectory(dir=target.parent) as d:
         temp = Path(d)/'converted.glb'
         source = mesh.resolve()
-        if mesh.suffix.casefold() == '.mxf':
+        if restored or mesh.suffix.casefold() == '.mxf':
             source = Path(d)/'decoded.x'
-            source.write_bytes(decoded)
+            source.write_bytes(prepared)
         result = runner(export_command(source, temp, tool), capture_output=True, text=True, timeout=180)
         if result.returncode != 0 or not temp.is_file():
             raise PieceError('Assimp export failed: '+(result.stderr or result.stdout or '')[-2000:])
@@ -56,7 +58,7 @@ def export_mesh(mesh, target, rig_names, *, tool=None, runner=subprocess.run):
         # No replacement of existing files, including concurrent writers.
         with target.open('xb') as out:
             out.write(temp.read_bytes())
-        report.update(source_path=mesh.as_posix(), source_sha256=original_hash, decoded_x_sha256=hashlib.sha256(decoded).hexdigest(),
+        report.update(bind_frames_from_offsets=restored, source_path=mesh.as_posix(), source_sha256=original_hash, decoded_x_sha256=hashlib.sha256(decoded).hexdigest(),
                       output_path=target.as_posix(), matching_joint_count=len(names),
                       status='SKIN_GLB_PREVIEW_EXPORTED', original_parity_verified=False)
         return report

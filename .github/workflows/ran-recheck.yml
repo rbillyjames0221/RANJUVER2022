@@ -1,0 +1,68 @@
+name: Audit conversion failures against the prior source hashes
+on:
+  workflow_dispatch:
+    inputs:
+      baseline:
+        description: Previous conversion-report workflow run ID
+        required: true
+      sha256:
+        description: SHA-256 of its uncompressed corpus.json
+        required: true
+  push:
+    branches: [main]
+    paths: ['.github/workflows/ran-recheck.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[recheck corpus]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          name: conversion-report
+          path: /tmp/baseline
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.baseline || '49480399633' }}
+      - name: Verify report identity and prepare tools
+        env:
+          REPORT_HASH: ${{ inputs.sha256 || '77866657af005b97264b9c5d115b5e085c702fff06cebab674dc60a05c1e8514' }}
+        run: |
+          [[ "$REPORT_HASH" =~ ^[0-9a-f]{64}$ ]]
+          echo "$REPORT_HASH  /tmp/baseline/corpus.json" | sha256sum -c -
+          sudo apt-get update -qq
+          sudo apt-get install -y assimp-utils
+          python -m pip install Pillow==12.0.0
+          python -m unittest discover -s RanPort/tests
+      - name: Retry inputs and retain separate outcomes for unsupported formats
+        run: |
+          git lfs install --local
+          python -m RanPort.Converters.recheck --baseline /tmp/baseline/corpus.json --fetch --out /tmp/recheck
+          git lfs fetch --include='RanClient/RAN EP7/data/skinobject/*.chf' --exclude='' origin HEAD
+          python -m RanStudio.roster --objects .git/lfs/objects --out /tmp/recheck/roster.json
+          python - <<'PY'
+          from pathlib import Path
+          import json
+          j = json.loads(Path('/tmp/recheck/summary.json').read_text())
+          assert j['total']==55950 and j['lfs_paths_verified']==48417
+          assert j['paths_with_outputs'] + sum(j['states'].get(k,0) for k in ('FAILED','NO_DECODER','EXCLUDED')) == j['total']
+          print('::notice::Audit complete. Remaining errors',j['states'].get('FAILED',0),'missing decoders',j['states'].get('NO_DECODER',0))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: conversion-report
+          path: |
+            /tmp/recheck/corpus.json
+            /tmp/recheck/summary.json
+            /tmp/recheck/roster.json
+          retention-days: 30
+          if-no-files-found: error

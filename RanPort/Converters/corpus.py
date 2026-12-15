@@ -110,6 +110,10 @@ def convert(source, rel, family, target):
         else:
             with tempfile.TemporaryDirectory() as tmp:
                 x = Path(tmp) / "input.x"
+                restored = []
+                if family == "SKIN":
+                    from .skin_frames import complete_frames
+                    raw, restored = complete_frames(raw)
                 x.write_bytes(raw)
                 glb = target / "model.glb"
                 subprocess.run(export_command(x, glb),
@@ -121,6 +125,9 @@ def convert(source, rel, family, target):
                     from .skin_audit import inspect
                     data["weights"] = inspect(glb.read_bytes())
                 data["status"] = family + "_GLB_PREVIEW"
+                if restored:
+                    data["bind_frames_from_offsets"] = restored
+                    data["status"] += "_DERIVED_BINDS"
                 if data["has_external_uris"]:
                     data["status"] += "_TEXTURES_PENDING"
         dump(target / "data.json", data)

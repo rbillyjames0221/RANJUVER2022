@@ -27,7 +27,19 @@ def unpack_image(raw,suffix):
         suffix=(".dds",".tga",".bmp")[kind]
         raw=raw[12:].translate(bytes(((x+8)&255)^0x32 for x in range(256)))
     if suffix==".dds" and (len(raw)<128 or raw[:4]!=b"DDS " or struct.unpack_from("<I",raw,4)[0]!=124):
-        raise TextureError("Invalid DDS header")
+        # Some DDS-named assets (also inside MTF) contain other image types.
+        # Accept only explicit signatures or structurally valid TGA candidates.
+        if raw.startswith(b"\x89PNG\r\n\x1a\n"):
+            suffix=".png"
+        elif raw.startswith(b"\xff\xd8\xff"):
+            suffix=".jpg"
+        elif raw.startswith(b"BM"):
+            suffix=".bmp"
+        elif (len(raw)>=18 and raw[1] in (0,1) and raw[2] in (1,2,3,9,10,11)
+              and raw[16] in (8,16,24,32) and all(struct.unpack_from("<HH",raw,12))):
+            suffix=".tga"
+        else:
+            raise TextureError("Invalid DDS header")
     if suffix==".bmp" and raw[:2]!=b"BM":
         raise TextureError("Invalid BMP header")
     if suffix not in (".dds",".bmp",".tga",".png",".jpg",".jpeg"):
@@ -41,9 +53,9 @@ def native_alpha(raw,suffix,name):
         flags=struct.unpack_from("<I",raw,80)[0]
         if fourcc==b"DXT1":
             return "MASK" if any(x in name.casefold() for x in ("_a.","_a1.","_a2.")) else "OPAQUE"
-        if fourcc==b"DXT5":
+        if fourcc in (b"DXT2",b"DXT4",b"DXT5"):
             return "BLEND"
-        if fourcc in (b"DXT2",b"DXT3",b"DXT4") or flags&3:
+        if fourcc==b"DXT3" or flags&3:
             return "MASK"
         if fourcc in (b"\0\0\0\0",):
             return "OPAQUE"
@@ -58,12 +70,20 @@ def stage_texture(path,out,*,original_name=None):
     original=path.read_bytes()
     name=original_name or path.name
     raw,suffix=unpack_image(original,Path(name).suffix)
-    if suffix==".dds" and raw[84:88] in (b"DXT2",b"DXT4"):
-        raise TextureError("Premultiplied DXT needs explicit conversion")
-    with Image.open(io.BytesIO(raw)) as image:
+    premultiplied = suffix==".dds" and raw[84:88] in (b"DXT2",b"DXT4")
+    surface = raw
+    if premultiplied:
+        # DXT2/4 use DXT3/5 block layout but store premultiplied RGB.
+        layout = b"DXT3" if raw[84:88]==b"DXT2" else b"DXT5"
+        surface = raw[:84] + layout + raw[88:]
+    with Image.open(io.BytesIO(surface)) as image:
+        if suffix==".tga" and image.format!="TGA":
+            raise TextureError("TGA payload could not be confirmed")
         if image.width*image.height>16777216:
             raise TextureError("Texture pixel budget exceeded")
         rgba=image.convert("RGBA")
+        if premultiplied:
+            rgba=Image.frombytes("RGBa",rgba.size,rgba.tobytes()).convert("RGBA")
         stream=io.BytesIO()
         rgba.save(stream,format="PNG")
         png=stream.getvalue()
@@ -73,7 +93,7 @@ def stage_texture(path,out,*,original_name=None):
     with out.open("xb") as f:
         f.write(png)
     mode=native_alpha(raw,suffix,name)
-    return {"source":path.as_posix(),"source_sha256":hashlib.sha256(original).hexdigest(),"decoded_sha256":hashlib.sha256(raw).hexdigest(),"png_sha256":hashlib.sha256(png).hexdigest(),"png":out.as_posix(),"dimensions":size,"alpha_range":extrema,"native_alpha_mode":mode,"status":"TEXTURE_PNG_PREVIEW","original_parity_verified":False}
+    return {"source":path.as_posix(),"source_sha256":hashlib.sha256(original).hexdigest(),"decoded_sha256":hashlib.sha256(raw).hexdigest(),"png_sha256":hashlib.sha256(png).hexdigest(),"png":out.as_posix(),"dimensions":size,"payload_type":suffix,"unpremultiplied":premultiplied,"alpha_range":extrema,"native_alpha_mode":mode,"status":"TEXTURE_PNG_PREVIEW","original_parity_verified":False}
 
 
 def resolve_texture(runtime,ref):
