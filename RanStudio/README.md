@@ -1,9 +1,14 @@
 # RAN Studio asset review
 
 Open [index.html](index.html) in a browser from a local checkout. Select **Open report**
-and choose either `roster.json` or `corpus.json` from the unzipped audit results.
+and choose `accessories.json`, `roster.json` or `corpus.json` from the unzipped audit results.
 The viewer reads a local file and works offline. It has no server connection or account access.
 
+- Open `accessories.json` to inspect a mount bone and the links between players,
+  accessory skeletons, animation pairs, slots and mesh files. Filter **Reference gaps**
+  for missing, ambiguous or mismatched references. **Needs review** includes
+  partially decoded links. Search by bone name, filename or dependency.
+  See the [accessory audit](../docs/godotport/29_ACCESSORY_AUDIT.md) to regenerate this report.
 - Choose **Reference gaps** for missing character dependencies. Search by source filename
   or a missing reference such as `w_cos_snake_hand02.cps`. Select a row to see
   skeleton, equipment slots and paired CFG/BIN paths. **Direct paths found** only

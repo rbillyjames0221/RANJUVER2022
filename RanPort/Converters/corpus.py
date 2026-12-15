@@ -16,7 +16,7 @@ import shutil
 import subprocess
 import tempfile
 
-from . import animation_bin, animation_cfg, character_config, egp, skin_piece
+from . import animation_bin, animation_cfg, attachment, character_config, egp, skin_piece
 from . import texture_material, world_geometry, world_metadata, x_skeleton
 from .assimp_glb import export_command
 from .formats import inspect_header
@@ -30,7 +30,10 @@ DECODERS = {
     ("ANIMATION", ".cfg"): animation_cfg.decode_cfg,
     ("ANIMATION", ".bin"): animation_bin.decode_bin,
     ("SKINOBJECT", ".chf"): character_config.decode_chf,
-    ("SKINOBJECT", ".cps"): skin_piece.decode,
+    ("SKINOBJECT", ".cps"): skin_piece.decode_metadata,
+    ("SKINOBJECT", ".abl"): attachment.decode_abl,
+    ("SKINOBJECT", ".abf"): attachment.decode_abf,
+    ("SKINOBJECT", ".aps"): attachment.decode_aps,
     ("VFX", ".egp"): egp.decode_egp,
     ("WORLD", ".wld"): world_metadata.decode_wld,
     ("WORLD", ".mmp"): world_metadata.decode_mmp,

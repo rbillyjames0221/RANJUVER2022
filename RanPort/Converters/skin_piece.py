@@ -28,14 +28,16 @@ class Cursor:
     def u32(self):
         return struct.unpack('<I', self.take(4))[0]
 
-    def string(self):
+    def string(self, *, padded=False):
         n = self.u32()
         if not 1 <= n <= 32768:
             raise PieceError('Invalid string length')
-        value = self.take(n)
+        raw = value = self.take(n)
+        if padded and value.endswith(b'\0'):
+            value = value.rstrip(b'\0') + b'\0'
         if value[-1:] != b'\0' or b'\0' in value[:-1]:
             raise PieceError('Invalid C string')
-        return {'text': value[:-1].decode('cp1252', errors='replace'), 'raw_hex': value[:-1].hex()}
+        return {'text': value[:-1].decode('cp1252', errors='replace'), 'raw_hex': raw[:-1].hex()}
 
 
 def material(c):
@@ -68,7 +70,12 @@ def material(c):
     return out
 
 
-def decode(raw, source='', cipher=None):
+def decode_metadata(raw, source='', cipher=None):
+    """Inspect the 0117 prefix in reports only. Runtime assembly stays strict."""
+    return decode(raw, source, cipher, allow_observed=True)
+
+
+def decode(raw, source='', cipher=None, *, allow_observed=False):
     if raw.startswith(b'version https://git-lfs.github.com/spec/v1'):
         raise PieceError('LFS pointer only')
     if not 4 <= len(raw) <= 64 * 1024 * 1024:
@@ -79,7 +86,7 @@ def decode(raw, source='', cipher=None):
         raise PieceError('Missing or truncated default CSerialFile header')
     file_id, version = struct.unpack_from('<II', raw, 128)
     supported = (0x0101,0x0102,0x0103,0x0104,0x0105,0x0106,0x0107,0x0108,0x0109,0x0110,0x0112,0x0113,0x0114,0x0115,0x0116,0x0200,0x0201)
-    if version not in supported:
+    if version not in supported and not (allow_observed and version == 0x0117):
         raise PieceError('Unsupported CPS version %04x' % version)
     payload = raw[136:]
     if version >= 0x0200:
@@ -96,8 +103,8 @@ def decode(raw, source='', cipher=None):
         result['weapon_back_native'] = c.u32() if version >= 0x0106 else None
         result['mesh'] = c.string()
     else:
-        result['skeleton'], result['skin'], result['mesh'] = c.string(), c.string(), c.string()
-    if 0x0112 <= version <= 0x0116:
+        result['skeleton'], result['skin'], result['mesh'] = (c.string(padded=True) for _ in range(3))
+    if 0x0112 <= version <= 0x0117:
         result['legacy_0112_marker'] = c.u32()
     n = c.u32() if version >= 0x0104 else 0
     if n > 4096:
@@ -109,6 +116,8 @@ def decode(raw, source='', cipher=None):
     result.update(status='PARTIAL_CPS_DEPENDENCIES_DECODED', decoded_payload_bytes=c.pos,
                   opaque_tail_bytes=len(tail), opaque_tail_sha256=hashlib.sha256(tail).hexdigest(),
                   opaque_tail_hex=tail.hex(), original_parity_verified=False)
+    if version == 0x0117:
+        result['status'] = 'CPS_0117_OBSERVED_LAYOUT_UNVERIFIED'
     return result
 
 

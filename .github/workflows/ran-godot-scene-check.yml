@@ -6,12 +6,14 @@ on:
     paths:
       - "RanGodot/**"
       - "RanPort/**"
+      - "RanStudio/**"
       - ".github/workflows/ran-godot-scene-check.yml"
   pull_request:
     branches: ["main"]
     paths:
       - "RanGodot/**"
       - "RanPort/**"
+      - "RanStudio/**"
       - ".github/workflows/ran-godot-scene-check.yml"
   workflow_dispatch:
 
@@ -29,6 +31,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Test converters, attachment chains and offline report tools
+        run: |
+          python -m pip install Pillow==12.0.0
+          python -m unittest discover -s RanPort/tests
+          node --check RanStudio/studio.js
       - name: Generate UI, localization and bounded staged assets
         run: |
           python -m RanPort.cli convert --client-root RanClient --out RanGodot/generated --max-conversions 10

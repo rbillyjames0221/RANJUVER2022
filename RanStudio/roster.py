@@ -14,12 +14,12 @@ class Index:
         self.stems = defaultdict(list)
         for p in paths:
             family = classify(p)
-            if family not in {"SKINOBJECT", "SKELETON", "ANIMATION"}:
+            if family not in {"SKINOBJECT", "SKELETON", "ANIMATION", "SKIN"}:
                 continue
             for alias in {p.name, PurePosixPath(*p.parts[3:]).as_posix()}:
                 self.paths[family, alias.casefold()].append(p)
-            if family == "SKELETON" and p.suffix.casefold() in (".x", ".mxf"):
-                self.stems[p.stem.casefold()].append(p)
+            if family in {"SKELETON", "SKIN"} and p.suffix.casefold() in (".x", ".mxf"):
+                self.stems[family, p.stem.casefold()].append(p)
 
     def resolve(self, role, family, reference):
         record = {"role": role, "reference": reference}
@@ -27,8 +27,8 @@ class Index:
         if not text or ":" in text or any(x in ("", ".", "..") for x in text.split("/")):
             return dict(record, state="INVALID")
         paths = self.paths.get((family, text.casefold()))
-        if not paths and family == "SKELETON" and "/" not in text:
-            paths = self.stems.get(PurePosixPath(text).stem.casefold())
+        if not paths and family in {"SKELETON", "SKIN"} and "/" not in text and PurePosixPath(text).suffix.casefold() in (".x", ".mxf"):
+            paths = self.stems.get((family, PurePosixPath(text).stem.casefold()))
         if not paths:
             return dict(record, state="MISSING")
         if len(paths) != 1:
