@@ -71,12 +71,20 @@ def exact_ref(root,name):
     return matches[0]
 
 
-def select_mesh(model,container):
+def select_mesh(model,container,source_x=None):
     hits=[]
     for i,n in enumerate(model.get("nodes",[])):
         if "mesh" not in n or "skin" not in n:continue
         m=model["meshes"][n["mesh"]]
         if n.get("name")==container or m.get("name")==container:hits.append(i)
+    if not hits and source_x and container.endswith("[Mesh]"):
+        # Only accept Assimp's flattened node when the native X hierarchy
+        # proves the corresponding anonymous child. Never guess from a suffix.
+        from RanPort.Converters.material_slots import source_slots
+        source_slots(source_x,container)
+        parent=container[:-6]
+        hits=[i for i,n in enumerate(model["nodes"]) if "mesh" in n and "skin" in n
+              and n.get("name")==parent and not model["meshes"][n["mesh"]].get("name")]
     if len(hits)!=1:raise PieceError("Exact CPS mesh container not uniquely found: "+container)
     selected=hits[0]
     for i,n in enumerate(model["nodes"]):
@@ -113,7 +121,7 @@ def prepare_piece(runtime,source,out,hydrate,cache):
     raw_glb=out/"raw.glb"
     report=convert_piece(source,data_root,raw_glb)
     model,binary=read_glb(raw_glb.read_bytes())
-    meshidx=select_mesh(model,piece["mesh"]["text"])
+    meshidx=select_mesh(model,piece["mesh"]["text"],checked_x(skin))
     primitives=model["meshes"][meshidx]["primitives"]
     report["selected_mesh_container"]=piece["mesh"]["text"]
     report["selected_primitives"]=len(primitives)

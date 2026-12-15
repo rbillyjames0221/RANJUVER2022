@@ -64,10 +64,10 @@ func advance(delta: float) -> void:
 
 
 func locomotion(moving: bool) -> void:
-    var suffixes := ["_run", "_walk"] if moving else ["_wait", "_idle"]
+    var suffixes := ["_run", "_walk"] if moving else ["_wait", "_idle", "_stay"]
     for suffix in suffixes:
         for name in player.get_animation_list():
-            if String(name).get_slice("/", 0).to_lower().ends_with(suffix):
+            if String(name).ends_with("/whole_body") and String(name).get_slice("/", 0).to_lower().ends_with(suffix):
                 if current != name:
                     play(name)
                 return

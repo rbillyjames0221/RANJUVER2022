@@ -35,5 +35,12 @@ func _run() -> void:
         push_error("Route failed from %s to %s at %s" % [origin, goal, end])
         quit(2)
         return
+    if "--require-avatar" in OS.get_cmdline_user_args():
+        var avatar: Node3D = main.get("_avatar")
+        var playback: Variant = main.get("_playback")
+        if avatar == null or playback == null or not String(playback.current).ends_with("_stay/whole_body"):
+            push_error("Textured preview avatar did not return to idle")
+            quit(2)
+            return
     print("WORLD_WALK_PASS start=", origin, " goal=", goal, " end=", end, " polygons=", region.navigation_mesh.get_polygon_count())
     quit(0)

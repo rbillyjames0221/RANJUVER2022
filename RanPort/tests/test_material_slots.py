@@ -19,3 +19,9 @@ class MaterialSlotsTests(unittest.TestCase):
         self.assertEqual(select_mesh(model,"M"),1)
         self.assertNotIn("mesh",model["nodes"][0])
         self.assertNotIn("mesh",model["nodes"][2])
+
+    def test_anonymous_child_requires_source_evidence(self):
+        native=self.fixture().replace(b"Mesh M {",b"Frame { Mesh {")+b" }"
+        model={"nodes":[{"name":"Body","mesh":0,"skin":0}],"meshes":[{}]}
+        with self.assertRaises(PieceError):select_mesh(model,"Body[Mesh]",self.fixture())
+        self.assertEqual(select_mesh(model,"Body[Mesh]",native),0)

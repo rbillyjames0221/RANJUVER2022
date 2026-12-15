@@ -48,7 +48,13 @@ def source_slots(raw,container):
     for b in blocks:
         if b["type"]!="Mesh" or b["template"]:continue
         parent=blocks[b["parent"]] if b["parent"] is not None else {}
-        if b["name"]==container or (not b["name"] and parent.get("type")=="Frame" and parent.get("name")==container):
+        frame=parent.get("name") if parent.get("type")=="Frame" else None
+        # DxSkinMesh9::SetupNameOnMeshContainer names anonymous child frames.
+        if not frame and parent.get("type")=="Frame" and parent["parent"] is not None:
+            grand=blocks[parent["parent"]]
+            if grand["type"]=="Frame" and grand["name"]:
+                frame=grand["name"]+"[Mesh]"
+        if b["name"]==container or (not b["name"] and frame==container):
             candidates.append(b)
     if len(candidates)!=1:raise PieceError("Native X material container not unique: "+container)
     lists=[blocks[j] for j in candidates[0]["children"] if blocks[j]["type"]=="MeshMaterialList"]
