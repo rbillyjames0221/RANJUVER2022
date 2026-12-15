@@ -1,0 +1,65 @@
+name: RanPort original-client content corpus
+
+on:
+  push:
+    branches: ["godot/ranclient-implementation"]
+    paths:
+      - "RanPort/**"
+      - "RanGodot/**"
+      - "docs/godotport/**"
+      - ".github/workflows/ranport-corpus.yml"
+  pull_request:
+    branches: ["main"]
+    paths:
+      - "RanPort/**"
+      - "RanGodot/**"
+      - "docs/godotport/**"
+      - ".github/workflows/ranport-corpus.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit-source-corpus:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test UI, TEXT, legacy format and protocol modules
+        run: python -m unittest discover -s RanPort/tests -v
+      - name: Validate complete original RanClient path count
+        run: python -m RanPort.cli scan --client-root RanClient --out /tmp/ran-port-scan.json --expected-files 55950
+      - name: Compare 36 original source layouts to 6891 indexed controls
+        run: python -m RanPort.cli ui --source "RanClient/RAN EP7/data/gui" --out /tmp/ran-port-ui.json --expected-controls 6891
+      - name: Compare five TEXT XML inputs to 2353 indexed records
+        run: python -m RanPort.cli text --source "RanClient/RAN EP7/data/gui" --out /tmp/ran-port-text.json --expected-records 2353
+      - name: Verify bounded safe staging and source provenance
+        run: |
+          python -m RanPort.cli convert --client-root RanClient --out /tmp/ran-port-generated --max-conversions 25
+          python -m RanPort.cli verify --out /tmp/ran-port-generated
+      - name: Show evidence and remaining blockers without failing to print
+        if: always()
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          for name in ('/tmp/ran-port-ui.json', '/tmp/ran-port-text.json',
+                       '/tmp/ran-port-generated/asset_catalog.json'):
+              p = Path(name)
+              if p.is_file():
+                  j = json.loads(p.read_text(encoding='utf-8'))
+                  print(name, {k: j.get(k) for k in
+                        ('status', 'layout_count', 'control_count',
+                         'source_count', 'record_count', 'files_visited',
+                         'lfs_pointer_count', 'state_counts') if k in j})
+                  failures = j.get('blockers', [])
+                  print('first 15 blockers:', failures[:15])
+              else:
+                  print(name, 'NOT PRODUCED')
+          PY

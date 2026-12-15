@@ -1,0 +1,4 @@
+.godot/
+generated/*
+!generated/.gitkeep
+*.tmp
