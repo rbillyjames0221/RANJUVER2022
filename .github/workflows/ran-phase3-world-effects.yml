@@ -1,9 +1,11 @@
 name: RAN textured static world and native effect previews
 on:
   push:
-    branches: ["godot/full-client-assets"]
+    branches: ["main", "godot/full-client-assets"]
     paths:
       - "RanPort/Converters/world_build.py"
+      - "RanPort/Converters/world_geometry.py"
+      - "RanGodot/scripts/test_world.gd"
       - "RanPort/Converters/import_native_world.gd"
       - "RanPort/Converters/effect_build.py"
       - "RanPort/Converters/export_effect_preview.gd"
@@ -38,9 +40,16 @@ jobs:
           from pathlib import Path
           r=json.loads(Path("/tmp/ran-native/world/world-report.json").read_text())
           assert r["vertices"]==14234 and r["triangles"]==10264,r
-          assert r["textures"] and not r["texture_blockers"],r
+          assert r["collision_triangles"] == 10264 and r["derived_navigation_polygons"] > 0,r
+          assert len(r["textures"]) == 11 and not r["texture_blockers"],r
           print("WORLD_TEXTURE_PASS",len(r["textures"]))
           PY
+      - name: Walk on converted collision and navigation
+        run: |
+          mkdir -p RanGodot/generated
+          cp /tmp/ran-native/world/generated/world.tscn RanGodot/generated/
+          timeout 45s /tmp/godot/Godot_v4.7.2-stable_linux.x86_64 --headless --path RanGodot --script res://scripts/test_world.gd | tee /tmp/ran-native/world/walk.log
+          grep -F WORLD_WALK_PASS /tmp/ran-native/world/walk.log
       - name: Original X object conversion and native scene import
         if: always()
         run: |

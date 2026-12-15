@@ -5,6 +5,10 @@ extends Node3D
 const HUD_SCRIPT = preload("res://scripts/hud.gd")
 const RIG_PREVIEW_SCRIPT = preload("res://scripts/legacy_rig_preview.gd")
 
+var _region: NavigationRegion3D
+var _spawn := Vector3(0, 1, 0)
+var _route := PackedVector3Array()
+var _next := 0
 var _actor: CharacterBody3D
 var _camera: Camera3D
 var _hud
@@ -42,6 +46,9 @@ func _build_environment() -> void:
     sun.light_energy = 1.15
     add_child(sun)
 
+    if _load_world():
+        return
+
     var ground := MeshInstance3D.new()
     var plane := PlaneMesh.new()
     plane.size = Vector2(160, 160)
@@ -62,7 +69,7 @@ func _build_environment() -> void:
     add_child(floor_body)
 
     # Geometry here is an explicitly artificial calibration grid, not a
-    # converted map. Real WLD/WLD0/MMP/LEV terrain is BLOCKED by fixture proof.
+    # converted map. Only used when no navigable world scene is installed.
     var grid_material := StandardMaterial3D.new()
     grid_material.albedo_color = Color(0.19, 0.30, 0.34)
     for n in range(-10, 11):
@@ -82,10 +89,71 @@ func _build_environment() -> void:
         add_child(x_mark)
 
 
+func _load_world() -> bool:
+    const SOURCE := "res://generated/world.tscn"
+    if not ResourceLoader.exists(SOURCE):
+        return false
+    var scene := load(SOURCE) as PackedScene
+    if not scene:
+        return false
+    var map := scene.instantiate() as Node3D
+    var body := map.get_node_or_null("SourceCollision/TreeFaces") as CollisionShape3D
+    var nav := map.get_node_or_null("DerivedNavigation") as NavigationRegion3D
+    if not body or not body.shape is ConcavePolygonShape3D or not nav or not nav.navigation_mesh:
+        map.free()
+        return false
+    var mesh := nav.navigation_mesh
+    # A polygon centre near the origin is an offline spawn until the original
+    # field entry point can be selected by the server.
+    var vertices := mesh.get_vertices()
+    var distance := INF
+    for i in range(mesh.get_polygon_count()):
+        var polygon := mesh.get_polygon(i)
+        if polygon.size() < 3:
+            continue
+        var center := Vector3.ZERO
+        for index in polygon:
+            center += vertices[index]
+        center /= polygon.size()
+        if center.length_squared() < distance:
+            _spawn = center + Vector3.UP * 1.0
+            distance = center.length_squared()
+    if not is_finite(distance):
+        map.free()
+        return false
+    _region = nav
+    add_child(map)
+    return true
+
+
+func navigate_to(point: Vector3) -> bool:
+    if _region == null or GameState.stage != GameState.Stage.OFFLINE or not point.is_finite():
+        return false
+    var map := _region.get_navigation_map()
+    if NavigationServer3D.map_get_iteration_id(map) == 0:
+        return false
+    var path := NavigationServer3D.map_get_path(map, _actor.global_position, point, true)
+    if path.size() < 2 or path[-1].distance_to(point) > 1.25:
+        return false
+    _route = path
+    _next = 1
+    return true
+
+
+func _route_direction() -> Vector3:
+    while _next < _route.size():
+        var offset := _route[_next] - _actor.global_position
+        offset.y = 0
+        if offset.length() > 0.18:
+            return offset.normalized()
+        _next += 1
+    return Vector3.ZERO
+
+
 func _build_actor() -> void:
     _actor = CharacterBody3D.new()
     _actor.name = "OfflinePreviewAvatar"
-    _actor.position = Vector3(0, 1.0, 0)
+    _actor.position = _spawn
     add_child(_actor)
 
     var mesh_instance := MeshInstance3D.new()
@@ -114,7 +182,7 @@ func _build_camera() -> void:
     _camera.fov = 65.0
     _camera.near = 0.05
     _camera.far = 800.0
-    _camera.position = Vector3(0, 6.0, 9.0)
+    _camera.position = _spawn + Vector3(0, 5.8, 9.0)
     add_child(_camera)
     _camera.look_at(_actor.global_position + Vector3(0, 0.4, 0))
 
@@ -144,6 +212,10 @@ func _physics_process(delta: float) -> void:
     if GameState.stage == GameState.Stage.OFFLINE:
         # Offline-only navigation; deliberately no network messages.
         var dir := Vector3(movement.x, 0, movement.y).rotated(Vector3.UP, _camera_angle)
+        if movement.is_zero_approx():
+            dir = _route_direction()
+        else:
+            _route.clear()
         _actor.velocity.x = dir.x * MOVE_SPEED
         _actor.velocity.z = dir.z * MOVE_SPEED
         if not _actor.is_on_floor():
@@ -151,6 +223,10 @@ func _physics_process(delta: float) -> void:
         else:
             _actor.velocity.y = -0.2
         _actor.move_and_slide()
+        if _actor.global_position.y < _spawn.y - 200:
+            _actor.global_position = _spawn
+            _actor.velocity = Vector3.ZERO
+            _route.clear()
         GameState.set_preview_position(_actor.global_position)
     var offset := Vector3(0, 5.8, 9.0).rotated(Vector3.UP, _camera_angle)
     _camera.global_position = _camera.global_position.lerp(
@@ -159,7 +235,14 @@ func _physics_process(delta: float) -> void:
 
 
 func _unhandled_input(event: InputEvent) -> void:
-    if event is InputEventMouseMotion and Input.is_mouse_button_pressed(MOUSE_BUTTON_RIGHT):
+    if _region != null and event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
+        var start := _camera.project_ray_origin(event.position)
+        var end := start + _camera.project_ray_normal(event.position) * _camera.far
+        var query := PhysicsRayQueryParameters3D.create(start, end, 1, [_actor.get_rid()])
+        var hit := get_world_3d().direct_space_state.intersect_ray(query)
+        if not hit.is_empty():
+            navigate_to(hit.position)
+    elif event is InputEventMouseMotion and Input.is_mouse_button_pressed(MOUSE_BUTTON_RIGHT):
         _camera_angle -= event.relative.x * 0.006
     elif event is InputEventScreenDrag:
         _camera_angle -= event.relative.x * 0.005

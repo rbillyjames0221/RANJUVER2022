@@ -1,11 +1,11 @@
 """Hydrate WLD0 and referenced textures, then export a self-contained world GLB.
-This is static geometry; no original collision, lights, navigation or object transforms.
+Includes source collision and derived preview navigation when available.
 """
-import argparse,json
+import argparse,hashlib,json,re
 from pathlib import Path
 from RanPort.Converters.character_build import Hydrator,texture_stage,invoke
 from RanPort.Converters.texture_material import read_glb,glb_bytes
-from RanPort.Converters.world_geometry import decode_wld0,to_glb
+from RanPort.Converters.world_geometry import decode_wld0,to_glb,collision_blob
 from RanPort.Converters.asset_batch import write_json
 
 def build(runtime,source,out,hydrate,godot=None):
@@ -34,11 +34,19 @@ def build(runtime,source,out,hydrate,godot=None):
             report["textures"].append(dict(rec,material_index=i))
         except Exception as exc:report["texture_blockers"].append({"material":i,"texture":ref,"reason":str(exc)})
     glb=out/"world.glb";glb.write_bytes(glb_bytes(model,binary))
+    extra=[]
+    if report["collision_triangles"]:
+        collision=out/"world.rcol"
+        collision.write_bytes(collision_blob(meshes))
+        report["collision_sha256"]=hashlib.sha256(collision.read_bytes()).hexdigest()
+        extra.append(collision)
     report["source_objects"]={p.as_posix():v for p,v in hydrate.files.items()}
     if godot:
         (out/"project.godot").write_text('config_version=5\n[rendering]\nrenderer/rendering_method="gl_compatibility"\n')
         try:
-            log=invoke(godot,out,Path(__file__).with_name("import_native_world.gd"),[glb,"res://generated/world.tscn"],"NATIVE_WORLD_IMPORT_PASS")
+            log=invoke(godot,out,Path(__file__).with_name("import_native_world.gd"),[glb,"res://generated/world.tscn",*extra],"NATIVE_WORLD_IMPORT_PASS")
+            match=re.search(r"nav_polygons=(\d+)",log)
+            if match:report["derived_navigation_polygons"]=int(match[1])
             (out/"import.log").write_text(log);report["native_scene"]="generated/world.tscn"
         except Exception as exc:report["native_scene_blocker"]=str(exc)
     write_json(out/"world-report.json",report)
@@ -50,7 +58,7 @@ def main():
     a=p.parse_args()
     h=Hydrator(a.runtime,a.hydrate_lfs,256*1024*1024)
     r=build(a.runtime,a.source,a.out,h,a.godot)
-    print(json.dumps({k:r.get(k) for k in ("meshes","vertices","triangles","native_scene","native_scene_blocker","texture_blockers")}|{"textured_materials":len(r["textures"])},indent=2))
+    print(json.dumps({k:r.get(k) for k in ("meshes","vertices","triangles","collision_triangles","derived_navigation_polygons","native_scene","native_scene_blocker","texture_blockers")}|{"textured_materials":len(r["textures"])},indent=2))
     if a.godot and not r.get("native_scene"):raise SystemExit(2)
 
 if __name__=="__main__":main()
