@@ -50,13 +50,14 @@ def native_alpha(raw,suffix,name):
     return "UNKNOWN"
 
 
-def stage_texture(path,out):
+def stage_texture(path,out,*,original_name=None):
     from PIL import Image
     path,out=Path(path),Path(out)
     if path.stat().st_size>128*1024*1024:
         raise TextureError("Oversized texture")
     original=path.read_bytes()
-    raw,suffix=unpack_image(original,path.suffix)
+    name=original_name or path.name
+    raw,suffix=unpack_image(original,Path(name).suffix)
     if suffix==".dds" and raw[84:88] in (b"DXT2",b"DXT4"):
         raise TextureError("Premultiplied DXT needs explicit conversion")
     with Image.open(io.BytesIO(raw)) as image:
@@ -71,7 +72,7 @@ def stage_texture(path,out):
     out.parent.mkdir(parents=True,exist_ok=True)
     with out.open("xb") as f:
         f.write(png)
-    mode=native_alpha(raw,suffix,path.name)
+    mode=native_alpha(raw,suffix,name)
     return {"source":path.as_posix(),"source_sha256":hashlib.sha256(original).hexdigest(),"decoded_sha256":hashlib.sha256(raw).hexdigest(),"png_sha256":hashlib.sha256(png).hexdigest(),"png":out.as_posix(),"dimensions":size,"alpha_range":extrema,"native_alpha_mode":mode,"status":"TEXTURE_PNG_PREVIEW","original_parity_verified":False}
 
 

@@ -9,8 +9,8 @@ Source anchors:
 
 Each original file has an untouched 128-byte FILETYPE + little-endian DWORD
 version header. Version >=0x0200 applies EMBYTECRYPT_CFG to the *payload*,
-not the header. Dynamic VFX payloads are not guessed; flags/known metadata
-are retained, while unparsed remainder is explicitly BLOCKED.
+not the header. Effect records follow DxEffect/EffAni/DxEffAni*.cpp and .h.
+Unknown layouts are reported without seeking past untrusted bytes.
 """
 from __future__ import annotations
 
@@ -18,6 +18,7 @@ import argparse
 from collections import Counter
 import hashlib
 import json
+import math
 import pathlib
 import struct
 import sys
@@ -247,6 +248,45 @@ def _basic(cursor: Cursor, *, newer_order: bool,
     }
 
 
+def _read_effect(cursor: Cursor) -> dict[str, Any]:
+    # SANIMCONINFO stores the factory type, then each subclass repeats its ID.
+    kind, repeated, version, size = (cursor.u32() for _ in range(4))
+    sizes = {(0, 0x100): 400, (0, 0x101): 464, (1, 0x100): 28, (3, 0x100): 32}
+    if kind != repeated or sizes.get((kind, version)) != size:
+        raise CfgDecodeError(f"Unsupported effect {kind}/{repeated} v{version:x} size {size}")
+    raw = cursor.take(size)
+    c = Cursor(raw)
+    row = {"type": kind, "version": version, "property_sha256": hashlib.sha256(raw).hexdigest()}
+    if kind == 0:
+        flags, key = c.u32(), c.u32()
+        values = [c.f32() for _ in range(18 if version == 0x101 else 2)]
+        if not all(math.isfinite(x) for x in values):
+            raise CfgDecodeError("Nonfinite single-effect property")
+        row.update(kind="single", flags=flags, frame_key=key, factor=values[0],
+                   scale=values[1], matrix_d3dx=values[2:] or None, effect=c.text(128),
+                   bone_first=c.text(128), bone_second=c.text(128))
+    elif kind == 1:
+        row.update(kind="ghosting", flags=c.u32(), frame_key=c.u32(), end_key=c.u32(),
+                   count=c.u32(), alpha_max=c.u32(), unit=c.u32(), color=c.u32())
+    else:
+        row.update(kind="faceoff", texture=c.text(32))
+    return row
+
+
+def timeline(cfg: dict[str, Any]) -> dict[str, Any]:
+    """Ordered event keys in native time. Preserve ties and never execute effect data."""
+    core = cfg["core"]
+    events = []
+    for kind, rows in (("sound", cfg.get("sound", {}).get("sound_events", [])),
+                       ("strike", core["strikes"]), ("effect", cfg.get("effects", []))):
+        for row in rows:
+            if "frame_key" in row:
+                events.append({"kind": kind, "tick": row["frame_key"], "data": row})
+    return {"source_sha256": cfg["source_sha256"], "status": cfg["status"],
+            "start": core["start_key"], "end": core["end_key"], "loop": core["loop_flag"],
+            "ticks_per_second": 4800, "events": sorted(events, key=lambda event: event["tick"])}
+
+
 def decode_cfg(raw: bytes, source: str = "<bytes>",
                cipher: OriginalByteCrypt | None = None) -> dict[str, Any]:
     filename, version, payload = _header(raw)
@@ -300,16 +340,17 @@ def decode_cfg(raw: bytes, source: str = "<bytes>",
     if effects > 4096:
         raise CfgDecodeError("BAD_EFFECT_COUNT_%d" % effects)
     result["effect_count"] = effects
-    if effects:
-        # Do not guess serialized subclasses or advance to purported scales.
-        opaque = payload[cursor.pos:]
-        result.update(
-            status="PARTIAL_CFG_METADATA_EFFECTS_BLOCKED",
-            reason="Effect records are variable-length C++ DxEffAniData subclasses; no decoder yet",
-            opaque_tail_bytes=len(opaque),
-            opaque_tail_sha256=hashlib.sha256(opaque).hexdigest(),
-            parsed_payload_prefix_bytes=cursor.pos,
-        )
+    effect_start = cursor.pos
+    result["effects"] = []
+    try:
+        for _ in range(effects):
+            result["effects"].append(_read_effect(cursor))
+    except CfgDecodeError as exc:
+        opaque = payload[effect_start:]
+        result.update(status="PARTIAL_CFG_METADATA_EFFECTS_BLOCKED", reason=str(exc),
+                      opaque_tail_bytes=len(opaque),
+                      opaque_tail_sha256=hashlib.sha256(opaque).hexdigest(),
+                      parsed_payload_prefix_bytes=effect_start)
         return result
     result["bone_scale"] = [] if version in (0x0105, 0x0106) else _bone_scale(cursor)
     if version not in (0x0105, 0x0106, 0x0107, 0x0111, 0x0112, 0x0114, 0x0115):

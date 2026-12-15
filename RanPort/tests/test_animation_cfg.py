@@ -3,7 +3,7 @@ import pathlib
 import struct
 import unittest
 
-from RanPort.Converters.animation_cfg import decode_cfg, CfgDecodeError
+from RanPort.Converters.animation_cfg import decode_cfg, CfgDecodeError, timeline
 from RanPort.Converters.bytecrypt import OriginalByteCrypt
 
 REPO = pathlib.Path(__file__).resolve().parents[2]
@@ -95,7 +95,11 @@ class AnimationCFGTests(unittest.TestCase):
                 self.assertEqual(decoded["effect_count"], effects)
                 self.assertEqual(decoded["core"]["unit_time_raw"], 160)
                 if effects:
-                    self.assertEqual(decoded["status"], "PARTIAL_CFG_METADATA_EFFECTS_BLOCKED")
+                    self.assertEqual(decoded["status"], "CFG_METADATA_DECODED_NO_ANIMATION")
+                    self.assertEqual(len(decoded["effects"]), 7)
+                    self.assertTrue(all(e["kind"] == "single" for e in decoded["effects"]))
+                    keys = [e["tick"] for e in timeline(decoded)["events"]]
+                    self.assertEqual(keys, sorted(keys))
                     self.assertEqual(decoded["sound"]["count"], 9)
                 else:
                     self.assertEqual(decoded["status"], "CFG_METADATA_DECODED_NO_ANIMATION")

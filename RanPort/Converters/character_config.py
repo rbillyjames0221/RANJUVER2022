@@ -69,19 +69,50 @@ def decode_chf(raw,source="",cipher=None):
         out["scale"],out["height"],out["radius"]=c.floats(3)
         out["max"],out["min"]=c.floats(3),c.floats(3)
         out["world_object"]=c.flag()
-    elif version in (0x100,0x101,0x102):
-        if c.flag():
-            out["max"],out["min"]=c.floats(3),c.floats(3)
-        else:
-            out["max"],out["min"]=[7,20,7],[-7,0,-7]
-        if version!=0x100 and c.flag():
-            out["world_object"]=c.flag()
-            if c.flag():
-                out["height"],out["radius"]=c.floats(2)
-                out["legacy_final_exists_flag"]=c.flag()
-    elif version in (0x104,0x106,0x107,0x108):
-        out["scale"]=c.floats(1)[0]
+    else:
+        _legacy_body(c, version, out)
     tail=c.data[c.pos:]
-    out.update(status="CHF_COMPOSITION_DECODED" if not tail and version in (0x100,0x101,0x102,0x200) else "CHF_PREFIX_DECODED_REMAINDER_BLOCKED",
+    out.update(status="CHF_COMPOSITION_DECODED" if not tail else "CHF_PREFIX_DECODED_REMAINDER_BLOCKED",
                tail_bytes=len(tail),tail_sha256=hashlib.sha256(tail).hexdigest(),tail_hex=tail.hex())
     return out
+
+
+def _legacy_body(c, version, out):
+    # DxSkinCharDataSaveLoad.cpp: bExist=false ends this version immediately.
+    def bounds():
+        if c.flag():
+            out["max"], out["min"] = c.floats(3), c.floats(3)
+        else:
+            out["max"], out["min"] = [7, 20, 7], [-7, 0, -7]
+
+    def world():
+        if not c.flag():
+            return False
+        out["world_object"] = c.flag()
+        return True
+
+    if version <= 0x103:
+        bounds()
+        if version == 0x100 or not world():
+            return
+    else:
+        out["scale"] = c.floats(1)[0]
+        if version >= 0x106:
+            out["legacy_float"] = c.floats(1)[0]
+    if not c.flag():
+        return
+    out["height"], out["radius"] = c.floats(2)
+    if version >= 0x103:
+        out["bone_scales"] = []
+        for _ in range(c.count(4096)):
+            bone = {"scale": c.floats(3)}
+            if version <= 0x104:
+                bone.update(value1=c.u32(), name=c.fixed(16), value2=c.u32(), value3=c.u32())
+            else:
+                bone["name"] = c.text()
+            out["bone_scales"].append(bone)
+    if version >= 0x104:
+        bounds()
+        if not world():
+            return
+    out["legacy_final_exists_flag"] = c.flag()

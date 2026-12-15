@@ -1,8 +1,8 @@
 """Convert WLD0 static geometry to self-contained glTF 2 binary previews.
 
 Original DxStaticMesh.cpp and NsOCTreeSaveLoad.cpp define nested size blocks.
-Collision tree, day/night color curves and texture effect payloads are recorded
-as unresolved; they are not silently interpreted as geometry.
+DxCommon/Collision.cpp defines the additional collision tree. Only referenced
+faces feed the generated collider. Lighting curves and texture effects remain open.
 """
 import hashlib
 import struct
@@ -25,6 +25,44 @@ def layout(fvf):
     return 12+(12 if fvf&0x10 else 0)+(4 if fvf&0x40 else 0)+(4 if fvf&0x80 else 0)+8*count
 
 
+def collision_tree(reader, face_count):
+    """Read DxAABBNode::LoadFile preorder. Face IDs are local to this mesh."""
+    start = reader.pos
+    faces = []
+    nodes = 0
+
+    def visit(depth):
+        nonlocal nodes
+        if depth > 96 or nodes >= 4_000_000:
+            raise PieceError("Collision tree limit")
+        nodes += 1
+        bounds = reader.floats(6)
+        if any(bounds[i] < bounds[i + 3] for i in range(3)):
+            raise PieceError("Inverted collision bounds")
+        face = reader.u32()
+        if face != 0xffffffff:
+            if face >= face_count:
+                raise PieceError("Collision face outside mesh")
+            faces.append(face)
+        for _ in range(2):
+            if reader.flag():
+                visit(depth + 1)
+
+    visit(0)
+    return sorted(set(faces)), nodes, reader.pos - start
+
+
+def collision_blob(meshes):
+    """Little endian XYZ triangle soup in the reflected coordinate system."""
+    result = bytearray(b"RCOL" + struct.pack("<II", 1, 0))
+    for m in meshes:
+        for face in m.get("collision_faces", ()):
+            for index in m["indices"][face * 3:face * 3 + 3]:
+                result.extend(struct.pack("<3f", *m["positions"][index]))
+    struct.pack_into("<I", result, 8, (len(result) - 12) // 36)
+    return bytes(result)
+
+
 def octree(c,meshes,meta,depth=0):
     if depth>64:
         raise PieceError("Octree depth exceeded")
@@ -34,6 +72,7 @@ def octree(c,meshes,meta,depth=0):
         raise PieceError("Octree node limit")
     c.floats(6)
     b=block(c)
+    mesh = None
     if b.flag():
         version=b.u32()
         if version<0x10000:
@@ -45,7 +84,7 @@ def octree(c,meshes,meta,depth=0):
         else:raise PieceError("Unsupported object octree version %x"%version)
         stride=layout(fvf)
         vertices=Reader(b.take(n*stride))
-        indices=list(struct.unpack("<"+"H"*(f*3),b.take(f*6)))
+        indices=list(struct.unpack(f"<{f*3}H",b.take(f*6)))
         if not n or not f or any(x>=n for x in indices):
             raise PieceError("Invalid native triangle data")
         if land==0:
@@ -63,8 +102,15 @@ def octree(c,meshes,meta,depth=0):
             if (fvf>>8)&15==2:uv2.append(tuple(vertices.floats(2)))
         for k in range(0,len(indices),3):
             indices[k+1],indices[k+2]=indices[k+2],indices[k+1]
-        meshes.append(dict(positions=positions,normals=normals,colors=colors,uv=uv,uv2=uv2,indices=indices))
-    # Remaining block contains collision flag and optional collision tree.
+        mesh = dict(positions=positions,normals=normals,colors=colors,uv=uv,uv2=uv2,indices=indices)
+        meshes.append(mesh)
+    if b.pos < len(b.data) and b.flag():
+        if mesh is None:
+            raise PieceError("Collision tree without mesh")
+        faces, nodes, _ = collision_tree(b, len(mesh["indices"]) // 3)
+        mesh["collision_faces"] = faces
+        meta["collision_nodes"] += nodes
+        meta["collision_triangles"] += len(faces)
     if b.pos<len(b.data):
         meta["unconverted_node_tail_bytes"]+=len(b.data)-b.pos
     octree(c,meshes,meta,depth+1);octree(c,meshes,meta,depth+1)
@@ -85,7 +131,7 @@ def decode_wld0(raw,cipher=None):
         payload=cipher.decode("WLD",payload)
     c=Reader(payload)
     modes=["opaque","mask","blend"] if ver<=0x101 else (["opaque","mask","blend","blend01","blend02"] if ver==0x102 else ["opaque","blend","blend01","blend02","mask"])
-    report={"version":ver,"source_sha256":hashlib.sha256(raw).hexdigest(),"bounds_native":bounds,"tree_nodes":0,"daynight_blocks":0,"unconverted_node_tail_bytes":0,"materials":[],"blocked":[],"original_parity_verified":False}
+    report={"version":ver,"source_sha256":hashlib.sha256(raw).hexdigest(),"bounds_native":bounds,"tree_nodes":0,"collision_nodes":0,"collision_triangles":0,"daynight_blocks":0,"unconverted_node_tail_bytes":0,"materials":[],"blocked":[],"original_parity_verified":False}
     result=[]
     for mode in modes:
         for _ in range(c.count(20000)):
