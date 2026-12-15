@@ -3,8 +3,10 @@ on:
   push:
     branches: ["main", "godot/full-client-assets"]
     paths:
+      - "RanPort/requirements.txt"
       - "RanPort/Converters/world_build.py"
       - "RanPort/Converters/world_geometry.py"
+      - "RanPort/Converters/world_navigation.py"
       - "RanGodot/scripts/test_world.gd"
       - "RanPort/Converters/import_native_world.gd"
       - "RanPort/Converters/effect_build.py"
@@ -26,7 +28,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: |
-          pip install Pillow==12.0.0
+          python -m pip install -r RanPort/requirements.txt
           sudo apt-get update -qq
           sudo apt-get install -y assimp-utils
           curl -fsSL --retry 3 https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_linux.x86_64.zip -o /tmp/godot.zip
@@ -42,14 +44,24 @@ jobs:
           assert r["vertices"]==14234 and r["triangles"]==10264,r
           assert r["collision_triangles"] == 10264 and r["derived_navigation_polygons"] > 0,r
           assert len(r["textures"]) == 11 and not r["texture_blockers"],r
+          # The sibling original WLD is hydrated and validated automatically.
+          # A collision-only fallback must not hide a native navigation failure.
+          nav=r["navigation"]
+          assert nav["state"] == "IMPORTED_NATIVE" and nav["polygons"] == 158,nav
+          assert nav["original_cell_and_neighbor_graph_preserved"],nav
+          assert nav["native_link_connections"] == 193 and nav["native_walk_surface_triangles"] == 158,nav
+          assert nav["source_sha256"] == "dc8c41e4d9d99eddd10a296c8198be61eb42dc20e7989baeb62df07abf73a2f7",nav
           print("WORLD_TEXTURE_PASS",len(r["textures"]))
+          print("WORLD_NATIVE_NAVIGATION_PASS",nav["polygons"],nav["native_link_connections"])
           PY
       - name: Walk on converted collision and navigation
         run: |
+          set -eo pipefail
           mkdir -p RanGodot/generated
           cp /tmp/ran-native/world/generated/world.tscn RanGodot/generated/
-          timeout 45s /tmp/godot/Godot_v4.7.2-stable_linux.x86_64 --headless --path RanGodot --script res://scripts/test_world.gd | tee /tmp/ran-native/world/walk.log
+          timeout 45s /tmp/godot/Godot_v4.7.2-stable_linux.x86_64 --headless --path RanGodot --script res://scripts/test_world.gd 2>&1 | tee /tmp/ran-native/world/walk.log
           grep -F WORLD_WALK_PASS /tmp/ran-native/world/walk.log
+          if grep -E 'SCRIPT ERROR|ERROR:|Navigation region synchronization had' /tmp/ran-native/world/walk.log; then exit 1; fi
       - name: Original X object conversion and native scene import
         if: always()
         run: |

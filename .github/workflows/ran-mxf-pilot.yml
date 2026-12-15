@@ -3,6 +3,7 @@ on:
   push:
     branches: ["godot/full-client-assets"]
     paths:
+      - "RanPort/requirements.txt"
       - "RanPort/Converters/mxf.py"
       - "RanPort/tests/test_mxf.py"
       - ".github/workflows/ran-mxf-pilot.yml"
@@ -20,6 +21,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install pinned RanPort dependencies
+        run: python -m pip install -r RanPort/requirements.txt
       - name: Run local-format regression suite
         run: python -m unittest discover -s RanPort/tests -v
       - name: Verify original encrypted skeleton and byte-exact decode

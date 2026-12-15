@@ -4,6 +4,7 @@ on:
   push:
     branches: ["godot/full-client-assets"]
     paths:
+      - "RanPort/requirements.txt"
       - "RanPort/Converters/**"
       - "RanPort/tests/**"
       - "RanPort/cli.py"
@@ -24,6 +25,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install pinned RanPort dependencies
+        run: python -m pip install -r RanPort/requirements.txt
       - name: Run all asset pipeline regressions
         run: |
           python -m unittest discover -s RanPort/tests -v
@@ -113,6 +116,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install pinned RanPort dependencies
+        run: python -m pip install -r RanPort/requirements.txt
       - name: Hydrate three original binary animation key fixtures only
         run: |
           git lfs install --local
@@ -161,6 +166,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install pinned RanPort dependencies
+        run: python -m pip install -r RanPort/requirements.txt
       - name: Plan bounded Git LFS hydration of all 55,950 original client paths
         run: |
           python -m RanPort.Converters.full_asset_batches \

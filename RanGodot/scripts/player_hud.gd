@@ -349,3 +349,13 @@ func layout() -> void:
     _tray.position = Vector2((size.x - tray_size.x) * 0.5, bottom - tray_size.y)
     var stack := size.x < 2.0 * (menu_size.x + 2 * gap) + tray_size.x
     _menu.position = Vector2(size.x - gap - menu_size.x, bottom - menu_size.y - (tray_size.y + 6 if stack else 0))
+    # The fallback HUD positions the touch pad before these original-art
+    # ribbons have their final size. Keep all movement buttons above a ribbon
+    # that crosses the pad, including after a portrait viewport resize.
+    if hud._touch_card.visible:
+        var touch: Control = hud._touch_card
+        for ribbon: Control in [_tray, _menu]:
+            var touch_bounds := touch.get_global_rect()
+            var ribbon_bounds := ribbon.get_global_rect()
+            if touch_bounds.intersects(ribbon_bounds):
+                touch.position.y -= touch_bounds.end.y - ribbon_bounds.position.y + 6.0

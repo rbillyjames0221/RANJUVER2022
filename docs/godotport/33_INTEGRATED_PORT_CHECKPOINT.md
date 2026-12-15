@@ -50,6 +50,8 @@ overlap, capacity, identity and revisions before changing the presentation model
 Character, inventory, skills and world windows use original data and artwork.
 Search and paging bound the number of controls created. Desktop and portrait
 layouts are exercised at 1280×720, 960×540 and 390×844.
+Portrait movement controls stay clear of the original-art menu and quickbar;
+actual GUI press/release checks cover all four arrows and desktop restoration.
 
 Catalogs do not grant possessions. Inventory moves, equip/unequip, use/split,
 stat allocation and skill operations create requests only when an explicitly
@@ -95,12 +97,12 @@ Texture lookup now indexes the immutable input tree once per conversion, follows
 native MTF precedence and records native filename-substring fallbacks. Differing
 ambiguous candidates remain blocked. Identical duplicates retain source identities.
 
-The original collision remains the source of derived Godot navigation. Large
-campuses require bounded sparse tiles with a common voxel grid, overlap for
-border baking and checked topology. Navigation derived from render/collision
-triangles does not replace the original server's navigation decisions. See each
-`campus_report.json` and `world-report.json` for exact scene, geometry and navigation
-outcomes; only passing scenes enter roster.json.
+All six school scenes use the original saved navigation cells and neighbor links.
+Where a source has no original navigation, the separate collision-derived fallback
+uses bounded sparse tiles with a common voxel grid, overlap for border baking and
+checked topology. Neither navigation path establishes original server authority.
+See each `campus_report.json` and `world-report.json` for exact scene, geometry and
+navigation outcomes; only passing scenes enter roster.json.
 
 ### Equipment compatibility qualification
 

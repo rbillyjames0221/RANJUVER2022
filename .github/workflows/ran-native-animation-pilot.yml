@@ -3,6 +3,7 @@ on:
   push:
     branches: ["godot/full-client-assets"]
     paths:
+      - "RanPort/requirements.txt"
       - "RanPort/Converters/export_animation.gd"
       - "RanPort/Converters/test_native_animation.gd"
       - "RanPort/Converters/assemble_character_preview.gd"
@@ -24,6 +25,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install pinned RanPort dependencies
+        run: python -m pip install -r RanPort/requirements.txt
       - name: Hydrate original matched skeleton and animation
         run: |
           git lfs pull --include="RanClient/RAN EP7/data/skeleton/101_5F_enemy_BOSS.X,RanClient/RAN EP7/data/animation/101_5f_enemy_boss_attack.bin" --exclude=""

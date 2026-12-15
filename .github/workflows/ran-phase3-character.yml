@@ -3,6 +3,7 @@ on:
   push:
     branches: ["main", "godot/full-client-assets"]
     paths:
+      - "RanPort/requirements.txt"
       - "RanPort/Converters/character_build.py"
       - "RanPort/Converters/animation_cfg.py"
       - "RanPort/Converters/export_animation.gd"
@@ -29,7 +30,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: |
-          pip install Pillow==12.0.0
+          python -m pip install -r RanPort/requirements.txt
           python -m unittest discover -s RanPort/tests -v
           sudo apt-get update -qq
           sudo apt-get install -y assimp-utils

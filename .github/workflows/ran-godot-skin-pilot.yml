@@ -3,6 +3,7 @@ on:
   push:
     branches: ["godot/full-client-assets"]
     paths:
+      - "RanPort/requirements.txt"
       - "RanPort/Converters/skin_audit.py"
       - "RanPort/Converters/skin_piece.py"
       - "RanPort/Converters/export_skin_piece.py"
@@ -25,6 +26,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install pinned RanPort dependencies
+        run: python -m pip install -r RanPort/requirements.txt
       - name: Execute conversion regression suite
         run: python -m unittest discover -s RanPort/tests -v
       - name: Install Assimp

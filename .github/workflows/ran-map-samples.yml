@@ -4,6 +4,7 @@ on:
   push:
     branches: ["godot/full-client-assets"]
     paths:
+      - "RanPort/requirements.txt"
       - "RanPort/Converters/world_metadata.py"
       - "RanPort/tests/test_world_metadata.py"
       - ".github/workflows/ran-map-samples.yml"
@@ -23,6 +24,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install pinned RanPort dependencies
+        run: python -m pip install -r RanPort/requirements.txt
       - name: Verify source-aligned minimap and WLD metadata parser
         run: python -m unittest RanPort.tests.test_world_metadata -v
       - name: Hydrate exactly three small original map fixture files

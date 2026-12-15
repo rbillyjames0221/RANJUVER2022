@@ -31,6 +31,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install pinned RanPort dependencies
+        run: python -m pip install -r RanPort/requirements.txt
       - name: Test UI, TEXT, legacy format and protocol modules
         run: python -m unittest discover -s RanPort/tests -v
       - name: Validate complete original RanClient path count
