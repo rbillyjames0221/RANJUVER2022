@@ -167,6 +167,7 @@ textures/gui/charinven02.dds
 textures/gui/charinven03.dds
 textures/gui/charinven04.dds
 textures/gui/commercialset04.dds
+textures/gui/cpk02.dds
 textures/gui/ctf_hold_image.dds
 textures/gui/ctf_info.dds
 textures/gui/dice.dds

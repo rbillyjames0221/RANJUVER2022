@@ -1,6 +1,6 @@
 # RANJUVER2022 → Godot: engineering migration dossier
 
-**The offline Godot preview is available.** See the [December 15 conversion audit and playable builds](27_CORPUS_AND_OFFLINE_PREVIEW.md) for current results. Server login, full client parity and production release remain open.
+**The [human player preview](28_PLAYER_AND_WORLD_PREVIEW.md) runs 17 profiles in six offline fields.** The [December 15 conversion audit](27_CORPUS_AND_OFFLINE_PREVIEW.md) covers the full source inventory. Server login, complete UI and gameplay behavior, and production release remain open.
 
 **Primary objective (P1):** account for and make every shipped RanClient asset either (a) reproducibly convertible into Godot-consumable, versioned content, (b) server/tool-only and intentionally excluded from the Godot export, (c) an intentionally retired legacy runtime binary, or (d) explicitly BLOCKED with an owner, decoder investigation and fixture. No silently dropped file. Next: preserve a compatible authoritative RAN server and port client networking and presentation; next: unify every existing editor and GM/admin workflow in RAN Studio.
 
@@ -35,7 +35,8 @@
 | 24 | [Asset-only original full-client conversion execution](24_FULL_CLIENT_ASSET_EXECUTION.md) | Actual 55,950-file scan, bounded LFS plan, original animation/key/map parsers and measured blockers |
 | 25 | [Skin and animation validation](25_ORIGINAL_SKIN_ANIMATION_VALIDATION.md) | Bind and weighted vertex checks |
 | 26 | [Asset conversion phase 3](26_PHASE3_ASSET_CONVERSION.md) | Character, world and effect importers |
-| 27 | [Full audit and offline preview](27_CORPUS_AND_OFFLINE_PREVIEW.md) | Current measured progress, downloads, reproduction and remaining work |
+| 27 | [Full audit and offline preview](27_CORPUS_AND_OFFLINE_PREVIEW.md) | Corpus baseline and first offline build |
+| 28 | [Players, fields and controls](28_PLAYER_AND_WORLD_PREVIEW.md) | Human character assembly, equipment, six maps, interactive controls, audio and protocol fixtures |
 
 ## Original inventory baseline
 

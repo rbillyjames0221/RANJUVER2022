@@ -6,19 +6,22 @@ embedded, and original servers/SQL have not been modified.
 
 ## Offline preview builds
 
-The [verified build](https://github.com/rbillyjames0221/RANJUVER2022/actions/runs/49482236253)
-contains the original waiting room, an animated mob_egg test avatar and the preview HUD.
-Android is debug-signed for ARM64 and x86-64. Extract the desktop ZIP before starting
-RanGodot.exe on Windows. On Linux, mark RanGodot.x86_64 executable after extracting.
-The Windows and Android packages still need on-device testing.
+The [player preview](https://github.com/rbillyjames0221/RANJUVER2022/actions/runs/49491185437)
+includes 17 original player profiles, two interchangeable school outfits, six
+fields and original animation sounds. See the [controls and build guide](../docs/godotport/28_PLAYER_AND_WORLD_PREVIEW.md)
+for the exact scope and tests. Android uses a disposable debug key and the
+separate package ID `com.ranjuver.godot.playerpreview`. Extract the desktop ZIP
+before running RanGodot.exe on Windows or marking RanGodot.x86_64 executable
+on Linux. Windows and Android still need device tests.
 
-Use WASD, the arrow keys, touch controls or click a reachable floor point.
-Right-drag to orbit. The test spawn comes from the generated navigation mesh.
-The F8 inspector shows the original layout geometry. Gameplay and accounts remain offline.
+Use WASD or the arrows to move. Right-drag to orbit and use the wheel to zoom.
+C and I open character and equipment views. M switches fields. K assigns visual
+actions to 1 through 0. Use Menu for lighting and diagnostics. Accounts, actual
+skills, inventory ownership and quests require the server.
 
 ## Start the executable pilot
 
-From the repo root, first run the RanPort commands in RanPort/README.md.
+From the repo root, follow the [player build steps](../docs/godotport/28_PLAYER_AND_WORLD_PREVIEW.md#reproduce) to install the generated scenes.
 Then open RanGodot/project.godot with Godot 4.7.2 (standard) and launch F6/F5.
 For automated syntax/import/smoke:
 
@@ -37,10 +40,9 @@ The original-source diagnostic views are available in the preview:
 When generated/world.tscn is available with source collision and baked navigation,
 the scene loads that world. A generated/character.tscn with a compatible whole-body
 idle clip replaces the capsule. Otherwise the client keeps its calibration grid
-or placeholder avatar. The preview supports WASD or
-touch buttons, mouse/right-drag or touchscreen world-drag orbit, portrait HUD scaling, HP/MP/SP HUD, calibration minimap, skill bar,
-inventory placeholders, quests, party, settings and UI-control/asset registry
-inspectors. Legacy localization is available through AssetCatalog.legacy_text.
+or placeholder avatar. The packaged preview projects navigation polygons
+on the map. Local movement and clothing changes never update an account.
+Legacy localization is available through AssetCatalog.legacy_text.
 
 The Settings panel exposes a **read-only TCP test-server probe** with an
 explicit address/port. It validates bounded NET_MSG_GENERIC headers and
@@ -58,7 +60,7 @@ references remain unverified until original-client golden fixtures pass.
 ## Rebuild and test
 
 Run the [offline preview workflow](../.github/workflows/ran-godot-preview.yml)
-to generate the two scenes from verified source files and create platform packages.
+to assemble the selected players and worlds and create platform packages.
 The job uses Godot 4.7.2 and matching templates, with SHA-256 checks on both downloads.
 A fresh disposable Android signing key is generated for each run. Another debug
 build can require a separate install. Keep production signing keys out of the repository.

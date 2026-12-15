@@ -2,7 +2,7 @@
 
 **December 15, 2026 · Godot 4.7.2**
 
-The offline build runs one original map with a textured test character. All 55,950
+This historical baseline used one map and a test creature. The [current player preview](28_PLAYER_AND_WORLD_PREVIEW.md) adds human characters, six fields and a live wardrobe. All 55,950
 tracked client paths have a recorded outcome. File counts measure the conversion
 pipeline. They do not measure overall gameplay completion.
 
