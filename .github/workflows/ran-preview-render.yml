@@ -1,0 +1,65 @@
+name: Check the exported Linux preview in a virtual display
+on:
+  workflow_dispatch:
+    inputs:
+      build:
+        description: Trusted preview workflow run ID
+        required: true
+      executable_sha256:
+        description: Expected SHA-256 for the exported Linux executable
+        required: true
+  push:
+    branches: [main]
+    paths: ['.github/workflows/ran-preview-render.yml']
+permissions:
+  actions: read
+  contents: read
+jobs:
+  render:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[render preview]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.build || '49482236253' }}
+          name: RanGodot-desktop-preview
+          path: /tmp/desktop
+      - name: Verify executable and render the scene with Mesa
+        env:
+          EXPECTED: ${{ inputs.executable_sha256 || '57967ba66d67844d67d16a9a82d503fafe94bf3ccbf5a8b1d7fcfb206766743d' }}
+          LIBGL_ALWAYS_SOFTWARE: '1'
+        run: |
+          cd /tmp/desktop
+          [[ "$EXPECTED" =~ ^[0-9a-f]{64}$ ]]
+          echo "$EXPECTED  RanGodot.x86_64" | sha256sum -c -
+          sudo apt-get update -qq
+          sudo apt-get install -y xvfb xauth xdotool imagemagick libgl1-mesa-dri
+          chmod +x RanGodot.x86_64
+          mkdir /tmp/screens
+          timeout 100s xvfb-run -a -s '-screen 0 1280x720x24' bash -eu <<'RUN'
+          ./RanGodot.x86_64 --audio-driver Dummy --position 0,0 --resolution 1280x720 --max-fps 24 > /tmp/screens/boot.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          window=$(xdotool search --sync --onlyvisible --pid "$pid" | head -1)
+          xdotool windowfocus "$window"
+          sleep 10
+          import -window root /tmp/screens/idle.png
+          xdotool keydown w
+          sleep 1
+          xdotool keyup w
+          sleep 1
+          import -window root /tmp/screens/walk.png
+          kill -0 "$pid"
+          RUN
+          cat /tmp/screens/boot.log
+          if grep -E 'SCRIPT ERROR|ERROR:' /tmp/screens/boot.log; then exit 1; fi
+          test "$(identify -format '%k' /tmp/screens/idle.png)" -gt 100
+          if cmp -s /tmp/screens/idle.png /tmp/screens/walk.png; then exit 1; fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: preview-frames
+          path: /tmp/screens/
+          retention-days: 14
